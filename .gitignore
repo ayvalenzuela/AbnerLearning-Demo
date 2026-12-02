@@ -1,3 +1,13 @@
 .rec/
 __pycache__/
 *.pyc
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*.json
+.venv/
+node_modules/
+.DS_Store
+.claude/settings.local.json
