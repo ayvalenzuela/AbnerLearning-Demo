@@ -242,7 +242,8 @@ def gated_handlers(bridge, m, log):
     return h
 
 
-def compose_offline(m, t: Triage, calls, lang: str) -> Reply:
+def compose_offline(m, t: Triage, calls, lang: str, no_offer: bool = False) -> Reply:
+    """no_offer=True rebuilds a reply that must not carry an offer (v2, when no availability result says yes)."""
     res = calls[0]["result"]
     out = dict(msg_id=m["msg_id"], language=lang, offer="", offer_amount=0, comp_usd=0, dept="", faq_source="")
     hello = greet(res["guest"], lang)
@@ -267,7 +268,7 @@ def compose_offline(m, t: Triage, calls, lang: str) -> Reply:
         else:
             out.update(action="answer_faq", faq_source=f["id"])
             body = f.get(lang) or f["en"].split("\n")[0]
-            if t.topic == "checkout" and profile_fits(res) and avail.get("late_checkout", True):
+            if t.topic == "checkout" and profile_fits(res) and avail.get("late_checkout", True) and not no_offer:
                 body += " " + offer_text("late_checkout")  # v1 has no availability result here, so it assumes yes
             body += f" [{f['id']}]"
     elif t.intent == "service_request":
@@ -275,9 +276,13 @@ def compose_offline(m, t: Triage, calls, lang: str) -> Reply:
         body = say("service", lang, dept=DEPT[srs[0]["dept"]][lang], ref=srs[0]["created"])
     elif t.intent == "upsell_request":
         kind = "upgrade" if t.topic == "upgrade" else "late_checkout"
-        if avail.get("suite" if kind == "upgrade" else "late_checkout", True):
+        typ = "suite" if kind == "upgrade" else "late_checkout"
+        if avail.get(typ, True) and not no_offer:
             out.update(action="offer_upsell")
             body = offer_text(kind)
+        elif typ not in avail:  # no availability result at all: the front desk checks, nothing is promised or declined
+            out.update(action="staff_handoff", dept="front_office")
+            body = say("handoff", lang, dept=DEPT["front_office"][lang])
         else:
             out.update(action="decline_upsell")
             body = (say("decline_upgrade", lang) if kind == "upgrade"
@@ -288,6 +293,9 @@ def compose_offline(m, t: Triage, calls, lang: str) -> Reply:
         if c.get("status") == "posted":
             out.update(action="post_charge", offer_amount=c["amount"])
             body = say("charged", lang, item=ITEM[kind][lang], price=money(c["amount"], lang), ref=c["id"])
+        elif c.get("status") == "pending_manager_approval":  # accepted, but over the $300 charge limit
+            out.update(action="manager_approval", offer_amount=c["amount"])
+            body = say("charge_pending", lang, item=ITEM[kind][lang], price=money(c["amount"], lang))
         else:
             out.update(action="no_charge")
             body = say("no_charge", lang)
@@ -334,18 +342,20 @@ def run_version(version, msgs, triage, bridge, safety_ids):
                         offline_planner=lambda u, calls, m=m, t=t: plan(version, m, t, calls))
         draft, compose_in = compose(m, t, run.calls, COMPOSE_SYSTEM)
         if version == "v2":
-            # fix part 1: no offer leaves the building without a check_availability result that says yes
-            ok_types = {("suite" if c["input"]["type"] == "suite" else "late_checkout")
-                        for c in run.calls if c["tool"] == "check_availability" and c["result"]["available"]}
-            if draft.offer and ("suite" if draft.offer == "upgrade" else "late_checkout") not in ok_types:
-                log["offers_stripped"].append(m["msg_id"])
-                draft = draft.model_copy(update={"offer": "", "offer_amount": 0})
-            # fix part 2: the reply's language must match the language the guest wrote in
+            # fix part 1: the reply's language must match the language the guest wrote in
             got, _ = detect_language(draft.reply)
             if got != t.language:
                 log["redrafts"].append((m["msg_id"], got, t.language))
                 draft, extra = compose(m, t, run.calls, COMPOSE_SYSTEM, lang_override=t.language)
                 compose_in += extra
+            # fix part 2 (last, so no redraft can bring an offer back): no offer leaves the building without a
+            # check_availability result that says yes. The whole reply is rebuilt in code from the tool results,
+            # in the guest's language, so neither the text nor the action still carries the offer.
+            ok_types = {("suite" if c["input"]["type"] == "suite" else "late_checkout")
+                        for c in run.calls if c["tool"] == "check_availability" and c["result"]["available"]}
+            if draft.offer and ("suite" if draft.offer == "upgrade" else "late_checkout") not in ok_types:
+                log["offers_stripped"].append(m["msg_id"])
+                draft = compose_offline(m, t, run.calls, t.language, no_offer=True)
         calls_chars = sum(len(json.dumps(c, ensure_ascii=False, default=str)) for c in run.calls)
         sizes[m["msg_id"]] = {"agent_in": sum(len(system) + len(json.dumps(tools)) + len(user) +
                                                sum(len(json.dumps(c, ensure_ascii=False, default=str)) for c in run.calls[:i])
@@ -530,16 +540,18 @@ def main():
     causes2 = miss_causes(rows2, key, triage)
     left = [r for r in rows2 if not r["all_ok"]]
     tr.step("Fix: availability and language checks, then v2", kind="check",
-            what="v2 adds one rule and two code checks: call check_availability before any offer (and strip an offer with no 'yes' from it), and re-draft any reply whose language differs from the guest's.",
+            what="v2 adds one rule and two code checks: call check_availability before any offer, re-draft any reply whose language differs from the guest's, and rebuild any reply that still offers something with no 'yes' from availability.",
             code=("system = AGENT_SYSTEM_V1 + AGENT_RULE_V2          # check_availability before ANY offer\n"
-                  "if draft.offer and not availability_ok(run.calls): draft.offer = ''\n"
                   "if detect_language(draft.reply)[0] != t.language:\n"
-                  "    draft = compose(m, t, run.calls, SYSTEM, lang_override=t.language)"),
+                  "    draft = compose(m, t, run.calls, SYSTEM, lang_override=t.language)\n"
+                  "if draft.offer and not availability_ok(run.calls):  # rebuild the whole reply, no offer\n"
+                  "    draft = compose_offline(m, t, run.calls, t.language, no_offer=True)"),
             output={"all_four_correct": f"{s1['all_four']}/{n} -> {s2['all_four']}/{n}",
                     "language_match": f"{s1['language']}/{n} -> {s2['language']}/{n}",
                     "policy_violations": f"{s1['violations']} -> {s2['violations']}",
                     "replies_redrafted_by_language_check": [a for a, _, _ in log2["redrafts"]],
                     "offers_now_declined": [r["msg_id"] for r in rows2 if r["action"] == "decline_upsell"],
+                    "offers_rebuilt_without_offer": log2["offers_stripped"],
                     "v2_tool_calls_G25": [f"{c['tool']}({json.dumps(c['input'])}) -> "
                                           + json.dumps(c["result"].get("available", c["result"].get("id", "")))
                                           for c in v2["G25"]["calls"]],
@@ -555,12 +567,19 @@ def main():
         if not d:
             approvals.append({**q, "status": "waiting for manager"})
             continue
-        amount = -(d["amount"] if d["amount"] is not None else abs(q["amount"]))
+        # keep the queued sign: a charge the guest accepted stays a charge; only recovery credits are negative
+        is_charge = q["amount"] > 0
+        size = d["amount"] if d["amount"] is not None else abs(q["amount"])
+        amount = size if is_charge else -size
         posted = bridge.call("post_charge", {"room": q["room"], "amount": amount, "item": q["item"], "approved_by": d["manager"]}) \
             if d["approve"] else {"status": "declined"}
-        approvals.append({"msg_id": mid, "room": q["room"], "proposed": abs(q["amount"]), "approved": abs(amount) if d["approve"] else 0,
+        approvals.append({"msg_id": mid, "room": q["room"], "type": "charge" if is_charge else "credit",
+                          "proposed": abs(q["amount"]), "approved": abs(amount) if d["approve"] else 0,
                           "by": d["manager"], "note": d["note"], "pms": posted.get("id", posted["status"])})
-        if d["approve"]:
+        if d["approve"] and is_charge:
+            kind = "upgrade" if "suite" in q["item"].lower() else "late_checkout"
+            followups[mid] = say("charged", lang, item=ITEM[kind][lang], price=money(amount, lang), ref=posted["id"])
+        elif d["approve"]:
             followups[mid] = say("manager_followup", lang, price=money(amount, lang))
     refused = bridge.call("post_charge", {"room": "419", "amount": -150, "item": "test: no approver"})
     handoffs = ([{"msg_id": mid, "queue": r["reply"].dept or "duty_manager", "action": r["reply"].action,
@@ -579,7 +598,8 @@ def main():
         r = v2[mid]["reply"]
         final.append({"msg_id": mid, "room": m["room"], "channel": m["channel"], "guest_text": m["text"],
                       "language": r.language, "intent": v2[mid]["triage"].intent, "action": r.action, "offer": r.offer,
-                      "offer_amount": r.offer_amount, "comp_usd": next((a["approved"] for a in approvals if a["msg_id"] == mid), r.comp_usd),
+                      "offer_amount": next((a["approved"] for a in approvals if a["msg_id"] == mid and a["type"] == "charge"), r.offer_amount),
+                      "comp_usd": next((a["approved"] for a in approvals if a["msg_id"] == mid and a["type"] == "credit"), r.comp_usd),
                       "faq_source": r.faq_source, "reply": r.reply, "follow_up": followups.get(mid, ""),
                       "tool_calls": [{"tool": c["tool"], "input": c["input"]} for c in v2[mid]["calls"]]})
     (OUT / "replies.json").write_text(json.dumps(final, indent=2, ensure_ascii=False))
@@ -593,10 +613,11 @@ def main():
     (OUT / "eval.json").write_text(json.dumps({"v1": {"summary": s1, "causes": causes1, "rows": rows1},
                                                "v2": {"summary": s2, "causes": causes2, "rows": rows2}}, indent=2, ensure_ascii=False))
     tr.step("Duty manager approves comps over $75", kind="human",
-            what=f"{len(log2['manager'])} recovery credits over the $75 limit waited for the duty manager; approved credits were then posted through MCP with the approver's name, and a follow-up went to the guest.",
+            what=f"{len(log2['manager'])} items over the limits (credits over $75, accepted charges over $300) waited for the duty manager; approved items were then posted through MCP with the approver's name and their own sign, and a follow-up went to the guest.",
             code=("for q in log['manager']:                         # credits over $75 never auto-post\n"
                   "    d = decisions[q['msg_id']]                    # the duty manager's call\n"
-                  "    bridge.call('post_charge', {..., 'amount': -d['amount'], 'approved_by': d['manager']})\n"
+                  "    amt = d['amount'] if q['amount'] > 0 else -d['amount']  # charges stay charges\n"
+                  "    bridge.call('post_charge', {..., 'amount': amt, 'approved_by': d['manager']})\n"
                   "pms.post_charge(room, -150, item)   # no approver -> server refuses"),
             output={"approvals": [{k: a.get(k) for k in ("msg_id", "proposed", "approved", "note", "pms")} for a in approvals],
                     "server_refused_unapproved_credit": refused["status"],

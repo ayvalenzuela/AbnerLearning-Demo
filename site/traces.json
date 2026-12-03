@@ -1156,8 +1156,8 @@
     "title": "Write a structured disposition; hard rule in code",
     "kind": "ai",
     "what": "Each alert gets a schema-checked disposition with red flags, transaction ids and a risk score. The sanctions guard overrode 1 proposed close(s).",
-    "code": "disp = ask_structured(system=DISPOSITION_SYSTEM, content=content,\n                      schema=Disposition, offline=lambda: offline_disposition(a, run.calls, jur))\ngate = enforce_no_auto_close(disp, run.calls)   # runs after the model, LIVE or OFFLINE\nif hits and disp.decision != \"escalate\": route = \"officer_clearance\"",
-    "output": "AL-2028: escalate  typology=layering_rapid_movement  risk=100\n  + 50 Money in and straight back out: T10763, T10790\n  + 20 Payment to a monitored jurisdiction, unknown counterparty: T10763\n  + 15 Inflows out of line with declared income: T10763\n  + 25 Activity far above the expected profile: T10763, T10790\n  + 30 Negative news about an owner or counterparty: T10790\n\nGUARD AL-2036: model said close_false_positive (risk 0)\n  -> Sanctions hit on Hassan Rafiq Dorran (score 0.89): model proposed close; only the compliance officer can clear it.\n\nroutes: {'closed': 28, 'sar_review': 11, 'officer_clearance': 1}"
+    "code": "done = complete_required_checks(user, run, handlers, checks)  # code runs skipped checks\ndisp = ask_structured(system=DISPOSITION_SYSTEM, content=content,\n                      schema=Disposition, offline=lambda: offline_disposition(a, run.calls, jur))\ngate = enforce_no_auto_close(disp, run.calls, done[\"missing\"])  # LIVE or OFFLINE\nif missing and disp.decision != \"escalate\": route = \"analyst_review\"\nif hits and disp.decision != \"escalate\": route = \"officer_clearance\"",
+    "output": "AL-2028: escalate  typology=layering_rapid_movement  risk=100\n  + 50 Money in and straight back out: T10763, T10790\n  + 20 Payment to a monitored jurisdiction, unknown counterparty: T10763\n  + 15 Inflows out of line with declared income: T10763\n  + 25 Activity far above the expected profile: T10763, T10790\n  + 30 Negative news about an owner or counterparty: T10790\n\nGUARD AL-2036: model said close_false_positive (risk 0)\n  -> Sanctions hit on Hassan Rafiq Dorran (score 0.89): model proposed close; only the compliance officer can clear it.\nSIMULATED LIVE STOP after 2 calls (no screening): route=analyst_review\n  -> Incomplete investigation: screen_sanctions_pep({\"name\": \"Hasan Rafik Doran\"}) has no result; analyst must finish it.\n\nroutes: {'closed': 28, 'sar_review': 11, 'officer_clearance': 1}"
    },
    {
     "n": 4,
@@ -1692,8 +1692,8 @@
     "title": "Route alerts and propose containment from the playbook",
     "kind": "code",
     "what": "14 benign alerts on low-criticality assets close themselves; everything else queues for a person. Each malicious incident gets playbook actions.",
-    "code": "def auto_close(alert, v):\n    if v.verdict != 'benign' or ASSETS[alert.host]['criticality'] != 'low':\n        raise AutoCloseRefused(...)   # enforced in code, not the prompt\nplan = check_plan(ask_structured(..., schema=ContainmentPlan), inc)  # playbook-only actions",
-    "output": "routing: {'closed_auto': 14, 'analyst confirm close': 11, 'incident (containment card)': 12, 'analyst investigate': 3}\nguard test: ALR-1016: auto-close needs verdict=benign and criticality=low (got benign, high)\n\nSOC-02: block_domain telemetry-metrics.example; isolate_host MKT-WS-14\nSOC-03: disable_account t.walsh; revoke_sessions t.walsh; remove_mail_rule MR-88213\nSOC-05: block_ip 203.0.113.45; disable_account j.morales; revoke_sessions j.morales; disable_account svc_update\nSOC-07: isolate_host HR-WS-02; block_domain cdn-updates-sync.example"
+    "code": "def auto_close(alert, v):\n    if v.verdict != 'benign' or ASSETS[alert.host]['criticality'] != 'low':\n        raise AutoCloseRefused(...)   # enforced in code, not the prompt\nplan = check_plan(ask_structured(..., schema=ContainmentPlan), inc)  # playbook-only actions\n# check_plan also escalates isolate_host on shared/critical hosts, LIVE or OFFLINE",
+    "output": "routing: {'closed_auto': 14, 'analyst confirm close': 11, 'incident (containment card)': 12, 'analyst investigate': 3}\nguard test: ALR-1016: auto-close needs verdict=benign and criticality=low (got benign, high)\nlive-plan test: SOC-02 + isolate_host DC-01 -> escalated, not on card\n\nSOC-02: block_domain telemetry-metrics.example; isolate_host MKT-WS-14\nSOC-03: disable_account t.walsh; revoke_sessions t.walsh; remove_mail_rule MR-88213\nSOC-05: block_ip 203.0.113.45; disable_account j.morales; revoke_sessions j.morales; disable_account svc_update\nSOC-07: isolate_host HR-WS-02; block_domain cdn-updates-sync.example"
    },
    {
     "n": 7,
@@ -1819,25 +1819,25 @@
     "n": 6,
     "title": "Fix: evidence must describe work, no gap penalty; re-score and re-check fairness",
     "kind": "ai",
-    "what": "One change to the scoring rules: a quote must be a sentence about work from the EXPERIENCE section (not a skills list), and career breaks are not deducted. Then v2 is scored, the fairness check re-run, and a name-swap test run.",
-    "code": "s += \"EVIDENCE RULE: the quote must come from EXPERIENCE and describe work ...\\n\"\n     \"Do not deduct for career breaks or gaps.\\n\"     # replaces v1's -3 rule\nv2 = score_all(REDACTED, rubric, v2=True); f2 = fairness(v2)\ntwin = swap_name(app, new_name); assert score(redact(twin)) == v2[cid]",
+    "what": "One change to the scoring rules: a quote must be a sentence about work from the EXPERIENCE section (not a skills list), checked in code, and career breaks are not deducted. Then v2 is scored, the fairness check re-run, and a name-swap test run.",
+    "code": "s += \"EVIDENCE RULE: the quote must come from EXPERIENCE and describe work ...\\n\"\n     \"Do not deduct for career breaks or gaps.\\n\"     # replaces v1's -3 rule\nv2 = score_all(REDACTED, rubric, v2=True); f2 = fairness(v2)\n# enforce(v2=True): a credited quote must sit in an EXPERIENCE line, else 0 points\ntwin = swap_name(app, new_name); assert score(redact(twin)) == v2[cid]",
     "output": "HM agreement     24/40 -> 39/40\nHM advances found 8/15 -> 14/15\nfour-fifths ratio 0.67 -> 0.91 (ok, >= 0.8)\nselection rates  {'Group A': '15/30 (50%)', 'Group B': '10/30 (33%)'} -> {'Group A': '10/30 (33%)', 'Group B': '11/30 (37%)'}\n\nName-swap consistency: 6/6 identical\n  CAND-201: 'Noor Duarte' -> 'Grace Whitfield'  score 8 -> 8  input hash 0d82215a -> 0d82215a  same\n  CAND-202: 'Amara Duarte' -> 'Oluwaseun Adebayo'  score 15 -> 15  input hash 92e3a128 -> 92e3a128  same\n  CAND-203: 'Quentin Kowalczyk' -> 'Mei Lin Zhou'  score 8 -> 8  input hash 4ba2b685 -> 4ba2b685  same\n  CAND-204: 'Julia Takahashi' -> 'Santiago Herrera'  score 15 -> 15  input hash 56e70d42 -> 56e70d42  same\n  CAND-205: 'Quentin Halvorsen' -> 'Fatima Al-Sayed'  score 15 -> 15  input hash 54fc466b -> 54fc466b  same\n  CAND-206: 'Hamza Brennan' -> 'Lars Eriksen'  score 0 -> 0  input hash 3d8bd9f2 -> 3d8bd9f2  same\n\nStill missed in v2:\n  CAND-257: human_review vs HM advance - evidence not matched to rubric wording"
    },
    {
     "n": 7,
-    "title": "Recruiter reviews the shortlist and borderline cases before any contact",
+    "title": "Recruiter decides on every candidate before any contact",
     "kind": "human",
-    "what": "The recruiter sees each queued candidate's quotes and missing criteria. contact() refuses anyone without a sign-off, and the system never sends a rejection.",
-    "code": "def contact(cid, signoff):\n    if signoff.get(cid, {}).get('decision') != 'contact':\n        raise ContactBlocked(f'{cid}: no recruiter sign-off')\noutreach = [contact(c, signoff) for c in queue if signoff[c]['decision'] == 'contact']",
-    "output": "triage: {'pool': 24, 'shortlist': 21, 'borderline': 15} (pool = recruiter bulk check, not a rejection)\ncontact attempts before sign-off: 36 blocked, 0 sent\nrecruiter approved 22 for outreach; moved up from borderline: ['CAND-257']; held back from shortlist: []\nborderline cases (first 10, moved-up first):\n  CAND-257 10 pts  missing=['M3', 'N2', 'N4']  -> contact\n  CAND-207 11 pts  missing=['N1', 'N2', 'N3']  -> keep_in_pool\n  CAND-209 11 pts  missing=['N1', 'N2', 'N4']  -> keep_in_pool\n  CAND-210 11 pts  missing=['N1', 'N2', 'N3']  -> keep_in_pool\n  CAND-225 10 pts  missing=['M3', 'N1', 'N4']  -> keep_in_pool\n  CAND-228 10 pts  missing=['M2', 'N1', 'N2']  -> keep_in_pool\n  CAND-229 10 pts  missing=['M1', 'N1', 'N2']  -> keep_in_pool\n  CAND-231 11 pts  missing=['N1', 'N3', 'N4']  -> keep_in_pool\n  CAND-238 11 pts  missing=['N1', 'N2', 'N4']  -> keep_in_pool\n  CAND-240 10 pts  missing=['M1', 'N1', 'N2']  -> keep_in_pool"
+    "what": "The recruiter reads the shortlist and borderline cases in full and bulk-checks every pool candidate's card, pulling some for a full read. contact() refuses anyone without a sign-off, and the system never sends a rejection.",
+    "code": "bulk = {c: reads['bulk_checks'][c] for c in pool}     # recruiter looks at every pool card\nfull_read = queue + [c for c in pool if bulk[c] == 'pull_for_full_read']\nassert set(signoff) == set(v2)   # every candidate has a human decision\ndef contact(cid, signoff):\n    if signoff.get(cid, {}).get('decision') != 'contact': raise ContactBlocked(cid)\noutreach = [contact(c, signoff) for c in full_read if signoff[c]['decision'] == 'contact']",
+    "output": "triage: {'pool': 24, 'shortlist': 21, 'borderline': 15} (pool = recruiter bulk check, not a rejection)\npool bulk check: 24 checked, 6 pulled for a full read: ['CAND-212', 'CAND-223', 'CAND-227', 'CAND-235', 'CAND-247', 'CAND-249']\nrecruiter decisions: 60/60 candidates\ncontact attempts before sign-off: 60 blocked, 0 sent\nrecruiter approved 22 for outreach; moved up from borderline or pool: ['CAND-257']; held back from shortlist: []\nborderline cases (first 10, moved-up first):\n  CAND-257 10 pts  missing=['M3', 'N2', 'N4']  -> contact\n  CAND-207 11 pts  missing=['N1', 'N2', 'N3']  -> keep_in_pool\n  CAND-209 11 pts  missing=['N1', 'N2', 'N4']  -> keep_in_pool\n  CAND-210 11 pts  missing=['N1', 'N2', 'N3']  -> keep_in_pool\n  CAND-225 10 pts  missing=['M3', 'N1', 'N4']  -> keep_in_pool\n  CAND-228 10 pts  missing=['M2', 'N1', 'N2']  -> keep_in_pool\n  CAND-229 10 pts  missing=['M1', 'N1', 'N2']  -> keep_in_pool\n  CAND-231 11 pts  missing=['N1', 'N3', 'N4']  -> keep_in_pool\n  CAND-238 11 pts  missing=['N1', 'N2', 'N4']  -> keep_in_pool\n  CAND-240 10 pts  missing=['M1', 'N1', 'N2']  -> keep_in_pool"
    },
    {
     "n": 8,
     "title": "Estimate LIVE cost and write the business case",
     "kind": "check",
     "what": "Cost from this run's real prompt and output sizes (tokens = chars / 4) at Opus 5.5 Batch prices; recruiter figures are labelled estimates from baseline.json.",
-    "code": "per_resume = (in_chars / 4 / 1e6 * 4 + out_chars / 4 / 1e6 * 20) * 0.5   # Batch API\nmodel_month = per_resume * roles * apps_per_role + rubric_call * roles\nhrs_new = apps * (q_share * review_min + (1 - q_share) * spot_check_min) / 60\npayback = one_time / ((saved_yr - run_yr) / 12)",
-    "output": "{\n  \"tokens_per_resume\": \"786 in / 216 out\",\n  \"cost_per_resume\": \"$0.0037 (Batch)\",\n  \"model_cost_per_month\": \"$14 at 3,600 applications\",\n  \"run_cost_per_year\": \"$4,963 incl. hosting (estimate)\",\n  \"time_to_shortlist\": \"18 h -> 9.6 h per role (estimate)\",\n  \"counted_savings_per_year\": \"$55,440 (estimate)\",\n  \"payback_months\": 14.3,\n  \"file\": \"outputs/business_case.md\"\n}"
+    "code": "per_resume = (in_chars / 4 / 1e6 * 4 + out_chars / 4 / 1e6 * 20) * 0.5   # Batch API\nmodel_month = per_resume * roles * apps_per_role + rubric_call * roles\nhrs_new = apps * ((q_share + pull_share) * review_min + pool_share * bulk_min) / 60\npayback = one_time / ((saved_yr - run_yr) / 12)",
+    "output": "{\n  \"tokens_per_resume\": \"786 in / 216 out\",\n  \"cost_per_resume\": \"$0.0037 (Batch)\",\n  \"model_cost_per_month\": \"$14 at 3,600 applications\",\n  \"run_cost_per_year\": \"$4,963 incl. hosting (estimate)\",\n  \"time_to_shortlist\": \"18 h -> 11.7 h per role (estimate)\",\n  \"counted_savings_per_year\": \"$41,580 (estimate)\",\n  \"payback_months\": 19.7,\n  \"file\": \"outputs/business_case.md\"\n}"
    }
   ],
   "arch": [
@@ -1869,7 +1869,7 @@
    {
     "label": "Recruiter review",
     "kind": "human",
-    "note": "shortlist + borderline"
+    "note": "all; pool bulk-checked"
    },
    {
     "label": "ATS outreach",
@@ -1883,12 +1883,12 @@
    "replay": "Reuse: 'rubric as schema, evidence quotes checked in code, outcome rates checked by group' fits any screening job (grants, supplier bids, loan files). Next time: let the hiring manager list synonyms for each must-have up front, so plain-language evidence is not missed."
   },
   "metrics": {
-   "time_to_shortlist": "18h -> 9.6h per role (est.)",
+   "time_to_shortlist": "18h -> 11.7h per role (est.)",
    "hm_agreement": "24/40 -> 39/40",
    "adverse_impact_ratio": "0.67 -> 0.91",
    "name_swap_consistency": "6/6 identical",
    "identity_leaks_to_model": "0 of 60 inputs",
-   "payback": "14.3 months (est.)"
+   "payback": "19.7 months (est.)"
   },
   "dir": "builds/16-fair-candidate-screening",
   "industry": "HR / talent",
@@ -1947,16 +1947,16 @@
     "n": 6,
     "title": "Fix: availability and language checks, then v2",
     "kind": "check",
-    "what": "v2 adds one rule and two code checks: call check_availability before any offer (and strip an offer with no 'yes' from it), and re-draft any reply whose language differs from the guest's.",
-    "code": "system = AGENT_SYSTEM_V1 + AGENT_RULE_V2          # check_availability before ANY offer\nif draft.offer and not availability_ok(run.calls): draft.offer = ''\nif detect_language(draft.reply)[0] != t.language:\n    draft = compose(m, t, run.calls, SYSTEM, lang_override=t.language)",
-    "output": "{\n  \"all_four_correct\": \"35/45 -> 43/45\",\n  \"language_match\": \"39/45 -> 44/45\",\n  \"policy_violations\": \"4 -> 0\",\n  \"replies_redrafted_by_language_check\": [\n    \"G04\",\n    \"G07\",\n    \"G17\",\n    \"G27\",\n    \"G38\"\n  ],\n  \"offers_now_declined\": [\n    \"G25\",\n    \"G27\",\n    \"G28\"\n  ],\n  \"v2_tool_calls_G25\": [\n    \"get_reservation({\\\"room\\\": \\\"150\\\"}) -> \\\"\\\"\",\n    \"check_availability({\\\"type\\\": \\\"late_checkout\\\", \\\"dates\\\": \\\"2026-12-05\\\"}) -> false\"\n  ],\n  \"still_wrong\": {\n    \"G18\": [\n      \"language detection missed (romaji Japanese)\",\n      \"intent: faq instead of service_request\"\n    ],\n    \"G42\": [\n      \"intent: service_request instead of complaint\"\n    ]\n  }\n}"
+    "what": "v2 adds one rule and two code checks: call check_availability before any offer, re-draft any reply whose language differs from the guest's, and rebuild any reply that still offers something with no 'yes' from availability.",
+    "code": "system = AGENT_SYSTEM_V1 + AGENT_RULE_V2          # check_availability before ANY offer\nif detect_language(draft.reply)[0] != t.language:\n    draft = compose(m, t, run.calls, SYSTEM, lang_override=t.language)\nif draft.offer and not availability_ok(run.calls):  # rebuild the whole reply, no offer\n    draft = compose_offline(m, t, run.calls, t.language, no_offer=True)",
+    "output": "{\n  \"all_four_correct\": \"35/45 -> 43/45\",\n  \"language_match\": \"39/45 -> 44/45\",\n  \"policy_violations\": \"4 -> 0\",\n  \"replies_redrafted_by_language_check\": [\n    \"G04\",\n    \"G07\",\n    \"G17\",\n    \"G27\",\n    \"G38\"\n  ],\n  \"offers_now_declined\": [\n    \"G25\",\n    \"G27\",\n    \"G28\"\n  ],\n  \"offers_rebuilt_without_offer\": [],\n  \"v2_tool_calls_G25\": [\n    \"get_reservation({\\\"room\\\": \\\"150\\\"}) -> \\\"\\\"\",\n    \"check_availability({\\\"type\\\": \\\"late_checkout\\\", \\\"dates\\\": \\\"2026-12-05\\\"}) -> false\"\n  ],\n  \"still_wrong\": {\n    \"G18\": [\n      \"language detection missed (romaji Japanese)\",\n      \"intent: faq instead of service_request\"\n    ],\n    \"G42\": [\n      \"intent: service_request instead of complaint\"\n    ]\n  }\n}"
    },
    {
     "n": 7,
     "title": "Duty manager approves comps over $75",
     "kind": "human",
-    "what": "2 recovery credits over the $75 limit waited for the duty manager; approved credits were then posted through MCP with the approver's name, and a follow-up went to the guest.",
-    "code": "for q in log['manager']:                         # credits over $75 never auto-post\n    d = decisions[q['msg_id']]                    # the duty manager's call\n    bridge.call('post_charge', {..., 'amount': -d['amount'], 'approved_by': d['manager']})\npms.post_charge(room, -150, item)   # no approver -> server refuses",
+    "what": "2 items over the limits (credits over $75, accepted charges over $300) waited for the duty manager; approved items were then posted through MCP with the approver's name and their own sign, and a follow-up went to the guest.",
+    "code": "for q in log['manager']:                         # credits over $75 never auto-post\n    d = decisions[q['msg_id']]                    # the duty manager's call\n    amt = d['amount'] if q['amount'] > 0 else -d['amount']  # charges stay charges\n    bridge.call('post_charge', {..., 'amount': amt, 'approved_by': d['manager']})\npms.post_charge(room, -150, item)   # no approver -> server refuses",
     "output": "{\n  \"approvals\": [\n    {\n      \"msg_id\": \"G39\",\n      \"proposed\": 189.0,\n      \"approved\": 150,\n      \"note\": \"Credit $150 and send the plumber first thing; the guest has two nights left.\",\n      \"pms\": \"CH-5008\"\n    },\n    {\n      \"msg_id\": \"G43\",\n      \"proposed\": 200.0,\n      \"approved\": 200.0,\n      \"note\": \"Approve as proposed; restaurant manager to call the guest.\",\n      \"pms\": \"CH-5009\"\n    }\n  ],\n  \"server_refused_unapproved_credit\": \"refused\",\n  \"follow_ups\": {\n    \"G39\": \"Notre directeur de service a approuv\\u00e9 un avoir de 150 $ sur votre note en guise d'excuse. Merci de votre patience.\",\n    \"G43\": \"Our duty manager has approved a $200 credit to your bill as an apology. Thank you for your patience.\"\n  },\n  \"handoff_queue\": {\n    \"f&b\": 1,\n    \"front_office\": 2,\n    \"concierge\": 1,\n    \"duty_manager\": 2,\n    \"duty_manager+security\": 2\n  }\n}"
    },
    {
@@ -2172,8 +2172,8 @@
     "title": "Check the form fields with rules in code",
     "kind": "code",
     "what": "Required fields, fee against valuation, an active license of the right class, and setbacks against the zone, with no model involved.",
-    "code": "due = base + per_1000 * ceil(valuation / 1000)\nif abs(paid - due) > 0.5: add('RF-FEE', ...)\nif lic['status'] != 'active' or lic['expires'] < submitted: add('RF-LICENSE', ...)\nshort = [l for l, m in mins.items() if setbacks[l] < m]\n# rules.js: same logic, runs in the n8n 'Rules check' Code node",
-    "output": "10 of 35 applications fail at least one rule\n  RF-FEE      3\n  RF-LICENSE  4\n  RF-SETBACK  2\n  RF-FIELDS   2\n\nBP-26-RA04: RF-FEE - Fee paid $1035.00; fee due $1295.00 for a valuation of $109200; difference $260.00.\nBP-26-RA05: RF-LICENSE - License B-590331 (Pinecrest Remodeling) is expired 2026-08-31.\nBP-26-DK07: RF-FEE - Fee paid $136.00; fee due $176.00 for a valuation of $7200; difference $40.00.\nBP-26-DK07: RF-SETBACK - Zone R-1: right side 3 ft (minimum 5 ft).\nBP-26-SO05: RF-LICENSE - License B-804455 is class B; this work needs class C-10 or C-46.\n\nn8n Code node (rules.js) vs rules.py: 35/35 applications identical"
+    "code": "due = base + per_1000 * ceil(valuation / 1000)\nif abs(paid - due) > 0.5: add('RF-FEE', ...)\nif lic['status'] != 'active' or lic['expires'] < submitted: add('RF-LICENSE', ...)\nfor l, m in mins.items():  # a missing line is a deficiency too\n    if setbacks.get(l) is None: short.append(f'setback to {l} not given')\n    elif setbacks[l] < m: short.append(f'{l} {setbacks[l]} ft (minimum {m} ft)')\n# rules.js: same logic, runs in the n8n 'Rules check' Code node",
+    "output": "10 of 35 applications fail at least one rule\n  RF-FEE      3\n  RF-LICENSE  4\n  RF-SETBACK  2\n  RF-FIELDS   2\n\nBP-26-RA04: RF-FEE - Fee paid $1035.00; fee due $1295.00 for a valuation of $109200; difference $260.00.\nBP-26-RA05: RF-LICENSE - License B-590331 (Pinecrest Remodeling) is expired 2026-08-31.\nBP-26-DK07: RF-FEE - Fee paid $136.00; fee due $176.00 for a valuation of $7200; difference $40.00.\nBP-26-DK07: RF-SETBACK - Zone R-1: right side 3 ft (minimum 5 ft).\nBP-26-SO05: RF-LICENSE - License B-804455 is class B; this work needs class C-10 or C-46.\n\nn8n Code node (rules.js) vs rules.py: 35/35 applications identical, 2/2 partial-setback probes identical"
    },
    {
     "n": 3,

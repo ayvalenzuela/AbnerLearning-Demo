@@ -138,6 +138,12 @@ T = {
         "fr": "Nous avons prévenu le directeur de service et la sécurité ; le personnel arrive. Si quelqu'un est en danger, appelez le 112.",
         "de": "Wir haben den diensthabenden Manager und die Sicherheit alarmiert, das Personal ist unterwegs. Wenn jemand in Gefahr ist, rufen Sie die 112.",
         "ja": "当直マネージャーと警備に連絡し、スタッフが向かっています。危険な場合は112に電話してください。"},
+    "charge_pending": {
+        "en": "Thank you. {item} for {price} needs our duty manager's approval first; nothing has been charged yet and we will confirm shortly.",
+        "es": "Gracias. {item} por {price} necesita primero la aprobación de nuestro director de guardia; aún no hemos cobrado nada y se lo confirmaremos en breve.",
+        "fr": "Merci. {item} pour {price} doit d'abord être approuvé par notre directeur de service ; rien n'a encore été facturé et nous vous confirmerons très vite.",
+        "de": "Danke. {item} für {price} muss zuerst unser diensthabender Manager genehmigen; es wurde noch nichts berechnet, wir bestätigen in Kürze.",
+        "ja": "ありがとうございます。{price}の{item}は当直マネージャーの承認が必要です。まだご請求はしておりません。まもなくご連絡いたします。"},
     "manager_followup": {
         "en": "Our duty manager has approved a {price} credit to your bill as an apology. Thank you for your patience.",
         "es": "Nuestro director de guardia ha aprobado un crédito de {price} en su cuenta como disculpa. Gracias por su paciencia.",

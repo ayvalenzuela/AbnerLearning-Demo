@@ -13,10 +13,10 @@ Offline run on synthetic data. Inputs marked *estimate* come from `data/baseline
 - **Total: $4,963 a year.**
 
 ## Savings and payback
-- Time to shortlist: 18 -> 9.6 recruiter hours per role (estimate): the recruiter reads the 60% in the review queue in full (5 min each) and spot-checks the pool (0.5 min each).
-- Counting 50% of freed hours as savings (estimate): **$55,440 a year**.
+- Time to shortlist: 18 -> 11.7 recruiter hours per role (estimate): the recruiter reads the 60% in the review queue in full (5 min each), bulk-checks every candidate in the pool (40%, 1 min each), and gives the 10% pulled from the pool a full read too. Every candidate gets a recruiter decision.
+- Counting 50% of freed hours as savings (estimate): **$41,580 a year**.
 - One-time build, ATS integration and a legal/bias review: $60,000 (estimate).
-- **Payback: about 14.3 months.**
+- **Payback: about 19.7 months.**
 
 ## What the pilot is judged on
 Agreement with hiring-manager decisions (this run: 24/40 -> 39/40) with the four-fifths ratio at or above 0.8 on every role (this run: 0.67 -> 0.91), and name-swap consistency at 100% (6/6).

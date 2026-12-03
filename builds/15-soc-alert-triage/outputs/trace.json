@@ -49,8 +49,8 @@
       "title": "Route alerts and propose containment from the playbook",
       "kind": "code",
       "what": "14 benign alerts on low-criticality assets close themselves; everything else queues for a person. Each malicious incident gets playbook actions.",
-      "code": "def auto_close(alert, v):\n    if v.verdict != 'benign' or ASSETS[alert.host]['criticality'] != 'low':\n        raise AutoCloseRefused(...)   # enforced in code, not the prompt\nplan = check_plan(ask_structured(..., schema=ContainmentPlan), inc)  # playbook-only actions",
-      "output": "routing: {'closed_auto': 14, 'analyst confirm close': 11, 'incident (containment card)': 12, 'analyst investigate': 3}\nguard test: ALR-1016: auto-close needs verdict=benign and criticality=low (got benign, high)\n\nSOC-02: block_domain telemetry-metrics.example; isolate_host MKT-WS-14\nSOC-03: disable_account t.walsh; revoke_sessions t.walsh; remove_mail_rule MR-88213\nSOC-05: block_ip 203.0.113.45; disable_account j.morales; revoke_sessions j.morales; disable_account svc_update\nSOC-07: isolate_host HR-WS-02; block_domain cdn-updates-sync.example"
+      "code": "def auto_close(alert, v):\n    if v.verdict != 'benign' or ASSETS[alert.host]['criticality'] != 'low':\n        raise AutoCloseRefused(...)   # enforced in code, not the prompt\nplan = check_plan(ask_structured(..., schema=ContainmentPlan), inc)  # playbook-only actions\n# check_plan also escalates isolate_host on shared/critical hosts, LIVE or OFFLINE",
+      "output": "routing: {'closed_auto': 14, 'analyst confirm close': 11, 'incident (containment card)': 12, 'analyst investigate': 3}\nguard test: ALR-1016: auto-close needs verdict=benign and criticality=low (got benign, high)\nlive-plan test: SOC-02 + isolate_host DC-01 -> escalated, not on card\n\nSOC-02: block_domain telemetry-metrics.example; isolate_host MKT-WS-14\nSOC-03: disable_account t.walsh; revoke_sessions t.walsh; remove_mail_rule MR-88213\nSOC-05: block_ip 203.0.113.45; disable_account j.morales; revoke_sessions j.morales; disable_account svc_update\nSOC-07: isolate_host HR-WS-02; block_domain cdn-updates-sync.example"
     },
     {
       "n": 7,

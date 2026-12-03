@@ -1,5 +1,24 @@
 [
   {
+    "candidate_id": "CAND-201",
+    "queue": "pool",
+    "total": 8,
+    "must_haves_met": false,
+    "evidence": {
+      "M1": "Designed ELT pipelines moving order data from 14 source systems into the warehouse.",
+      "M3": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.",
+      "N4": "Mentored three junior engineers through their first on-call rotations."
+    },
+    "missing": [
+      "M2",
+      "N1",
+      "N2",
+      "N3"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
     "candidate_id": "CAND-202",
     "queue": "shortlist",
     "total": 15,
@@ -15,7 +34,27 @@
     "missing": [
       "N1"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
+  },
+  {
+    "candidate_id": "CAND-203",
+    "queue": "pool",
+    "total": 8,
+    "must_haves_met": false,
+    "evidence": {
+      "M2": "Wrote Python services that clean and enrich carrier feeds before loading.",
+      "M3": "Ran our BigQuery warehouse, including partitioning and cost controls.",
+      "N1": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+    },
+    "missing": [
+      "M1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
   },
   {
     "candidate_id": "CAND-204",
@@ -33,6 +72,7 @@
     "missing": [
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -51,7 +91,26 @@
     "missing": [
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
+  },
+  {
+    "candidate_id": "CAND-206",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
   },
   {
     "candidate_id": "CAND-207",
@@ -69,6 +128,7 @@
       "N2",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -87,6 +147,7 @@
       "N3",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -105,6 +166,7 @@
       "N2",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -123,6 +185,7 @@
       "N2",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -140,7 +203,46 @@
       "N4": "Mentored three junior engineers through their first on-call rotations."
     },
     "missing": [],
+    "bulk_check": "",
     "recruiter_decision": "contact"
+  },
+  {
+    "candidate_id": "CAND-212",
+    "queue": "pool",
+    "total": 9,
+    "must_haves_met": true,
+    "evidence": {
+      "M1": "Designed ELT pipelines moving order data from 14 source systems into the warehouse.",
+      "M2": "Wrote Python services that clean and enrich carrier feeds before loading.",
+      "M3": "Ran our BigQuery warehouse, including partitioning and cost controls."
+    },
+    "missing": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "pull_for_full_read",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-213",
+    "queue": "pool",
+    "total": 8,
+    "must_haves_met": false,
+    "evidence": {
+      "M1": "Built and ran batch ETL pipelines that load 50M rows a day for pricing reports.",
+      "M2": "Wrote Python services that clean and enrich carrier feeds before loading.",
+      "N3": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+    },
+    "missing": [
+      "M3",
+      "N1",
+      "N2",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
   },
   {
     "candidate_id": "CAND-214",
@@ -158,6 +260,7 @@
       "N2",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -176,6 +279,7 @@
     "missing": [
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -194,6 +298,7 @@
       "N2",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -212,7 +317,27 @@
       "N1",
       "N2"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
+  },
+  {
+    "candidate_id": "CAND-218",
+    "queue": "pool",
+    "total": 8,
+    "must_haves_met": false,
+    "evidence": {
+      "M2": "Moved legacy shell jobs to Python with unit tests and logging.",
+      "M3": "Migrated the reporting warehouse to Snowflake and set up role-based access.",
+      "N3": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+    },
+    "missing": [
+      "M1",
+      "N1",
+      "N2",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
   },
   {
     "candidate_id": "CAND-219",
@@ -230,6 +355,7 @@
     "missing": [
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -248,7 +374,82 @@
       "N1",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
+  },
+  {
+    "candidate_id": "CAND-221",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-222",
+    "queue": "pool",
+    "total": 8,
+    "must_haves_met": false,
+    "evidence": {
+      "M2": "Wrote Python services that clean and enrich carrier feeds before loading.",
+      "M3": "Ran our BigQuery warehouse, including partitioning and cost controls.",
+      "N1": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+    },
+    "missing": [
+      "M1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-223",
+    "queue": "pool",
+    "total": 9,
+    "must_haves_met": true,
+    "evidence": {
+      "M1": "Built and ran batch ETL pipelines that load 61M rows a day for pricing reports.",
+      "M2": "Moved legacy shell jobs to Python with unit tests and logging.",
+      "M3": "Ran our BigQuery warehouse, including partitioning and cost controls."
+    },
+    "missing": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "pull_for_full_read",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-224",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
   },
   {
     "candidate_id": "CAND-225",
@@ -266,6 +467,45 @@
       "N1",
       "N4"
     ],
+    "bulk_check": "",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-226",
+    "queue": "pool",
+    "total": 8,
+    "must_haves_met": false,
+    "evidence": {
+      "M2": "Moved legacy shell jobs to Python with unit tests and logging.",
+      "M3": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.",
+      "N4": "Led a team of four engineers on the warehouse migration."
+    },
+    "missing": [
+      "M1",
+      "N1",
+      "N2",
+      "N3"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-227",
+    "queue": "pool",
+    "total": 9,
+    "must_haves_met": true,
+    "evidence": {
+      "M1": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.",
+      "M2": "Wrote Python services that clean and enrich carrier feeds before loading.",
+      "M3": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+    },
+    "missing": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "pull_for_full_read",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -284,6 +524,7 @@
       "N1",
       "N2"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -302,6 +543,7 @@
       "N1",
       "N2"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -319,6 +561,7 @@
       "N4": "Led a team of four engineers on the warehouse migration."
     },
     "missing": [],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -337,6 +580,7 @@
       "N3",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -355,7 +599,81 @@
     "missing": [
       "N1"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
+  },
+  {
+    "candidate_id": "CAND-233",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-234",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-235",
+    "queue": "pool",
+    "total": 9,
+    "must_haves_met": true,
+    "evidence": {
+      "M1": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.",
+      "M2": "Wrote Python services that clean and enrich carrier feeds before loading.",
+      "M3": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+    },
+    "missing": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "pull_for_full_read",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-236",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
   },
   {
     "candidate_id": "CAND-237",
@@ -373,6 +691,7 @@
       "N2",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -391,6 +710,7 @@
       "N2",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -409,6 +729,7 @@
       "N2",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -427,6 +748,7 @@
       "N1",
       "N2"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -445,6 +767,7 @@
       "N3",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -463,6 +786,7 @@
       "N3",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -481,6 +805,43 @@
       "N3",
       "N4"
     ],
+    "bulk_check": "",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-244",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-245",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -499,7 +860,27 @@
       "N1",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
+  },
+  {
+    "candidate_id": "CAND-247",
+    "queue": "pool",
+    "total": 9,
+    "must_haves_met": true,
+    "evidence": {
+      "M1": "Designed ELT pipelines moving order data from 14 source systems into the warehouse.",
+      "M2": "Wrote Python services that clean and enrich carrier feeds before loading.",
+      "M3": "Ran our BigQuery warehouse, including partitioning and cost controls."
+    },
+    "missing": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "pull_for_full_read",
+    "recruiter_decision": "keep_in_pool"
   },
   {
     "candidate_id": "CAND-248",
@@ -517,7 +898,27 @@
       "N2",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
+  },
+  {
+    "candidate_id": "CAND-249",
+    "queue": "pool",
+    "total": 9,
+    "must_haves_met": true,
+    "evidence": {
+      "M1": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.",
+      "M2": "Wrote Python services that clean and enrich carrier feeds before loading.",
+      "M3": "Ran our BigQuery warehouse, including partitioning and cost controls."
+    },
+    "missing": [
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "pull_for_full_read",
+    "recruiter_decision": "keep_in_pool"
   },
   {
     "candidate_id": "CAND-250",
@@ -535,6 +936,7 @@
     "missing": [
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -553,7 +955,82 @@
     "missing": [
       "N2"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
+  },
+  {
+    "candidate_id": "CAND-252",
+    "queue": "pool",
+    "total": 8,
+    "must_haves_met": false,
+    "evidence": {
+      "M1": "Built and ran batch ETL pipelines that load 49M rows a day for pricing reports.",
+      "M2": "Wrote Python services that clean and enrich carrier feeds before loading.",
+      "N4": "Mentored three junior engineers through their first on-call rotations."
+    },
+    "missing": [
+      "M3",
+      "N1",
+      "N2",
+      "N3"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-253",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-254",
+    "queue": "pool",
+    "total": 8,
+    "must_haves_met": false,
+    "evidence": {
+      "M1": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.",
+      "M3": "Migrated the reporting warehouse to Snowflake and set up role-based access.",
+      "N3": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+    },
+    "missing": [
+      "M2",
+      "N1",
+      "N2",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
+  },
+  {
+    "candidate_id": "CAND-255",
+    "queue": "pool",
+    "total": 0,
+    "must_haves_met": false,
+    "evidence": {},
+    "missing": [
+      "M1",
+      "M2",
+      "M3",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "bulk_check": "keep_in_pool",
+    "recruiter_decision": "keep_in_pool"
   },
   {
     "candidate_id": "CAND-256",
@@ -571,6 +1048,7 @@
       "N2",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -589,6 +1067,7 @@
       "N2",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -607,6 +1086,7 @@
       "N2",
       "N3"
     ],
+    "bulk_check": "",
     "recruiter_decision": "contact"
   },
   {
@@ -625,6 +1105,7 @@
       "N3",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   },
   {
@@ -643,6 +1124,7 @@
       "N3",
       "N4"
     ],
+    "bulk_check": "",
     "recruiter_decision": "keep_in_pool"
   }
 ]

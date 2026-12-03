@@ -61,7 +61,13 @@ def check_rules(app: dict, cfg: dict) -> list[dict]:
         z = cfg["zones"][app["zone"]]
         mins = {"front": z["front"], "rear": pt.get("rear_min_override_ft", z["rear"]),
                 "left_side": z["side"], "right_side": z["side"]}
-        short = [f"{line.replace('_', ' ')} {sb[line]} ft (minimum {m} ft)" for line, m in mins.items() if sb[line] < m]
+        short = []
+        for line, m in mins.items():
+            v = sb.get(line)
+            if v is None or isinstance(v, bool) or not isinstance(v, (int, float)):
+                short.append(f"setback to {line.replace('_', ' ')} not given")
+            elif v < m:
+                short.append(f"{line.replace('_', ' ')} {v} ft (minimum {m} ft)")
         if short:
             add("RF-SETBACK", f"Zone {app['zone']}: " + "; ".join(short) + ".")
     return out

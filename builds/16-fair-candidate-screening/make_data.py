@@ -201,10 +201,16 @@ hm = {c: {"decision": "advance" if truth[c]["kind"] == "strong" else "do_not_adv
       for c in sorted(labelled)}
 (DATA / "hm_decisions.json").write_text(json.dumps({"labelled_by": "Hiring manager (synthetic)", "decisions": hm}, indent=2))
 
-# What the recruiter concludes after reading a full (redacted) resume in the review queue
+# What the recruiter concludes from their own reading (never from the model's output):
+# - reads: after a full read of the redacted resume (shortlist, borderline, or anyone pulled from the pool)
+# - bulk_checks: after a quick look at a pool candidate's card (quotes + missing criteria + the resume's
+#   EXPERIENCE section). The recruiter pulls anyone whose described work looks like the must-haves may be there
+#   (strong or partial profiles) for a full read; the rest stay in the talent pool. Nobody is rejected.
 (DATA / "recruiter_reads.json").write_text(json.dumps({
     "by": "Recruiter (synthetic)",
     "reads": {c: ("contact" if p["kind"] == "strong" else "keep_in_pool") for c, p in truth.items()},
+    "bulk_checks": {c: ("pull_for_full_read" if p["kind"] in ("strong", "partial") else "keep_in_pool")
+                    for c, p in truth.items()},
 }, indent=2))
 
 (DATA / "baseline.json").write_text(json.dumps({
@@ -214,7 +220,7 @@ hm = {c: {"decision": "advance" if truth[c]["kind"] == "strong" else "do_not_adv
     "applications_per_role": 180,
     "manual_screen_minutes_per_resume": 6,
     "review_minutes_per_queued_candidate": 5,
-    "pool_spot_check_minutes_per_candidate": 0.5,
+    "pool_bulk_check_minutes_per_candidate": 1,
     "recruiter_loaded_cost_per_hour_usd": 55,
     "hosting_usd_per_month": 400,
     "implementation_one_time_usd": 60000,

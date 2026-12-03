@@ -36,7 +36,7 @@ With no API key it runs in **OFFLINE mode**: the attachment reader and the lette
 | Step | What happens | Code / output |
 |---|---|---|
 | 1 | Load the code excerpt, checklist, license registry and 35 packets across 4 permit types | `data/` |
-| 2 | Rules in code: fields, fee vs valuation, license, setbacks; the same rules in JS give identical results | `rules.py`, `rules.js` |
+| 2 | Rules in code: fields, fee vs valuation, license, setbacks (a property line with no distance is a deficiency); the same rules in JS give identical results, checked on every application plus two partial-setback probes | `rules.py`, `rules.js` |
 | 3 | Claude reads attachments for the judgment items, quoting evidence or "not found" (one batch) | `read_all()` |
 | 4 | Score v1 against the reviewer's key, group misses by cause, add one prompt rule, score v2 | `outputs/eval.json` |
 | 5 | Combine into complete / incomplete; draft a letter per incomplete application; Flesch in code, regenerate once if < 60 | `readability.py` |

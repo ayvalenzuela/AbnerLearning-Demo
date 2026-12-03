@@ -11,7 +11,7 @@ What the pilot has to prove: mean time to triage, true-positive recall, alerts c
 - The agent only reads. It has seven read-only tools and cannot isolate a host, disable an account or block a domain. Containment needs an analyst's **Approve** click in Slack.
 - An alert may close itself only when the verdict is **benign and the asset is low criticality**. That rule lives in code (`auto_close()` raises `AutoCloseRefused`), not in the prompt.
 - Every verdict carries a public MITRE ATT&CK technique ID (T1110, T1059.001, T1048 ...) and the facts behind it, so an analyst can check it in seconds.
-- Shared or critical infrastructure (VPN gateway, domain controller, email tenant) is never offered for isolation; the plan escalates it to the incident lead instead.
+- Shared or critical infrastructure (VPN gateway, domain controller, email tenant) is never offered for isolation; the plan escalates it to the incident lead instead. `check_plan()` enforces this in code on every plan, LIVE or OFFLINE, before the Slack card is built.
 
 ## 3 · Architecture
 ```

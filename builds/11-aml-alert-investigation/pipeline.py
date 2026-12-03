@@ -137,6 +137,38 @@ def make_planner(checks):
     return planner
 
 
+def is_ok(c: dict) -> bool:
+    return not (isinstance(c["result"], dict) and "error" in c["result"])
+
+
+def complete_required_checks(user: str, run, handlers: dict, checks) -> dict:
+    """Completeness guard, in code, after the agent (LIVE or OFFLINE): the planner is the checklist of required
+    calls. Any required call the agent skipped is run here so the disposition sees it; if one still fails, the
+    investigation is marked incomplete and can never be routed to 'closed'."""
+    checklist, ok, filled = make_planner(checks), [c for c in run.calls if is_ok(c)], []
+    for _ in range(60):
+        nxt = checklist(user, ok)
+        if "final" in nxt:
+            return {"complete": True, "filled_by_code": filled, "missing": None}
+        try:
+            result = handlers[nxt["tool"]](**nxt["input"])
+        except Exception as e:
+            result = {"error": f"{type(e).__name__}: {e}"}
+        rec = {"tool": nxt["tool"], "input": nxt["input"], "result": result, "by": "code"}
+        run.calls.append(rec)
+        if not is_ok(rec):
+            break
+        ok.append(rec)
+        filled.append(f"{nxt['tool']}({json.dumps(nxt['input'])[:40]})")
+    return {"complete": False, "filled_by_code": filled, "missing": f"{nxt['tool']}({json.dumps(nxt['input'])[:40]})"}
+
+
+def required_missing(user: str, calls: list[dict], checks):
+    """First required call that has no successful result, or None when every required check is done."""
+    nxt = make_planner(checks)(user, [c for c in calls if is_ok(c)])
+    return None if "final" in nxt else f"{nxt['tool']}({json.dumps(nxt['input'])[:40]})"
+
+
 # ---------------- Disposition ----------------
 Typology = Literal["structuring", "layering_rapid_movement", "sanctions_evasion", "sanctions_match",
                    "unexplained_activity", "elder_exploitation", "none"]
@@ -186,7 +218,7 @@ def densest(items, days=14):
 def offline_disposition(alert: dict, calls: list[dict], jur: dict) -> Disposition:
     """Rule-based stand-in for Claude: reads ONLY what the tools returned for this alert."""
     cid = alert["customer_id"]
-    res = lambda tool: [c for c in calls if c["tool"] == tool]
+    res = lambda tool: [c for c in calls if c["tool"] == tool and is_ok(c)]
     kyc = res("get_kyc_profile")[0]["result"]
     own = next(c["result"] for c in res("get_transactions") if c["input"]["customer_id"] == cid)
     rel = res("get_related_parties")[0]["result"] if res("get_related_parties") else None
@@ -315,12 +347,16 @@ def offline_disposition(alert: dict, calls: list[dict], jur: dict) -> Dispositio
                        mitigating=mit, risk_score=score, rationale=why)
 
 
-def enforce_no_auto_close(disp: Disposition, calls: list[dict]) -> dict:
-    """Hard rule, in code, after the model: a sanctions-list hit is never closed without the compliance officer."""
-    hits = [h for c in calls if c["tool"] == "screen_sanctions_pep" for h in c["result"]["hits"]
+def enforce_no_auto_close(disp: Disposition, calls: list[dict], missing: str | None = None) -> dict:
+    """Hard rules, in code, after the model: a sanctions-list hit is never closed without the compliance officer,
+    and an investigation missing a required check is never closed at all (fails closed)."""
+    hits = [h for c in calls if c["tool"] == "screen_sanctions_pep" and is_ok(c) for h in c["result"]["hits"]
             if h["list"] == "sanctions" and h["score"] >= NAME_HIT]
     if disp.decision == "escalate":
         return {"route": "sar_review", "guard_override": False, "sanctions_hits": len(hits)}
+    if missing:
+        return {"route": "analyst_review", "guard_override": True, "sanctions_hits": len(hits),
+                "guard_reason": f"Incomplete investigation: {missing} has no result; analyst must finish it."}
     if hits:
         return {"route": "officer_clearance", "guard_override": True, "sanctions_hits": len(hits),
                 "guard_reason": f"Sanctions hit on {hits[0]['listed_name']} (score {hits[0]['score']}): "
@@ -393,11 +429,13 @@ def investigate(alerts, bank, checks):
         user = f"Investigate alert {a['alert_id']}.\n{json.dumps(a)}"
         run = run_agent(system=agent_system(checks), user=user, tools=TOOLS, handlers=handlers,
                         offline_planner=make_planner(checks), max_turns=20)
+        completeness = complete_required_checks(user, run, handlers, checks)   # LIVE may stop early: fill or fail closed
         evidence = json.dumps([{"tool": c["tool"], "input": c["input"], "result": c["result"]} for c in run.calls], default=str)
         content = f"Alert:\n{json.dumps(a)}\n\nTool evidence:\n{evidence}"
         disp = ask_structured(system=DISPOSITION_SYSTEM, content=content, schema=Disposition,
                               offline=lambda a=a, run=run: offline_disposition(a, run.calls, jur))
-        gate = enforce_no_auto_close(disp, run.calls)
+        gate = enforce_no_auto_close(disp, run.calls, completeness["missing"])
+        gate["filled_by_code"] = completeness["filled_by_code"]
         sar, quality = None, None
         if gate["route"] == "sar_review":
             kyc = bank.get_kyc_profile(a["customer_id"])
@@ -558,18 +596,27 @@ def main():
     d = v1[demo]["disp"]
     guard = [k for k, r in v1.items() if r["gate"]["guard_override"]]
     routes = Counter(r["gate"]["route"] for r in v1.values())
-    g = v1[guard[0]] if guard else None
+    g = next((v1[k] for k in guard if v1[k]["gate"]["route"] == "officer_clearance"), None)
+    if g:   # simulate a LIVE agent that stopped before screening: the completeness guard must keep it open
+        cut = [c for c in g["run"].calls[:next(i for i, c in enumerate(g["run"].calls) if c["tool"] == "screen_sanctions_pep")]]
+        u = f"Investigate alert {g['alert']['alert_id']}.\n{json.dumps(g['alert'])}"
+        cut_gate = enforce_no_auto_close(offline_disposition(g["alert"], cut, bank.lists["jurisdictions"]), cut,
+                                         required_missing(u, cut, CHECKS_V1))
     tr.step("Write a structured disposition; hard rule in code", kind="ai",
             what=f"Each alert gets a schema-checked disposition with red flags, transaction ids and a risk score. "
-                 f"The sanctions guard overrode {len(guard)} proposed close(s).",
-            code=('disp = ask_structured(system=DISPOSITION_SYSTEM, content=content,\n'
+                 f"The sanctions guard overrode {sum(v1[k]['gate']['route'] == 'officer_clearance' for k in guard)} proposed close(s).",
+            code=('done = complete_required_checks(user, run, handlers, checks)  # code runs skipped checks\n'
+                  'disp = ask_structured(system=DISPOSITION_SYSTEM, content=content,\n'
                   '                      schema=Disposition, offline=lambda: offline_disposition(a, run.calls, jur))\n'
-                  'gate = enforce_no_auto_close(disp, run.calls)   # runs after the model, LIVE or OFFLINE\n'
+                  'gate = enforce_no_auto_close(disp, run.calls, done["missing"])  # LIVE or OFFLINE\n'
+                  'if missing and disp.decision != "escalate": route = "analyst_review"\n'
                   'if hits and disp.decision != "escalate": route = "officer_clearance"'),
             output=f"{demo}: {d.decision}  typology={d.typology}  risk={d.risk_score}\n" + "\n".join(
                 f"  + {f.points:>2} {f.flag}: {', '.join(f.evidence_txn_ids)}" for f in d.red_flags)
                 + (f"\n\nGUARD {g['alert']['alert_id']}: model said {g['disp'].decision} (risk {g['disp'].risk_score})"
-                   f"\n  -> {g['gate']['guard_reason']}" if g else "")
+                   f"\n  -> {g['gate']['guard_reason']}"
+                   f"\nSIMULATED LIVE STOP after {len(cut)} calls (no screening): route={cut_gate['route']}"
+                   f"\n  -> {cut_gate['guard_reason']}" if g else "")
                 + f"\n\nroutes: {dict(routes)}")
 
     sar_ex = next(r for r in v1.values() if r["sar"] and r["alert"]["customer_id"] == "C01")
@@ -626,9 +673,12 @@ def main():
                 "route": route, "decision": disp.decision, "typology": disp.typology, "risk_score": disp.risk_score,
                 "red_flags": [f.model_dump() for f in disp.red_flags], "mitigating": disp.mitigating,
                 "rationale": disp.rationale, "guard_override": r["gate"]["guard_override"],
-                "tool_calls": [{"tool": c["tool"], "input": c["input"]} for c in r["run"].calls],
+                "tool_calls": [{"tool": c["tool"], "input": c["input"], "by": c.get("by", "agent")} for c in r["run"].calls],
                 "sar_quality": r["quality"], "officer_decision": None, "officer": None, "status": "closed_by_agent"}
-        if route != "closed":
+        if route == "analyst_review":   # incomplete investigation: back to an analyst, never closed or filed
+            case["status"] = "pending_analyst"
+            case["guard_reason"] = r["gate"]["guard_reason"]
+        elif route != "closed":
             dec = decisions.get(aid)
             if dec is None:
                 case["status"] = "pending_officer"

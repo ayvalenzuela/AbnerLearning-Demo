@@ -8,7 +8,7 @@ A mid-size bank's transaction-monitoring rules raise about 3,000 alerts a month 
 ## 2 · Constraints
 - Every red flag cites the transaction ids that prove it, so an examiner or the officer can check it in core banking.
 - The tools are read-only. The agent cannot move money, contact the customer or file anything.
-- **A sanctions-list hit is never closed automatically.** This is enforced in code (`enforce_no_auto_close`) after the model, in both LIVE and OFFLINE mode, so a prompt change cannot remove it.
+- **A sanctions-list hit is never closed automatically.** This is enforced in code (`enforce_no_auto_close`) after the model, in both LIVE and OFFLINE mode, so a prompt change cannot remove it. The same code also checks that every required tool call for the version (v2 includes `get_related_parties`) returned a result, runs any the agent skipped, and sends an alert that is still incomplete to an analyst instead of closing it (`complete_required_checks`).
 - Nothing is filed without a compliance officer's approval. The simulated filing outbox raises an error for any SAR without one.
 - Data is synthetic: fictional bank, people, companies and countries (Veloria and Kharovia are the "sanctioned" ones).
 

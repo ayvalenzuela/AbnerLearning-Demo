@@ -16,7 +16,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C17"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -24,37 +25,43 @@
           "customer_id": "C17",
           "end_date": "2026-10-05",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Rosa's Taqueria"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Rosa Medina"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Rosa's Taqueria"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Rosa Medina"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C17"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -102,7 +109,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C02"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -110,25 +118,29 @@
           "customer_id": "C02",
           "end_date": "2026-10-17",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Lena Okafor"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Lena Okafor"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C02"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -160,7 +172,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C19"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -168,37 +181,43 @@
           "customer_id": "C19",
           "end_date": "2026-10-20",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Nadia Ferreira"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Lucia Ferreira"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Nadia Ferreira"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Lucia Ferreira"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C19"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -225,7 +244,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C18"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -233,49 +253,57 @@
           "customer_id": "C18",
           "end_date": "2026-10-20",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Tidewater Imports Inc"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Malik Osei"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Marenland Textile Mills"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Tidewater Imports Inc"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Malik Osei"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Marenland Textile Mills"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C18"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -300,7 +328,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C17"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -308,37 +337,43 @@
           "customer_id": "C17",
           "end_date": "2026-11-02",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Rosa's Taqueria"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Rosa Medina"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Rosa's Taqueria"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Rosa Medina"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C17"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -376,7 +411,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C22"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -384,25 +420,29 @@
           "customer_id": "C22",
           "end_date": "2026-11-04",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Priya Raman"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Priya Raman"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C22"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -429,7 +469,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C15"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -437,25 +478,29 @@
           "customer_id": "C15",
           "end_date": "2026-11-05",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Gideon Park"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Gideon Park"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C15"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -480,7 +525,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C25"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -488,37 +534,43 @@
           "customer_id": "C25",
           "end_date": "2026-11-05",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Cedar Dental Group"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Dr. Lin Ashby"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Cedar Dental Group"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Dr. Lin Ashby"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C25"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -543,7 +595,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C27"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -551,25 +604,29 @@
           "customer_id": "C27",
           "end_date": "2026-11-09",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Hugo Brandt"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Hugo Brandt"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C27"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -622,7 +679,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C09"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -630,37 +688,43 @@
           "customer_id": "C09",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Petra Novak"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Velor Agro Export"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Petra Novak"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Velor Agro Export"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C09"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -692,7 +756,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C15"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -700,25 +765,29 @@
           "customer_id": "C15",
           "end_date": "2026-11-11",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Gideon Park"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Gideon Park"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C15"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -778,7 +847,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C03"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -786,25 +856,29 @@
           "customer_id": "C03",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Victor Hale"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Victor Hale"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C03"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -812,7 +886,8 @@
           "customer_id": "C04",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -820,7 +895,8 @@
           "customer_id": "C05",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -885,7 +961,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C04"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -893,25 +970,29 @@
           "customer_id": "C04",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Marisol Hale"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Marisol Hale"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C04"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -919,7 +1000,8 @@
           "customer_id": "C03",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -927,7 +1009,8 @@
           "customer_id": "C05",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -992,7 +1075,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C05"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1000,25 +1084,29 @@
           "customer_id": "C05",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Tobias Hale-Grant"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Tobias Hale-Grant"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C05"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1026,7 +1114,8 @@
           "customer_id": "C03",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1034,7 +1123,8 @@
           "customer_id": "C04",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -1066,7 +1156,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C23"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1074,25 +1165,29 @@
           "customer_id": "C23",
           "end_date": "2026-11-12",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Felix Dunmore"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Felix Dunmore"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C23"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -1117,7 +1212,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C14"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1125,37 +1221,43 @@
           "customer_id": "C14",
           "end_date": "2026-11-13",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Maple Street Bakery"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "June Abernathy"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Maple Street Bakery"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "June Abernathy"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C14"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -1204,7 +1306,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C06"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1212,37 +1315,43 @@
           "customer_id": "C06",
           "end_date": "2026-11-13",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Brightwater Auto Detailing LLC"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Samir Castellanos"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Brightwater Auto Detailing LLC"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Samir Castellanos"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C06"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1250,7 +1359,8 @@
           "customer_id": "C07",
           "end_date": "2026-11-13",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -1307,7 +1417,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C01"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1315,25 +1426,29 @@
           "customer_id": "C01",
           "end_date": "2026-11-14",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Rowan Pelletier"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Rowan Pelletier"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C01"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -1381,7 +1496,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C26"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1389,25 +1505,29 @@
           "customer_id": "C26",
           "end_date": "2026-11-14",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Marcus Ilunga"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Marcus Ilunga"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C26"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -1434,7 +1554,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C25"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1442,37 +1563,43 @@
           "customer_id": "C25",
           "end_date": "2026-11-14",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Cedar Dental Group"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Dr. Lin Ashby"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Cedar Dental Group"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Dr. Lin Ashby"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C25"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -1522,7 +1649,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C02"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1530,25 +1658,29 @@
           "customer_id": "C02",
           "end_date": "2026-11-16",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Lena Okafor"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Lena Okafor"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C02"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -1619,7 +1751,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C13"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1627,49 +1760,57 @@
           "customer_id": "C13",
           "end_date": "2026-11-17",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Ferro & Lane Consulting"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Ines Ferro"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Amberline Trading"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Ferro & Lane Consulting"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Ines Ferro"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Amberline Trading"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C13"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -1701,7 +1842,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C18"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1709,49 +1851,57 @@
           "customer_id": "C18",
           "end_date": "2026-11-17",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Tidewater Imports Inc"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Malik Osei"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Marenland Textile Mills"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Tidewater Imports Inc"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Malik Osei"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Marenland Textile Mills"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C18"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -1776,7 +1926,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C24"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1784,37 +1935,43 @@
           "customer_id": "C24",
           "end_date": "2026-11-17",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Grace Chapel Community Church"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Board of trustees"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Grace Chapel Community Church"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Board of trustees"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C24"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -1841,7 +1998,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C12"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1849,25 +2007,29 @@
           "customer_id": "C12",
           "end_date": "2026-11-18",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Harriet Bloom"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Harriet Bloom"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C12"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -1922,7 +2084,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C20"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -1930,25 +2093,29 @@
           "customer_id": "C20",
           "end_date": "2026-11-18",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Owen Castell"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Owen Castell"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C20"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -2006,7 +2173,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C11"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2014,37 +2182,43 @@
           "customer_id": "C11",
           "end_date": "2026-11-19",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Quillon Supply Co"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Dexter Quillon"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Quillon Supply Co"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Dexter Quillon"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C11"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -2122,7 +2296,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C08"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2130,49 +2305,57 @@
           "customer_id": "C08",
           "end_date": "2026-11-19",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Jonah Whitlock"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Kestrel Holdings Ltd"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Orion Trade FZE"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Jonah Whitlock"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Kestrel Holdings Ltd"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Orion Trade FZE"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C08"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -2204,7 +2387,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C19"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2212,37 +2396,43 @@
           "customer_id": "C19",
           "end_date": "2026-11-20",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Nadia Ferreira"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Lucia Ferreira"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Nadia Ferreira"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Lucia Ferreira"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C19"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -2269,7 +2459,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C23"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2277,25 +2468,29 @@
           "customer_id": "C23",
           "end_date": "2026-11-20",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Felix Dunmore"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Felix Dunmore"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C23"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -2337,7 +2532,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C10"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2345,37 +2541,43 @@
           "customer_id": "C10",
           "end_date": "2026-11-21",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Aleksandr Morvan"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Morvan Maritime SA"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Aleksandr Morvan"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Morvan Maritime SA"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C10"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -2405,7 +2607,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C28"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2413,37 +2616,43 @@
           "customer_id": "C28",
           "end_date": "2026-11-23",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Sunrise Laundromat"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Tomas Ruiz"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Sunrise Laundromat"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Tomas Ruiz"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C28"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -2527,7 +2736,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C11"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2535,49 +2745,57 @@
           "customer_id": "C11",
           "end_date": "2026-11-24",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Quillon Supply Co"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Dexter Quillon"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Kestrel Holdings Ltd"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Quillon Supply Co"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Dexter Quillon"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Kestrel Holdings Ltd"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C11"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": {
@@ -2607,7 +2825,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C16"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2615,37 +2834,43 @@
           "customer_id": "C16",
           "end_date": "2026-11-24",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Evergreen Holiday Market LLC"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Clara Voss"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Evergreen Holiday Market LLC"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Clara Voss"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C16"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -2670,7 +2895,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C24"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2678,37 +2904,43 @@
           "customer_id": "C24",
           "end_date": "2026-11-24",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Grace Chapel Community Church"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Board of trustees"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Grace Chapel Community Church"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Board of trustees"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C24"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -2736,7 +2968,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C21"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2744,37 +2977,43 @@
           "customer_id": "C21",
           "end_date": "2026-11-25",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Hasan Rafik Doran"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Samira Doran"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Hasan Rafik Doran"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Samira Doran"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C21"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -2802,7 +3041,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C23"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2810,25 +3050,29 @@
           "customer_id": "C23",
           "end_date": "2026-11-26",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Felix Dunmore"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Felix Dunmore"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C23"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -2853,7 +3097,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C14"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2861,37 +3106,43 @@
           "customer_id": "C14",
           "end_date": "2026-11-27",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Maple Street Bakery"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "June Abernathy"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Maple Street Bakery"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "June Abernathy"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C14"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -2929,7 +3180,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C16"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -2937,37 +3189,43 @@
           "customer_id": "C16",
           "end_date": "2026-11-27",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Evergreen Holiday Market LLC"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Clara Voss"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Evergreen Holiday Market LLC"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Clara Voss"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C16"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,
@@ -3003,7 +3261,8 @@
         "tool": "get_kyc_profile",
         "input": {
           "customer_id": "C16"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_transactions",
@@ -3011,37 +3270,43 @@
           "customer_id": "C16",
           "end_date": "2026-11-28",
           "window_days": 45
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Evergreen Holiday Market LLC"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "screen_sanctions_pep",
         "input": {
           "name": "Clara Voss"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Evergreen Holiday Market LLC"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "search_adverse_media",
         "input": {
           "name": "Clara Voss"
-        }
+        },
+        "by": "agent"
       },
       {
         "tool": "get_related_parties",
         "input": {
           "customer_id": "C16"
-        }
+        },
+        "by": "agent"
       }
     ],
     "sar_quality": null,

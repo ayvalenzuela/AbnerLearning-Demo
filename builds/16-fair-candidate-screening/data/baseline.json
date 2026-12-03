@@ -5,7 +5,7 @@
   "applications_per_role": 180,
   "manual_screen_minutes_per_resume": 6,
   "review_minutes_per_queued_candidate": 5,
-  "pool_spot_check_minutes_per_candidate": 0.5,
+  "pool_bulk_check_minutes_per_candidate": 1,
   "recruiter_loaded_cost_per_hour_usd": 55,
   "hosting_usd_per_month": 400,
   "implementation_one_time_usd": 60000,

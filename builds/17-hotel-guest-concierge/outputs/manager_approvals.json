@@ -2,6 +2,7 @@
   {
     "msg_id": "G39",
     "room": "419",
+    "type": "credit",
     "proposed": 189.0,
     "approved": 150,
     "by": "Duty manager (simulated)",
@@ -11,6 +12,7 @@
   {
     "msg_id": "G43",
     "room": "249",
+    "type": "credit",
     "proposed": 200.0,
     "approved": 200.0,
     "by": "Duty manager (simulated)",

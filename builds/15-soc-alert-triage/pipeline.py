@@ -400,9 +400,7 @@ def offline_plan(inc: dict, verdicts) -> ContainmentPlan:
             tgt = get_field(a, step["target"])
             if not tgt or (step["action"], tgt) in seen:
                 continue
-            seen.add((step["action"], tgt))
-            if step["action"] == "isolate_host" and (ASSETS[tgt]["shared"] or ASSETS[tgt]["criticality"] == "critical"):
-                esc.append(f"isolate {tgt} (shared/critical) - incident lead decides"); continue
+            seen.add((step["action"], tgt))   # shared/critical isolation is filtered by check_plan, LIVE or OFFLINE
             acts.append(Action(action=step["action"], target=tgt, system=step["system"],
                                reason=f"{x}: {verdicts[x].technique_id} {verdicts[x].technique_name}"))
     hosts = sorted({BY_ID[x]["host"] for x in inc["alerts"]})
@@ -411,10 +409,26 @@ def offline_plan(inc: dict, verdicts) -> ContainmentPlan:
                            summary=f"{len(inc['alerts'])} alerts on {', '.join(users + hosts)}: " + ", ".join(
                                f"{t} {ATTACK[t][0].split(':')[0]}" for t in inc["techniques"]))
 
+def protected_host(host: str) -> bool:
+    """Shared or critical infrastructure, or a host missing from inventory (fails closed)."""
+    asset = ASSETS.get(host)
+    return asset is None or asset["shared"] or asset["criticality"] == "critical"
+
 def check_plan(plan: ContainmentPlan, inc: dict) -> ContainmentPlan:
-    """Guardrail: keep only actions the playbook allows for this incident's techniques."""
+    """Guardrail for every plan, LIVE or OFFLINE, before any Slack card: keep only actions the playbook allows for
+    this incident's techniques, and never offer isolation of a shared/critical host (escalate it instead)."""
     allowed = {s["action"] for t in inc["techniques"] for s in PLAYBOOK.get(t.split(".")[0], [])}
-    plan.actions = [a for a in plan.actions if a.action in allowed]
+    keep, esc = [], list(plan.escalate_to_lead)
+    for a in plan.actions:
+        if a.action not in allowed:
+            continue
+        if a.action == "isolate_host" and protected_host(a.target):
+            msg = f"isolate {a.target} (shared/critical) - incident lead decides"
+            if msg not in esc:
+                esc.append(msg)
+            continue
+        keep.append(a)
+    plan.actions, plan.escalate_to_lead = keep, esc
     return plan
 
 
@@ -614,6 +628,14 @@ def main():
             offline=lambda inc=inc: offline_plan(inc, v2), max_tokens=4000), inc)
         plan_chars[0] += len(PLAN_SYSTEM) + len(content)
         plan_chars[1] += len(plans[inc["incident_id"]].model_dump_json())
+    # guard test: a simulated LIVE plan that tries to isolate the domain controller goes through the same check
+    t_inc = next(i for i in incs if i["incident_id"] in plans and "isolate_host" in
+                 {s["action"] for t in i["techniques"] for s in PLAYBOOK.get(t.split(".")[0], [])})
+    t_plan = plans[t_inc["incident_id"]].model_copy(deep=True)
+    t_plan.actions.append(Action(action="isolate_host", target="DC-01", system="EDR", reason="simulated LIVE plan"))
+    t_plan = check_plan(t_plan, t_inc)
+    live_test = (f"{t_inc['incident_id']} + isolate_host DC-01 -> "
+                 + ("on card (bug)" if any(a.target == "DC-01" for a in t_plan.actions) else "escalated, not on card"))
     closed = [x for x, r in routing.items() if r["status"] == "closed_auto"]
     queues = defaultdict(int)
     for r in routing.values():
@@ -623,8 +645,9 @@ def main():
             code=("def auto_close(alert, v):\n"
                   "    if v.verdict != 'benign' or ASSETS[alert.host]['criticality'] != 'low':\n"
                   "        raise AutoCloseRefused(...)   # enforced in code, not the prompt\n"
-                  "plan = check_plan(ask_structured(..., schema=ContainmentPlan), inc)  # playbook-only actions"),
-            output=f"routing: {dict(queues)}\nguard test: {refused}\n\n" + "\n".join(
+                  "plan = check_plan(ask_structured(..., schema=ContainmentPlan), inc)  # playbook-only actions\n"
+                  "# check_plan also escalates isolate_host on shared/critical hosts, LIVE or OFFLINE"),
+            output=f"routing: {dict(queues)}\nguard test: {refused}\nlive-plan test: {live_test}\n\n" + "\n".join(
                 f"{p.incident_id}: " + "; ".join(f"{a.action} {a.target}" for a in p.actions) +
                 (f"\n   escalated: {'; '.join(p.escalate_to_lead)}" if p.escalate_to_lead else "") for p in plans.values()))
 

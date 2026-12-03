@@ -19,7 +19,7 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parents[1]))
 sys.path.insert(0, str(HERE))
 from common.claude import MODEL, Trace, ask_structured, batch_structured, live  # noqa: E402
-from rules import check_rules  # noqa: E402
+from rules import blank, check_rules  # noqa: E402
 from readability import flesch  # noqa: E402
 import n8n_export  # noqa: E402
 
@@ -411,15 +411,29 @@ def main():
 
     # Step 2: rules in code, with the same rules in JS for n8n -------------------------------------
     rule_defs = {aid: check_rules(a, CFG) for aid, a in apps.items()}
+    # Edge-case probes (not part of the eval): a setback object that leaves out or blanks one line.
+    base = next(a for a in apps_list if CFG["permit_types"][a["permit_type"]]["setbacks_apply"]
+                and not blank(a.get("proposed_setbacks_ft")))
+    probes = []
+    for line, val in [("left_side", "omit"), ("rear", None)]:
+        sb = {k: v for k, v in base["proposed_setbacks_ft"].items() if not (k == line and val == "omit")}
+        if val is None:
+            sb[line] = None
+        probes.append({**base, "application_id": f"PROBE-{line}", "proposed_setbacks_ft": sb})
+    probe_defs = {p["application_id"]: check_rules(p, CFG) for p in probes}
     node_body = n8n_export.rules_node_code(CFG, SYSTEM_READ_V2, AttachmentReview)
     js = run_node("const fs=require('fs');const apps=JSON.parse(fs.readFileSync(__IN__));\n"
                   "const out={};for(const a of apps){const $input={first:()=>({json:{body:a}})};\n"
                   "const r=(function(){" + node_body + "})();out[a.application_id]=r[0].json.rules_deficiencies;}\n"
-                  "console.log(JSON.stringify(out));", apps_list)
+                  "console.log(JSON.stringify(out));", apps_list + probes)
     parity = "node not installed; parity not checked" if js is None else (
-        f"n8n Code node (rules.js) vs rules.py: {sum(js[k] == rule_defs[k] for k in apps)}/{len(apps)} applications identical")
+        f"n8n Code node (rules.js) vs rules.py: {sum(js[k] == rule_defs[k] for k in apps)}/{len(apps)} applications identical"
+        f", {sum(js[p['application_id']] == probe_defs[p['application_id']] for p in probes)}/{len(probes)} partial-setback probes identical")
     if js is not None:
         assert all(js[k] == rule_defs[k] for k in apps), "rules.js and rules.py disagree"
+        assert all(js[p["application_id"]] == probe_defs[p["application_id"]] for p in probes), "rules.js and rules.py disagree on probes"
+    assert all(any(d["req_id"] == "RF-SETBACK" and "not given" in d["detail"] for d in probe_defs[p["application_id"]])
+               for p in probes), "a missing setback line must be a deficiency"
     counts = {}
     for defs in rule_defs.values():
         for d in defs:
@@ -429,7 +443,9 @@ def main():
             code=("due = base + per_1000 * ceil(valuation / 1000)\n"
                   "if abs(paid - due) > 0.5: add('RF-FEE', ...)\n"
                   "if lic['status'] != 'active' or lic['expires'] < submitted: add('RF-LICENSE', ...)\n"
-                  "short = [l for l, m in mins.items() if setbacks[l] < m]\n"
+                  "for l, m in mins.items():  # a missing line is a deficiency too\n"
+                  "    if setbacks.get(l) is None: short.append(f'setback to {l} not given')\n"
+                  "    elif setbacks[l] < m: short.append(f'{l} {setbacks[l]} ft (minimum {m} ft)')\n"
                   "# rules.js: same logic, runs in the n8n 'Rules check' Code node"),
             output=f"{sum(map(bool, rule_defs.values()))} of {len(apps)} applications fail at least one rule\n"
             + "\n".join(f"  {k:<11} {v}" for k, v in counts.items()) + "\n\n"

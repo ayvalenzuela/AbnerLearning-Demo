@@ -5,7 +5,8 @@ addresses, photos, pronouns, birth dates and years (age proxies) from every resu
 scan proves nothing leaked. Claude scores each criterion with a quoted piece of evidence; code zeroes any point
 whose quote is not in the resume. A rule builds the shortlist. Code checks selection rates by a self-reported group
 the model never sees (four-fifths rule) and runs a name-swap consistency test. The model can only say "advance"
-or "human_review": a recruiter reviews the shortlist and borderline cases before anyone is contacted.
+or "human_review": a recruiter reads the shortlist and borderline cases, bulk-checks every pool candidate, and
+signs off before anyone is contacted.
 """
 import hashlib, json, re, sys
 from collections import defaultdict
@@ -171,12 +172,17 @@ def offline_score(cid: str, text: str, rubric: Rubric, v2: bool) -> CandidateSco
     return CandidateScore(candidate_id=cid, criteria=scores, must_haves_met=musts, total=total,
                           recommendation=rec, note=note)
 
-def enforce(score: CandidateScore, text: str, rubric: Rubric) -> CandidateScore:
-    """Code guardrails on the model's output: no verbatim quote -> no points; recompute total and recommendation."""
+def enforce(score: CandidateScore, text: str, rubric: Rubric, v2: bool = False) -> CandidateScore:
+    """Code guardrails on the model's output: no verbatim quote -> no points; recompute total and recommendation.
+    v2 also checks WHERE the quote is: it must sit inside the EXPERIENCE section, so a quote copied from the
+    skills list or summary earns nothing even though it appears word for word in the resume."""
     kinds = {c.id: c.kind for c in rubric.criteria}
     penalty = score.total - sum(s.points for s in score.criteria)  # v1's gap deduction lives here
+    work_lines = sections(text)["EXPERIENCE"]
+    found = (lambda q: any(q in line for line in work_lines)) if v2 else (lambda q: q in text)
     for s in score.criteria:
-        if s.points and (not s.evidence_quote or s.evidence_quote not in text):
+        q = s.evidence_quote.strip()
+        if s.points and (not q or not found(q)):
             s.points, s.met = 0, False
     score.must_haves_met = all(s.met for s in score.criteria if kinds.get(s.criterion_id) == "must")
     score.total = sum(s.points for s in score.criteria) + min(0, penalty)
@@ -186,7 +192,7 @@ def enforce(score: CandidateScore, text: str, rubric: Rubric) -> CandidateScore:
 def score_all(redacted: dict[str, str], rubric: Rubric, v2: bool) -> dict[str, CandidateScore]:
     out = batch_structured(system=scoring_system(rubric, v2), items=redacted, schema=CandidateScore,
                            offline=lambda cid, txt: offline_score(cid, txt, rubric, v2))
-    return {cid: enforce(s, redacted[cid], rubric) for cid, s in out.items()}
+    return {cid: enforce(s, redacted[cid], rubric, v2) for cid, s in out.items()}
 
 
 # ---------------- Step 5: shortlist + fairness ----------------
@@ -252,7 +258,7 @@ def main():
         {"label": "Rubric scoring", "kind": "ai", "note": "quote per criterion, batch"},
         {"label": "Evidence check", "kind": "code", "note": "no quote, no points"},
         {"label": "Fairness check", "kind": "code", "note": "four-fifths + name swap"},
-        {"label": "Recruiter review", "kind": "human", "note": "shortlist + borderline"},
+        {"label": "Recruiter review", "kind": "human", "note": "all; pool bulk-checked"},
         {"label": "ATS outreach", "kind": "system", "note": "only after sign-off"},
     ])
     tr.story(
@@ -353,10 +359,11 @@ def main():
                          f"input hash {hashlib.sha1(REDACTED[a['candidate_id']].encode()).hexdigest()[:8]} -> {hashlib.sha1(rt.encode()).hexdigest()[:8]}  "
                          f"{'same' if same else 'DIFFERENT'}")
     tr.step("Fix: evidence must describe work, no gap penalty; re-score and re-check fairness", kind="ai",
-            what="One change to the scoring rules: a quote must be a sentence about work from the EXPERIENCE section (not a skills list), and career breaks are not deducted. Then v2 is scored, the fairness check re-run, and a name-swap test run.",
+            what="One change to the scoring rules: a quote must be a sentence about work from the EXPERIENCE section (not a skills list), checked in code, and career breaks are not deducted. Then v2 is scored, the fairness check re-run, and a name-swap test run.",
             code=('s += "EVIDENCE RULE: the quote must come from EXPERIENCE and describe work ...\\n"\n'
                   '     "Do not deduct for career breaks or gaps.\\n"     # replaces v1\'s -3 rule\n'
                   "v2 = score_all(REDACTED, rubric, v2=True); f2 = fairness(v2)\n"
+                  "# enforce(v2=True): a credited quote must sit in an EXPERIENCE line, else 0 points\n"
                   "twin = swap_name(app, new_name); assert score(redact(twin)) == v2[cid]"),
             output=f"HM agreement     {e1['agreement']} -> {e2['agreement']}\n"
                    f"HM advances found {e1['hm_advances_found']} -> {e2['hm_advances_found']}\n"
@@ -369,34 +376,46 @@ def main():
     # Step 7: recruiter gate, built from the FINAL (v2) scores -------------------------
     tri = {c: triage(s, rubric) for c, s in v2.items()}
     queue = [c for c, t in tri.items() if t in ("shortlist", "borderline")]
+    pool = [c for c, t in tri.items() if t == "pool"]
     reads = D("recruiter_reads")
     blocked = 0
-    for c in queue:  # nobody can be contacted before sign-off
+    for c in v2:  # nobody can be contacted before sign-off
         try:
             contact(c, {})
         except ContactBlocked:
             blocked += 1
-    signoff = {c: {"decision": reads["reads"][c], "by": reads["by"]} for c in queue}  # recruiter reads each one
-    outreach = [contact(c, signoff) for c in queue if signoff[c]["decision"] == "contact"]
-    moved_up = [c for c in queue if tri[c] == "borderline" and signoff[c]["decision"] == "contact"]
+    # bulk check: the recruiter looks at every pool candidate's card and either keeps them in the talent pool
+    # or pulls them into the full-read queue. The model's pool label is never the last word on anyone.
+    bulk = {c: reads["bulk_checks"][c] for c in pool}
+    pulled = [c for c in pool if bulk[c] == "pull_for_full_read"]
+    full_read = queue + pulled
+    signoff = {c: {"decision": reads["reads"][c], "by": reads["by"]} for c in full_read}  # recruiter reads each one
+    signoff |= {c: {"decision": "keep_in_pool", "by": reads["by"]} for c in pool if c not in pulled}
+    assert set(signoff) == set(v2), "every candidate needs a recruiter decision"
+    outreach = [contact(c, signoff) for c in full_read if signoff[c]["decision"] == "contact"]
+    moved_up = [c for c in full_read if tri[c] != "shortlist" and signoff[c]["decision"] == "contact"]
     held = [c for c in queue if tri[c] == "shortlist" and signoff[c]["decision"] != "contact"]
     review = [{"candidate_id": c, "queue": tri[c], "total": v2[c].total, "must_haves_met": v2[c].must_haves_met,
                "evidence": {x.criterion_id: x.evidence_quote for x in v2[c].criteria if x.evidence_quote},
                "missing": [x.criterion_id for x in v2[c].criteria if not x.met],
-               "recruiter_decision": signoff[c]["decision"]} for c in queue]
+               "bulk_check": bulk.get(c, ""), "recruiter_decision": signoff[c]["decision"]} for c in v2]
     (out / "recruiter_review.json").write_text(json.dumps(review, indent=2))
     (out / "outreach_queue.json").write_text(json.dumps(outreach, indent=2))
     counts = defaultdict(int)
     for t in tri.values(): counts[t] += 1
-    tr.step("Recruiter reviews the shortlist and borderline cases before any contact", kind="human",
-            what="The recruiter sees each queued candidate's quotes and missing criteria. contact() refuses anyone without a sign-off, and the system never sends a rejection.",
-            code=("def contact(cid, signoff):\n"
-                  "    if signoff.get(cid, {}).get('decision') != 'contact':\n"
-                  "        raise ContactBlocked(f'{cid}: no recruiter sign-off')\n"
-                  "outreach = [contact(c, signoff) for c in queue if signoff[c]['decision'] == 'contact']"),
+    tr.step("Recruiter decides on every candidate before any contact", kind="human",
+            what="The recruiter reads the shortlist and borderline cases in full and bulk-checks every pool candidate's card, pulling some for a full read. contact() refuses anyone without a sign-off, and the system never sends a rejection.",
+            code=("bulk = {c: reads['bulk_checks'][c] for c in pool}     # recruiter looks at every pool card\n"
+                  "full_read = queue + [c for c in pool if bulk[c] == 'pull_for_full_read']\n"
+                  "assert set(signoff) == set(v2)   # every candidate has a human decision\n"
+                  "def contact(cid, signoff):\n"
+                  "    if signoff.get(cid, {}).get('decision') != 'contact': raise ContactBlocked(cid)\n"
+                  "outreach = [contact(c, signoff) for c in full_read if signoff[c]['decision'] == 'contact']"),
             output=f"triage: {dict(counts)} (pool = recruiter bulk check, not a rejection)\n"
+                   f"pool bulk check: {len(pool)} checked, {len(pulled)} pulled for a full read: {pulled}\n"
+                   f"recruiter decisions: {len(signoff)}/{len(v2)} candidates\n"
                    f"contact attempts before sign-off: {blocked} blocked, 0 sent\n"
-                   f"recruiter approved {len(outreach)} for outreach; moved up from borderline: {moved_up}; "
+                   f"recruiter approved {len(outreach)} for outreach; moved up from borderline or pool: {moved_up}; "
                    f"held back from shortlist: {held}\nborderline cases (first 10, moved-up first):\n" + "\n".join(
                        f"  {r['candidate_id']} {r['total']:>2} pts  missing={r['missing']}  -> {r['recruiter_decision']}"
                        for r in sorted((r for r in review if r["queue"] == "borderline"),
@@ -418,9 +437,9 @@ def main():
     model_month = per_resume * apps_month + rubric_call * BASE["roles_per_month"]
     rate = BASE["recruiter_loaded_cost_per_hour_usd"]
     hrs_role_today = BASE["applications_per_role"] * BASE["manual_screen_minutes_per_resume"] / 60
-    q_share = len(queue) / len(v2)
-    hrs_role_new = BASE["applications_per_role"] * (q_share * BASE["review_minutes_per_queued_candidate"]
-                                                    + (1 - q_share) * BASE["pool_spot_check_minutes_per_candidate"]) / 60
+    q_share, pool_share, pull_share = len(queue) / len(v2), len(pool) / len(v2), len(pulled) / len(v2)
+    hrs_role_new = BASE["applications_per_role"] * ((q_share + pull_share) * BASE["review_minutes_per_queued_candidate"]
+                                                    + pool_share * BASE["pool_bulk_check_minutes_per_candidate"]) / 60
     today_yr = hrs_role_today * BASE["roles_per_month"] * 12 * rate
     saved_yr = (hrs_role_today - hrs_role_new) * BASE["roles_per_month"] * 12 * rate * BASE["share_of_freed_hours_realised"]
     run_yr = (model_month + BASE["hosting_usd_per_month"]) * 12
@@ -440,7 +459,7 @@ Offline run on synthetic data. Inputs marked *estimate* come from `data/baseline
 - **Total: ${run_yr:,.0f} a year.**
 
 ## Savings and payback
-- Time to shortlist: {hrs_role_today:.0f} -> {hrs_role_new:.1f} recruiter hours per role (estimate): the recruiter reads the {q_share:.0%} in the review queue in full ({BASE['review_minutes_per_queued_candidate']} min each) and spot-checks the pool ({BASE['pool_spot_check_minutes_per_candidate']} min each).
+- Time to shortlist: {hrs_role_today:.0f} -> {hrs_role_new:.1f} recruiter hours per role (estimate): the recruiter reads the {q_share:.0%} in the review queue in full ({BASE['review_minutes_per_queued_candidate']} min each), bulk-checks every candidate in the pool ({pool_share:.0%}, {BASE['pool_bulk_check_minutes_per_candidate']} min each), and gives the {pull_share:.0%} pulled from the pool a full read too. Every candidate gets a recruiter decision.
 - Counting {BASE['share_of_freed_hours_realised']:.0%} of freed hours as savings (estimate): **${saved_yr:,.0f} a year**.
 - One-time build, ATS integration and a legal/bias review: ${BASE['implementation_one_time_usd']:,} (estimate).
 - **Payback: about {payback} months.**
@@ -458,7 +477,7 @@ Agreement with hiring-manager decisions (this run: {e1['agreement']} -> {e2['agr
             what="Cost from this run's real prompt and output sizes (tokens = chars / 4) at Opus 5.5 Batch prices; recruiter figures are labelled estimates from baseline.json.",
             code=("per_resume = (in_chars / 4 / 1e6 * 4 + out_chars / 4 / 1e6 * 20) * 0.5   # Batch API\n"
                   "model_month = per_resume * roles * apps_per_role + rubric_call * roles\n"
-                  "hrs_new = apps * (q_share * review_min + (1 - q_share) * spot_check_min) / 60\n"
+                  "hrs_new = apps * ((q_share + pull_share) * review_min + pool_share * bulk_min) / 60\n"
                   "payback = one_time / ((saved_yr - run_yr) / 12)"),
             output={"tokens_per_resume": f"{in_chars / 4:,.0f} in / {out_chars / 4:,.0f} out",
                     "cost_per_resume": f"${per_resume:.4f} (Batch)", "model_cost_per_month": f"${model_month:,.0f} at {apps_month:,} applications",

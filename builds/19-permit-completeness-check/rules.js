@@ -52,8 +52,12 @@ function checkRules(app, cfg) {
   if (pt.setbacks_apply && !blank(sb) && app.zone in cfg.zones) {
     const z = cfg.zones[app.zone];
     const mins = {front: z.front, rear: pt.rear_min_override_ft ?? z.rear, left_side: z.side, right_side: z.side};
-    const short = Object.entries(mins).filter(([line, m]) => sb[line] < m)
-      .map(([line, m]) => `${line.replace('_', ' ')} ${sb[line]} ft (minimum ${m} ft)`);
+    const short = [];
+    for (const [line, m] of Object.entries(mins)) {
+      const v = sb[line];
+      if (typeof v !== 'number' || !Number.isFinite(v)) short.push(`setback to ${line.replace('_', ' ')} not given`);
+      else if (v < m) short.push(`${line.replace('_', ' ')} ${v} ft (minimum ${m} ft)`);
+    }
     if (short.length) add('RF-SETBACK', `Zone ${app.zone}: ` + short.join('; ') + '.');
   }
   return out;
