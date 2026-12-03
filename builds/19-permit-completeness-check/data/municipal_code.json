@@ -1,0 +1,20 @@
+{
+  "city": "City of Calder Bay",
+  "code_name": "Calder Bay Municipal Code (CBMC)",
+  "note": "Fictional code written for this demo. Not the law of any real place.",
+  "sections": {
+    "CBMC 3.30.010": "Building permit fees. The fee is the base fee for the permit type plus the per-$1,000 rate times the project valuation, rounded up to the next whole $1,000. Solar permits pay a flat fee.",
+    "CBMC 14.02.010": "Application form. Every application must complete each required field listed in the submission checklist for its permit type.",
+    "CBMC 14.02.040": "Contractor license. Work must be done by a contractor holding an active state license of a class listed for the permit type, unless the code allows an owner-builder and the owner signs the owner-builder affidavit.",
+    "CBMC 14.04.030(B)": "Site plan. The site plan shall show the distance from the proposed work to each property line: front, rear and both sides.",
+    "CBMC 14.04.040(A)": "Structural calculations. Calculations shall be stamped and signed by an engineer licensed in the state, on the set submitted with this application.",
+    "CBMC 14.06.020": "Deck framing. The framing plan shall show footing size and depth, and how the ledger is attached to the house, or state that the deck is free-standing.",
+    "CBMC 14.08.020": "Owner authorization. A tenant improvement application shall include a letter from the property owner authorizing the work.",
+    "CBMC 14.08.030": "Exiting. The floor plan shall show each exit and the exit path from every room.",
+    "CBMC 14.08.050": "Accessibility. The application shall describe the accessible route from parking to the entrance, and the accessible restroom.",
+    "CBMC 14.10.030": "Solar fire access. The roof plan shall show clear access pathways at least 36 inches wide from the ridge and roof edges.",
+    "CBMC 14.10.040": "Solar roof load. A structural letter stamped by a licensed engineer shall confirm the roof can carry the added panel load.",
+    "CBMC 14.10.050": "Solar electrical. A single-line diagram shall show the inverter, the AC disconnect and the point of connection.",
+    "CBMC 17.20.040": "Setbacks. Minimum yards by zone (feet): R-1 front 20, side 5, rear 20; R-2 front 15, side 5, rear 15; R-3 front 10, side 4, rear 10. Decks may extend to 10 feet from the rear line."
+  }
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "case_id": "CASE-R02",
+    "why": "serious ",
+    "model_codes": [
+      "Angioedema"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Angioedema"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R05",
+    "why": "serious ",
+    "model_codes": [
+      "Gastrointestinal haemorrhage"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Gastrointestinal haemorrhage"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R07",
+    "why": "serious ",
+    "model_codes": [
+      "Acute kidney injury"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Acute kidney injury"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R11",
+    "why": "serious ",
+    "model_codes": [
+      "Confusional state"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Confusional state"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R12",
+    "why": "serious ",
+    "model_codes": [
+      "Pulmonary embolism",
+      "Death"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Pulmonary embolism",
+      "Death"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R19",
+    "why": "serious ",
+    "model_codes": [
+      "Congenital anomaly"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Congenital anomaly"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R20",
+    "why": "serious ",
+    "model_codes": [
+      "Seizure"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Seizure"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R23",
+    "why": "serious ",
+    "model_codes": [
+      "Jaundice",
+      "Hepatic enzyme increased"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Jaundice",
+      "Hepatic enzyme increased"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R26",
+    "why": "serious ",
+    "model_codes": [
+      "Dyspnoea",
+      "Anaphylactic reaction"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Anaphylactic reaction",
+      "Dyspnoea"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R29",
+    "why": "serious ",
+    "model_codes": [
+      "Severe cutaneous reaction"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Severe cutaneous reaction"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R30",
+    "why": "serious ",
+    "model_codes": [
+      "Hepatic injury"
+    ],
+    "model_serious": true,
+    "physician_codes": [
+      "Hepatic injury"
+    ],
+    "physician_serious": true,
+    "result": "confirmed",
+    "note": ""
+  },
+  {
+    "case_id": "CASE-R31",
+    "why": "low-confidence ['He went all stiff and jerky for a minute and']",
+    "model_codes": [
+      "Somnolence"
+    ],
+    "model_serious": false,
+    "physician_codes": [
+      "Seizure",
+      "Somnolence"
+    ],
+    "physician_serious": true,
+    "result": "corrected",
+    "note": "'Went all stiff and jerky' is a seizure until proven otherwise; serious as medically important."
+  }
+]

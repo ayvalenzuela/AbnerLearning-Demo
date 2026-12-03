@@ -1,0 +1,219 @@
+[
+ {
+  "job_id": "J28",
+  "area": "River Rd area",
+  "customers": 80,
+  "sms": "Northvale Power: Update: outage on River Rd area since 9:10pm. Crew start delayed for safety. Estimated restoration 3:00am. Stay away from downed lines.",
+  "updated": true
+ },
+ {
+  "job_id": "J25",
+  "area": "Hawthorn Rd",
+  "customers": 4,
+  "sms": "Northvale Power: outage on Hawthorn Rd since 8:50pm. Crew assigned. Estimated restoration 1:30am; we'll text if it changes. Stay away from downed lines.",
+  "updated": false
+ },
+ {
+  "job_id": "J03",
+  "area": "Oak St",
+  "customers": 16,
+  "sms": "Northvale Power: outage on Oak St since 7:14pm. Crew assigned. Estimated restoration 12:00am; we'll text if it changes. Stay away from downed lines.",
+  "updated": false
+ },
+ {
+  "job_id": "J04",
+  "area": "Pine St",
+  "customers": 16,
+  "sms": "Northvale Power: outage on Pine St since 7:22pm. Crew assigned. Estimated restoration 12:00am; we'll text if it changes. Stay away from downed lines.",
+  "updated": false
+ },
+ {
+  "job_id": "J09",
+  "area": "Spruce St",
+  "customers": 16,
+  "sms": "Northvale Power: outage on Spruce St since 7:40pm. Crew assigned. Estimated restoration 5:30am; we'll text if it changes. Stay away from downed lines.",
+  "updated": false
+ },
+ {
+  "job_id": "J10",
+  "area": "Juniper Ct",
+  "customers": 4,
+  "sms": "Northvale Power: outage on Juniper Ct since 7:45pm. Crew assigned. Estimated restoration 1:30am; we'll text if it changes. Stay away from downed lines.",
+  "updated": false
+ },
+ {
+  "job_id": "J12",
+  "area": "Cedar Ln",
+  "customers": 16,
+  "sms": "Northvale Power: outage on Cedar Ln since 7:55pm. Crew assigned. Estimated restoration 11:30pm; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J17",
+  "area": "Chestnut Ave",
+  "customers": 16,
+  "sms": "Northvale Power: outage on Chestnut Ave since 8:15pm. Crew assigned. Estimated restoration 2:30am; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J19",
+  "area": "Poplar Dr",
+  "customers": 16,
+  "sms": "Northvale Power: outage on Poplar Dr since 8:28pm. Crew assigned. Estimated restoration 12:30am; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J16",
+  "area": "Walnut St",
+  "customers": 16,
+  "sms": "Northvale Power: outage on Walnut St since 8:15pm. Crew assigned. Estimated restoration 1:00am; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J30",
+  "area": "Birch Rd",
+  "customers": 4,
+  "sms": "Northvale Power: outage on Birch Rd since 9:23pm. Crew assigned. Estimated restoration 5:30am; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J02",
+  "area": "Elm St",
+  "customers": 16,
+  "sms": "Northvale Power: Update: outage on Elm St since 7:14pm. Crew assigned. Estimated restoration 4:30am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J27",
+  "area": "Laurel Rd",
+  "customers": 16,
+  "sms": "Northvale Power: outage on Laurel Rd since 9:01pm. Crew assigned. Estimated restoration 4:30am; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J15",
+  "area": "Linden Ave",
+  "customers": 16,
+  "sms": "Northvale Power: outage on Linden Ave since 8:06pm. Crew assigned. Estimated restoration 6:30am; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J01",
+  "area": "Hickory Ln",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Hickory Ln since 7:10pm. Crew assigned. Estimated restoration 4:00am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J06",
+  "area": "Mill Rd",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Mill Rd since 7:31pm. Crew assigned. Estimated restoration 5:30am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J07",
+  "area": "Maple Ave",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Maple Ave since 7:37pm. Crew assigned. Estimated restoration 6:30am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J08",
+  "area": "Willow Way",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Willow Way since 7:40pm. Crew assigned. Estimated restoration 7:00am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J11",
+  "area": "Alder Way",
+  "customers": 4,
+  "sms": "Northvale Power: outage on Alder Way since 7:50pm. Crew assigned. Estimated restoration 7:00am; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J14",
+  "area": "Ash Ct",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Ash Ct since 8:04pm. Crew assigned. Estimated restoration 8:00am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J18",
+  "area": "Birch Rd",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Birch Rd since 8:23pm. Crew assigned. Estimated restoration 8:30am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J20",
+  "area": "Sycamore St",
+  "customers": 4,
+  "sms": "Northvale Power: outage on Sycamore St since 8:32pm. Crew assigned. Estimated restoration 8:30am; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J21",
+  "area": "Mill Rd",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Mill Rd since 8:38pm. Crew assigned. Estimated restoration 9:30am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J24",
+  "area": "Magnolia Dr",
+  "customers": 4,
+  "sms": "Northvale Power: outage on Magnolia Dr since 8:50pm. Crew assigned. Estimated restoration 9:30am; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J29",
+  "area": "Willow Way",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Willow Way since 9:18pm. Crew assigned. Estimated restoration 9:30am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J31",
+  "area": "Hickory Ln",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Hickory Ln since 9:28pm. Crew assigned. Estimated restoration 10:00am; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J05",
+  "area": "Sycamore St",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Sycamore St since 7:27pm. Crew assigned. Estimated restoration 12:00pm; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J13",
+  "area": "Mill Rd",
+  "customers": 4,
+  "sms": "Northvale Power: outage on Mill Rd since 7:58pm. Crew assigned. Estimated restoration 12:00pm; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J22",
+  "area": "Juniper Ct",
+  "customers": 4,
+  "sms": "Northvale Power: Update: outage on Juniper Ct since 8:41pm. Crew assigned. Estimated restoration 1:30pm; we'll text if it changes.",
+  "updated": true
+ },
+ {
+  "job_id": "J23",
+  "area": "Ash Ct",
+  "customers": 4,
+  "sms": "Northvale Power: outage on Ash Ct since 8:45pm. Crew assigned. Estimated restoration 1:30pm; we'll text if it changes.",
+  "updated": false
+ },
+ {
+  "job_id": "J26",
+  "area": "Maple Ave",
+  "customers": 4,
+  "sms": "Northvale Power: outage on Maple Ave since 8:57pm. Crew assigned. Estimated restoration 4:00pm; we'll text if it changes.",
+  "updated": false
+ }
+]

@@ -1,0 +1,60 @@
+{
+  "source": "State contractor board snapshot (fictional)",
+  "as_of": "2026-11-01",
+  "licenses": {
+    "B-781204": {
+      "name": "Ridgeway Builders Inc.",
+      "class": "B",
+      "status": "active",
+      "expires": "2027-06-30"
+    },
+    "B-662019": {
+      "name": "Saltmarsh Construction",
+      "class": "B",
+      "status": "active",
+      "expires": "2027-02-28"
+    },
+    "B-590331": {
+      "name": "Pinecrest Remodeling",
+      "class": "B",
+      "status": "active",
+      "expires": "2026-08-31"
+    },
+    "B-804455": {
+      "name": "Tidewater General Contractors",
+      "class": "B",
+      "status": "active",
+      "expires": "2028-01-31"
+    },
+    "B-733870": {
+      "name": "Larchmont Decks & Fences",
+      "class": "B",
+      "status": "active",
+      "expires": "2027-09-30"
+    },
+    "B-512776": {
+      "name": "Hollins & Vey Builders",
+      "class": "B",
+      "status": "suspended",
+      "expires": "2027-04-30"
+    },
+    "C46-30218": {
+      "name": "Brightcove Solar Co.",
+      "class": "C-46",
+      "status": "active",
+      "expires": "2027-11-30"
+    },
+    "C10-44120": {
+      "name": "Voltline Electric",
+      "class": "C-10",
+      "status": "active",
+      "expires": "2027-03-31"
+    },
+    "C46-30777": {
+      "name": "Sunmeadow Energy",
+      "class": "C-46",
+      "status": "active",
+      "expires": "2028-05-31"
+    }
+  }
+}

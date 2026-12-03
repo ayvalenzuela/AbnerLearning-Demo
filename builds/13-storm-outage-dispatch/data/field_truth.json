@@ -1,0 +1,230 @@
+{
+ "INC-01": {
+  "failed_device": "F1-L1",
+  "start_minute": 14,
+  "hazards": [
+   "tree_contact"
+  ],
+  "actual_repair_minutes": 102
+ },
+ "INC-02": {
+  "failed_device": "F1-L2",
+  "start_minute": 15,
+  "hazards": [
+   "wire_down"
+  ],
+  "actual_repair_minutes": 119
+ },
+ "INC-03": {
+  "failed_device": "F3-L1-T3",
+  "start_minute": 9,
+  "hazards": [],
+  "actual_repair_minutes": 135
+ },
+ "INC-04": {
+  "failed_device": "F2-L1",
+  "start_minute": 22,
+  "hazards": [
+   "wire_down"
+  ],
+  "actual_repair_minutes": 107
+ },
+ "INC-05": {
+  "failed_device": "F4-L2-T2",
+  "start_minute": 27,
+  "hazards": [
+   "tree_contact"
+  ],
+  "actual_repair_minutes": 222
+ },
+ "INC-06": {
+  "failed_device": "F5-L2-T1",
+  "start_minute": 31,
+  "hazards": [],
+  "actual_repair_minutes": 160
+ },
+ "INC-07": {
+  "failed_device": "F1-L3-T4",
+  "start_minute": 36,
+  "hazards": [],
+  "actual_repair_minutes": 156
+ },
+ "INC-08": {
+  "failed_device": "F2-L4",
+  "start_minute": 40,
+  "hazards": [
+   "pole_broken",
+   "wire_down"
+  ],
+  "actual_repair_minutes": 310
+ },
+ "INC-09": {
+  "failed_device": "F2-L2-T3",
+  "start_minute": 41,
+  "hazards": [],
+  "actual_repair_minutes": 135
+ },
+ "INC-10": {
+  "failed_device": "F3-L4-T2",
+  "start_minute": 44,
+  "hazards": [
+   "wire_down"
+  ],
+  "actual_repair_minutes": 248
+ },
+ "INC-11": {
+  "failed_device": "F4-L3",
+  "start_minute": 50,
+  "hazards": [],
+  "actual_repair_minutes": 52
+ },
+ "INC-12": {
+  "failed_device": "F1-L4",
+  "start_minute": 55,
+  "hazards": [],
+  "actual_repair_minutes": 73
+ },
+ "INC-13": {
+  "failed_device": "F5-L2-T3",
+  "start_minute": 58,
+  "hazards": [
+   "tree_contact"
+  ],
+  "actual_repair_minutes": 273
+ },
+ "INC-14": {
+  "failed_device": "F2-L3-T1",
+  "start_minute": 63,
+  "hazards": [],
+  "actual_repair_minutes": 184
+ },
+ "INC-15": {
+  "failed_device": "F4-L5",
+  "start_minute": 66,
+  "hazards": [
+   "pole_broken"
+  ],
+  "actual_repair_minutes": 291
+ },
+ "INC-16": {
+  "failed_device": "F3-L2",
+  "start_minute": 75,
+  "hazards": [],
+  "actual_repair_minutes": 56
+ },
+ "INC-17": {
+  "failed_device": "F3-L3",
+  "start_minute": 76,
+  "hazards": [
+   "tree_contact"
+  ],
+  "actual_repair_minutes": 119
+ },
+ "INC-18": {
+  "failed_device": "F1-L5-T2",
+  "start_minute": 82,
+  "hazards": [
+   "wire_down"
+  ],
+  "actual_repair_minutes": 225
+ },
+ "INC-19": {
+  "failed_device": "F2-L5",
+  "start_minute": 88,
+  "hazards": [],
+  "actual_repair_minutes": 80
+ },
+ "INC-20": {
+  "failed_device": "F4-L2-T4",
+  "start_minute": 92,
+  "hazards": [],
+  "actual_repair_minutes": 136
+ },
+ "INC-21": {
+  "failed_device": "F5-L2-T4",
+  "start_minute": 97,
+  "hazards": [],
+  "actual_repair_minutes": 168
+ },
+ "INC-22": {
+  "failed_device": "F3-L4-T4",
+  "start_minute": 101,
+  "hazards": [
+   "tree_contact"
+  ],
+  "actual_repair_minutes": 201
+ },
+ "INC-23": {
+  "failed_device": "F2-L3-T3",
+  "start_minute": 105,
+  "hazards": [
+   "tree_contact"
+  ],
+  "actual_repair_minutes": 256
+ },
+ "INC-24": {
+  "failed_device": "F4-L1-T2",
+  "start_minute": 110,
+  "hazards": [],
+  "actual_repair_minutes": 184
+ },
+ "INC-25": {
+  "failed_device": "F4-L4-T1",
+  "start_minute": 111,
+  "hazards": [
+   "wire_down"
+  ],
+  "actual_repair_minutes": 171
+ },
+ "INC-26": {
+  "failed_device": "F1-L3-T1",
+  "start_minute": 116,
+  "hazards": [
+   "pole_broken"
+  ],
+  "actual_repair_minutes": 439
+ },
+ "INC-27": {
+  "failed_device": "F3-L5",
+  "start_minute": 121,
+  "hazards": [
+   "tree_contact"
+  ],
+  "actual_repair_minutes": 130
+ },
+ "INC-28": {
+  "failed_device": "F5-L1",
+  "start_minute": 130,
+  "hazards": [],
+  "actual_repair_minutes": 55
+ },
+ "INC-29": {
+  "failed_device": "F5-R",
+  "start_minute": 131,
+  "hazards": [
+   "tree_contact",
+   "wire_down"
+  ],
+  "actual_repair_minutes": 288
+ },
+ "INC-30": {
+  "failed_device": "F2-L2-T1",
+  "start_minute": 138,
+  "hazards": [],
+  "actual_repair_minutes": 182
+ },
+ "INC-31": {
+  "failed_device": "F1-L5-T4",
+  "start_minute": 143,
+  "hazards": [
+   "tree_contact"
+  ],
+  "actual_repair_minutes": 215
+ },
+ "INC-32": {
+  "failed_device": "F3-L1-T1",
+  "start_minute": 148,
+  "hazards": [],
+  "actual_repair_minutes": 184
+ }
+}

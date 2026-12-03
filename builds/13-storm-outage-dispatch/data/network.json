@@ -1,0 +1,3941 @@
+{
+ "substation": "SUB-1",
+ "devices": {
+  "SUB-1": {
+   "type": "substation",
+   "parent": null,
+   "x": 0.0,
+   "y": 0.0,
+   "feeder": null,
+   "street": null
+  },
+  "F1-CB": {
+   "type": "feeder_breaker",
+   "parent": "SUB-1",
+   "x": 0.1902113032590307,
+   "y": 0.06180339887498948,
+   "feeder": "F1",
+   "street": null
+  },
+  "F1-L1": {
+   "type": "fuse",
+   "parent": "F1-CB",
+   "x": 1.807,
+   "y": 0.587,
+   "feeder": "F1",
+   "street": "Elm St"
+  },
+  "F1-L1-T1": {
+   "type": "transformer",
+   "parent": "F1-L1",
+   "x": 1.714,
+   "y": 0.872,
+   "feeder": "F1",
+   "street": "Elm St"
+  },
+  "F1-L1-T2": {
+   "type": "transformer",
+   "parent": "F1-L1",
+   "x": 1.622,
+   "y": 1.158,
+   "feeder": "F1",
+   "street": "Elm St"
+  },
+  "F1-L1-T3": {
+   "type": "transformer",
+   "parent": "F1-L1",
+   "x": 1.529,
+   "y": 1.443,
+   "feeder": "F1",
+   "street": "Elm St"
+  },
+  "F1-L1-T4": {
+   "type": "transformer",
+   "parent": "F1-L1",
+   "x": 1.436,
+   "y": 1.728,
+   "feeder": "F1",
+   "street": "Elm St"
+  },
+  "F1-L2": {
+   "type": "fuse",
+   "parent": "F1-CB",
+   "x": 2.663,
+   "y": 0.865,
+   "feeder": "F1",
+   "street": "Oak St"
+  },
+  "F1-L2-T1": {
+   "type": "transformer",
+   "parent": "F1-L2",
+   "x": 2.756,
+   "y": 0.58,
+   "feeder": "F1",
+   "street": "Oak St"
+  },
+  "F1-L2-T2": {
+   "type": "transformer",
+   "parent": "F1-L2",
+   "x": 2.848,
+   "y": 0.295,
+   "feeder": "F1",
+   "street": "Oak St"
+  },
+  "F1-L2-T3": {
+   "type": "transformer",
+   "parent": "F1-L2",
+   "x": 2.941,
+   "y": 0.009,
+   "feeder": "F1",
+   "street": "Oak St"
+  },
+  "F1-L2-T4": {
+   "type": "transformer",
+   "parent": "F1-L2",
+   "x": 3.034,
+   "y": -0.276,
+   "feeder": "F1",
+   "street": "Oak St"
+  },
+  "F1-L3": {
+   "type": "fuse",
+   "parent": "F1-CB",
+   "x": 3.519,
+   "y": 1.143,
+   "feeder": "F1",
+   "street": "Maple Ave"
+  },
+  "F1-L3-T1": {
+   "type": "transformer",
+   "parent": "F1-L3",
+   "x": 3.426,
+   "y": 1.429,
+   "feeder": "F1",
+   "street": "Maple Ave"
+  },
+  "F1-L3-T2": {
+   "type": "transformer",
+   "parent": "F1-L3",
+   "x": 3.333,
+   "y": 1.714,
+   "feeder": "F1",
+   "street": "Maple Ave"
+  },
+  "F1-L3-T3": {
+   "type": "transformer",
+   "parent": "F1-L3",
+   "x": 3.241,
+   "y": 1.999,
+   "feeder": "F1",
+   "street": "Maple Ave"
+  },
+  "F1-L3-T4": {
+   "type": "transformer",
+   "parent": "F1-L3",
+   "x": 3.148,
+   "y": 2.285,
+   "feeder": "F1",
+   "street": "Maple Ave"
+  },
+  "F1-L4": {
+   "type": "fuse",
+   "parent": "F1-CB",
+   "x": 4.375,
+   "y": 1.421,
+   "feeder": "F1",
+   "street": "Cedar Ln"
+  },
+  "F1-L4-T1": {
+   "type": "transformer",
+   "parent": "F1-L4",
+   "x": 4.468,
+   "y": 1.136,
+   "feeder": "F1",
+   "street": "Cedar Ln"
+  },
+  "F1-L4-T2": {
+   "type": "transformer",
+   "parent": "F1-L4",
+   "x": 4.56,
+   "y": 0.851,
+   "feeder": "F1",
+   "street": "Cedar Ln"
+  },
+  "F1-L4-T3": {
+   "type": "transformer",
+   "parent": "F1-L4",
+   "x": 4.653,
+   "y": 0.566,
+   "feeder": "F1",
+   "street": "Cedar Ln"
+  },
+  "F1-L4-T4": {
+   "type": "transformer",
+   "parent": "F1-L4",
+   "x": 4.746,
+   "y": 0.28,
+   "feeder": "F1",
+   "street": "Cedar Ln"
+  },
+  "F1-L5": {
+   "type": "fuse",
+   "parent": "F1-CB",
+   "x": 5.231,
+   "y": 1.7,
+   "feeder": "F1",
+   "street": "Birch Rd"
+  },
+  "F1-L5-T1": {
+   "type": "transformer",
+   "parent": "F1-L5",
+   "x": 5.138,
+   "y": 1.985,
+   "feeder": "F1",
+   "street": "Birch Rd"
+  },
+  "F1-L5-T2": {
+   "type": "transformer",
+   "parent": "F1-L5",
+   "x": 5.045,
+   "y": 2.27,
+   "feeder": "F1",
+   "street": "Birch Rd"
+  },
+  "F1-L5-T3": {
+   "type": "transformer",
+   "parent": "F1-L5",
+   "x": 4.953,
+   "y": 2.556,
+   "feeder": "F1",
+   "street": "Birch Rd"
+  },
+  "F1-L5-T4": {
+   "type": "transformer",
+   "parent": "F1-L5",
+   "x": 4.86,
+   "y": 2.841,
+   "feeder": "F1",
+   "street": "Birch Rd"
+  },
+  "F2-CB": {
+   "type": "feeder_breaker",
+   "parent": "SUB-1",
+   "x": 1.2246467991473533e-17,
+   "y": 0.2,
+   "feeder": "F2",
+   "street": null
+  },
+  "F2-L1": {
+   "type": "fuse",
+   "parent": "F2-CB",
+   "x": 0.0,
+   "y": 1.9,
+   "feeder": "F2",
+   "street": "Pine St"
+  },
+  "F2-L1-T1": {
+   "type": "transformer",
+   "parent": "F2-L1",
+   "x": -0.3,
+   "y": 1.9,
+   "feeder": "F2",
+   "street": "Pine St"
+  },
+  "F2-L1-T2": {
+   "type": "transformer",
+   "parent": "F2-L1",
+   "x": -0.6,
+   "y": 1.9,
+   "feeder": "F2",
+   "street": "Pine St"
+  },
+  "F2-L1-T3": {
+   "type": "transformer",
+   "parent": "F2-L1",
+   "x": -0.9,
+   "y": 1.9,
+   "feeder": "F2",
+   "street": "Pine St"
+  },
+  "F2-L1-T4": {
+   "type": "transformer",
+   "parent": "F2-L1",
+   "x": -1.2,
+   "y": 1.9,
+   "feeder": "F2",
+   "street": "Pine St"
+  },
+  "F2-L2": {
+   "type": "fuse",
+   "parent": "F2-CB",
+   "x": 0.0,
+   "y": 2.8,
+   "feeder": "F2",
+   "street": "Willow Way"
+  },
+  "F2-L2-T1": {
+   "type": "transformer",
+   "parent": "F2-L2",
+   "x": 0.3,
+   "y": 2.8,
+   "feeder": "F2",
+   "street": "Willow Way"
+  },
+  "F2-L2-T2": {
+   "type": "transformer",
+   "parent": "F2-L2",
+   "x": 0.6,
+   "y": 2.8,
+   "feeder": "F2",
+   "street": "Willow Way"
+  },
+  "F2-L2-T3": {
+   "type": "transformer",
+   "parent": "F2-L2",
+   "x": 0.9,
+   "y": 2.8,
+   "feeder": "F2",
+   "street": "Willow Way"
+  },
+  "F2-L2-T4": {
+   "type": "transformer",
+   "parent": "F2-L2",
+   "x": 1.2,
+   "y": 2.8,
+   "feeder": "F2",
+   "street": "Willow Way"
+  },
+  "F2-L3": {
+   "type": "fuse",
+   "parent": "F2-CB",
+   "x": 0.0,
+   "y": 3.7,
+   "feeder": "F2",
+   "street": "Ash Ct"
+  },
+  "F2-L3-T1": {
+   "type": "transformer",
+   "parent": "F2-L3",
+   "x": -0.3,
+   "y": 3.7,
+   "feeder": "F2",
+   "street": "Ash Ct"
+  },
+  "F2-L3-T2": {
+   "type": "transformer",
+   "parent": "F2-L3",
+   "x": -0.6,
+   "y": 3.7,
+   "feeder": "F2",
+   "street": "Ash Ct"
+  },
+  "F2-L3-T3": {
+   "type": "transformer",
+   "parent": "F2-L3",
+   "x": -0.9,
+   "y": 3.7,
+   "feeder": "F2",
+   "street": "Ash Ct"
+  },
+  "F2-L3-T4": {
+   "type": "transformer",
+   "parent": "F2-L3",
+   "x": -1.2,
+   "y": 3.7,
+   "feeder": "F2",
+   "street": "Ash Ct"
+  },
+  "F2-L4": {
+   "type": "fuse",
+   "parent": "F2-CB",
+   "x": 0.0,
+   "y": 4.6,
+   "feeder": "F2",
+   "street": "Spruce St"
+  },
+  "F2-L4-T1": {
+   "type": "transformer",
+   "parent": "F2-L4",
+   "x": 0.3,
+   "y": 4.6,
+   "feeder": "F2",
+   "street": "Spruce St"
+  },
+  "F2-L4-T2": {
+   "type": "transformer",
+   "parent": "F2-L4",
+   "x": 0.6,
+   "y": 4.6,
+   "feeder": "F2",
+   "street": "Spruce St"
+  },
+  "F2-L4-T3": {
+   "type": "transformer",
+   "parent": "F2-L4",
+   "x": 0.9,
+   "y": 4.6,
+   "feeder": "F2",
+   "street": "Spruce St"
+  },
+  "F2-L4-T4": {
+   "type": "transformer",
+   "parent": "F2-L4",
+   "x": 1.2,
+   "y": 4.6,
+   "feeder": "F2",
+   "street": "Spruce St"
+  },
+  "F2-L5": {
+   "type": "fuse",
+   "parent": "F2-CB",
+   "x": 0.0,
+   "y": 5.5,
+   "feeder": "F2",
+   "street": "Poplar Dr"
+  },
+  "F2-L5-T1": {
+   "type": "transformer",
+   "parent": "F2-L5",
+   "x": -0.3,
+   "y": 5.5,
+   "feeder": "F2",
+   "street": "Poplar Dr"
+  },
+  "F2-L5-T2": {
+   "type": "transformer",
+   "parent": "F2-L5",
+   "x": -0.6,
+   "y": 5.5,
+   "feeder": "F2",
+   "street": "Poplar Dr"
+  },
+  "F2-L5-T3": {
+   "type": "transformer",
+   "parent": "F2-L5",
+   "x": -0.9,
+   "y": 5.5,
+   "feeder": "F2",
+   "street": "Poplar Dr"
+  },
+  "F2-L5-T4": {
+   "type": "transformer",
+   "parent": "F2-L5",
+   "x": -1.2,
+   "y": 5.5,
+   "feeder": "F2",
+   "street": "Poplar Dr"
+  },
+  "F3-CB": {
+   "type": "feeder_breaker",
+   "parent": "SUB-1",
+   "x": -0.1902113032590307,
+   "y": 0.06180339887498951,
+   "feeder": "F3",
+   "street": null
+  },
+  "F3-L1": {
+   "type": "fuse",
+   "parent": "F3-CB",
+   "x": -1.807,
+   "y": 0.587,
+   "feeder": "F3",
+   "street": "Hickory Ln"
+  },
+  "F3-L1-T1": {
+   "type": "transformer",
+   "parent": "F3-L1",
+   "x": -1.9,
+   "y": 0.302,
+   "feeder": "F3",
+   "street": "Hickory Ln"
+  },
+  "F3-L1-T2": {
+   "type": "transformer",
+   "parent": "F3-L1",
+   "x": -1.992,
+   "y": 0.016,
+   "feeder": "F3",
+   "street": "Hickory Ln"
+  },
+  "F3-L1-T3": {
+   "type": "transformer",
+   "parent": "F3-L1",
+   "x": -2.085,
+   "y": -0.269,
+   "feeder": "F3",
+   "street": "Hickory Ln"
+  },
+  "F3-L1-T4": {
+   "type": "transformer",
+   "parent": "F3-L1",
+   "x": -2.178,
+   "y": -0.554,
+   "feeder": "F3",
+   "street": "Hickory Ln"
+  },
+  "F3-L2": {
+   "type": "fuse",
+   "parent": "F3-CB",
+   "x": -2.663,
+   "y": 0.865,
+   "feeder": "F3",
+   "street": "Walnut St"
+  },
+  "F3-L2-T1": {
+   "type": "transformer",
+   "parent": "F3-L2",
+   "x": -2.57,
+   "y": 1.151,
+   "feeder": "F3",
+   "street": "Walnut St"
+  },
+  "F3-L2-T2": {
+   "type": "transformer",
+   "parent": "F3-L2",
+   "x": -2.478,
+   "y": 1.436,
+   "feeder": "F3",
+   "street": "Walnut St"
+  },
+  "F3-L2-T3": {
+   "type": "transformer",
+   "parent": "F3-L2",
+   "x": -2.385,
+   "y": 1.721,
+   "feeder": "F3",
+   "street": "Walnut St"
+  },
+  "F3-L2-T4": {
+   "type": "transformer",
+   "parent": "F3-L2",
+   "x": -2.292,
+   "y": 2.007,
+   "feeder": "F3",
+   "street": "Walnut St"
+  },
+  "F3-L3": {
+   "type": "fuse",
+   "parent": "F3-CB",
+   "x": -3.519,
+   "y": 1.143,
+   "feeder": "F3",
+   "street": "Chestnut Ave"
+  },
+  "F3-L3-T1": {
+   "type": "transformer",
+   "parent": "F3-L3",
+   "x": -3.612,
+   "y": 0.858,
+   "feeder": "F3",
+   "street": "Chestnut Ave"
+  },
+  "F3-L3-T2": {
+   "type": "transformer",
+   "parent": "F3-L3",
+   "x": -3.704,
+   "y": 0.573,
+   "feeder": "F3",
+   "street": "Chestnut Ave"
+  },
+  "F3-L3-T3": {
+   "type": "transformer",
+   "parent": "F3-L3",
+   "x": -3.797,
+   "y": 0.287,
+   "feeder": "F3",
+   "street": "Chestnut Ave"
+  },
+  "F3-L3-T4": {
+   "type": "transformer",
+   "parent": "F3-L3",
+   "x": -3.89,
+   "y": 0.002,
+   "feeder": "F3",
+   "street": "Chestnut Ave"
+  },
+  "F3-L4": {
+   "type": "fuse",
+   "parent": "F3-CB",
+   "x": -4.375,
+   "y": 1.421,
+   "feeder": "F3",
+   "street": "Juniper Ct"
+  },
+  "F3-L4-T1": {
+   "type": "transformer",
+   "parent": "F3-L4",
+   "x": -4.282,
+   "y": 1.707,
+   "feeder": "F3",
+   "street": "Juniper Ct"
+  },
+  "F3-L4-T2": {
+   "type": "transformer",
+   "parent": "F3-L4",
+   "x": -4.189,
+   "y": 1.992,
+   "feeder": "F3",
+   "street": "Juniper Ct"
+  },
+  "F3-L4-T3": {
+   "type": "transformer",
+   "parent": "F3-L4",
+   "x": -4.097,
+   "y": 2.277,
+   "feeder": "F3",
+   "street": "Juniper Ct"
+  },
+  "F3-L4-T4": {
+   "type": "transformer",
+   "parent": "F3-L4",
+   "x": -4.004,
+   "y": 2.563,
+   "feeder": "F3",
+   "street": "Juniper Ct"
+  },
+  "F3-L5": {
+   "type": "fuse",
+   "parent": "F3-CB",
+   "x": -5.231,
+   "y": 1.7,
+   "feeder": "F3",
+   "street": "Laurel Rd"
+  },
+  "F3-L5-T1": {
+   "type": "transformer",
+   "parent": "F3-L5",
+   "x": -5.324,
+   "y": 1.414,
+   "feeder": "F3",
+   "street": "Laurel Rd"
+  },
+  "F3-L5-T2": {
+   "type": "transformer",
+   "parent": "F3-L5",
+   "x": -5.416,
+   "y": 1.129,
+   "feeder": "F3",
+   "street": "Laurel Rd"
+  },
+  "F3-L5-T3": {
+   "type": "transformer",
+   "parent": "F3-L5",
+   "x": -5.509,
+   "y": 0.844,
+   "feeder": "F3",
+   "street": "Laurel Rd"
+  },
+  "F3-L5-T4": {
+   "type": "transformer",
+   "parent": "F3-L5",
+   "x": -5.602,
+   "y": 0.558,
+   "feeder": "F3",
+   "street": "Laurel Rd"
+  },
+  "F4-CB": {
+   "type": "feeder_breaker",
+   "parent": "SUB-1",
+   "x": -0.11755705045849466,
+   "y": -0.16180339887498948,
+   "feeder": "F4",
+   "street": null
+  },
+  "F4-L1": {
+   "type": "fuse",
+   "parent": "F4-CB",
+   "x": -1.117,
+   "y": -1.537,
+   "feeder": "F4",
+   "street": "Magnolia Dr"
+  },
+  "F4-L1-T1": {
+   "type": "transformer",
+   "parent": "F4-L1",
+   "x": -0.874,
+   "y": -1.713,
+   "feeder": "F4",
+   "street": "Magnolia Dr"
+  },
+  "F4-L1-T2": {
+   "type": "transformer",
+   "parent": "F4-L1",
+   "x": -0.631,
+   "y": -1.89,
+   "feeder": "F4",
+   "street": "Magnolia Dr"
+  },
+  "F4-L1-T3": {
+   "type": "transformer",
+   "parent": "F4-L1",
+   "x": -0.389,
+   "y": -2.066,
+   "feeder": "F4",
+   "street": "Magnolia Dr"
+  },
+  "F4-L1-T4": {
+   "type": "transformer",
+   "parent": "F4-L1",
+   "x": -0.146,
+   "y": -2.242,
+   "feeder": "F4",
+   "street": "Magnolia Dr"
+  },
+  "F4-L2": {
+   "type": "fuse",
+   "parent": "F4-CB",
+   "x": -1.646,
+   "y": -2.265,
+   "feeder": "F4",
+   "street": "Sycamore St"
+  },
+  "F4-L2-T1": {
+   "type": "transformer",
+   "parent": "F4-L2",
+   "x": -1.889,
+   "y": -2.089,
+   "feeder": "F4",
+   "street": "Sycamore St"
+  },
+  "F4-L2-T2": {
+   "type": "transformer",
+   "parent": "F4-L2",
+   "x": -2.131,
+   "y": -1.913,
+   "feeder": "F4",
+   "street": "Sycamore St"
+  },
+  "F4-L2-T3": {
+   "type": "transformer",
+   "parent": "F4-L2",
+   "x": -2.374,
+   "y": -1.736,
+   "feeder": "F4",
+   "street": "Sycamore St"
+  },
+  "F4-L2-T4": {
+   "type": "transformer",
+   "parent": "F4-L2",
+   "x": -2.617,
+   "y": -1.56,
+   "feeder": "F4",
+   "street": "Sycamore St"
+  },
+  "F4-L3": {
+   "type": "fuse",
+   "parent": "F4-CB",
+   "x": -2.175,
+   "y": -2.993,
+   "feeder": "F4",
+   "street": "Alder Way"
+  },
+  "F4-L3-T1": {
+   "type": "transformer",
+   "parent": "F4-L3",
+   "x": -1.932,
+   "y": -3.17,
+   "feeder": "F4",
+   "street": "Alder Way"
+  },
+  "F4-L3-T2": {
+   "type": "transformer",
+   "parent": "F4-L3",
+   "x": -1.689,
+   "y": -3.346,
+   "feeder": "F4",
+   "street": "Alder Way"
+  },
+  "F4-L3-T3": {
+   "type": "transformer",
+   "parent": "F4-L3",
+   "x": -1.447,
+   "y": -3.522,
+   "feeder": "F4",
+   "street": "Alder Way"
+  },
+  "F4-L3-T4": {
+   "type": "transformer",
+   "parent": "F4-L3",
+   "x": -1.204,
+   "y": -3.699,
+   "feeder": "F4",
+   "street": "Alder Way"
+  },
+  "F4-L4": {
+   "type": "fuse",
+   "parent": "F4-CB",
+   "x": -2.704,
+   "y": -3.721,
+   "feeder": "F4",
+   "street": "Hawthorn Rd"
+  },
+  "F4-L4-T1": {
+   "type": "transformer",
+   "parent": "F4-L4",
+   "x": -2.947,
+   "y": -3.545,
+   "feeder": "F4",
+   "street": "Hawthorn Rd"
+  },
+  "F4-L4-T2": {
+   "type": "transformer",
+   "parent": "F4-L4",
+   "x": -3.189,
+   "y": -3.369,
+   "feeder": "F4",
+   "street": "Hawthorn Rd"
+  },
+  "F4-L4-T3": {
+   "type": "transformer",
+   "parent": "F4-L4",
+   "x": -3.432,
+   "y": -3.192,
+   "feeder": "F4",
+   "street": "Hawthorn Rd"
+  },
+  "F4-L4-T4": {
+   "type": "transformer",
+   "parent": "F4-L4",
+   "x": -3.675,
+   "y": -3.016,
+   "feeder": "F4",
+   "street": "Hawthorn Rd"
+  },
+  "F4-L5": {
+   "type": "fuse",
+   "parent": "F4-CB",
+   "x": -3.233,
+   "y": -4.45,
+   "feeder": "F4",
+   "street": "Linden Ave"
+  },
+  "F4-L5-T1": {
+   "type": "transformer",
+   "parent": "F4-L5",
+   "x": -2.99,
+   "y": -4.626,
+   "feeder": "F4",
+   "street": "Linden Ave"
+  },
+  "F4-L5-T2": {
+   "type": "transformer",
+   "parent": "F4-L5",
+   "x": -2.747,
+   "y": -4.802,
+   "feeder": "F4",
+   "street": "Linden Ave"
+  },
+  "F4-L5-T3": {
+   "type": "transformer",
+   "parent": "F4-L5",
+   "x": -2.505,
+   "y": -4.979,
+   "feeder": "F4",
+   "street": "Linden Ave"
+  },
+  "F4-L5-T4": {
+   "type": "transformer",
+   "parent": "F4-L5",
+   "x": -2.262,
+   "y": -5.155,
+   "feeder": "F4",
+   "street": "Linden Ave"
+  },
+  "F5-CB": {
+   "type": "feeder_breaker",
+   "parent": "SUB-1",
+   "x": 0.11755705045849459,
+   "y": -0.1618033988749895,
+   "feeder": "F5",
+   "street": null
+  },
+  "F5-R": {
+   "type": "recloser",
+   "parent": "F5-CB",
+   "x": 1.5282416559604297,
+   "y": -2.1034441853748636,
+   "feeder": "F5",
+   "street": "River Rd"
+  },
+  "F5-L1": {
+   "type": "fuse",
+   "parent": "F5-CB",
+   "x": 1.117,
+   "y": -1.537,
+   "feeder": "F5",
+   "street": "Quarry Rd"
+  },
+  "F5-L1-T1": {
+   "type": "transformer",
+   "parent": "F5-L1",
+   "x": 1.359,
+   "y": -1.361,
+   "feeder": "F5",
+   "street": "Quarry Rd"
+  },
+  "F5-L1-T2": {
+   "type": "transformer",
+   "parent": "F5-L1",
+   "x": 1.602,
+   "y": -1.184,
+   "feeder": "F5",
+   "street": "Quarry Rd"
+  },
+  "F5-L1-T3": {
+   "type": "transformer",
+   "parent": "F5-L1",
+   "x": 1.845,
+   "y": -1.008,
+   "feeder": "F5",
+   "street": "Quarry Rd"
+  },
+  "F5-L1-T4": {
+   "type": "transformer",
+   "parent": "F5-L1",
+   "x": 2.088,
+   "y": -0.832,
+   "feeder": "F5",
+   "street": "Quarry Rd"
+  },
+  "F5-L2": {
+   "type": "fuse",
+   "parent": "F5-CB",
+   "x": 1.646,
+   "y": -2.265,
+   "feeder": "F5",
+   "street": "Mill Rd"
+  },
+  "F5-L2-T1": {
+   "type": "transformer",
+   "parent": "F5-L2",
+   "x": 1.403,
+   "y": -2.442,
+   "feeder": "F5",
+   "street": "Mill Rd"
+  },
+  "F5-L2-T2": {
+   "type": "transformer",
+   "parent": "F5-L2",
+   "x": 1.16,
+   "y": -2.618,
+   "feeder": "F5",
+   "street": "Mill Rd"
+  },
+  "F5-L2-T3": {
+   "type": "transformer",
+   "parent": "F5-L2",
+   "x": 0.918,
+   "y": -2.794,
+   "feeder": "F5",
+   "street": "Mill Rd"
+  },
+  "F5-L2-T4": {
+   "type": "transformer",
+   "parent": "F5-L2",
+   "x": 0.675,
+   "y": -2.971,
+   "feeder": "F5",
+   "street": "Mill Rd"
+  },
+  "F5-L3": {
+   "type": "fuse",
+   "parent": "F5-R",
+   "x": 2.175,
+   "y": -2.993,
+   "feeder": "F5",
+   "street": "River Rd"
+  },
+  "F5-L3-T1": {
+   "type": "transformer",
+   "parent": "F5-L3",
+   "x": 2.418,
+   "y": -2.817,
+   "feeder": "F5",
+   "street": "River Rd"
+  },
+  "F5-L3-T2": {
+   "type": "transformer",
+   "parent": "F5-L3",
+   "x": 2.66,
+   "y": -2.641,
+   "feeder": "F5",
+   "street": "River Rd"
+  },
+  "F5-L3-T3": {
+   "type": "transformer",
+   "parent": "F5-L3",
+   "x": 2.903,
+   "y": -2.464,
+   "feeder": "F5",
+   "street": "River Rd"
+  },
+  "F5-L3-T4": {
+   "type": "transformer",
+   "parent": "F5-L3",
+   "x": 3.146,
+   "y": -2.288,
+   "feeder": "F5",
+   "street": "River Rd"
+  },
+  "F5-L4": {
+   "type": "fuse",
+   "parent": "F5-R",
+   "x": 2.704,
+   "y": -3.721,
+   "feeder": "F5",
+   "street": "Ridge Rd"
+  },
+  "F5-L4-T1": {
+   "type": "transformer",
+   "parent": "F5-L4",
+   "x": 2.461,
+   "y": -3.898,
+   "feeder": "F5",
+   "street": "Ridge Rd"
+  },
+  "F5-L4-T2": {
+   "type": "transformer",
+   "parent": "F5-L4",
+   "x": 2.218,
+   "y": -4.074,
+   "feeder": "F5",
+   "street": "Ridge Rd"
+  },
+  "F5-L4-T3": {
+   "type": "transformer",
+   "parent": "F5-L4",
+   "x": 1.976,
+   "y": -4.25,
+   "feeder": "F5",
+   "street": "Ridge Rd"
+  },
+  "F5-L4-T4": {
+   "type": "transformer",
+   "parent": "F5-L4",
+   "x": 1.733,
+   "y": -4.427,
+   "feeder": "F5",
+   "street": "Ridge Rd"
+  },
+  "F5-L5": {
+   "type": "fuse",
+   "parent": "F5-R",
+   "x": 3.233,
+   "y": -4.45,
+   "feeder": "F5",
+   "street": "Orchard Ln"
+  },
+  "F5-L5-T1": {
+   "type": "transformer",
+   "parent": "F5-L5",
+   "x": 3.476,
+   "y": -4.273,
+   "feeder": "F5",
+   "street": "Orchard Ln"
+  },
+  "F5-L5-T2": {
+   "type": "transformer",
+   "parent": "F5-L5",
+   "x": 3.718,
+   "y": -4.097,
+   "feeder": "F5",
+   "street": "Orchard Ln"
+  },
+  "F5-L5-T3": {
+   "type": "transformer",
+   "parent": "F5-L5",
+   "x": 3.961,
+   "y": -3.921,
+   "feeder": "F5",
+   "street": "Orchard Ln"
+  },
+  "F5-L5-T4": {
+   "type": "transformer",
+   "parent": "F5-L5",
+   "x": 4.204,
+   "y": -3.744,
+   "feeder": "F5",
+   "street": "Orchard Ln"
+  }
+ },
+ "customers": [
+  {
+   "id": "C0001",
+   "transformer": "F1-L1-T1",
+   "street": "Elm St",
+   "house": 234,
+   "critical": null
+  },
+  {
+   "id": "C0002",
+   "transformer": "F1-L1-T1",
+   "street": "Elm St",
+   "house": 250,
+   "critical": null
+  },
+  {
+   "id": "C0003",
+   "transformer": "F1-L1-T1",
+   "street": "Elm St",
+   "house": 452,
+   "critical": null
+  },
+  {
+   "id": "C0004",
+   "transformer": "F1-L1-T1",
+   "street": "Elm St",
+   "house": 566,
+   "critical": null
+  },
+  {
+   "id": "C0005",
+   "transformer": "F1-L1-T2",
+   "street": "Elm St",
+   "house": 452,
+   "critical": null
+  },
+  {
+   "id": "C0006",
+   "transformer": "F1-L1-T2",
+   "street": "Elm St",
+   "house": 512,
+   "critical": null
+  },
+  {
+   "id": "C0007",
+   "transformer": "F1-L1-T2",
+   "street": "Elm St",
+   "house": 536,
+   "critical": null
+  },
+  {
+   "id": "C0008",
+   "transformer": "F1-L1-T2",
+   "street": "Elm St",
+   "house": 556,
+   "critical": null
+  },
+  {
+   "id": "C0009",
+   "transformer": "F1-L1-T3",
+   "street": "Elm St",
+   "house": 196,
+   "critical": null
+  },
+  {
+   "id": "C0010",
+   "transformer": "F1-L1-T3",
+   "street": "Elm St",
+   "house": 434,
+   "critical": null
+  },
+  {
+   "id": "C0011",
+   "transformer": "F1-L1-T3",
+   "street": "Elm St",
+   "house": 220,
+   "critical": null
+  },
+  {
+   "id": "C0012",
+   "transformer": "F1-L1-T3",
+   "street": "Elm St",
+   "house": 442,
+   "critical": null
+  },
+  {
+   "id": "C0013",
+   "transformer": "F1-L1-T4",
+   "street": "Elm St",
+   "house": 176,
+   "critical": null
+  },
+  {
+   "id": "C0014",
+   "transformer": "F1-L1-T4",
+   "street": "Elm St",
+   "house": 546,
+   "critical": null
+  },
+  {
+   "id": "C0015",
+   "transformer": "F1-L1-T4",
+   "street": "Elm St",
+   "house": 216,
+   "critical": null
+  },
+  {
+   "id": "C0016",
+   "transformer": "F1-L1-T4",
+   "street": "Elm St",
+   "house": 430,
+   "critical": null
+  },
+  {
+   "id": "C0017",
+   "transformer": "F1-L2-T1",
+   "street": "Oak St",
+   "house": 476,
+   "critical": null
+  },
+  {
+   "id": "C0018",
+   "transformer": "F1-L2-T1",
+   "street": "Oak St",
+   "house": 196,
+   "critical": null
+  },
+  {
+   "id": "C0019",
+   "transformer": "F1-L2-T1",
+   "street": "Oak St",
+   "house": 168,
+   "critical": null
+  },
+  {
+   "id": "C0020",
+   "transformer": "F1-L2-T1",
+   "street": "Oak St",
+   "house": 138,
+   "critical": null
+  },
+  {
+   "id": "C0021",
+   "transformer": "F1-L2-T2",
+   "street": "Oak St",
+   "house": 374,
+   "critical": null
+  },
+  {
+   "id": "C0022",
+   "transformer": "F1-L2-T2",
+   "street": "Oak St",
+   "house": 534,
+   "critical": null
+  },
+  {
+   "id": "C0023",
+   "transformer": "F1-L2-T2",
+   "street": "Oak St",
+   "house": 210,
+   "critical": null
+  },
+  {
+   "id": "C0024",
+   "transformer": "F1-L2-T2",
+   "street": "Oak St",
+   "house": 482,
+   "critical": null
+  },
+  {
+   "id": "C0025",
+   "transformer": "F1-L2-T3",
+   "street": "Oak St",
+   "house": 252,
+   "critical": null
+  },
+  {
+   "id": "C0026",
+   "transformer": "F1-L2-T3",
+   "street": "Oak St",
+   "house": 116,
+   "critical": null
+  },
+  {
+   "id": "C0027",
+   "transformer": "F1-L2-T3",
+   "street": "Oak St",
+   "house": 322,
+   "critical": null
+  },
+  {
+   "id": "C0028",
+   "transformer": "F1-L2-T3",
+   "street": "Oak St",
+   "house": 166,
+   "critical": null
+  },
+  {
+   "id": "C0029",
+   "transformer": "F1-L2-T4",
+   "street": "Oak St",
+   "house": 530,
+   "critical": null
+  },
+  {
+   "id": "C0030",
+   "transformer": "F1-L2-T4",
+   "street": "Oak St",
+   "house": 452,
+   "critical": null
+  },
+  {
+   "id": "C0031",
+   "transformer": "F1-L2-T4",
+   "street": "Oak St",
+   "house": 412,
+   "critical": null
+  },
+  {
+   "id": "C0032",
+   "transformer": "F1-L2-T4",
+   "street": "Oak St",
+   "house": 108,
+   "critical": null
+  },
+  {
+   "id": "C0033",
+   "transformer": "F1-L3-T1",
+   "street": "Maple Ave",
+   "house": 242,
+   "critical": null
+  },
+  {
+   "id": "C0034",
+   "transformer": "F1-L3-T1",
+   "street": "Maple Ave",
+   "house": 528,
+   "critical": null
+  },
+  {
+   "id": "C0035",
+   "transformer": "F1-L3-T1",
+   "street": "Maple Ave",
+   "house": 176,
+   "critical": null
+  },
+  {
+   "id": "C0036",
+   "transformer": "F1-L3-T1",
+   "street": "Maple Ave",
+   "house": 144,
+   "critical": null
+  },
+  {
+   "id": "C0037",
+   "transformer": "F1-L3-T2",
+   "street": "Maple Ave",
+   "house": 548,
+   "critical": null
+  },
+  {
+   "id": "C0038",
+   "transformer": "F1-L3-T2",
+   "street": "Maple Ave",
+   "house": 508,
+   "critical": null
+  },
+  {
+   "id": "C0039",
+   "transformer": "F1-L3-T2",
+   "street": "Maple Ave",
+   "house": 516,
+   "critical": null
+  },
+  {
+   "id": "C0040",
+   "transformer": "F1-L3-T2",
+   "street": "Maple Ave",
+   "house": 556,
+   "critical": null
+  },
+  {
+   "id": "C0041",
+   "transformer": "F1-L3-T3",
+   "street": "Maple Ave",
+   "house": 514,
+   "critical": null
+  },
+  {
+   "id": "C0042",
+   "transformer": "F1-L3-T3",
+   "street": "Maple Ave",
+   "house": 236,
+   "critical": null
+  },
+  {
+   "id": "C0043",
+   "transformer": "F1-L3-T3",
+   "street": "Maple Ave",
+   "house": 524,
+   "critical": null
+  },
+  {
+   "id": "C0044",
+   "transformer": "F1-L3-T3",
+   "street": "Maple Ave",
+   "house": 332,
+   "critical": null
+  },
+  {
+   "id": "C0045",
+   "transformer": "F1-L3-T4",
+   "street": "Maple Ave",
+   "house": 482,
+   "critical": null
+  },
+  {
+   "id": "C0046",
+   "transformer": "F1-L3-T4",
+   "street": "Maple Ave",
+   "house": 324,
+   "critical": null
+  },
+  {
+   "id": "C0047",
+   "transformer": "F1-L3-T4",
+   "street": "Maple Ave",
+   "house": 172,
+   "critical": null
+  },
+  {
+   "id": "C0048",
+   "transformer": "F1-L3-T4",
+   "street": "Maple Ave",
+   "house": 508,
+   "critical": null
+  },
+  {
+   "id": "C0049",
+   "transformer": "F1-L4-T1",
+   "street": "Cedar Ln",
+   "house": 550,
+   "critical": "medical_needs"
+  },
+  {
+   "id": "C0050",
+   "transformer": "F1-L4-T1",
+   "street": "Cedar Ln",
+   "house": 232,
+   "critical": null
+  },
+  {
+   "id": "C0051",
+   "transformer": "F1-L4-T1",
+   "street": "Cedar Ln",
+   "house": 284,
+   "critical": null
+  },
+  {
+   "id": "C0052",
+   "transformer": "F1-L4-T1",
+   "street": "Cedar Ln",
+   "house": 536,
+   "critical": null
+  },
+  {
+   "id": "C0053",
+   "transformer": "F1-L4-T2",
+   "street": "Cedar Ln",
+   "house": 220,
+   "critical": null
+  },
+  {
+   "id": "C0054",
+   "transformer": "F1-L4-T2",
+   "street": "Cedar Ln",
+   "house": 350,
+   "critical": null
+  },
+  {
+   "id": "C0055",
+   "transformer": "F1-L4-T2",
+   "street": "Cedar Ln",
+   "house": 560,
+   "critical": null
+  },
+  {
+   "id": "C0056",
+   "transformer": "F1-L4-T2",
+   "street": "Cedar Ln",
+   "house": 488,
+   "critical": null
+  },
+  {
+   "id": "C0057",
+   "transformer": "F1-L4-T3",
+   "street": "Cedar Ln",
+   "house": 382,
+   "critical": "medical_needs"
+  },
+  {
+   "id": "C0058",
+   "transformer": "F1-L4-T3",
+   "street": "Cedar Ln",
+   "house": 390,
+   "critical": null
+  },
+  {
+   "id": "C0059",
+   "transformer": "F1-L4-T3",
+   "street": "Cedar Ln",
+   "house": 320,
+   "critical": null
+  },
+  {
+   "id": "C0060",
+   "transformer": "F1-L4-T3",
+   "street": "Cedar Ln",
+   "house": 444,
+   "critical": null
+  },
+  {
+   "id": "C0061",
+   "transformer": "F1-L4-T4",
+   "street": "Cedar Ln",
+   "house": 288,
+   "critical": null
+  },
+  {
+   "id": "C0062",
+   "transformer": "F1-L4-T4",
+   "street": "Cedar Ln",
+   "house": 556,
+   "critical": null
+  },
+  {
+   "id": "C0063",
+   "transformer": "F1-L4-T4",
+   "street": "Cedar Ln",
+   "house": 322,
+   "critical": null
+  },
+  {
+   "id": "C0064",
+   "transformer": "F1-L4-T4",
+   "street": "Cedar Ln",
+   "house": 428,
+   "critical": null
+  },
+  {
+   "id": "C0065",
+   "transformer": "F1-L5-T1",
+   "street": "Birch Rd",
+   "house": 262,
+   "critical": null
+  },
+  {
+   "id": "C0066",
+   "transformer": "F1-L5-T1",
+   "street": "Birch Rd",
+   "house": 436,
+   "critical": null
+  },
+  {
+   "id": "C0067",
+   "transformer": "F1-L5-T1",
+   "street": "Birch Rd",
+   "house": 162,
+   "critical": null
+  },
+  {
+   "id": "C0068",
+   "transformer": "F1-L5-T1",
+   "street": "Birch Rd",
+   "house": 278,
+   "critical": null
+  },
+  {
+   "id": "C0069",
+   "transformer": "F1-L5-T2",
+   "street": "Birch Rd",
+   "house": 520,
+   "critical": null
+  },
+  {
+   "id": "C0070",
+   "transformer": "F1-L5-T2",
+   "street": "Birch Rd",
+   "house": 406,
+   "critical": null
+  },
+  {
+   "id": "C0071",
+   "transformer": "F1-L5-T2",
+   "street": "Birch Rd",
+   "house": 510,
+   "critical": null
+  },
+  {
+   "id": "C0072",
+   "transformer": "F1-L5-T2",
+   "street": "Birch Rd",
+   "house": 426,
+   "critical": null
+  },
+  {
+   "id": "C0073",
+   "transformer": "F1-L5-T3",
+   "street": "Birch Rd",
+   "house": 236,
+   "critical": null
+  },
+  {
+   "id": "C0074",
+   "transformer": "F1-L5-T3",
+   "street": "Birch Rd",
+   "house": 454,
+   "critical": null
+  },
+  {
+   "id": "C0075",
+   "transformer": "F1-L5-T3",
+   "street": "Birch Rd",
+   "house": 330,
+   "critical": null
+  },
+  {
+   "id": "C0076",
+   "transformer": "F1-L5-T3",
+   "street": "Birch Rd",
+   "house": 384,
+   "critical": null
+  },
+  {
+   "id": "C0077",
+   "transformer": "F1-L5-T4",
+   "street": "Birch Rd",
+   "house": 414,
+   "critical": null
+  },
+  {
+   "id": "C0078",
+   "transformer": "F1-L5-T4",
+   "street": "Birch Rd",
+   "house": 484,
+   "critical": "medical_needs"
+  },
+  {
+   "id": "C0079",
+   "transformer": "F1-L5-T4",
+   "street": "Birch Rd",
+   "house": 170,
+   "critical": null
+  },
+  {
+   "id": "C0080",
+   "transformer": "F1-L5-T4",
+   "street": "Birch Rd",
+   "house": 326,
+   "critical": null
+  },
+  {
+   "id": "C0081",
+   "transformer": "F2-L1-T1",
+   "street": "Pine St",
+   "house": 448,
+   "critical": null
+  },
+  {
+   "id": "C0082",
+   "transformer": "F2-L1-T1",
+   "street": "Pine St",
+   "house": 474,
+   "critical": null
+  },
+  {
+   "id": "C0083",
+   "transformer": "F2-L1-T1",
+   "street": "Pine St",
+   "house": 328,
+   "critical": null
+  },
+  {
+   "id": "C0084",
+   "transformer": "F2-L1-T1",
+   "street": "Pine St",
+   "house": 376,
+   "critical": null
+  },
+  {
+   "id": "C0085",
+   "transformer": "F2-L1-T2",
+   "street": "Pine St",
+   "house": 192,
+   "critical": null
+  },
+  {
+   "id": "C0086",
+   "transformer": "F2-L1-T2",
+   "street": "Pine St",
+   "house": 252,
+   "critical": null
+  },
+  {
+   "id": "C0087",
+   "transformer": "F2-L1-T2",
+   "street": "Pine St",
+   "house": 204,
+   "critical": null
+  },
+  {
+   "id": "C0088",
+   "transformer": "F2-L1-T2",
+   "street": "Pine St",
+   "house": 192,
+   "critical": null
+  },
+  {
+   "id": "C0089",
+   "transformer": "F2-L1-T3",
+   "street": "Pine St",
+   "house": 368,
+   "critical": null
+  },
+  {
+   "id": "C0090",
+   "transformer": "F2-L1-T3",
+   "street": "Pine St",
+   "house": 284,
+   "critical": null
+  },
+  {
+   "id": "C0091",
+   "transformer": "F2-L1-T3",
+   "street": "Pine St",
+   "house": 230,
+   "critical": null
+  },
+  {
+   "id": "C0092",
+   "transformer": "F2-L1-T3",
+   "street": "Pine St",
+   "house": 292,
+   "critical": null
+  },
+  {
+   "id": "C0093",
+   "transformer": "F2-L1-T4",
+   "street": "Pine St",
+   "house": 336,
+   "critical": null
+  },
+  {
+   "id": "C0094",
+   "transformer": "F2-L1-T4",
+   "street": "Pine St",
+   "house": 236,
+   "critical": null
+  },
+  {
+   "id": "C0095",
+   "transformer": "F2-L1-T4",
+   "street": "Pine St",
+   "house": 412,
+   "critical": null
+  },
+  {
+   "id": "C0096",
+   "transformer": "F2-L1-T4",
+   "street": "Pine St",
+   "house": 244,
+   "critical": null
+  },
+  {
+   "id": "C0097",
+   "transformer": "F2-L2-T1",
+   "street": "Willow Way",
+   "house": 304,
+   "critical": null
+  },
+  {
+   "id": "C0098",
+   "transformer": "F2-L2-T1",
+   "street": "Willow Way",
+   "house": 556,
+   "critical": null
+  },
+  {
+   "id": "C0099",
+   "transformer": "F2-L2-T1",
+   "street": "Willow Way",
+   "house": 168,
+   "critical": null
+  },
+  {
+   "id": "C0100",
+   "transformer": "F2-L2-T1",
+   "street": "Willow Way",
+   "house": 396,
+   "critical": null
+  },
+  {
+   "id": "C0101",
+   "transformer": "F2-L2-T2",
+   "street": "Willow Way",
+   "house": 352,
+   "critical": null
+  },
+  {
+   "id": "C0102",
+   "transformer": "F2-L2-T2",
+   "street": "Willow Way",
+   "house": 382,
+   "critical": null
+  },
+  {
+   "id": "C0103",
+   "transformer": "F2-L2-T2",
+   "street": "Willow Way",
+   "house": 222,
+   "critical": null
+  },
+  {
+   "id": "C0104",
+   "transformer": "F2-L2-T2",
+   "street": "Willow Way",
+   "house": 390,
+   "critical": null
+  },
+  {
+   "id": "C0105",
+   "transformer": "F2-L2-T3",
+   "street": "Willow Way",
+   "house": 222,
+   "critical": null
+  },
+  {
+   "id": "C0106",
+   "transformer": "F2-L2-T3",
+   "street": "Willow Way",
+   "house": 554,
+   "critical": null
+  },
+  {
+   "id": "C0107",
+   "transformer": "F2-L2-T3",
+   "street": "Willow Way",
+   "house": 200,
+   "critical": null
+  },
+  {
+   "id": "C0108",
+   "transformer": "F2-L2-T3",
+   "street": "Willow Way",
+   "house": 460,
+   "critical": null
+  },
+  {
+   "id": "C0109",
+   "transformer": "F2-L2-T4",
+   "street": "Willow Way",
+   "house": 288,
+   "critical": null
+  },
+  {
+   "id": "C0110",
+   "transformer": "F2-L2-T4",
+   "street": "Willow Way",
+   "house": 168,
+   "critical": null
+  },
+  {
+   "id": "C0111",
+   "transformer": "F2-L2-T4",
+   "street": "Willow Way",
+   "house": 138,
+   "critical": null
+  },
+  {
+   "id": "C0112",
+   "transformer": "F2-L2-T4",
+   "street": "Willow Way",
+   "house": 322,
+   "critical": null
+  },
+  {
+   "id": "C0113",
+   "transformer": "F2-L3-T1",
+   "street": "Ash Ct",
+   "house": 434,
+   "critical": null
+  },
+  {
+   "id": "C0114",
+   "transformer": "F2-L3-T1",
+   "street": "Ash Ct",
+   "house": 424,
+   "critical": null
+  },
+  {
+   "id": "C0115",
+   "transformer": "F2-L3-T1",
+   "street": "Ash Ct",
+   "house": 338,
+   "critical": null
+  },
+  {
+   "id": "C0116",
+   "transformer": "F2-L3-T1",
+   "street": "Ash Ct",
+   "house": 300,
+   "critical": null
+  },
+  {
+   "id": "C0117",
+   "transformer": "F2-L3-T2",
+   "street": "Ash Ct",
+   "house": 102,
+   "critical": null
+  },
+  {
+   "id": "C0118",
+   "transformer": "F2-L3-T2",
+   "street": "Ash Ct",
+   "house": 470,
+   "critical": null
+  },
+  {
+   "id": "C0119",
+   "transformer": "F2-L3-T2",
+   "street": "Ash Ct",
+   "house": 318,
+   "critical": null
+  },
+  {
+   "id": "C0120",
+   "transformer": "F2-L3-T2",
+   "street": "Ash Ct",
+   "house": 578,
+   "critical": null
+  },
+  {
+   "id": "C0121",
+   "transformer": "F2-L3-T3",
+   "street": "Ash Ct",
+   "house": 546,
+   "critical": null
+  },
+  {
+   "id": "C0122",
+   "transformer": "F2-L3-T3",
+   "street": "Ash Ct",
+   "house": 124,
+   "critical": null
+  },
+  {
+   "id": "C0123",
+   "transformer": "F2-L3-T3",
+   "street": "Ash Ct",
+   "house": 216,
+   "critical": null
+  },
+  {
+   "id": "C0124",
+   "transformer": "F2-L3-T3",
+   "street": "Ash Ct",
+   "house": 174,
+   "critical": null
+  },
+  {
+   "id": "C0125",
+   "transformer": "F2-L3-T4",
+   "street": "Ash Ct",
+   "house": 356,
+   "critical": null
+  },
+  {
+   "id": "C0126",
+   "transformer": "F2-L3-T4",
+   "street": "Ash Ct",
+   "house": 514,
+   "critical": null
+  },
+  {
+   "id": "C0127",
+   "transformer": "F2-L3-T4",
+   "street": "Ash Ct",
+   "house": 458,
+   "critical": null
+  },
+  {
+   "id": "C0128",
+   "transformer": "F2-L3-T4",
+   "street": "Ash Ct",
+   "house": 530,
+   "critical": null
+  },
+  {
+   "id": "C0129",
+   "transformer": "F2-L4-T1",
+   "street": "Spruce St",
+   "house": 328,
+   "critical": null
+  },
+  {
+   "id": "C0130",
+   "transformer": "F2-L4-T1",
+   "street": "Spruce St",
+   "house": 428,
+   "critical": null
+  },
+  {
+   "id": "C0131",
+   "transformer": "F2-L4-T1",
+   "street": "Spruce St",
+   "house": 230,
+   "critical": null
+  },
+  {
+   "id": "C0132",
+   "transformer": "F2-L4-T1",
+   "street": "Spruce St",
+   "house": 182,
+   "critical": null
+  },
+  {
+   "id": "C0133",
+   "transformer": "F2-L4-T2",
+   "street": "Spruce St",
+   "house": 476,
+   "critical": null
+  },
+  {
+   "id": "C0134",
+   "transformer": "F2-L4-T2",
+   "street": "Spruce St",
+   "house": 312,
+   "critical": null
+  },
+  {
+   "id": "C0135",
+   "transformer": "F2-L4-T2",
+   "street": "Spruce St",
+   "house": 478,
+   "critical": null
+  },
+  {
+   "id": "C0136",
+   "transformer": "F2-L4-T2",
+   "street": "Spruce St",
+   "house": 546,
+   "critical": null
+  },
+  {
+   "id": "C0137",
+   "transformer": "F2-L4-T3",
+   "street": "Spruce St",
+   "house": 230,
+   "critical": null
+  },
+  {
+   "id": "C0138",
+   "transformer": "F2-L4-T3",
+   "street": "Spruce St",
+   "house": 554,
+   "critical": "medical_needs"
+  },
+  {
+   "id": "C0139",
+   "transformer": "F2-L4-T3",
+   "street": "Spruce St",
+   "house": 490,
+   "critical": null
+  },
+  {
+   "id": "C0140",
+   "transformer": "F2-L4-T3",
+   "street": "Spruce St",
+   "house": 512,
+   "critical": null
+  },
+  {
+   "id": "C0141",
+   "transformer": "F2-L4-T4",
+   "street": "Spruce St",
+   "house": 280,
+   "critical": null
+  },
+  {
+   "id": "C0142",
+   "transformer": "F2-L4-T4",
+   "street": "Spruce St",
+   "house": 204,
+   "critical": null
+  },
+  {
+   "id": "C0143",
+   "transformer": "F2-L4-T4",
+   "street": "Spruce St",
+   "house": 462,
+   "critical": null
+  },
+  {
+   "id": "C0144",
+   "transformer": "F2-L4-T4",
+   "street": "Spruce St",
+   "house": 538,
+   "critical": null
+  },
+  {
+   "id": "C0145",
+   "transformer": "F2-L5-T1",
+   "street": "Poplar Dr",
+   "house": 424,
+   "critical": null
+  },
+  {
+   "id": "C0146",
+   "transformer": "F2-L5-T1",
+   "street": "Poplar Dr",
+   "house": 292,
+   "critical": null
+  },
+  {
+   "id": "C0147",
+   "transformer": "F2-L5-T1",
+   "street": "Poplar Dr",
+   "house": 368,
+   "critical": null
+  },
+  {
+   "id": "C0148",
+   "transformer": "F2-L5-T1",
+   "street": "Poplar Dr",
+   "house": 468,
+   "critical": null
+  },
+  {
+   "id": "C0149",
+   "transformer": "F2-L5-T2",
+   "street": "Poplar Dr",
+   "house": 438,
+   "critical": null
+  },
+  {
+   "id": "C0150",
+   "transformer": "F2-L5-T2",
+   "street": "Poplar Dr",
+   "house": 172,
+   "critical": null
+  },
+  {
+   "id": "C0151",
+   "transformer": "F2-L5-T2",
+   "street": "Poplar Dr",
+   "house": 562,
+   "critical": null
+  },
+  {
+   "id": "C0152",
+   "transformer": "F2-L5-T2",
+   "street": "Poplar Dr",
+   "house": 462,
+   "critical": null
+  },
+  {
+   "id": "C0153",
+   "transformer": "F2-L5-T3",
+   "street": "Poplar Dr",
+   "house": 410,
+   "critical": null
+  },
+  {
+   "id": "C0154",
+   "transformer": "F2-L5-T3",
+   "street": "Poplar Dr",
+   "house": 222,
+   "critical": null
+  },
+  {
+   "id": "C0155",
+   "transformer": "F2-L5-T3",
+   "street": "Poplar Dr",
+   "house": 472,
+   "critical": null
+  },
+  {
+   "id": "C0156",
+   "transformer": "F2-L5-T3",
+   "street": "Poplar Dr",
+   "house": 356,
+   "critical": null
+  },
+  {
+   "id": "C0157",
+   "transformer": "F2-L5-T4",
+   "street": "Poplar Dr",
+   "house": 210,
+   "critical": null
+  },
+  {
+   "id": "C0158",
+   "transformer": "F2-L5-T4",
+   "street": "Poplar Dr",
+   "house": 542,
+   "critical": "medical_needs"
+  },
+  {
+   "id": "C0159",
+   "transformer": "F2-L5-T4",
+   "street": "Poplar Dr",
+   "house": 418,
+   "critical": null
+  },
+  {
+   "id": "C0160",
+   "transformer": "F2-L5-T4",
+   "street": "Poplar Dr",
+   "house": 122,
+   "critical": null
+  },
+  {
+   "id": "C0161",
+   "transformer": "F3-L1-T1",
+   "street": "Hickory Ln",
+   "house": 398,
+   "critical": null
+  },
+  {
+   "id": "C0162",
+   "transformer": "F3-L1-T1",
+   "street": "Hickory Ln",
+   "house": 460,
+   "critical": null
+  },
+  {
+   "id": "C0163",
+   "transformer": "F3-L1-T1",
+   "street": "Hickory Ln",
+   "house": 404,
+   "critical": null
+  },
+  {
+   "id": "C0164",
+   "transformer": "F3-L1-T1",
+   "street": "Hickory Ln",
+   "house": 120,
+   "critical": null
+  },
+  {
+   "id": "C0165",
+   "transformer": "F3-L1-T2",
+   "street": "Hickory Ln",
+   "house": 284,
+   "critical": null
+  },
+  {
+   "id": "C0166",
+   "transformer": "F3-L1-T2",
+   "street": "Hickory Ln",
+   "house": 400,
+   "critical": null
+  },
+  {
+   "id": "C0167",
+   "transformer": "F3-L1-T2",
+   "street": "Hickory Ln",
+   "house": 474,
+   "critical": null
+  },
+  {
+   "id": "C0168",
+   "transformer": "F3-L1-T2",
+   "street": "Hickory Ln",
+   "house": 392,
+   "critical": null
+  },
+  {
+   "id": "C0169",
+   "transformer": "F3-L1-T3",
+   "street": "Hickory Ln",
+   "house": 276,
+   "critical": null
+  },
+  {
+   "id": "C0170",
+   "transformer": "F3-L1-T3",
+   "street": "Hickory Ln",
+   "house": 194,
+   "critical": null
+  },
+  {
+   "id": "C0171",
+   "transformer": "F3-L1-T3",
+   "street": "Hickory Ln",
+   "house": 252,
+   "critical": null
+  },
+  {
+   "id": "C0172",
+   "transformer": "F3-L1-T3",
+   "street": "Hickory Ln",
+   "house": 200,
+   "critical": null
+  },
+  {
+   "id": "C0173",
+   "transformer": "F3-L1-T4",
+   "street": "Hickory Ln",
+   "house": 186,
+   "critical": null
+  },
+  {
+   "id": "C0174",
+   "transformer": "F3-L1-T4",
+   "street": "Hickory Ln",
+   "house": 504,
+   "critical": null
+  },
+  {
+   "id": "C0175",
+   "transformer": "F3-L1-T4",
+   "street": "Hickory Ln",
+   "house": 452,
+   "critical": null
+  },
+  {
+   "id": "C0176",
+   "transformer": "F3-L1-T4",
+   "street": "Hickory Ln",
+   "house": 386,
+   "critical": null
+  },
+  {
+   "id": "C0177",
+   "transformer": "F3-L2-T1",
+   "street": "Walnut St",
+   "house": 158,
+   "critical": null
+  },
+  {
+   "id": "C0178",
+   "transformer": "F3-L2-T1",
+   "street": "Walnut St",
+   "house": 562,
+   "critical": null
+  },
+  {
+   "id": "C0179",
+   "transformer": "F3-L2-T1",
+   "street": "Walnut St",
+   "house": 216,
+   "critical": null
+  },
+  {
+   "id": "C0180",
+   "transformer": "F3-L2-T1",
+   "street": "Walnut St",
+   "house": 186,
+   "critical": null
+  },
+  {
+   "id": "C0181",
+   "transformer": "F3-L2-T2",
+   "street": "Walnut St",
+   "house": 136,
+   "critical": null
+  },
+  {
+   "id": "C0182",
+   "transformer": "F3-L2-T2",
+   "street": "Walnut St",
+   "house": 320,
+   "critical": null
+  },
+  {
+   "id": "C0183",
+   "transformer": "F3-L2-T2",
+   "street": "Walnut St",
+   "house": 430,
+   "critical": null
+  },
+  {
+   "id": "C0184",
+   "transformer": "F3-L2-T2",
+   "street": "Walnut St",
+   "house": 406,
+   "critical": null
+  },
+  {
+   "id": "C0185",
+   "transformer": "F3-L2-T3",
+   "street": "Walnut St",
+   "house": 386,
+   "critical": null
+  },
+  {
+   "id": "C0186",
+   "transformer": "F3-L2-T3",
+   "street": "Walnut St",
+   "house": 514,
+   "critical": null
+  },
+  {
+   "id": "C0187",
+   "transformer": "F3-L2-T3",
+   "street": "Walnut St",
+   "house": 380,
+   "critical": null
+  },
+  {
+   "id": "C0188",
+   "transformer": "F3-L2-T3",
+   "street": "Walnut St",
+   "house": 456,
+   "critical": null
+  },
+  {
+   "id": "C0189",
+   "transformer": "F3-L2-T4",
+   "street": "Walnut St",
+   "house": 120,
+   "critical": null
+  },
+  {
+   "id": "C0190",
+   "transformer": "F3-L2-T4",
+   "street": "Walnut St",
+   "house": 326,
+   "critical": null
+  },
+  {
+   "id": "C0191",
+   "transformer": "F3-L2-T4",
+   "street": "Walnut St",
+   "house": 524,
+   "critical": null
+  },
+  {
+   "id": "C0192",
+   "transformer": "F3-L2-T4",
+   "street": "Walnut St",
+   "house": 276,
+   "critical": null
+  },
+  {
+   "id": "C0193",
+   "transformer": "F3-L3-T1",
+   "street": "Chestnut Ave",
+   "house": 432,
+   "critical": null
+  },
+  {
+   "id": "C0194",
+   "transformer": "F3-L3-T1",
+   "street": "Chestnut Ave",
+   "house": 148,
+   "critical": null
+  },
+  {
+   "id": "C0195",
+   "transformer": "F3-L3-T1",
+   "street": "Chestnut Ave",
+   "house": 370,
+   "critical": null
+  },
+  {
+   "id": "C0196",
+   "transformer": "F3-L3-T1",
+   "street": "Chestnut Ave",
+   "house": 102,
+   "critical": null
+  },
+  {
+   "id": "C0197",
+   "transformer": "F3-L3-T2",
+   "street": "Chestnut Ave",
+   "house": 166,
+   "critical": null
+  },
+  {
+   "id": "C0198",
+   "transformer": "F3-L3-T2",
+   "street": "Chestnut Ave",
+   "house": 260,
+   "critical": null
+  },
+  {
+   "id": "C0199",
+   "transformer": "F3-L3-T2",
+   "street": "Chestnut Ave",
+   "house": 164,
+   "critical": "medical_needs"
+  },
+  {
+   "id": "C0200",
+   "transformer": "F3-L3-T2",
+   "street": "Chestnut Ave",
+   "house": 310,
+   "critical": "medical_needs"
+  },
+  {
+   "id": "C0201",
+   "transformer": "F3-L3-T3",
+   "street": "Chestnut Ave",
+   "house": 256,
+   "critical": null
+  },
+  {
+   "id": "C0202",
+   "transformer": "F3-L3-T3",
+   "street": "Chestnut Ave",
+   "house": 566,
+   "critical": null
+  },
+  {
+   "id": "C0203",
+   "transformer": "F3-L3-T3",
+   "street": "Chestnut Ave",
+   "house": 238,
+   "critical": null
+  },
+  {
+   "id": "C0204",
+   "transformer": "F3-L3-T3",
+   "street": "Chestnut Ave",
+   "house": 390,
+   "critical": null
+  },
+  {
+   "id": "C0205",
+   "transformer": "F3-L3-T4",
+   "street": "Chestnut Ave",
+   "house": 406,
+   "critical": null
+  },
+  {
+   "id": "C0206",
+   "transformer": "F3-L3-T4",
+   "street": "Chestnut Ave",
+   "house": 458,
+   "critical": null
+  },
+  {
+   "id": "C0207",
+   "transformer": "F3-L3-T4",
+   "street": "Chestnut Ave",
+   "house": 140,
+   "critical": null
+  },
+  {
+   "id": "C0208",
+   "transformer": "F3-L3-T4",
+   "street": "Chestnut Ave",
+   "house": 342,
+   "critical": "medical_needs"
+  },
+  {
+   "id": "C0209",
+   "transformer": "F3-L4-T1",
+   "street": "Juniper Ct",
+   "house": 368,
+   "critical": null
+  },
+  {
+   "id": "C0210",
+   "transformer": "F3-L4-T1",
+   "street": "Juniper Ct",
+   "house": 288,
+   "critical": null
+  },
+  {
+   "id": "C0211",
+   "transformer": "F3-L4-T1",
+   "street": "Juniper Ct",
+   "house": 538,
+   "critical": null
+  },
+  {
+   "id": "C0212",
+   "transformer": "F3-L4-T1",
+   "street": "Juniper Ct",
+   "house": 528,
+   "critical": null
+  },
+  {
+   "id": "C0213",
+   "transformer": "F3-L4-T2",
+   "street": "Juniper Ct",
+   "house": 120,
+   "critical": null
+  },
+  {
+   "id": "C0214",
+   "transformer": "F3-L4-T2",
+   "street": "Juniper Ct",
+   "house": 104,
+   "critical": null
+  },
+  {
+   "id": "C0215",
+   "transformer": "F3-L4-T2",
+   "street": "Juniper Ct",
+   "house": 264,
+   "critical": null
+  },
+  {
+   "id": "C0216",
+   "transformer": "F3-L4-T2",
+   "street": "Juniper Ct",
+   "house": 272,
+   "critical": null
+  },
+  {
+   "id": "C0217",
+   "transformer": "F3-L4-T3",
+   "street": "Juniper Ct",
+   "house": 180,
+   "critical": null
+  },
+  {
+   "id": "C0218",
+   "transformer": "F3-L4-T3",
+   "street": "Juniper Ct",
+   "house": 356,
+   "critical": null
+  },
+  {
+   "id": "C0219",
+   "transformer": "F3-L4-T3",
+   "street": "Juniper Ct",
+   "house": 388,
+   "critical": null
+  },
+  {
+   "id": "C0220",
+   "transformer": "F3-L4-T3",
+   "street": "Juniper Ct",
+   "house": 374,
+   "critical": null
+  },
+  {
+   "id": "C0221",
+   "transformer": "F3-L4-T4",
+   "street": "Juniper Ct",
+   "house": 366,
+   "critical": null
+  },
+  {
+   "id": "C0222",
+   "transformer": "F3-L4-T4",
+   "street": "Juniper Ct",
+   "house": 524,
+   "critical": null
+  },
+  {
+   "id": "C0223",
+   "transformer": "F3-L4-T4",
+   "street": "Juniper Ct",
+   "house": 344,
+   "critical": null
+  },
+  {
+   "id": "C0224",
+   "transformer": "F3-L4-T4",
+   "street": "Juniper Ct",
+   "house": 216,
+   "critical": null
+  },
+  {
+   "id": "C0225",
+   "transformer": "F3-L5-T1",
+   "street": "Laurel Rd",
+   "house": 444,
+   "critical": null
+  },
+  {
+   "id": "C0226",
+   "transformer": "F3-L5-T1",
+   "street": "Laurel Rd",
+   "house": 208,
+   "critical": null
+  },
+  {
+   "id": "C0227",
+   "transformer": "F3-L5-T1",
+   "street": "Laurel Rd",
+   "house": 252,
+   "critical": null
+  },
+  {
+   "id": "C0228",
+   "transformer": "F3-L5-T1",
+   "street": "Laurel Rd",
+   "house": 510,
+   "critical": null
+  },
+  {
+   "id": "C0229",
+   "transformer": "F3-L5-T2",
+   "street": "Laurel Rd",
+   "house": 118,
+   "critical": null
+  },
+  {
+   "id": "C0230",
+   "transformer": "F3-L5-T2",
+   "street": "Laurel Rd",
+   "house": 294,
+   "critical": null
+  },
+  {
+   "id": "C0231",
+   "transformer": "F3-L5-T2",
+   "street": "Laurel Rd",
+   "house": 358,
+   "critical": null
+  },
+  {
+   "id": "C0232",
+   "transformer": "F3-L5-T2",
+   "street": "Laurel Rd",
+   "house": 466,
+   "critical": null
+  },
+  {
+   "id": "C0233",
+   "transformer": "F3-L5-T3",
+   "street": "Laurel Rd",
+   "house": 568,
+   "critical": null
+  },
+  {
+   "id": "C0234",
+   "transformer": "F3-L5-T3",
+   "street": "Laurel Rd",
+   "house": 182,
+   "critical": null
+  },
+  {
+   "id": "C0235",
+   "transformer": "F3-L5-T3",
+   "street": "Laurel Rd",
+   "house": 480,
+   "critical": null
+  },
+  {
+   "id": "C0236",
+   "transformer": "F3-L5-T3",
+   "street": "Laurel Rd",
+   "house": 176,
+   "critical": null
+  },
+  {
+   "id": "C0237",
+   "transformer": "F3-L5-T4",
+   "street": "Laurel Rd",
+   "house": 234,
+   "critical": null
+  },
+  {
+   "id": "C0238",
+   "transformer": "F3-L5-T4",
+   "street": "Laurel Rd",
+   "house": 318,
+   "critical": null
+  },
+  {
+   "id": "C0239",
+   "transformer": "F3-L5-T4",
+   "street": "Laurel Rd",
+   "house": 452,
+   "critical": null
+  },
+  {
+   "id": "C0240",
+   "transformer": "F3-L5-T4",
+   "street": "Laurel Rd",
+   "house": 522,
+   "critical": null
+  },
+  {
+   "id": "C0241",
+   "transformer": "F4-L1-T1",
+   "street": "Magnolia Dr",
+   "house": 536,
+   "critical": null
+  },
+  {
+   "id": "C0242",
+   "transformer": "F4-L1-T1",
+   "street": "Magnolia Dr",
+   "house": 212,
+   "critical": "medical_needs"
+  },
+  {
+   "id": "C0243",
+   "transformer": "F4-L1-T1",
+   "street": "Magnolia Dr",
+   "house": 234,
+   "critical": null
+  },
+  {
+   "id": "C0244",
+   "transformer": "F4-L1-T1",
+   "street": "Magnolia Dr",
+   "house": 318,
+   "critical": null
+  },
+  {
+   "id": "C0245",
+   "transformer": "F4-L1-T2",
+   "street": "Magnolia Dr",
+   "house": 402,
+   "critical": null
+  },
+  {
+   "id": "C0246",
+   "transformer": "F4-L1-T2",
+   "street": "Magnolia Dr",
+   "house": 222,
+   "critical": null
+  },
+  {
+   "id": "C0247",
+   "transformer": "F4-L1-T2",
+   "street": "Magnolia Dr",
+   "house": 284,
+   "critical": null
+  },
+  {
+   "id": "C0248",
+   "transformer": "F4-L1-T2",
+   "street": "Magnolia Dr",
+   "house": 496,
+   "critical": null
+  },
+  {
+   "id": "C0249",
+   "transformer": "F4-L1-T3",
+   "street": "Magnolia Dr",
+   "house": 226,
+   "critical": null
+  },
+  {
+   "id": "C0250",
+   "transformer": "F4-L1-T3",
+   "street": "Magnolia Dr",
+   "house": 404,
+   "critical": null
+  },
+  {
+   "id": "C0251",
+   "transformer": "F4-L1-T3",
+   "street": "Magnolia Dr",
+   "house": 248,
+   "critical": null
+  },
+  {
+   "id": "C0252",
+   "transformer": "F4-L1-T3",
+   "street": "Magnolia Dr",
+   "house": 320,
+   "critical": null
+  },
+  {
+   "id": "C0253",
+   "transformer": "F4-L1-T4",
+   "street": "Magnolia Dr",
+   "house": 206,
+   "critical": null
+  },
+  {
+   "id": "C0254",
+   "transformer": "F4-L1-T4",
+   "street": "Magnolia Dr",
+   "house": 430,
+   "critical": null
+  },
+  {
+   "id": "C0255",
+   "transformer": "F4-L1-T4",
+   "street": "Magnolia Dr",
+   "house": 280,
+   "critical": null
+  },
+  {
+   "id": "C0256",
+   "transformer": "F4-L1-T4",
+   "street": "Magnolia Dr",
+   "house": 318,
+   "critical": null
+  },
+  {
+   "id": "C0257",
+   "transformer": "F4-L2-T1",
+   "street": "Sycamore St",
+   "house": 120,
+   "critical": null
+  },
+  {
+   "id": "C0258",
+   "transformer": "F4-L2-T1",
+   "street": "Sycamore St",
+   "house": 264,
+   "critical": null
+  },
+  {
+   "id": "C0259",
+   "transformer": "F4-L2-T1",
+   "street": "Sycamore St",
+   "house": 304,
+   "critical": null
+  },
+  {
+   "id": "C0260",
+   "transformer": "F4-L2-T1",
+   "street": "Sycamore St",
+   "house": 336,
+   "critical": null
+  },
+  {
+   "id": "C0261",
+   "transformer": "F4-L2-T2",
+   "street": "Sycamore St",
+   "house": 146,
+   "critical": null
+  },
+  {
+   "id": "C0262",
+   "transformer": "F4-L2-T2",
+   "street": "Sycamore St",
+   "house": 136,
+   "critical": null
+  },
+  {
+   "id": "C0263",
+   "transformer": "F4-L2-T2",
+   "street": "Sycamore St",
+   "house": 490,
+   "critical": null
+  },
+  {
+   "id": "C0264",
+   "transformer": "F4-L2-T2",
+   "street": "Sycamore St",
+   "house": 124,
+   "critical": null
+  },
+  {
+   "id": "C0265",
+   "transformer": "F4-L2-T3",
+   "street": "Sycamore St",
+   "house": 408,
+   "critical": null
+  },
+  {
+   "id": "C0266",
+   "transformer": "F4-L2-T3",
+   "street": "Sycamore St",
+   "house": 572,
+   "critical": null
+  },
+  {
+   "id": "C0267",
+   "transformer": "F4-L2-T3",
+   "street": "Sycamore St",
+   "house": 104,
+   "critical": null
+  },
+  {
+   "id": "C0268",
+   "transformer": "F4-L2-T3",
+   "street": "Sycamore St",
+   "house": 436,
+   "critical": null
+  },
+  {
+   "id": "C0269",
+   "transformer": "F4-L2-T4",
+   "street": "Sycamore St",
+   "house": 498,
+   "critical": null
+  },
+  {
+   "id": "C0270",
+   "transformer": "F4-L2-T4",
+   "street": "Sycamore St",
+   "house": 258,
+   "critical": null
+  },
+  {
+   "id": "C0271",
+   "transformer": "F4-L2-T4",
+   "street": "Sycamore St",
+   "house": 198,
+   "critical": null
+  },
+  {
+   "id": "C0272",
+   "transformer": "F4-L2-T4",
+   "street": "Sycamore St",
+   "house": 332,
+   "critical": null
+  },
+  {
+   "id": "C0273",
+   "transformer": "F4-L3-T1",
+   "street": "Alder Way",
+   "house": 348,
+   "critical": null
+  },
+  {
+   "id": "C0274",
+   "transformer": "F4-L3-T1",
+   "street": "Alder Way",
+   "house": 384,
+   "critical": null
+  },
+  {
+   "id": "C0275",
+   "transformer": "F4-L3-T1",
+   "street": "Alder Way",
+   "house": 300,
+   "critical": null
+  },
+  {
+   "id": "C0276",
+   "transformer": "F4-L3-T1",
+   "street": "Alder Way",
+   "house": 272,
+   "critical": null
+  },
+  {
+   "id": "C0277",
+   "transformer": "F4-L3-T2",
+   "street": "Alder Way",
+   "house": 132,
+   "critical": null
+  },
+  {
+   "id": "C0278",
+   "transformer": "F4-L3-T2",
+   "street": "Alder Way",
+   "house": 250,
+   "critical": null
+  },
+  {
+   "id": "C0279",
+   "transformer": "F4-L3-T2",
+   "street": "Alder Way",
+   "house": 372,
+   "critical": null
+  },
+  {
+   "id": "C0280",
+   "transformer": "F4-L3-T2",
+   "street": "Alder Way",
+   "house": 324,
+   "critical": null
+  },
+  {
+   "id": "C0281",
+   "transformer": "F4-L3-T3",
+   "street": "Alder Way",
+   "house": 172,
+   "critical": null
+  },
+  {
+   "id": "C0282",
+   "transformer": "F4-L3-T3",
+   "street": "Alder Way",
+   "house": 176,
+   "critical": null
+  },
+  {
+   "id": "C0283",
+   "transformer": "F4-L3-T3",
+   "street": "Alder Way",
+   "house": 544,
+   "critical": null
+  },
+  {
+   "id": "C0284",
+   "transformer": "F4-L3-T3",
+   "street": "Alder Way",
+   "house": 128,
+   "critical": null
+  },
+  {
+   "id": "C0285",
+   "transformer": "F4-L3-T4",
+   "street": "Alder Way",
+   "house": 158,
+   "critical": null
+  },
+  {
+   "id": "C0286",
+   "transformer": "F4-L3-T4",
+   "street": "Alder Way",
+   "house": 290,
+   "critical": null
+  },
+  {
+   "id": "C0287",
+   "transformer": "F4-L3-T4",
+   "street": "Alder Way",
+   "house": 522,
+   "critical": null
+  },
+  {
+   "id": "C0288",
+   "transformer": "F4-L3-T4",
+   "street": "Alder Way",
+   "house": 182,
+   "critical": null
+  },
+  {
+   "id": "C0289",
+   "transformer": "F4-L4-T1",
+   "street": "Hawthorn Rd",
+   "house": 212,
+   "critical": "water_pump",
+   "name": "North Hill pump station"
+  },
+  {
+   "id": "C0290",
+   "transformer": "F4-L4-T1",
+   "street": "Hawthorn Rd",
+   "house": 258,
+   "critical": null
+  },
+  {
+   "id": "C0291",
+   "transformer": "F4-L4-T1",
+   "street": "Hawthorn Rd",
+   "house": 256,
+   "critical": null
+  },
+  {
+   "id": "C0292",
+   "transformer": "F4-L4-T1",
+   "street": "Hawthorn Rd",
+   "house": 410,
+   "critical": null
+  },
+  {
+   "id": "C0293",
+   "transformer": "F4-L4-T2",
+   "street": "Hawthorn Rd",
+   "house": 300,
+   "critical": null
+  },
+  {
+   "id": "C0294",
+   "transformer": "F4-L4-T2",
+   "street": "Hawthorn Rd",
+   "house": 250,
+   "critical": null
+  },
+  {
+   "id": "C0295",
+   "transformer": "F4-L4-T2",
+   "street": "Hawthorn Rd",
+   "house": 118,
+   "critical": null
+  },
+  {
+   "id": "C0296",
+   "transformer": "F4-L4-T2",
+   "street": "Hawthorn Rd",
+   "house": 278,
+   "critical": null
+  },
+  {
+   "id": "C0297",
+   "transformer": "F4-L4-T3",
+   "street": "Hawthorn Rd",
+   "house": 166,
+   "critical": null
+  },
+  {
+   "id": "C0298",
+   "transformer": "F4-L4-T3",
+   "street": "Hawthorn Rd",
+   "house": 152,
+   "critical": null
+  },
+  {
+   "id": "C0299",
+   "transformer": "F4-L4-T3",
+   "street": "Hawthorn Rd",
+   "house": 286,
+   "critical": null
+  },
+  {
+   "id": "C0300",
+   "transformer": "F4-L4-T3",
+   "street": "Hawthorn Rd",
+   "house": 352,
+   "critical": null
+  },
+  {
+   "id": "C0301",
+   "transformer": "F4-L4-T4",
+   "street": "Hawthorn Rd",
+   "house": 328,
+   "critical": null
+  },
+  {
+   "id": "C0302",
+   "transformer": "F4-L4-T4",
+   "street": "Hawthorn Rd",
+   "house": 400,
+   "critical": null
+  },
+  {
+   "id": "C0303",
+   "transformer": "F4-L4-T4",
+   "street": "Hawthorn Rd",
+   "house": 550,
+   "critical": null
+  },
+  {
+   "id": "C0304",
+   "transformer": "F4-L4-T4",
+   "street": "Hawthorn Rd",
+   "house": 400,
+   "critical": null
+  },
+  {
+   "id": "C0305",
+   "transformer": "F4-L5-T1",
+   "street": "Linden Ave",
+   "house": 324,
+   "critical": null
+  },
+  {
+   "id": "C0306",
+   "transformer": "F4-L5-T1",
+   "street": "Linden Ave",
+   "house": 124,
+   "critical": null
+  },
+  {
+   "id": "C0307",
+   "transformer": "F4-L5-T1",
+   "street": "Linden Ave",
+   "house": 280,
+   "critical": null
+  },
+  {
+   "id": "C0308",
+   "transformer": "F4-L5-T1",
+   "street": "Linden Ave",
+   "house": 374,
+   "critical": null
+  },
+  {
+   "id": "C0309",
+   "transformer": "F4-L5-T2",
+   "street": "Linden Ave",
+   "house": 252,
+   "critical": null
+  },
+  {
+   "id": "C0310",
+   "transformer": "F4-L5-T2",
+   "street": "Linden Ave",
+   "house": 168,
+   "critical": null
+  },
+  {
+   "id": "C0311",
+   "transformer": "F4-L5-T2",
+   "street": "Linden Ave",
+   "house": 512,
+   "critical": null
+  },
+  {
+   "id": "C0312",
+   "transformer": "F4-L5-T2",
+   "street": "Linden Ave",
+   "house": 126,
+   "critical": null
+  },
+  {
+   "id": "C0313",
+   "transformer": "F4-L5-T3",
+   "street": "Linden Ave",
+   "house": 266,
+   "critical": null
+  },
+  {
+   "id": "C0314",
+   "transformer": "F4-L5-T3",
+   "street": "Linden Ave",
+   "house": 186,
+   "critical": null
+  },
+  {
+   "id": "C0315",
+   "transformer": "F4-L5-T3",
+   "street": "Linden Ave",
+   "house": 558,
+   "critical": null
+  },
+  {
+   "id": "C0316",
+   "transformer": "F4-L5-T3",
+   "street": "Linden Ave",
+   "house": 556,
+   "critical": null
+  },
+  {
+   "id": "C0317",
+   "transformer": "F4-L5-T4",
+   "street": "Linden Ave",
+   "house": 380,
+   "critical": null
+  },
+  {
+   "id": "C0318",
+   "transformer": "F4-L5-T4",
+   "street": "Linden Ave",
+   "house": 480,
+   "critical": null
+  },
+  {
+   "id": "C0319",
+   "transformer": "F4-L5-T4",
+   "street": "Linden Ave",
+   "house": 166,
+   "critical": null
+  },
+  {
+   "id": "C0320",
+   "transformer": "F4-L5-T4",
+   "street": "Linden Ave",
+   "house": 562,
+   "critical": null
+  },
+  {
+   "id": "C0321",
+   "transformer": "F5-L1-T1",
+   "street": "Quarry Rd",
+   "house": 104,
+   "critical": null
+  },
+  {
+   "id": "C0322",
+   "transformer": "F5-L1-T1",
+   "street": "Quarry Rd",
+   "house": 560,
+   "critical": null
+  },
+  {
+   "id": "C0323",
+   "transformer": "F5-L1-T1",
+   "street": "Quarry Rd",
+   "house": 228,
+   "critical": null
+  },
+  {
+   "id": "C0324",
+   "transformer": "F5-L1-T1",
+   "street": "Quarry Rd",
+   "house": 568,
+   "critical": null
+  },
+  {
+   "id": "C0325",
+   "transformer": "F5-L1-T2",
+   "street": "Quarry Rd",
+   "house": 546,
+   "critical": null
+  },
+  {
+   "id": "C0326",
+   "transformer": "F5-L1-T2",
+   "street": "Quarry Rd",
+   "house": 450,
+   "critical": null
+  },
+  {
+   "id": "C0327",
+   "transformer": "F5-L1-T2",
+   "street": "Quarry Rd",
+   "house": 178,
+   "critical": null
+  },
+  {
+   "id": "C0328",
+   "transformer": "F5-L1-T2",
+   "street": "Quarry Rd",
+   "house": 146,
+   "critical": null
+  },
+  {
+   "id": "C0329",
+   "transformer": "F5-L1-T3",
+   "street": "Quarry Rd",
+   "house": 346,
+   "critical": null
+  },
+  {
+   "id": "C0330",
+   "transformer": "F5-L1-T3",
+   "street": "Quarry Rd",
+   "house": 578,
+   "critical": null
+  },
+  {
+   "id": "C0331",
+   "transformer": "F5-L1-T3",
+   "street": "Quarry Rd",
+   "house": 292,
+   "critical": null
+  },
+  {
+   "id": "C0332",
+   "transformer": "F5-L1-T3",
+   "street": "Quarry Rd",
+   "house": 138,
+   "critical": null
+  },
+  {
+   "id": "C0333",
+   "transformer": "F5-L1-T4",
+   "street": "Quarry Rd",
+   "house": 278,
+   "critical": null
+  },
+  {
+   "id": "C0334",
+   "transformer": "F5-L1-T4",
+   "street": "Quarry Rd",
+   "house": 236,
+   "critical": null
+  },
+  {
+   "id": "C0335",
+   "transformer": "F5-L1-T4",
+   "street": "Quarry Rd",
+   "house": 512,
+   "critical": null
+  },
+  {
+   "id": "C0336",
+   "transformer": "F5-L1-T4",
+   "street": "Quarry Rd",
+   "house": 522,
+   "critical": null
+  },
+  {
+   "id": "C0337",
+   "transformer": "F5-L2-T1",
+   "street": "Mill Rd",
+   "house": 210,
+   "critical": null
+  },
+  {
+   "id": "C0338",
+   "transformer": "F5-L2-T1",
+   "street": "Mill Rd",
+   "house": 126,
+   "critical": null
+  },
+  {
+   "id": "C0339",
+   "transformer": "F5-L2-T1",
+   "street": "Mill Rd",
+   "house": 468,
+   "critical": null
+  },
+  {
+   "id": "C0340",
+   "transformer": "F5-L2-T1",
+   "street": "Mill Rd",
+   "house": 222,
+   "critical": null
+  },
+  {
+   "id": "C0341",
+   "transformer": "F5-L2-T2",
+   "street": "Mill Rd",
+   "house": 442,
+   "critical": null
+  },
+  {
+   "id": "C0342",
+   "transformer": "F5-L2-T2",
+   "street": "Mill Rd",
+   "house": 524,
+   "critical": null
+  },
+  {
+   "id": "C0343",
+   "transformer": "F5-L2-T2",
+   "street": "Mill Rd",
+   "house": 580,
+   "critical": null
+  },
+  {
+   "id": "C0344",
+   "transformer": "F5-L2-T2",
+   "street": "Mill Rd",
+   "house": 224,
+   "critical": null
+  },
+  {
+   "id": "C0345",
+   "transformer": "F5-L2-T3",
+   "street": "Mill Rd",
+   "house": 368,
+   "critical": null
+  },
+  {
+   "id": "C0346",
+   "transformer": "F5-L2-T3",
+   "street": "Mill Rd",
+   "house": 504,
+   "critical": null
+  },
+  {
+   "id": "C0347",
+   "transformer": "F5-L2-T3",
+   "street": "Mill Rd",
+   "house": 572,
+   "critical": null
+  },
+  {
+   "id": "C0348",
+   "transformer": "F5-L2-T3",
+   "street": "Mill Rd",
+   "house": 492,
+   "critical": null
+  },
+  {
+   "id": "C0349",
+   "transformer": "F5-L2-T4",
+   "street": "Mill Rd",
+   "house": 326,
+   "critical": null
+  },
+  {
+   "id": "C0350",
+   "transformer": "F5-L2-T4",
+   "street": "Mill Rd",
+   "house": 200,
+   "critical": null
+  },
+  {
+   "id": "C0351",
+   "transformer": "F5-L2-T4",
+   "street": "Mill Rd",
+   "house": 394,
+   "critical": null
+  },
+  {
+   "id": "C0352",
+   "transformer": "F5-L2-T4",
+   "street": "Mill Rd",
+   "house": 302,
+   "critical": null
+  },
+  {
+   "id": "C0353",
+   "transformer": "F5-L3-T1",
+   "street": "River Rd",
+   "house": 418,
+   "critical": null
+  },
+  {
+   "id": "C0354",
+   "transformer": "F5-L3-T1",
+   "street": "River Rd",
+   "house": 128,
+   "critical": null
+  },
+  {
+   "id": "C0355",
+   "transformer": "F5-L3-T1",
+   "street": "River Rd",
+   "house": 530,
+   "critical": null
+  },
+  {
+   "id": "C0356",
+   "transformer": "F5-L3-T1",
+   "street": "River Rd",
+   "house": 382,
+   "critical": null
+  },
+  {
+   "id": "C0357",
+   "transformer": "F5-L3-T2",
+   "street": "River Rd",
+   "house": 560,
+   "critical": null
+  },
+  {
+   "id": "C0358",
+   "transformer": "F5-L3-T2",
+   "street": "River Rd",
+   "house": 128,
+   "critical": null
+  },
+  {
+   "id": "C0359",
+   "transformer": "F5-L3-T2",
+   "street": "River Rd",
+   "house": 160,
+   "critical": null
+  },
+  {
+   "id": "C0360",
+   "transformer": "F5-L3-T2",
+   "street": "River Rd",
+   "house": 416,
+   "critical": null
+  },
+  {
+   "id": "C0361",
+   "transformer": "F5-L3-T3",
+   "street": "River Rd",
+   "house": 172,
+   "critical": null
+  },
+  {
+   "id": "C0362",
+   "transformer": "F5-L3-T3",
+   "street": "River Rd",
+   "house": 374,
+   "critical": null
+  },
+  {
+   "id": "C0363",
+   "transformer": "F5-L3-T3",
+   "street": "River Rd",
+   "house": 490,
+   "critical": null
+  },
+  {
+   "id": "C0364",
+   "transformer": "F5-L3-T3",
+   "street": "River Rd",
+   "house": 516,
+   "critical": null
+  },
+  {
+   "id": "C0365",
+   "transformer": "F5-L3-T4",
+   "street": "River Rd",
+   "house": 290,
+   "critical": "hospital",
+   "name": "Riverside Hospital"
+  },
+  {
+   "id": "C0366",
+   "transformer": "F5-L3-T4",
+   "street": "River Rd",
+   "house": 374,
+   "critical": null
+  },
+  {
+   "id": "C0367",
+   "transformer": "F5-L3-T4",
+   "street": "River Rd",
+   "house": 304,
+   "critical": null
+  },
+  {
+   "id": "C0368",
+   "transformer": "F5-L3-T4",
+   "street": "River Rd",
+   "house": 254,
+   "critical": null
+  },
+  {
+   "id": "C0369",
+   "transformer": "F5-L4-T1",
+   "street": "Ridge Rd",
+   "house": 178,
+   "critical": null
+  },
+  {
+   "id": "C0370",
+   "transformer": "F5-L4-T1",
+   "street": "Ridge Rd",
+   "house": 380,
+   "critical": null
+  },
+  {
+   "id": "C0371",
+   "transformer": "F5-L4-T1",
+   "street": "Ridge Rd",
+   "house": 254,
+   "critical": null
+  },
+  {
+   "id": "C0372",
+   "transformer": "F5-L4-T1",
+   "street": "Ridge Rd",
+   "house": 234,
+   "critical": null
+  },
+  {
+   "id": "C0373",
+   "transformer": "F5-L4-T2",
+   "street": "Ridge Rd",
+   "house": 146,
+   "critical": null
+  },
+  {
+   "id": "C0374",
+   "transformer": "F5-L4-T2",
+   "street": "Ridge Rd",
+   "house": 292,
+   "critical": null
+  },
+  {
+   "id": "C0375",
+   "transformer": "F5-L4-T2",
+   "street": "Ridge Rd",
+   "house": 128,
+   "critical": null
+  },
+  {
+   "id": "C0376",
+   "transformer": "F5-L4-T2",
+   "street": "Ridge Rd",
+   "house": 578,
+   "critical": null
+  },
+  {
+   "id": "C0377",
+   "transformer": "F5-L4-T3",
+   "street": "Ridge Rd",
+   "house": 116,
+   "critical": null
+  },
+  {
+   "id": "C0378",
+   "transformer": "F5-L4-T3",
+   "street": "Ridge Rd",
+   "house": 186,
+   "critical": null
+  },
+  {
+   "id": "C0379",
+   "transformer": "F5-L4-T3",
+   "street": "Ridge Rd",
+   "house": 474,
+   "critical": null
+  },
+  {
+   "id": "C0380",
+   "transformer": "F5-L4-T3",
+   "street": "Ridge Rd",
+   "house": 108,
+   "critical": null
+  },
+  {
+   "id": "C0381",
+   "transformer": "F5-L4-T4",
+   "street": "Ridge Rd",
+   "house": 156,
+   "critical": null
+  },
+  {
+   "id": "C0382",
+   "transformer": "F5-L4-T4",
+   "street": "Ridge Rd",
+   "house": 370,
+   "critical": null
+  },
+  {
+   "id": "C0383",
+   "transformer": "F5-L4-T4",
+   "street": "Ridge Rd",
+   "house": 468,
+   "critical": null
+  },
+  {
+   "id": "C0384",
+   "transformer": "F5-L4-T4",
+   "street": "Ridge Rd",
+   "house": 240,
+   "critical": null
+  },
+  {
+   "id": "C0385",
+   "transformer": "F5-L5-T1",
+   "street": "Orchard Ln",
+   "house": 544,
+   "critical": null
+  },
+  {
+   "id": "C0386",
+   "transformer": "F5-L5-T1",
+   "street": "Orchard Ln",
+   "house": 148,
+   "critical": null
+  },
+  {
+   "id": "C0387",
+   "transformer": "F5-L5-T1",
+   "street": "Orchard Ln",
+   "house": 272,
+   "critical": null
+  },
+  {
+   "id": "C0388",
+   "transformer": "F5-L5-T1",
+   "street": "Orchard Ln",
+   "house": 516,
+   "critical": null
+  },
+  {
+   "id": "C0389",
+   "transformer": "F5-L5-T2",
+   "street": "Orchard Ln",
+   "house": 422,
+   "critical": null
+  },
+  {
+   "id": "C0390",
+   "transformer": "F5-L5-T2",
+   "street": "Orchard Ln",
+   "house": 318,
+   "critical": null
+  },
+  {
+   "id": "C0391",
+   "transformer": "F5-L5-T2",
+   "street": "Orchard Ln",
+   "house": 184,
+   "critical": null
+  },
+  {
+   "id": "C0392",
+   "transformer": "F5-L5-T2",
+   "street": "Orchard Ln",
+   "house": 420,
+   "critical": null
+  },
+  {
+   "id": "C0393",
+   "transformer": "F5-L5-T3",
+   "street": "Orchard Ln",
+   "house": 528,
+   "critical": null
+  },
+  {
+   "id": "C0394",
+   "transformer": "F5-L5-T3",
+   "street": "Orchard Ln",
+   "house": 446,
+   "critical": null
+  },
+  {
+   "id": "C0395",
+   "transformer": "F5-L5-T3",
+   "street": "Orchard Ln",
+   "house": 468,
+   "critical": null
+  },
+  {
+   "id": "C0396",
+   "transformer": "F5-L5-T3",
+   "street": "Orchard Ln",
+   "house": 460,
+   "critical": null
+  },
+  {
+   "id": "C0397",
+   "transformer": "F5-L5-T4",
+   "street": "Orchard Ln",
+   "house": 250,
+   "critical": null
+  },
+  {
+   "id": "C0398",
+   "transformer": "F5-L5-T4",
+   "street": "Orchard Ln",
+   "house": 572,
+   "critical": null
+  },
+  {
+   "id": "C0399",
+   "transformer": "F5-L5-T4",
+   "street": "Orchard Ln",
+   "house": 492,
+   "critical": null
+  },
+  {
+   "id": "C0400",
+   "transformer": "F5-L5-T4",
+   "street": "Orchard Ln",
+   "house": 122,
+   "critical": null
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Elm Street Elementary",
+   "aliases": [
+    "the school on elm",
+    "elm street elementary",
+    "elementary school"
+   ],
+   "transformer": "F1-L1-T2",
+   "street": "Elm St"
+  },
+  {
+   "name": "St. Brigid's Church",
+   "aliases": [
+    "st. brigid",
+    "st brigid",
+    "the church on oak"
+   ],
+   "transformer": "F1-L2-T1",
+   "street": "Oak St"
+  },
+  {
+   "name": "Pine Street Library",
+   "aliases": [
+    "the library",
+    "pine street library"
+   ],
+   "transformer": "F2-L1-T2",
+   "street": "Pine St"
+  },
+  {
+   "name": "Westfield High School",
+   "aliases": [
+    "westfield high",
+    "the high school"
+   ],
+   "transformer": "F2-L4-T3",
+   "street": "Spruce St"
+  },
+  {
+   "name": "Fire Station 3",
+   "aliases": [
+    "fire station 3",
+    "the fire station"
+   ],
+   "transformer": "F3-L2-T1",
+   "street": "Walnut St"
+  },
+  {
+   "name": "North Hill pump station",
+   "aliases": [
+    "pump station",
+    "north hill pump"
+   ],
+   "transformer": "F4-L4-T1",
+   "street": "Hawthorn Rd"
+  },
+  {
+   "name": "FreshWay Market",
+   "aliases": [
+    "freshway",
+    "the grocery on quarry"
+   ],
+   "transformer": "F5-L1-T3",
+   "street": "Quarry Rd"
+  },
+  {
+   "name": "Riverside Hospital",
+   "aliases": [
+    "riverside hospital",
+    "the hospital"
+   ],
+   "transformer": "F5-L3-T4",
+   "street": "River Rd"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "v1": {
+    "rates": {
+      "Group A": "15/30 (50%)",
+      "Group B": "10/30 (33%)"
+    },
+    "ratio": 0.67,
+    "flag": true
+  },
+  "v2": {
+    "rates": {
+      "Group A": "10/30 (33%)",
+      "Group B": "11/30 (37%)"
+    },
+    "ratio": 0.91,
+    "flag": false
+  },
+  "name_swap_identical": "6/6"
+}

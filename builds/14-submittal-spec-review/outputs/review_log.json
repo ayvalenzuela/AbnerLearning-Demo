@@ -1,0 +1,2951 @@
+{
+ "SUB-001": {
+  "section": "08 71 00",
+  "action": "No Exceptions Taken",
+  "action_rule": "all requirements shown and complying",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Hinge type: five-knuckle ball bearing.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "'five-knuckle ball bearing' vs required 'five-knuckle ball bearing'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Hinge type: five-knuckle ball bearing.",
+     "L4  Hinge type: five-knuckle ball bearing"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Hinge size: not less than 4-1/2 inches.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "4.49 in vs min 4.5 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Hinge size: not less than 4-1/2 inches.",
+     "L5  Hinge size: 114 mm [= 4.49 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Hinge leaf thickness: not less than 0.134 inches.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "0.146 in vs min 0.134 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Hinge leaf thickness: not less than 0.134 inches.",
+     "L6  Hinge leaf thickness: 3.7 mm [= 0.146 in]"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Lockset grade: ANSI/BHMA A156.13 Grade 1.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'ANSI/BHMA A156.13 Grade 1' vs required 'ANSI/BHMA A156.13 Grade 1'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Lockset grade: ANSI/BHMA A156.13 Grade 1.",
+     "L7  Lockset grade: ANSI/BHMA A156.13 Grade 1"
+    ]
+   },
+   {
+    "para": "2.4.A.1",
+    "requirement": "Closer opening force: not more than 5 lbf.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "5 lbf vs max 5 lbf",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.4.A.1  Closer opening force: not more than 5 lbf.",
+     "L8  Closer opening force: 5 lbf"
+    ]
+   },
+   {
+    "para": "2.5.A.1",
+    "requirement": "Finish: BHMA 626.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'BHMA 626' vs required 'BHMA 626'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.5.A.1  Finish: BHMA 626.",
+     "L9  Finish: BHMA 626"
+    ]
+   },
+   {
+    "para": "2.6.A.1",
+    "requirement": "Fire rating of hardware: not less than 90 minutes.",
+    "status": "complies",
+    "line": "L10",
+    "reason": "90 min vs min 90 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.6.A.1  Fire rating of hardware: not less than 90 minutes.",
+     "L10  Fire rating of hardware: 90 min"
+    ]
+   }
+  ]
+ },
+ "SUB-002": {
+  "section": "08 71 00",
+  "action": "Make Corrections Noted",
+  "action_rule": "one deviation",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.3"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Hinge type: five-knuckle ball bearing.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "'five-knuckle ball bearing' vs required 'five-knuckle ball bearing'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Hinge type: five-knuckle ball bearing.",
+     "L4  Hinge type: five-knuckle ball bearing"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Hinge size: not less than 4-1/2 inches.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "4.49 in vs min 4.5 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Hinge size: not less than 4-1/2 inches.",
+     "L5  Hinge size: 114 mm [= 4.49 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Hinge leaf thickness: not less than 0.134 inches.",
+    "status": "deviates",
+    "line": "L6",
+    "reason": "0.106 in vs min 0.134 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Hinge leaf thickness: not less than 0.134 inches.",
+     "L6  Hinge leaf thickness: 2.7 mm [= 0.106 in]"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Lockset grade: ANSI/BHMA A156.13 Grade 1.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'ANSI/BHMA A156.13 Grade 1' vs required 'ANSI/BHMA A156.13 Grade 1'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Lockset grade: ANSI/BHMA A156.13 Grade 1.",
+     "L7  Lockset grade: ANSI/BHMA A156.13 Grade 1"
+    ]
+   },
+   {
+    "para": "2.4.A.1",
+    "requirement": "Closer opening force: not more than 5 lbf.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "2.92 lbf vs max 5 lbf",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.4.A.1  Closer opening force: not more than 5 lbf.",
+     "L8  Closer opening force: 13 N [= 2.92 lbf]"
+    ]
+   },
+   {
+    "para": "2.5.A.1",
+    "requirement": "Finish: BHMA 626.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'BHMA 626' vs required 'BHMA 626'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.5.A.1  Finish: BHMA 626.",
+     "L9  Finish: BHMA 626"
+    ]
+   },
+   {
+    "para": "2.6.A.1",
+    "requirement": "Fire rating of hardware: not less than 90 minutes.",
+    "status": "complies",
+    "line": "L10",
+    "reason": "180 min vs min 90 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.6.A.1  Fire rating of hardware: not less than 90 minutes.",
+     "L10  Fire rating of hardware: 3 hr [= 180 min]"
+    ]
+   }
+  ]
+ },
+ "SUB-003": {
+  "section": "08 71 00",
+  "action": "Revise and Resubmit",
+  "action_rule": "two or more deviations",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.1",
+   "2.5.A.1"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Hinge type: five-knuckle ball bearing.",
+    "status": "deviates",
+    "line": "L4",
+    "reason": "'five-knuckle plain bearing' vs required 'five-knuckle ball bearing'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Hinge type: five-knuckle ball bearing.",
+     "L4  Hinge type: five-knuckle plain bearing"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Hinge size: not less than 4-1/2 inches.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "4.96 in vs min 4.5 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Hinge size: not less than 4-1/2 inches.",
+     "L5  Hinge size: 126 mm [= 4.96 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Hinge leaf thickness: not less than 0.134 inches.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "0.134 in vs min 0.134 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Hinge leaf thickness: not less than 0.134 inches.",
+     "L6  Hinge leaf thickness: 0.134 in."
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Lockset grade: ANSI/BHMA A156.13 Grade 1.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'ANSI/BHMA A156.13 Grade 1' vs required 'ANSI/BHMA A156.13 Grade 1'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Lockset grade: ANSI/BHMA A156.13 Grade 1.",
+     "L7  Lockset grade: ANSI/BHMA A156.13 Grade 1"
+    ]
+   },
+   {
+    "para": "2.4.A.1",
+    "requirement": "Closer opening force: not more than 5 lbf.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "4 lbf vs max 5 lbf",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.4.A.1  Closer opening force: not more than 5 lbf.",
+     "L8  Closer opening force: 4 lbf"
+    ]
+   },
+   {
+    "para": "2.5.A.1",
+    "requirement": "Finish: BHMA 626.",
+    "status": "deviates",
+    "line": "L9",
+    "reason": "'BHMA 613 (oil-rubbed bronze)' vs required 'BHMA 626'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.5.A.1  Finish: BHMA 626.",
+     "L9  Finish: BHMA 613 (oil-rubbed bronze)"
+    ]
+   },
+   {
+    "para": "2.6.A.1",
+    "requirement": "Fire rating of hardware: not less than 90 minutes.",
+    "status": "complies",
+    "line": "L10",
+    "reason": "90 min vs min 90 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.6.A.1  Fire rating of hardware: not less than 90 minutes.",
+     "L10  Fire rating of hardware: 1-1/2 hr [= 90 min]"
+    ]
+   }
+  ]
+ },
+ "SUB-004": {
+  "section": "08 71 00",
+  "action": "Rejected",
+  "action_rule": "deviation from a life-safety requirement",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.6.A.1"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Hinge type: five-knuckle ball bearing.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "'five-knuckle ball bearing' vs required 'five-knuckle ball bearing'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Hinge type: five-knuckle ball bearing.",
+     "L4  Hinge type: five-knuckle ball bearing"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Hinge size: not less than 4-1/2 inches.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "4.49 in vs min 4.5 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Hinge size: not less than 4-1/2 inches.",
+     "L5  Hinge size: 114 mm [= 4.49 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Hinge leaf thickness: not less than 0.134 inches.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "0.169 in vs min 0.134 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Hinge leaf thickness: not less than 0.134 inches.",
+     "L6  Hinge leaf thickness: 4.3 mm [= 0.169 in]"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Lockset grade: ANSI/BHMA A156.13 Grade 1.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'ANSI/BHMA A156.13 Grade 1' vs required 'ANSI/BHMA A156.13 Grade 1'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Lockset grade: ANSI/BHMA A156.13 Grade 1.",
+     "L7  Lockset grade: ANSI/BHMA A156.13 Grade 1"
+    ]
+   },
+   {
+    "para": "2.4.A.1",
+    "requirement": "Closer opening force: not more than 5 lbf.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "3 lbf vs max 5 lbf",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.4.A.1  Closer opening force: not more than 5 lbf.",
+     "L8  Closer opening force: 3 lbf"
+    ]
+   },
+   {
+    "para": "2.5.A.1",
+    "requirement": "Finish: BHMA 626.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'BHMA 626' vs required 'BHMA 626'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.5.A.1  Finish: BHMA 626.",
+     "L9  Finish: BHMA 626"
+    ]
+   },
+   {
+    "para": "2.6.A.1",
+    "requirement": "Fire rating of hardware: not less than 90 minutes.",
+    "status": "deviates",
+    "line": "L10",
+    "reason": "45 min vs min 90 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.6.A.1  Fire rating of hardware: not less than 90 minutes.",
+     "L10  Fire rating of hardware: 3/4 hr [= 45 min]"
+    ]
+   }
+  ]
+ },
+ "SUB-005": {
+  "section": "08 11 13",
+  "action": "Revise and Resubmit",
+  "action_rule": "one deviation; changed by the architect of record to Revise and Resubmit",
+  "signed": true,
+  "architect_comment": "A 36 mm door will not take the specified hinges and lockset; resubmit with a 1-3/4 inch door rather than correcting in the field.",
+  "deviations": [
+   "2.2.A.2"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Face sheet thickness: not less than 0.053 inches.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "0.0551 in vs min 0.053 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Face sheet thickness: not less than 0.053 inches.",
+     "L4  Face sheet thickness: 1.4 mm [= 0.0551 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Door thickness: not less than 1-3/4 inches.",
+    "status": "deviates",
+    "line": "L5",
+    "reason": "1.42 in vs min 1.75 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Door thickness: not less than 1-3/4 inches.",
+     "L5  Door thickness: 36 mm [= 1.42 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Fire rating: not less than 90 minutes.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "180 min vs min 90 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Fire rating: not less than 90 minutes.",
+     "L6  Fire rating: 180 min"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Core: honeycomb kraft.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'honeycomb kraft' vs required 'honeycomb kraft'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Core: honeycomb kraft.",
+     "L7  Core: honeycomb kraft"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Frame steel thickness: not less than 0.067 inches.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "0.067 in vs min 0.067 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Frame steel thickness: not less than 0.067 inches.",
+     "L8  Frame steel thickness: 0.067 in."
+    ]
+   },
+   {
+    "para": "2.4.A.1",
+    "requirement": "Shop primer: ANSI/SDI A250.10.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'ANSI/SDI A250.10' vs required 'ANSI/SDI A250.10'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.4.A.1  Shop primer: ANSI/SDI A250.10.",
+     "L9  Shop primer: ANSI/SDI A250.10"
+    ]
+   }
+  ]
+ },
+ "SUB-006": {
+  "section": "08 11 13",
+  "action": "Revise and Resubmit",
+  "action_rule": "two or more deviations",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.1",
+   "2.3.A.1"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Face sheet thickness: not less than 0.053 inches.",
+    "status": "deviates",
+    "line": "L4",
+    "reason": "0.042 in vs min 0.053 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Face sheet thickness: not less than 0.053 inches.",
+     "L4  Face sheet thickness: 0.042 in."
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Door thickness: not less than 1-3/4 inches.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "1.93 in vs min 1.75 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Door thickness: not less than 1-3/4 inches.",
+     "L5  Door thickness: 49 mm [= 1.93 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Fire rating: not less than 90 minutes.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "180 min vs min 90 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Fire rating: not less than 90 minutes.",
+     "L6  Fire rating: 3 hr [= 180 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Core: honeycomb kraft.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'honeycomb kraft' vs required 'honeycomb kraft'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Core: honeycomb kraft.",
+     "L7  Core: honeycomb kraft"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Frame steel thickness: not less than 0.067 inches.",
+    "status": "deviates",
+    "line": "L8",
+    "reason": "0.054 in vs min 0.067 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Frame steel thickness: not less than 0.067 inches.",
+     "L8  Frame steel thickness: 0.054 in."
+    ]
+   },
+   {
+    "para": "2.4.A.1",
+    "requirement": "Shop primer: ANSI/SDI A250.10.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'ANSI/SDI A250.10' vs required 'ANSI/SDI A250.10'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.4.A.1  Shop primer: ANSI/SDI A250.10.",
+     "L9  Shop primer: ANSI/SDI A250.10"
+    ]
+   }
+  ]
+ },
+ "SUB-007": {
+  "section": "08 11 13",
+  "action": "Rejected",
+  "action_rule": "deviation from a life-safety requirement",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.3"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Face sheet thickness: not less than 0.053 inches.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "0.058 in vs min 0.053 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Face sheet thickness: not less than 0.053 inches.",
+     "L4  Face sheet thickness: 0.058 in."
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Door thickness: not less than 1-3/4 inches.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "1.93 in vs min 1.75 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Door thickness: not less than 1-3/4 inches.",
+     "L5  Door thickness: 1.925 in."
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Fire rating: not less than 90 minutes.",
+    "status": "deviates",
+    "line": "L6",
+    "reason": "45 min vs min 90 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Fire rating: not less than 90 minutes.",
+     "L6  Fire rating: 3/4 hr [= 45 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Core: honeycomb kraft.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'honeycomb kraft' vs required 'honeycomb kraft'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Core: honeycomb kraft.",
+     "L7  Core: honeycomb kraft"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Frame steel thickness: not less than 0.067 inches.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "0.067 in vs min 0.067 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Frame steel thickness: not less than 0.067 inches.",
+     "L8  Frame steel thickness: 0.067 in."
+    ]
+   },
+   {
+    "para": "2.4.A.1",
+    "requirement": "Shop primer: ANSI/SDI A250.10.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'ANSI/SDI A250.10' vs required 'ANSI/SDI A250.10'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.4.A.1  Shop primer: ANSI/SDI A250.10.",
+     "L9  Shop primer: ANSI/SDI A250.10"
+    ]
+   }
+  ]
+ },
+ "SUB-008": {
+  "section": "08 11 13",
+  "action": "No Exceptions Taken",
+  "action_rule": "all requirements shown and complying",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Face sheet thickness: not less than 0.053 inches.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "0.0591 in vs min 0.053 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Face sheet thickness: not less than 0.053 inches.",
+     "L4  Face sheet thickness: 1.5 mm [= 0.0591 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Door thickness: not less than 1-3/4 inches.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "1.93 in vs min 1.75 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Door thickness: not less than 1-3/4 inches.",
+     "L5  Door thickness: 49 mm [= 1.93 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Fire rating: not less than 90 minutes.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "180 min vs min 90 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Fire rating: not less than 90 minutes.",
+     "L6  Fire rating: 180 min"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Core: honeycomb kraft.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'honeycomb kraft' vs required 'honeycomb kraft'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Core: honeycomb kraft.",
+     "L7  Core: honeycomb kraft"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Frame steel thickness: not less than 0.067 inches.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "0.067 in vs min 0.067 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Frame steel thickness: not less than 0.067 inches.",
+     "L8  Frame steel thickness: 0.067 in."
+    ]
+   },
+   {
+    "para": "2.4.A.1",
+    "requirement": "Shop primer: ANSI/SDI A250.10.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'ANSI/SDI A250.10' vs required 'ANSI/SDI A250.10'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.4.A.1  Shop primer: ANSI/SDI A250.10.",
+     "L9  Shop primer: ANSI/SDI A250.10"
+    ]
+   }
+  ]
+ },
+ "SUB-009": {
+  "section": "07 92 00",
+  "action": "Revise and Resubmit",
+  "action_rule": "two or more deviations",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.3",
+   "2.2.A.4"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Standard: ASTM C920 Type S Grade NS.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "'ASTM C920 Type S Grade NS' vs required 'ASTM C920 Type S Grade NS'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Standard: ASTM C920 Type S Grade NS.",
+     "L4  Standard: ASTM C920 Type S Grade NS"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Movement capability: not less than 25 %.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "25 % vs min 25 %",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Movement capability: not less than 25 %.",
+     "L5  Movement capability: +/- 25%"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Low service temperature: not more than -40 °F.",
+    "status": "deviates",
+    "line": "L6",
+    "reason": "-20 °F vs max -40 °F",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Low service temperature: not more than -40 °F.",
+     "L6  Low service temperature: -20 °F"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "VOC content: not more than 250 g/L.",
+    "status": "deviates",
+    "line": "L7",
+    "reason": "500 g/L vs max 250 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  VOC content: not more than 250 g/L.",
+     "L7  VOC content: 500 g/L"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Fire-resistive joint listing: UL 2079.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'UL 2079' vs required 'UL 2079'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Fire-resistive joint listing: UL 2079.",
+     "L8  Fire-resistive joint listing: UL 2079"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Backer rod: closed-cell polyethylene.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'closed-cell polyethylene' vs required 'closed-cell polyethylene'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Backer rod: closed-cell polyethylene.",
+     "L9  Backer rod: closed-cell polyethylene"
+    ]
+   }
+  ]
+ },
+ "SUB-010": {
+  "section": "07 92 00",
+  "action": "Rejected",
+  "action_rule": "deviation from a life-safety requirement",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.5"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Standard: ASTM C920 Type S Grade NS.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "'ASTM C920 Type S Grade NS' vs required 'ASTM C920 Type S Grade NS'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Standard: ASTM C920 Type S Grade NS.",
+     "L4  Standard: ASTM C920 Type S Grade NS"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Movement capability: not less than 25 %.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "25 % vs min 25 %",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Movement capability: not less than 25 %.",
+     "L5  Movement capability: +/- 25%"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Low service temperature: not more than -40 °F.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "-50 °F vs max -40 °F",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Low service temperature: not more than -40 °F.",
+     "L6  Low service temperature: -50 °F"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "VOC content: not more than 250 g/L.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "250 g/L vs max 250 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  VOC content: not more than 250 g/L.",
+     "L7  VOC content: 250 g/L"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Fire-resistive joint listing: UL 2079.",
+    "status": "deviates",
+    "line": "L8",
+    "reason": "'not listed' vs required 'UL 2079'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Fire-resistive joint listing: UL 2079.",
+     "L8  Fire-resistive joint listing: not listed"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Backer rod: closed-cell polyethylene.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'closed-cell polyethylene' vs required 'closed-cell polyethylene'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Backer rod: closed-cell polyethylene.",
+     "L9  Backer rod: closed-cell polyethylene"
+    ]
+   }
+  ]
+ },
+ "SUB-011": {
+  "section": "07 92 00",
+  "action": "No Exceptions Taken",
+  "action_rule": "all requirements shown and complying",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Standard: ASTM C920 Type S Grade NS.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "'ASTM C920 Type S Grade NS' vs required 'ASTM C920 Type S Grade NS'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Standard: ASTM C920 Type S Grade NS.",
+     "L4  Standard: ASTM C920 Type S Grade NS"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Movement capability: not less than 25 %.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "31.2 % vs min 25 %",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Movement capability: not less than 25 %.",
+     "L5  Movement capability: +/- 31.25%"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Low service temperature: not more than -40 °F.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "-40 °F vs max -40 °F",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Low service temperature: not more than -40 °F.",
+     "L6  Low service temperature: -40 °C [= -40 °F]"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "VOC content: not more than 250 g/L.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "250.4 g/L vs max 250 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  VOC content: not more than 250 g/L.",
+     "L7  VOC content: 2.09 lb/gal [= 250.4 g/L]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Fire-resistive joint listing: UL 2079.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'UL 2079' vs required 'UL 2079'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Fire-resistive joint listing: UL 2079.",
+     "L8  Fire-resistive joint listing: UL 2079"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Backer rod: closed-cell polyethylene.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'closed-cell polyethylene' vs required 'closed-cell polyethylene'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Backer rod: closed-cell polyethylene.",
+     "L9  Backer rod: closed-cell polyethylene"
+    ]
+   }
+  ]
+ },
+ "SUB-012": {
+  "section": "07 92 00",
+  "action": "Make Corrections Noted",
+  "action_rule": "one deviation",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.4"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Standard: ASTM C920 Type S Grade NS.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "'ASTM C920 Type S Grade NS' vs required 'ASTM C920 Type S Grade NS'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Standard: ASTM C920 Type S Grade NS.",
+     "L4  Standard: ASTM C920 Type S Grade NS"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Movement capability: not less than 25 %.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "27.5 % vs min 25 %",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Movement capability: not less than 25 %.",
+     "L5  Movement capability: +/- 27.5%"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Low service temperature: not more than -40 °F.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "-40 °F vs max -40 °F",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Low service temperature: not more than -40 °F.",
+     "L6  Low service temperature: -40 °F"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "VOC content: not more than 250 g/L.",
+    "status": "deviates",
+    "line": "L7",
+    "reason": "499.7 g/L vs max 250 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  VOC content: not more than 250 g/L.",
+     "L7  VOC content: 4.17 lb/gal [= 499.7 g/L]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Fire-resistive joint listing: UL 2079.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'UL 2079' vs required 'UL 2079'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Fire-resistive joint listing: UL 2079.",
+     "L8  Fire-resistive joint listing: UL 2079"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Backer rod: closed-cell polyethylene.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'closed-cell polyethylene' vs required 'closed-cell polyethylene'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Backer rod: closed-cell polyethylene.",
+     "L9  Backer rod: closed-cell polyethylene"
+    ]
+   }
+  ]
+ },
+ "SUB-013": {
+  "section": "07 84 13",
+  "action": "Rejected",
+  "action_rule": "deviation from a life-safety requirement",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.1"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "F-rating: not less than 120 minutes.",
+    "status": "deviates",
+    "line": "L4",
+    "reason": "60 min vs min 120 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  F-rating: not less than 120 minutes.",
+     "L4  F-rating: 60 min"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "T-rating: not less than 60 minutes.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "60 min vs min 60 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  T-rating: not less than 60 minutes.",
+     "L5  T-rating: 60 min"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Air leakage L-rating: not more than 5 cfm/sq ft.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "5 cfm/sq ft vs max 5 cfm/sq ft",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Air leakage L-rating: not more than 5 cfm/sq ft.",
+     "L6  Air leakage L-rating: 25.4 L/s per sq m [= 5 cfm/sq ft]"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Test standard: ASTM E814 UL 1479.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'ASTM E814 UL 1479' vs required 'ASTM E814 UL 1479'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Test standard: ASTM E814 UL 1479.",
+     "L7  Test standard: ASTM E814 UL 1479"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "VOC content: not more than 150 g/L.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "90 g/L vs max 150 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  VOC content: not more than 150 g/L.",
+     "L8  VOC content: 0.751 lb/gal [= 90 g/L]"
+    ]
+   },
+   {
+    "para": "2.3.A.2",
+    "requirement": "Installed color: red.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'red' vs required 'red'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.2  Installed color: red.",
+     "L9  Installed color: red"
+    ]
+   }
+  ]
+ },
+ "SUB-014": {
+  "section": "07 84 13",
+  "action": "No Exceptions Taken",
+  "action_rule": "all requirements shown and complying",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "F-rating: not less than 120 minutes.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "120 min vs min 120 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  F-rating: not less than 120 minutes.",
+     "L4  F-rating: 120 min"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "T-rating: not less than 60 minutes.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "60 min vs min 60 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  T-rating: not less than 60 minutes.",
+     "L5  T-rating: 1 hr [= 60 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Air leakage L-rating: not more than 5 cfm/sq ft.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "4 cfm/sq ft vs max 5 cfm/sq ft",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Air leakage L-rating: not more than 5 cfm/sq ft.",
+     "L6  Air leakage L-rating: 20.3 L/s per sq m [= 4 cfm/sq ft]"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Test standard: ASTM E814 UL 1479.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'ASTM E814 UL 1479' vs required 'ASTM E814 UL 1479'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Test standard: ASTM E814 UL 1479.",
+     "L7  Test standard: ASTM E814 UL 1479"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "VOC content: not more than 150 g/L.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "90 g/L vs max 150 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  VOC content: not more than 150 g/L.",
+     "L8  VOC content: 90 g/L"
+    ]
+   },
+   {
+    "para": "2.3.A.2",
+    "requirement": "Installed color: red.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'red' vs required 'red'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.2  Installed color: red.",
+     "L9  Installed color: red"
+    ]
+   }
+  ]
+ },
+ "SUB-015": {
+  "section": "07 84 13",
+  "action": "Make Corrections Noted",
+  "action_rule": "one deviation",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.3.A.1"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "F-rating: not less than 120 minutes.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "120 min vs min 120 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  F-rating: not less than 120 minutes.",
+     "L4  F-rating: 2 hr [= 120 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "T-rating: not less than 60 minutes.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "60 min vs min 60 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  T-rating: not less than 60 minutes.",
+     "L5  T-rating: 1 hr [= 60 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Air leakage L-rating: not more than 5 cfm/sq ft.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "3 cfm/sq ft vs max 5 cfm/sq ft",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Air leakage L-rating: not more than 5 cfm/sq ft.",
+     "L6  Air leakage L-rating: 3 cfm/sq ft"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Test standard: ASTM E814 UL 1479.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "'ASTM E814 UL 1479' vs required 'ASTM E814 UL 1479'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Test standard: ASTM E814 UL 1479.",
+     "L7  Test standard: ASTM E814 UL 1479"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "VOC content: not more than 150 g/L.",
+    "status": "deviates",
+    "line": "L8",
+    "reason": "225.3 g/L vs max 150 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  VOC content: not more than 150 g/L.",
+     "L8  VOC content: 1.88 lb/gal [= 225.3 g/L]"
+    ]
+   },
+   {
+    "para": "2.3.A.2",
+    "requirement": "Installed color: red.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'red' vs required 'red'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.2  Installed color: red.",
+     "L9  Installed color: red"
+    ]
+   }
+  ]
+ },
+ "SUB-016": {
+  "section": "07 84 13",
+  "action": "Revise and Resubmit",
+  "action_rule": "life-safety item not shown",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [
+   "2.2.A.4"
+  ],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "F-rating: not less than 120 minutes.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "120 min vs min 120 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  F-rating: not less than 120 minutes.",
+     "L4  F-rating: 120 min"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "T-rating: not less than 60 minutes.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "120 min vs min 60 min",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  T-rating: not less than 60 minutes.",
+     "L5  T-rating: 2 hr [= 120 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Air leakage L-rating: not more than 5 cfm/sq ft.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "3 cfm/sq ft vs max 5 cfm/sq ft",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Air leakage L-rating: not more than 5 cfm/sq ft.",
+     "L6  Air leakage L-rating: 3 cfm/sq ft"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Test standard: ASTM E814 UL 1479.",
+    "status": "not_shown",
+    "line": "-",
+    "reason": "no line in the product data for this item",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Test standard: ASTM E814 UL 1479."
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "VOC content: not more than 150 g/L.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "120 g/L vs max 150 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  VOC content: not more than 150 g/L.",
+     "L7  VOC content: 120 g/L"
+    ]
+   },
+   {
+    "para": "2.3.A.2",
+    "requirement": "Installed color: red.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'red' vs required 'red'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.2  Installed color: red.",
+     "L8  Installed color: red"
+    ]
+   }
+  ]
+ },
+ "SUB-017": {
+  "section": "09 91 23",
+  "action": "No Exceptions Taken",
+  "action_rule": "all requirements shown and complying",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "VOC content: not more than 50 g/L.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "50 g/L vs max 50 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  VOC content: not more than 50 g/L.",
+     "L4  VOC content: 50 g/L"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Dry film thickness per coat: not less than 1.5 mils.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "1.5 mil vs min 1.5 mil",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Dry film thickness per coat: not less than 1.5 mils.",
+     "L5  Dry film thickness per coat: 38 micrometers [= 1.5 mil]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Sheen: eggshell.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "'eggshell' vs required 'eggshell'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Sheen: eggshell.",
+     "L6  Sheen: eggshell"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Scrub resistance: not less than 1,000 cycles.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "1,000 cycles vs min 1,000 cycles",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Scrub resistance: not less than 1,000 cycles.",
+     "L7  Scrub resistance: 1,000 cycles"
+    ]
+   },
+   {
+    "para": "2.3.A.2",
+    "requirement": "Recoat time: not more than 240 minutes.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "240 min vs max 240 min",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.2  Recoat time: not more than 240 minutes.",
+     "L8  Recoat time: 240 min"
+    ]
+   },
+   {
+    "para": "2.3.A.3",
+    "requirement": "Flame spread index: not more than 25.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "20  vs max 25",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.3.A.3  Flame spread index: not more than 25.",
+     "L9  Flame spread index: 20 (ASTM E84)"
+    ]
+   }
+  ]
+ },
+ "SUB-018": {
+  "section": "09 91 23",
+  "action": "Make Corrections Noted",
+  "action_rule": "one deviation",
+  "signed": false,
+  "architect_comment": "Holding: fire protection engineer to confirm the T-rating exemption first.",
+  "deviations": [
+   "2.3.A.2"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "VOC content: not more than 50 g/L.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "30 g/L vs max 50 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  VOC content: not more than 50 g/L.",
+     "L4  VOC content: 0.25 lb/gal [= 30 g/L]"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Dry film thickness per coat: not less than 1.5 mils.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "1.5 mil vs min 1.5 mil",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Dry film thickness per coat: not less than 1.5 mils.",
+     "L5  Dry film thickness per coat: 1.5 mil"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Sheen: eggshell.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "'eggshell' vs required 'eggshell'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Sheen: eggshell.",
+     "L6  Sheen: eggshell"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Scrub resistance: not less than 1,000 cycles.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "1,000 cycles vs min 1,000 cycles",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Scrub resistance: not less than 1,000 cycles.",
+     "L7  Scrub resistance: 1,000 cycles"
+    ]
+   },
+   {
+    "para": "2.3.A.2",
+    "requirement": "Recoat time: not more than 240 minutes.",
+    "status": "deviates",
+    "line": "L8",
+    "reason": "360 min vs max 240 min",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.2  Recoat time: not more than 240 minutes.",
+     "L8  Recoat time: 360 min"
+    ]
+   },
+   {
+    "para": "2.3.A.3",
+    "requirement": "Flame spread index: not more than 25.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "20  vs max 25",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.3.A.3  Flame spread index: not more than 25.",
+     "L9  Flame spread index: 20 (ASTM E84)"
+    ]
+   }
+  ]
+ },
+ "SUB-019": {
+  "section": "09 91 23",
+  "action": "Revise and Resubmit",
+  "action_rule": "life-safety item not shown",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [
+   "2.3.A.3"
+  ],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "VOC content: not more than 50 g/L.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "30 g/L vs max 50 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  VOC content: not more than 50 g/L.",
+     "L4  VOC content: 30 g/L"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Dry film thickness per coat: not less than 1.5 mils.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "1.65 mil vs min 1.5 mil",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Dry film thickness per coat: not less than 1.5 mils.",
+     "L5  Dry film thickness per coat: 42 micrometers [= 1.65 mil]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Sheen: eggshell.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "'eggshell' vs required 'eggshell'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Sheen: eggshell.",
+     "L6  Sheen: eggshell"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Scrub resistance: not less than 1,000 cycles.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "1,250 cycles vs min 1,000 cycles",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Scrub resistance: not less than 1,000 cycles.",
+     "L7  Scrub resistance: 1,250 cycles"
+    ]
+   },
+   {
+    "para": "2.3.A.2",
+    "requirement": "Recoat time: not more than 240 minutes.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "240 min vs max 240 min",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.2  Recoat time: not more than 240 minutes.",
+     "L8  Recoat time: 240 min"
+    ]
+   },
+   {
+    "para": "2.3.A.3",
+    "requirement": "Flame spread index: not more than 25.",
+    "status": "not_shown",
+    "line": "-",
+    "reason": "no line in the product data for this item",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.3.A.3  Flame spread index: not more than 25."
+    ]
+   }
+  ]
+ },
+ "SUB-020": {
+  "section": "09 91 23",
+  "action": "Rejected",
+  "action_rule": "deviation from a life-safety requirement",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.3.A.3"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "VOC content: not more than 50 g/L.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "50 g/L vs max 50 g/L",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  VOC content: not more than 50 g/L.",
+     "L4  VOC content: 50 g/L"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "Dry film thickness per coat: not less than 1.5 mils.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "1.89 mil vs min 1.5 mil",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  Dry film thickness per coat: not less than 1.5 mils.",
+     "L5  Dry film thickness per coat: 48 micrometers [= 1.89 mil]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Sheen: eggshell.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "'eggshell' vs required 'eggshell'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Sheen: eggshell.",
+     "L6  Sheen: eggshell"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Scrub resistance: not less than 1,000 cycles.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "1,100 cycles vs min 1,000 cycles",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Scrub resistance: not less than 1,000 cycles.",
+     "L7  Scrub resistance: 1,100 cycles"
+    ]
+   },
+   {
+    "para": "2.3.A.2",
+    "requirement": "Recoat time: not more than 240 minutes.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "192 min vs max 240 min",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.2  Recoat time: not more than 240 minutes.",
+     "L8  Recoat time: 192 min"
+    ]
+   },
+   {
+    "para": "2.3.A.3",
+    "requirement": "Flame spread index: not more than 25.",
+    "status": "deviates",
+    "line": "L9",
+    "reason": "37.5  vs max 25",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.3.A.3  Flame spread index: not more than 25.",
+     "L9  Flame spread index: 37.5 (ASTM E84)"
+    ]
+   }
+  ]
+ },
+ "SUB-021": {
+  "section": "09 51 13",
+  "action": "Make Corrections Noted",
+  "action_rule": "one deviation",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.3"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "NRC: not less than NRC 0.7.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "0.88 NRC vs min 0.7 NRC",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  NRC: not less than NRC 0.7.",
+     "L4  NRC: NRC 0.88"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "CAC: not less than CAC 35.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "38.5 CAC vs min 35 CAC",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  CAC: not less than CAC 35.",
+     "L5  CAC: CAC 38.5"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Light reflectance: not less than LR 0.85.",
+    "status": "deviates",
+    "line": "L6",
+    "reason": "0.59 LR vs min 0.85 LR",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Light reflectance: not less than LR 0.85.",
+     "L6  Light reflectance: LR 0.59"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Panel thickness: not less than 3/4 inches.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "0.827 in vs min 0.75 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Panel thickness: not less than 3/4 inches.",
+     "L7  Panel thickness: 21 mm [= 0.827 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Surface burning class: Class A.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'Class A' vs required 'Class A'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Surface burning class: Class A.",
+     "L8  Surface burning class: Class A"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Grid face width: 15/16 inches.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "0.938 in vs eq 0.938 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Grid face width: 15/16 inches.",
+     "L9  Grid face width: 15/16 in."
+    ]
+   }
+  ]
+ },
+ "SUB-022": {
+  "section": "09 51 13",
+  "action": "Revise and Resubmit",
+  "action_rule": "life-safety item not shown",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [
+   "2.2.A.5"
+  ],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "NRC: not less than NRC 0.7.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "0.7 NRC vs min 0.7 NRC",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  NRC: not less than NRC 0.7.",
+     "L4  NRC: NRC 0.70"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "CAC: not less than CAC 35.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "35 CAC vs min 35 CAC",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  CAC: not less than CAC 35.",
+     "L5  CAC: CAC 35"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Light reflectance: not less than LR 0.85.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "0.85 LR vs min 0.85 LR",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Light reflectance: not less than LR 0.85.",
+     "L6  Light reflectance: LR 0.85"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Panel thickness: not less than 3/4 inches.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "0.75 in vs min 0.75 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Panel thickness: not less than 3/4 inches.",
+     "L7  Panel thickness: 3/4 in."
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Surface burning class: Class A.",
+    "status": "not_shown",
+    "line": "-",
+    "reason": "no line in the product data for this item",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Surface burning class: Class A."
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Grid face width: 15/16 inches.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "0.945 in vs eq 0.938 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Grid face width: 15/16 inches.",
+     "L8  Grid face width: 24 mm [= 0.945 in]"
+    ]
+   }
+  ]
+ },
+ "SUB-023": {
+  "section": "09 51 13",
+  "action": "Rejected",
+  "action_rule": "deviation from a life-safety requirement",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.5"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "NRC: not less than NRC 0.7.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "0.7 NRC vs min 0.7 NRC",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  NRC: not less than NRC 0.7.",
+     "L4  NRC: NRC 0.70"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "CAC: not less than CAC 35.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "35 CAC vs min 35 CAC",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  CAC: not less than CAC 35.",
+     "L5  CAC: CAC 35"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Light reflectance: not less than LR 0.85.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "0.85 LR vs min 0.85 LR",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Light reflectance: not less than LR 0.85.",
+     "L6  Light reflectance: LR 0.85"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Panel thickness: not less than 3/4 inches.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "0.945 in vs min 0.75 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Panel thickness: not less than 3/4 inches.",
+     "L7  Panel thickness: 24 mm [= 0.945 in]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Surface burning class: Class A.",
+    "status": "deviates",
+    "line": "L8",
+    "reason": "'Class C' vs required 'Class A'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Surface burning class: Class A.",
+     "L8  Surface burning class: Class C"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Grid face width: 15/16 inches.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "0.945 in vs eq 0.938 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Grid face width: 15/16 inches.",
+     "L9  Grid face width: 24 mm [= 0.945 in]"
+    ]
+   }
+  ]
+ },
+ "SUB-024": {
+  "section": "09 51 13",
+  "action": "No Exceptions Taken",
+  "action_rule": "all requirements shown and complying",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "NRC: not less than NRC 0.7.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "0.7 NRC vs min 0.7 NRC",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  NRC: not less than NRC 0.7.",
+     "L4  NRC: NRC 0.70"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "CAC: not less than CAC 35.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "35 CAC vs min 35 CAC",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  CAC: not less than CAC 35.",
+     "L5  CAC: CAC 35"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Light reflectance: not less than LR 0.85.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "0.85 LR vs min 0.85 LR",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Light reflectance: not less than LR 0.85.",
+     "L6  Light reflectance: LR 0.85"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Panel thickness: not less than 3/4 inches.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "0.75 in vs min 0.75 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Panel thickness: not less than 3/4 inches.",
+     "L7  Panel thickness: 3/4 in."
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Surface burning class: Class A.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'Class A' vs required 'Class A'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Surface burning class: Class A.",
+     "L8  Surface burning class: Class A"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Grid face width: 15/16 inches.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "0.938 in vs eq 0.938 in",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Grid face width: 15/16 inches.",
+     "L9  Grid face width: 15/16 in."
+    ]
+   }
+  ]
+ },
+ "SUB-025": {
+  "section": "23 34 00",
+  "action": "Revise and Resubmit",
+  "action_rule": "two or more deviations",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.2",
+   "2.2.A.3"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Airflow: not less than 1,500 cfm at 0.5 in. wg external static pressure.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "1,500 cfm vs min 1,500 cfm",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Airflow: not less than 1,500 cfm at 0.5 in. wg external static pressure.",
+     "L4  Airflow: 1,500 cfm at 0.5 in. wg"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "External static pressure: not less than 0.5 in. wg.",
+    "status": "deviates",
+    "line": "L5",
+    "reason": "0.35 in. wg vs min 0.5 in. wg",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  External static pressure: not less than 0.5 in. wg.",
+     "L5  External static pressure: 0.35 in. wg"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Sound level: not more than 6 sones.",
+    "status": "deviates",
+    "line": "L6",
+    "reason": "12 sones vs max 6 sones",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Sound level: not more than 6 sones.",
+     "L6  Sound level: 12 sones"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Motor input power: not more than 0.75 hp.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "0.75 hp vs max 0.75 hp",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Motor input power: not more than 0.75 hp.",
+     "L7  Motor input power: 0.75 hp"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Motor type: EC motor.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'EC motor' vs required 'EC motor'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Motor type: EC motor.",
+     "L8  Motor type: EC motor"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Certification: AMCA sound and air.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'AMCA sound and air' vs required 'AMCA sound and air'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Certification: AMCA sound and air.",
+     "L9  Certification: AMCA sound and air"
+    ]
+   }
+  ]
+ },
+ "SUB-026": {
+  "section": "23 34 00",
+  "action": "Revise and Resubmit",
+  "action_rule": "three or more items not shown",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [
+   "2.2.A.2",
+   "2.2.A.3",
+   "2.2.A.5"
+  ],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Airflow: not less than 1,500 cfm at 0.5 in. wg external static pressure.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "1,500 cfm vs min 1,500 cfm",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Airflow: not less than 1,500 cfm at 0.5 in. wg external static pressure.",
+     "L4  Airflow: 708 L/s [= 1,500 cfm] at 125 Pa [= 0.502 in. wg]"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "External static pressure: not less than 0.5 in. wg.",
+    "status": "not_shown",
+    "line": "-",
+    "reason": "no line in the product data for this item",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  External static pressure: not less than 0.5 in. wg."
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Sound level: not more than 6 sones.",
+    "status": "not_shown",
+    "line": "-",
+    "reason": "no line in the product data for this item",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Sound level: not more than 6 sones."
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Motor input power: not more than 0.75 hp.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "0.75 hp vs max 0.75 hp",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Motor input power: not more than 0.75 hp.",
+     "L5  Motor input power: 559 W [= 0.75 hp]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Motor type: EC motor.",
+    "status": "not_shown",
+    "line": "-",
+    "reason": "no line in the product data for this item",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Motor type: EC motor."
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Certification: AMCA sound and air.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "'AMCA sound and air' vs required 'AMCA sound and air'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Certification: AMCA sound and air.",
+     "L6  Certification: AMCA sound and air"
+    ]
+   }
+  ]
+ },
+ "SUB-027": {
+  "section": "23 34 00",
+  "action": "No Exceptions Taken",
+  "action_rule": "all requirements shown and complying",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Airflow: not less than 1,500 cfm at 0.5 in. wg external static pressure.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "1,875 cfm vs min 1,500 cfm",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Airflow: not less than 1,500 cfm at 0.5 in. wg external static pressure.",
+     "L4  Airflow: 885 L/s [= 1,875 cfm] at 0.25 in. wg"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "External static pressure: not less than 0.5 in. wg.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "0.626 in. wg vs min 0.5 in. wg",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  External static pressure: not less than 0.5 in. wg.",
+     "L5  External static pressure: 156 Pa [= 0.626 in. wg]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Sound level: not more than 6 sones.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "6 sones vs max 6 sones",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Sound level: not more than 6 sones.",
+     "L6  Sound level: 6 sones"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Motor input power: not more than 0.75 hp.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "0.599 hp vs max 0.75 hp",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Motor input power: not more than 0.75 hp.",
+     "L7  Motor input power: 447 W [= 0.599 hp]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Motor type: EC motor.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'EC motor' vs required 'EC motor'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Motor type: EC motor.",
+     "L8  Motor type: EC motor"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Certification: AMCA sound and air.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'AMCA sound and air' vs required 'AMCA sound and air'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Certification: AMCA sound and air.",
+     "L9  Certification: AMCA sound and air"
+    ]
+   }
+  ]
+ },
+ "SUB-028": {
+  "section": "23 34 00",
+  "action": "Make Corrections Noted",
+  "action_rule": "one deviation",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.2"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Airflow: not less than 1,500 cfm at 0.5 in. wg external static pressure.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "1,875 cfm vs min 1,500 cfm",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Airflow: not less than 1,500 cfm at 0.5 in. wg external static pressure.",
+     "L4  Airflow: 885 L/s [= 1,875 cfm] at 125 Pa [= 0.502 in. wg]"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "External static pressure: not less than 0.5 in. wg.",
+    "status": "deviates",
+    "line": "L5",
+    "reason": "0.349 in. wg vs min 0.5 in. wg",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  External static pressure: not less than 0.5 in. wg.",
+     "L5  External static pressure: 87 Pa [= 0.349 in. wg]"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Sound level: not more than 6 sones.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "6 sones vs max 6 sones",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Sound level: not more than 6 sones.",
+     "L6  Sound level: 6 sones"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Motor input power: not more than 0.75 hp.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "0.45 hp vs max 0.75 hp",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Motor input power: not more than 0.75 hp.",
+     "L7  Motor input power: 0.45 hp"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Motor type: EC motor.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'EC motor' vs required 'EC motor'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Motor type: EC motor.",
+     "L8  Motor type: EC motor"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Certification: AMCA sound and air.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'AMCA sound and air' vs required 'AMCA sound and air'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Certification: AMCA sound and air.",
+     "L9  Certification: AMCA sound and air"
+    ]
+   }
+  ]
+ },
+ "SUB-029": {
+  "section": "26 51 19",
+  "action": "Rejected",
+  "action_rule": "deviation from a life-safety requirement",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.3.A.1"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Efficacy: not less than 110 lm/W.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "121 lm/W vs min 110 lm/W",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Efficacy: not less than 110 lm/W.",
+     "L4  Efficacy: 121 lm/W"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "CRI: not less than CRI 90.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "90 CRI vs min 90 CRI",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  CRI: not less than CRI 90.",
+     "L5  CRI: CRI 90"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Correlated color temperature: 3,500 K.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "3,500 K vs eq 3,500 K",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Correlated color temperature: 3,500 K.",
+     "L6  Correlated color temperature: 3,500 K"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Rated life L70: not less than 60,000 hours.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "60,000 hr vs min 60,000 hr",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Rated life L70: not less than 60,000 hours [= 3,600,000 min].",
+     "L7  Rated life L70: 60,000 hours [= 3,600,000 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Dimming driver: 0-10 V.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'0-10 V' vs required '0-10 V'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Dimming driver: 0-10 V.",
+     "L8  Dimming driver: 0-10 V"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Listing: UL 1598 damp location.",
+    "status": "deviates",
+    "line": "L9",
+    "reason": "'UL 1598 dry location only' vs required 'UL 1598 damp location'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Listing: UL 1598 damp location.",
+     "L9  Listing: UL 1598 dry location only"
+    ]
+   }
+  ]
+ },
+ "SUB-030": {
+  "section": "26 51 19",
+  "action": "No Exceptions Taken",
+  "action_rule": "all requirements shown and complying",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Efficacy: not less than 110 lm/W.",
+    "status": "complies",
+    "line": "L4",
+    "reason": "110 lm/W vs min 110 lm/W",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Efficacy: not less than 110 lm/W.",
+     "L4  Efficacy: 110 lm/W"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "CRI: not less than CRI 90.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "112.5 CRI vs min 90 CRI",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  CRI: not less than CRI 90.",
+     "L5  CRI: CRI 112.5"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Correlated color temperature: 3,500 K.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "3,500 K vs eq 3,500 K",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Correlated color temperature: 3,500 K.",
+     "L6  Correlated color temperature: 3,500 K"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Rated life L70: not less than 60,000 hours.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "60,000 hr vs min 60,000 hr",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Rated life L70: not less than 60,000 hours [= 3,600,000 min].",
+     "L7  Rated life L70: 60,000 hours [= 3,600,000 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Dimming driver: 0-10 V.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'0-10 V' vs required '0-10 V'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Dimming driver: 0-10 V.",
+     "L8  Dimming driver: 0-10 V"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Listing: UL 1598 damp location.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'UL 1598 damp location' vs required 'UL 1598 damp location'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Listing: UL 1598 damp location.",
+     "L9  Listing: UL 1598 damp location"
+    ]
+   }
+  ]
+ },
+ "SUB-031": {
+  "section": "26 51 19",
+  "action": "Make Corrections Noted",
+  "action_rule": "one deviation",
+  "signed": false,
+  "architect_comment": "Holding: waiting on the lighting designer's view of the 4000 K alternate.",
+  "deviations": [
+   "2.2.A.1"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Efficacy: not less than 110 lm/W.",
+    "status": "deviates",
+    "line": "L4",
+    "reason": "88 lm/W vs min 110 lm/W",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Efficacy: not less than 110 lm/W.",
+     "L4  Efficacy: 88 lm/W"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "CRI: not less than CRI 90.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "90 CRI vs min 90 CRI",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  CRI: not less than CRI 90.",
+     "L5  CRI: CRI 90"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Correlated color temperature: 3,500 K.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "3,500 K vs eq 3,500 K",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Correlated color temperature: 3,500 K.",
+     "L6  Correlated color temperature: 3,500 K"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Rated life L70: not less than 60,000 hours.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "75,000 hr vs min 60,000 hr",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Rated life L70: not less than 60,000 hours [= 3,600,000 min].",
+     "L7  Rated life L70: 75,000 hours [= 4,500,000 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Dimming driver: 0-10 V.",
+    "status": "complies",
+    "line": "L8",
+    "reason": "'0-10 V' vs required '0-10 V'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Dimming driver: 0-10 V.",
+     "L8  Dimming driver: 0-10 V"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Listing: UL 1598 damp location.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'UL 1598 damp location' vs required 'UL 1598 damp location'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Listing: UL 1598 damp location.",
+     "L9  Listing: UL 1598 damp location"
+    ]
+   }
+  ]
+ },
+ "SUB-032": {
+  "section": "26 51 19",
+  "action": "Revise and Resubmit",
+  "action_rule": "two or more deviations",
+  "signed": true,
+  "architect_comment": "",
+  "deviations": [
+   "2.2.A.1",
+   "2.2.A.5"
+  ],
+  "not_shown": [],
+  "findings": [
+   {
+    "para": "2.2.A.1",
+    "requirement": "Efficacy: not less than 110 lm/W.",
+    "status": "deviates",
+    "line": "L4",
+    "reason": "77 lm/W vs min 110 lm/W",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.1  Efficacy: not less than 110 lm/W.",
+     "L4  Efficacy: 77 lm/W"
+    ]
+   },
+   {
+    "para": "2.2.A.2",
+    "requirement": "CRI: not less than CRI 90.",
+    "status": "complies",
+    "line": "L5",
+    "reason": "90 CRI vs min 90 CRI",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.2  CRI: not less than CRI 90.",
+     "L5  CRI: CRI 90"
+    ]
+   },
+   {
+    "para": "2.2.A.3",
+    "requirement": "Correlated color temperature: 3,500 K.",
+    "status": "complies",
+    "line": "L6",
+    "reason": "3,500 K vs eq 3,500 K",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.3  Correlated color temperature: 3,500 K.",
+     "L6  Correlated color temperature: 3,500 K"
+    ]
+   },
+   {
+    "para": "2.2.A.4",
+    "requirement": "Rated life L70: not less than 60,000 hours.",
+    "status": "complies",
+    "line": "L7",
+    "reason": "60,000 hr vs min 60,000 hr",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.4  Rated life L70: not less than 60,000 hours [= 3,600,000 min].",
+     "L7  Rated life L70: 60,000 hours [= 3,600,000 min]"
+    ]
+   },
+   {
+    "para": "2.2.A.5",
+    "requirement": "Dimming driver: 0-10 V.",
+    "status": "deviates",
+    "line": "L8",
+    "reason": "'non-dimming' vs required '0-10 V'",
+    "life_safety": false,
+    "cited": true,
+    "citations": [
+     "2.2.A.5  Dimming driver: 0-10 V.",
+     "L8  Dimming driver: non-dimming"
+    ]
+   },
+   {
+    "para": "2.3.A.1",
+    "requirement": "Listing: UL 1598 damp location.",
+    "status": "complies",
+    "line": "L9",
+    "reason": "'UL 1598 damp location' vs required 'UL 1598 damp location'",
+    "life_safety": true,
+    "cited": true,
+    "citations": [
+     "2.3.A.1  Listing: UL 1598 damp location.",
+     "L9  Listing: UL 1598 damp location"
+    ]
+   }
+  ]
+ }
+}

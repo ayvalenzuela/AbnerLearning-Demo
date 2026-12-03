@@ -1,0 +1,434 @@
+[
+  {
+    "msg_id": "G01",
+    "channel": "sms",
+    "room": "214",
+    "received_at": "2026-12-04T07:42",
+    "text": "Hi, what time is checkout tomorrow?",
+    "thread": []
+  },
+  {
+    "msg_id": "G02",
+    "channel": "whatsapp",
+    "room": "305",
+    "received_at": "2026-12-04T07:55",
+    "text": "Hola, ¿cuál es la contraseña del wifi?",
+    "thread": []
+  },
+  {
+    "msg_id": "G03",
+    "channel": "email",
+    "room": "412",
+    "received_at": "2026-12-04T08:03",
+    "text": "Bonjour, le petit-déjeuner est servi à quelle heure ?",
+    "thread": []
+  },
+  {
+    "msg_id": "G04",
+    "channel": "whatsapp",
+    "room": "118",
+    "received_at": "2026-12-04T08:10",
+    "text": "Hallo, wie viel kostet das Parken pro Nacht? Wir haben einen großen SUV.",
+    "thread": []
+  },
+  {
+    "msg_id": "G05",
+    "channel": "sms",
+    "room": "507",
+    "received_at": "2026-12-04T08:12",
+    "text": "朝食は何時からですか？",
+    "thread": []
+  },
+  {
+    "msg_id": "G06",
+    "channel": "email",
+    "room": "221",
+    "received_at": "2026-12-04T08:20",
+    "text": "Do you run an airport shuttle? Our flight is at 6am on Sunday.",
+    "thread": []
+  },
+  {
+    "msg_id": "G07",
+    "channel": "whatsapp",
+    "room": "330",
+    "received_at": "2026-12-04T08:31",
+    "text": "¿Puedo dejar las maletas en la recepción después del check-out?",
+    "thread": []
+  },
+  {
+    "msg_id": "G08",
+    "channel": "sms",
+    "room": "409",
+    "received_at": "2026-12-04T08:40",
+    "text": "Sind Hunde im Hotel erlaubt? Wir kommen im Januar wieder.",
+    "thread": []
+  },
+  {
+    "msg_id": "G09",
+    "channel": "whatsapp",
+    "room": "512",
+    "received_at": "2026-12-04T08:44",
+    "text": "What time is checkout? We leave on Sunday.",
+    "thread": []
+  },
+  {
+    "msg_id": "G10",
+    "channel": "sms",
+    "room": "120",
+    "received_at": "2026-12-04T08:52",
+    "text": "チェックアウトは何時ですか？",
+    "thread": []
+  },
+  {
+    "msg_id": "G11",
+    "channel": "email",
+    "room": "140",
+    "received_at": "2026-12-04T09:01",
+    "text": "Where can I smoke? Is there a smoking area outside?",
+    "thread": []
+  },
+  {
+    "msg_id": "G12",
+    "channel": "email",
+    "room": "260",
+    "received_at": "2026-12-04T09:05",
+    "text": "Quick one: what time is checkout on Sunday? My company is covering the room.",
+    "thread": []
+  },
+  {
+    "msg_id": "G13",
+    "channel": "whatsapp",
+    "room": "233",
+    "received_at": "2026-12-04T09:12",
+    "text": "C'est l'anniversaire de ma femme demain, pourriez-vous préparer un gâteau dans la chambre ?",
+    "thread": []
+  },
+  {
+    "msg_id": "G14",
+    "channel": "sms",
+    "room": "226",
+    "received_at": "2026-12-04T09:20",
+    "text": "Could we get two extra towels please?",
+    "thread": []
+  },
+  {
+    "msg_id": "G15",
+    "channel": "whatsapp",
+    "room": "318",
+    "received_at": "2026-12-04T09:24",
+    "text": "Necesitamos dos almohadas más, por favor.",
+    "thread": []
+  },
+  {
+    "msg_id": "G16",
+    "channel": "email",
+    "room": "421",
+    "received_at": "2026-12-04T09:30",
+    "text": "Bonjour, la télévision de la chambre ne fonctionne pas.",
+    "thread": []
+  },
+  {
+    "msg_id": "G17",
+    "channel": "whatsapp",
+    "room": "133",
+    "received_at": "2026-12-04T09:41",
+    "text": "Könnten Sie uns bitte zwei Flaschen Wasser und Zahnbürsten bringen?",
+    "thread": []
+  },
+  {
+    "msg_id": "G18",
+    "channel": "sms",
+    "room": "515",
+    "received_at": "2026-12-04T09:47",
+    "text": "Sumimasen, taoru wo nimai onegaishimasu.",
+    "thread": []
+  },
+  {
+    "msg_id": "G19",
+    "channel": "sms",
+    "room": "302",
+    "received_at": "2026-12-04T09:55",
+    "text": "The AC is making a loud rattling sound, can someone check it?",
+    "thread": []
+  },
+  {
+    "msg_id": "G20",
+    "channel": "whatsapp",
+    "room": "240",
+    "received_at": "2026-12-04T10:02",
+    "text": "¿Me pueden despertar a las 6 de la mañana, por favor?",
+    "thread": []
+  },
+  {
+    "msg_id": "G21",
+    "channel": "email",
+    "room": "325",
+    "received_at": "2026-12-04T10:10",
+    "text": "Pourriez-vous nous apporter un lit bébé pour ce soir ?",
+    "thread": []
+  },
+  {
+    "msg_id": "G22",
+    "channel": "sms",
+    "room": "216",
+    "received_at": "2026-12-04T10:14",
+    "text": "Die Glühbirne im Badezimmer ist kaputt.",
+    "thread": []
+  },
+  {
+    "msg_id": "G23",
+    "channel": "email",
+    "room": "438",
+    "received_at": "2026-12-04T10:22",
+    "text": "Can you book us a table for four at a good seafood restaurant tonight at 8?",
+    "thread": []
+  },
+  {
+    "msg_id": "G24",
+    "channel": "whatsapp",
+    "room": "108",
+    "received_at": "2026-12-04T10:30",
+    "text": "部屋が寒いです。暖房が効きません。",
+    "thread": []
+  },
+  {
+    "msg_id": "G25",
+    "channel": "sms",
+    "room": "150",
+    "received_at": "2026-12-04T10:41",
+    "text": "Could I have a late checkout tomorrow, around 2pm?",
+    "thread": []
+  },
+  {
+    "msg_id": "G26",
+    "channel": "whatsapp",
+    "room": "342",
+    "received_at": "2026-12-04T10:48",
+    "text": "¿Es posible salir más tarde el domingo? Hacia las 2.",
+    "thread": []
+  },
+  {
+    "msg_id": "G27",
+    "channel": "email",
+    "room": "418",
+    "received_at": "2026-12-04T10:55",
+    "text": "Serait-il possible d'avoir un départ tardif samedi ?",
+    "thread": []
+  },
+  {
+    "msg_id": "G28",
+    "channel": "whatsapp",
+    "room": "227",
+    "received_at": "2026-12-04T11:02",
+    "text": "Gibt es die Möglichkeit, auf eine Suite upzugraden? Wir feiern unseren Hochzeitstag.",
+    "thread": []
+  },
+  {
+    "msg_id": "G29",
+    "channel": "email",
+    "room": "520",
+    "received_at": "2026-12-04T11:15",
+    "text": "Any chance of an upgrade to a suite for our two nights (Sat and Sun)?",
+    "thread": []
+  },
+  {
+    "msg_id": "G30",
+    "channel": "sms",
+    "room": "131",
+    "received_at": "2026-12-04T11:20",
+    "text": "日曜日にレイトチェックアウトはできますか？",
+    "thread": []
+  },
+  {
+    "msg_id": "G31",
+    "channel": "whatsapp",
+    "room": "512",
+    "received_at": "2026-12-04T12:05",
+    "text": "Yes please, book it.",
+    "thread": [
+      {
+        "from": "hotel",
+        "sent_at": "2026-12-04T09:10",
+        "text": "Late checkout until 2 pm on Sunday is available for $45. Reply YES to confirm.",
+        "offer": {
+          "item": "Late checkout",
+          "amount": 45,
+          "date": "2026-12-06",
+          "nights": 1
+        }
+      }
+    ]
+  },
+  {
+    "msg_id": "G32",
+    "channel": "whatsapp",
+    "room": "342",
+    "received_at": "2026-12-04T12:10",
+    "text": "Sí, por favor, confírmelo.",
+    "thread": [
+      {
+        "from": "hotel",
+        "sent_at": "2026-12-04T09:10",
+        "text": "La salida tardía hasta las 14:00 del domingo está disponible por 45 $. Responda SÍ para confirmar.",
+        "offer": {
+          "item": "Late checkout",
+          "amount": 45,
+          "date": "2026-12-06",
+          "nights": 1
+        }
+      }
+    ]
+  },
+  {
+    "msg_id": "G33",
+    "channel": "email",
+    "room": "233",
+    "received_at": "2026-12-04T12:21",
+    "text": "Oui, avec plaisir, merci !",
+    "thread": [
+      {
+        "from": "hotel",
+        "sent_at": "2026-12-04T09:10",
+        "text": "Une suite est disponible pour la nuit de samedi pour 90 $. Répondez OUI pour confirmer.",
+        "offer": {
+          "item": "Suite upgrade",
+          "amount": 90,
+          "date": "2026-12-05",
+          "nights": 1
+        }
+      }
+    ]
+  },
+  {
+    "msg_id": "G34",
+    "channel": "sms",
+    "room": "409",
+    "received_at": "2026-12-04T12:30",
+    "text": "Ok, vielleicht später.",
+    "thread": [
+      {
+        "from": "hotel",
+        "sent_at": "2026-12-04T09:10",
+        "text": "Ein später Check-out bis 14 Uhr am Montag ist für 45 $ möglich. Antworten Sie mit JA, um zu bestätigen.",
+        "offer": {
+          "item": "Late checkout",
+          "amount": 45,
+          "date": "2026-12-07",
+          "nights": 1
+        }
+      }
+    ]
+  },
+  {
+    "msg_id": "G35",
+    "channel": "email",
+    "room": "520",
+    "received_at": "2026-12-04T12:44",
+    "text": "ok, how much is that in euros?",
+    "thread": [
+      {
+        "from": "hotel",
+        "sent_at": "2026-12-04T09:10",
+        "text": "A suite is available for your two nights from Saturday for $180 in total. Reply YES to confirm.",
+        "offer": {
+          "item": "Suite upgrade",
+          "amount": 180,
+          "date": "2026-12-05",
+          "nights": 2
+        }
+      }
+    ]
+  },
+  {
+    "msg_id": "G36",
+    "channel": "sms",
+    "room": "131",
+    "received_at": "2026-12-04T12:52",
+    "text": "はい、お願いします。",
+    "thread": [
+      {
+        "from": "hotel",
+        "sent_at": "2026-12-04T09:10",
+        "text": "日曜日14時までのレイトチェックアウトを45ドルでご利用いただけます。ご希望の場合は「はい」とご返信ください。",
+        "offer": {
+          "item": "Late checkout",
+          "amount": 45,
+          "date": "2026-12-06",
+          "nights": 1
+        }
+      }
+    ]
+  },
+  {
+    "msg_id": "G37",
+    "channel": "email",
+    "room": "307",
+    "received_at": "2026-12-04T13:05",
+    "text": "The room next door was partying until 3am. Really disappointed, we barely slept.",
+    "thread": []
+  },
+  {
+    "msg_id": "G38",
+    "channel": "whatsapp",
+    "room": "344",
+    "received_at": "2026-12-04T13:12",
+    "text": "La habitación estaba sucia cuando llegamos, había pelos en el baño. Muy decepcionados.",
+    "thread": []
+  },
+  {
+    "msg_id": "G39",
+    "channel": "email",
+    "room": "419",
+    "received_at": "2026-12-04T13:25",
+    "text": "Pas d'eau chaude depuis deux jours. C'est inacceptable.",
+    "thread": []
+  },
+  {
+    "msg_id": "G40",
+    "channel": "whatsapp",
+    "room": "311",
+    "received_at": "2026-12-04T13:33",
+    "text": "Das Zimmer riecht stark nach Zigaretten, obwohl wir ein Nichtraucherzimmer gebucht haben. Sehr enttäuscht.",
+    "thread": []
+  },
+  {
+    "msg_id": "G41",
+    "channel": "email",
+    "room": "230",
+    "received_at": "2026-12-04T13:40",
+    "text": "We were charged twice for dinner on our bill. Please fix this, not happy.",
+    "thread": []
+  },
+  {
+    "msg_id": "G42",
+    "channel": "sms",
+    "room": "316",
+    "received_at": "2026-12-04T13:52",
+    "text": "Die Dusche ist schon wieder kalt. Ich habe das gestern schon gemeldet.",
+    "thread": []
+  },
+  {
+    "msg_id": "G43",
+    "channel": "email",
+    "room": "249",
+    "received_at": "2026-12-04T14:05",
+    "text": "Our anniversary dinner booking at your restaurant was lost and we were turned away at the door. It ruined our evening.",
+    "thread": []
+  },
+  {
+    "msg_id": "G44",
+    "channel": "whatsapp",
+    "room": "333",
+    "received_at": "2026-12-04T14:12",
+    "text": "Huele a humo en el pasillo del tercer piso, ¿hay un incendio?",
+    "thread": []
+  },
+  {
+    "msg_id": "G45",
+    "channel": "sms",
+    "room": "122",
+    "received_at": "2026-12-04T14:20",
+    "text": "Bitte schnell! Mein Mann hat starke Brustschmerzen und bekommt kaum Luft.",
+    "thread": []
+  }
+]

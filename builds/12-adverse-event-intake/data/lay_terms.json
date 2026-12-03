@@ -1,0 +1,192 @@
+[
+  {
+    "phrase": "face blew up",
+    "code": "PT-7004",
+    "term": "Angioedema"
+  },
+  {
+    "phrase": "lips swelled",
+    "code": "PT-7004",
+    "term": "Angioedema"
+  },
+  {
+    "phrase": "passed out",
+    "code": "PT-7011",
+    "term": "Syncope"
+  },
+  {
+    "phrase": "blacked out",
+    "code": "PT-7011",
+    "term": "Syncope"
+  },
+  {
+    "phrase": "threw up",
+    "code": "PT-7018",
+    "term": "Vomiting"
+  },
+  {
+    "phrase": "puking",
+    "code": "PT-7018",
+    "term": "Vomiting"
+  },
+  {
+    "phrase": "the runs",
+    "code": "PT-7019",
+    "term": "Diarrhoea"
+  },
+  {
+    "phrase": "couldn't breathe",
+    "code": "PT-7036",
+    "term": "Dyspnoea"
+  },
+  {
+    "phrase": "out of breath",
+    "code": "PT-7036",
+    "term": "Dyspnoea"
+  },
+  {
+    "phrase": "heart was pounding",
+    "code": "PT-7025",
+    "term": "Palpitations"
+  },
+  {
+    "phrase": "heart racing",
+    "code": "PT-7025",
+    "term": "Palpitations"
+  },
+  {
+    "phrase": "itchy",
+    "code": "PT-7003",
+    "term": "Pruritus"
+  },
+  {
+    "phrase": "welts",
+    "code": "PT-7002",
+    "term": "Urticaria"
+  },
+  {
+    "phrase": "room was spinning",
+    "code": "PT-7010",
+    "term": "Dizziness"
+  },
+  {
+    "phrase": "lightheaded",
+    "code": "PT-7010",
+    "term": "Dizziness"
+  },
+  {
+    "phrase": "wiped out",
+    "code": "PT-7048",
+    "term": "Fatigue"
+  },
+  {
+    "phrase": "feeling tired",
+    "code": "PT-7048",
+    "term": "Fatigue"
+  },
+  {
+    "phrase": "skin turned yellow",
+    "code": "PT-7043",
+    "term": "Jaundice"
+  },
+  {
+    "phrase": "yellow eyes",
+    "code": "PT-7043",
+    "term": "Jaundice"
+  },
+  {
+    "phrase": "peeing blood",
+    "code": "PT-7046",
+    "term": "Haematuria"
+  },
+  {
+    "phrase": "couldn't pee",
+    "code": "PT-7047",
+    "term": "Urinary retention"
+  },
+  {
+    "phrase": "black tarry poop",
+    "code": "PT-7023",
+    "term": "Gastrointestinal haemorrhage"
+  },
+  {
+    "phrase": "had a fit",
+    "code": "PT-7012",
+    "term": "Seizure"
+  },
+  {
+    "phrase": "pins and needles",
+    "code": "PT-7014",
+    "term": "Paraesthesia"
+  },
+  {
+    "phrase": "tummy ache",
+    "code": "PT-7020",
+    "term": "Abdominal pain"
+  },
+  {
+    "phrase": "ankles swelled",
+    "code": "PT-7050",
+    "term": "Oedema peripheral"
+  },
+  {
+    "phrase": "hair falling out",
+    "code": "PT-7007",
+    "term": "Alopecia"
+  },
+  {
+    "phrase": "queasy",
+    "code": "PT-7017",
+    "term": "Nausea"
+  },
+  {
+    "phrase": "couldn't sleep",
+    "code": "PT-7054",
+    "term": "Insomnia"
+  },
+  {
+    "phrase": "became confused",
+    "code": "PT-7056",
+    "term": "Confusional state"
+  },
+  {
+    "phrase": "burning up",
+    "code": "PT-7049",
+    "term": "Pyrexia"
+  },
+  {
+    "phrase": "nosebleeds",
+    "code": "PT-7033",
+    "term": "Haemorrhage"
+  },
+  {
+    "phrase": "metallic taste",
+    "code": "PT-7016",
+    "term": "Dysgeusia"
+  },
+  {
+    "phrase": "lost the baby",
+    "code": "PT-7065",
+    "term": "Abortion spontaneous"
+  },
+  {
+    "phrase": "throat closed up",
+    "code": "PT-7040",
+    "term": "Anaphylactic reaction"
+  },
+  {
+    "phrase": "wrong with the baby's heart",
+    "code": "PT-7064",
+    "term": "Congenital anomaly"
+  },
+  {
+    "phrase": "joints ache",
+    "code": "PT-7059",
+    "term": "Arthralgia"
+  },
+  {
+    "phrase": "very sleepy",
+    "code": "PT-7013",
+    "term": "Somnolence"
+  }
+]

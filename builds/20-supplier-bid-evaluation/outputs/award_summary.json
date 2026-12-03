@@ -1,0 +1,341 @@
+{
+  "RFP-26-01": {
+    "approved_award": "01-S2",
+    "supplier": "Hydrolux Metering",
+    "approved_by": "Renata Solberg, Procurement Lead (fictional)",
+    "ranking": [
+      {
+        "supplier_id": "01-S2",
+        "name": "Hydrolux Metering",
+        "total": 95.5,
+        "tco": 5999247,
+        "scores": {
+          "technical": 10.0,
+          "delivery": 8.0,
+          "risk": 10.0,
+          "esg": 10.0,
+          "price_tco": 9.5
+        }
+      },
+      {
+        "supplier_id": "01-S3",
+        "name": "Clearflow Instruments",
+        "total": 83.5,
+        "tco": 6040542,
+        "scores": {
+          "technical": 8.0,
+          "delivery": 10.0,
+          "risk": 8.0,
+          "esg": 4.0,
+          "price_tco": 9.5
+        }
+      },
+      {
+        "supplier_id": "01-S1",
+        "name": "AquaTrace Meters",
+        "total": 81.9,
+        "tco": 6144000,
+        "scores": {
+          "technical": 8.0,
+          "delivery": 8.0,
+          "risk": 8.0,
+          "esg": 6.0,
+          "price_tco": 9.3
+        }
+      },
+      {
+        "supplier_id": "01-S7",
+        "name": "Tessel Hydro",
+        "total": 80.8,
+        "tco": 5940367,
+        "scores": {
+          "technical": 8.0,
+          "delivery": 8.0,
+          "risk": 6.0,
+          "esg": 6.0,
+          "price_tco": 9.6
+        }
+      },
+      {
+        "supplier_id": "01-S8",
+        "name": "Brookmark Devices",
+        "total": 74.6,
+        "tco": 6214000,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 8.0,
+          "risk": 8.0,
+          "esg": 6.0,
+          "price_tco": 9.2
+        }
+      },
+      {
+        "supplier_id": "01-S4",
+        "name": "Meridale Water Tech",
+        "total": 68.5,
+        "tco": 5716000,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 5.0,
+          "risk": 6.0,
+          "esg": 4.0,
+          "price_tco": 10.0
+        }
+      },
+      {
+        "supplier_id": "01-S5",
+        "name": "Pellucid Metering Co.",
+        "total": 63.8,
+        "tco": 6294729,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 5.0,
+          "risk": 6.0,
+          "esg": 2.0,
+          "price_tco": 9.1
+        }
+      },
+      {
+        "supplier_id": "01-S6",
+        "name": "Rivulet Systems",
+        "total": 55.2,
+        "tco": 7248000,
+        "scores": {
+          "technical": 4.0,
+          "delivery": 5.0,
+          "risk": 6.0,
+          "esg": 4.0,
+          "price_tco": 7.9
+        }
+      }
+    ],
+    "rationale": "Hydrolux Metering has the highest weighted total, 95.5 of 100, 12.0 points ahead of Clearflow Instruments (83.5). It is clearly stronger on technical fit, risk and compliance, environment, social, governance. It is weaker on delivery and capacity. Its total cost of ownership is $5,999,247 (rank 3 of 8), $41,295 less than Clearflow Instruments.",
+    "conditions": []
+  },
+  "RFP-26-02": {
+    "approved_award": "02-S3",
+    "supplier": "Corvane Telematics",
+    "approved_by": "Renata Solberg, Procurement Lead (fictional)",
+    "ranking": [
+      {
+        "supplier_id": "02-S3",
+        "name": "Corvane Telematics",
+        "total": 90.1,
+        "tco": 955700,
+        "scores": {
+          "technical": 10.0,
+          "delivery": 8.0,
+          "risk": 8.0,
+          "esg": 6.0,
+          "price_tco": 9.7
+        }
+      },
+      {
+        "supplier_id": "02-S4",
+        "name": "Roadlake Data",
+        "total": 83.8,
+        "tco": 967285,
+        "scores": {
+          "technical": 8.0,
+          "delivery": 10.0,
+          "risk": 6.0,
+          "esg": 6.0,
+          "price_tco": 9.6
+        }
+      },
+      {
+        "supplier_id": "02-S6",
+        "name": "Northarc Mobility",
+        "total": 77.6,
+        "tco": 1070139,
+        "scores": {
+          "technical": 8.0,
+          "delivery": 5.0,
+          "risk": 8.0,
+          "esg": 8.0,
+          "price_tco": 8.7
+        }
+      },
+      {
+        "supplier_id": "02-S5",
+        "name": "Pathgrid Inc.",
+        "total": 75.0,
+        "tco": 926051,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 8.0,
+          "risk": 4.0,
+          "esg": 8.0,
+          "price_tco": 10.0
+        }
+      },
+      {
+        "supplier_id": "02-S1",
+        "name": "Fleetmere Tracking",
+        "total": 73.5,
+        "tco": 979463,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 8.0,
+          "risk": 8.0,
+          "esg": 4.0,
+          "price_tco": 9.5
+        }
+      },
+      {
+        "supplier_id": "02-S2",
+        "name": "Lumora Fleet Systems",
+        "total": 67.0,
+        "tco": 976500,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 5.0,
+          "risk": 6.0,
+          "esg": 4.0,
+          "price_tco": 9.5
+        }
+      },
+      {
+        "supplier_id": "02-S8",
+        "name": "Kestrel Fleet Labs",
+        "total": 63.3,
+        "tco": 1022650,
+        "scores": {
+          "technical": 4.0,
+          "delivery": 8.0,
+          "risk": 4.0,
+          "esg": 6.0,
+          "price_tco": 9.1
+        }
+      },
+      {
+        "supplier_id": "02-S7",
+        "name": "Telvane Systems",
+        "total": 60.8,
+        "tco": 966569,
+        "scores": {
+          "technical": 4.0,
+          "delivery": 8.0,
+          "risk": 4.0,
+          "esg": 2.0,
+          "price_tco": 9.6
+        }
+      }
+    ],
+    "rationale": "Corvane Telematics has the highest weighted total, 90.1 of 100, 6.3 points ahead of Roadlake Data (83.8). It is clearly stronger on technical fit, risk and compliance. It is weaker on delivery and capacity. Its total cost of ownership is $955,700 (rank 2 of 8), $11,585 less than Roadlake Data.",
+    "conditions": []
+  },
+  "RFP-26-03": {
+    "approved_award": "03-S2",
+    "supplier": "Duravale Castings",
+    "approved_by": "Renata Solberg, Procurement Lead (fictional)",
+    "ranking": [
+      {
+        "supplier_id": "03-S2",
+        "name": "Duravale Castings",
+        "total": 91.0,
+        "tco": 5768400,
+        "scores": {
+          "technical": 10.0,
+          "delivery": 8.0,
+          "risk": 8.0,
+          "esg": 6.0,
+          "price_tco": 10.0
+        }
+      },
+      {
+        "supplier_id": "03-S6",
+        "name": "Marlow & Pike Industrial",
+        "total": 83.2,
+        "tco": 6879437,
+        "scores": {
+          "technical": 8.0,
+          "delivery": 8.0,
+          "risk": 10.0,
+          "esg": 8.0,
+          "price_tco": 8.4
+        }
+      },
+      {
+        "supplier_id": "03-S1",
+        "name": "Ironbridge Valve Co.",
+        "total": 79.9,
+        "tco": 6169600,
+        "scores": {
+          "technical": 8.0,
+          "delivery": 8.0,
+          "risk": 8.0,
+          "esg": 4.0,
+          "price_tco": 9.3
+        }
+      },
+      {
+        "supplier_id": "03-S4",
+        "name": "Hollowell Foundry",
+        "total": 77.4,
+        "tco": 5894884,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 10.0,
+          "risk": 8.0,
+          "esg": 4.0,
+          "price_tco": 9.8
+        }
+      },
+      {
+        "supplier_id": "03-S8",
+        "name": "Ridgeback Fittings",
+        "total": 73.0,
+        "tco": 5783597,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 8.0,
+          "risk": 6.0,
+          "esg": 4.0,
+          "price_tco": 10.0
+        }
+      },
+      {
+        "supplier_id": "03-S5",
+        "name": "Granitek Valves",
+        "total": 72.0,
+        "tco": 6067676,
+        "scores": {
+          "technical": 8.0,
+          "delivery": 5.0,
+          "risk": 6.0,
+          "esg": 2.0,
+          "price_tco": 9.5
+        }
+      },
+      {
+        "supplier_id": "03-S7",
+        "name": "Castellan Waterworks",
+        "total": 70.5,
+        "tco": 5778000,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 5.0,
+          "risk": 6.0,
+          "esg": 6.0,
+          "price_tco": 10.0
+        }
+      },
+      {
+        "supplier_id": "03-S3",
+        "name": "Severn Flow Control",
+        "total": 67.6,
+        "tco": 5925200,
+        "scores": {
+          "technical": 6.0,
+          "delivery": 5.0,
+          "risk": 6.0,
+          "esg": 4.0,
+          "price_tco": 9.7
+        }
+      }
+    ],
+    "rationale": "Duravale Castings has the highest weighted total, 91.0 of 100, 7.8 points ahead of Marlow & Pike Industrial (83.2). It is clearly stronger on technical fit. It is weaker on risk and compliance, environment, social, governance. Its total cost of ownership is $5,768,400 (rank 1 of 8), $1,111,037 less than Marlow & Pike Industrial.",
+    "conditions": []
+  }
+}

@@ -1,0 +1,735 @@
+{
+  "cards": {
+    "SOC-02": {
+      "channel": "#soc-containment",
+      "text": "SOC-02: containment needs approval",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "SOC-02 - HIGH - containment needs approval"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*4 alerts on svc_reporting, MKT-WS-14: T1048 Exfiltration Over Alternative Protocol, T1053.005 Scheduled Task/Job, T1071.004 Application Layer Protocol, T1087.002 Account Discovery*"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Timeline*\n```11-30 10:12  ALR-1010  MKT-WS-14   T1087.002  malicious\n11-30 22:30  ALR-1011  MKT-WS-14   T1071.004  malicious\n12-01 09:05  ALR-1012  MKT-WS-14   T1053.005  malicious\n12-01 21:50  ALR-1013  MKT-WS-14   T1048      malicious```"
+          }
+        },
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": "ATT&CK: T1048, T1053.005, T1071.004, T1087.002"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*block_domain* `telemetry-metrics.example` via DNS filter\n_ALR-1011: T1071.004 Application Layer Protocol: DNS_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-02|block_domain|telemetry-metrics.example",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-02|block_domain|telemetry-metrics.example",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-02|block_domain|telemetry-metrics.example",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*isolate_host* `MKT-WS-14` via EDR\n_ALR-1012: T1053.005 Scheduled Task/Job: Scheduled Task_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-02|isolate_host|MKT-WS-14",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-02|isolate_host|MKT-WS-14",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-02|isolate_host|MKT-WS-14",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "SOC-03": {
+      "channel": "#soc-containment",
+      "text": "SOC-03: containment needs approval",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "SOC-03 - HIGH - containment needs approval"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*2 alerts on t.walsh, M365-TENANT: T1078 Valid Accounts, T1114.003 Email Collection*"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Timeline*\n```11-30 14:40  ALR-1004  M365-TENANT T1078      malicious\n11-30 14:52  ALR-1005  M365-TENANT T1114.003  malicious```"
+          }
+        },
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": "ATT&CK: T1078, T1114.003"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*disable_account* `t.walsh` via identity provider\n_ALR-1004: T1078 Valid Accounts_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-03|disable_account|t.walsh",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-03|disable_account|t.walsh",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-03|disable_account|t.walsh",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*revoke_sessions* `t.walsh` via identity provider\n_ALR-1004: T1078 Valid Accounts_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-03|revoke_sessions|t.walsh",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-03|revoke_sessions|t.walsh",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-03|revoke_sessions|t.walsh",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*remove_mail_rule* `MR-88213` via M365\n_ALR-1005: T1114.003 Email Collection: Email Forwarding Rule_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-03|remove_mail_rule|MR-88213",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-03|remove_mail_rule|MR-88213",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-03|remove_mail_rule|MR-88213",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "SOC-05": {
+      "channel": "#soc-containment",
+      "text": "SOC-05: containment needs approval",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "SOC-05 - CRITICAL - containment needs approval"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*3 alerts on j.morales, FIN-WS-03, VPN-GW-01: T1078 Valid Accounts, T1110 Brute Force, T1136.001 Create Account*"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Timeline*\n```12-01 03:22  ALR-1001  VPN-GW-01   T1110      malicious\n12-01 03:27  ALR-1002  VPN-GW-01   T1078      malicious\n12-01 03:41  ALR-1003  FIN-WS-03   T1136.001  malicious```"
+          }
+        },
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": "ATT&CK: T1078, T1110, T1136.001"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*block_ip* `203.0.113.45` via firewall\n_ALR-1001: T1110 Brute Force_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-05|block_ip|203.0.113.45",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-05|block_ip|203.0.113.45",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-05|block_ip|203.0.113.45",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*disable_account* `j.morales` via identity provider\n_ALR-1002: T1078 Valid Accounts_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-05|disable_account|j.morales",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-05|disable_account|j.morales",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-05|disable_account|j.morales",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*revoke_sessions* `j.morales` via identity provider\n_ALR-1002: T1078 Valid Accounts_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-05|revoke_sessions|j.morales",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-05|revoke_sessions|j.morales",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-05|revoke_sessions|j.morales",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*disable_account* `svc_update` via EDR\n_ALR-1003: T1136.001 Create Account: Local Account_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-05|disable_account|svc_update",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-05|disable_account|svc_update",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-05|disable_account|svc_update",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "SOC-07": {
+      "channel": "#soc-containment",
+      "text": "SOC-07: containment needs approval",
+      "blocks": [
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "SOC-07 - CRITICAL - containment needs approval"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*3 alerts on a.chen, HR-WS-02: T1048 Exfiltration Over Alternative Protocol, T1059.001 Command and Scripting Interpreter, T1105 Ingress Tool Transfer*"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Timeline*\n```12-01 16:05  ALR-1006  HR-WS-02    T1059.001  malicious\n12-01 16:06  ALR-1007  HR-WS-02    T1105      malicious\n12-01 17:30  ALR-1008  HR-WS-02    T1048      malicious```"
+          }
+        },
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": "ATT&CK: T1048, T1059.001, T1105"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*isolate_host* `HR-WS-02` via EDR\n_ALR-1006: T1059.001 Command and Scripting Interpreter: PowerShell_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-07|isolate_host|HR-WS-02",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-07|isolate_host|HR-WS-02",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-07|isolate_host|HR-WS-02",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*block_domain* `cdn-updates-sync.example` via DNS filter\n_ALR-1007: T1105 Ingress Tool Transfer_"
+          }
+        },
+        {
+          "type": "actions",
+          "block_id": "SOC-07|block_domain|cdn-updates-sync.example",
+          "elements": [
+            {
+              "type": "button",
+              "action_id": "approve",
+              "style": "primary",
+              "value": "SOC-07|block_domain|cdn-updates-sync.example",
+              "text": {
+                "type": "plain_text",
+                "text": "Approve"
+              }
+            },
+            {
+              "type": "button",
+              "action_id": "reject",
+              "style": "danger",
+              "value": "SOC-07|block_domain|cdn-updates-sync.example",
+              "text": {
+                "type": "plain_text",
+                "text": "Reject"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "clicks": [
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-02|block_domain|telemetry-metrics.example",
+          "block_id": "SOC-02|block_domain|telemetry-metrics.example"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-02|isolate_host|MKT-WS-14",
+          "block_id": "SOC-02|isolate_host|MKT-WS-14"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "reject",
+          "value": "SOC-03|disable_account|t.walsh",
+          "block_id": "SOC-03|disable_account|t.walsh"
+        }
+      ],
+      "_reason": "VP is mid-trip; revoking sessions and removing the rule is enough, password reset by phone"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-03|revoke_sessions|t.walsh",
+          "block_id": "SOC-03|revoke_sessions|t.walsh"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-03|remove_mail_rule|MR-88213",
+          "block_id": "SOC-03|remove_mail_rule|MR-88213"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-05|block_ip|203.0.113.45",
+          "block_id": "SOC-05|block_ip|203.0.113.45"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-05|disable_account|j.morales",
+          "block_id": "SOC-05|disable_account|j.morales"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-05|revoke_sessions|j.morales",
+          "block_id": "SOC-05|revoke_sessions|j.morales"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-05|disable_account|svc_update",
+          "block_id": "SOC-05|disable_account|svc_update"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-07|isolate_host|HR-WS-02",
+          "block_id": "SOC-07|isolate_host|HR-WS-02"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    },
+    {
+      "type": "block_actions",
+      "user": {
+        "username": "n.obi"
+      },
+      "action_ts": "2026-12-02T08:10:00Z",
+      "actions": [
+        {
+          "action_id": "approve",
+          "value": "SOC-07|block_domain|cdn-updates-sync.example",
+          "block_id": "SOC-07|block_domain|cdn-updates-sync.example"
+        }
+      ],
+      "_reason": "Evidence matches; contain now"
+    }
+  ],
+  "approvals": {
+    "SOC-02|block_domain|telemetry-metrics.example": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-02|isolate_host|MKT-WS-14": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-03|disable_account|t.walsh": {
+      "decision": "reject",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-03|revoke_sessions|t.walsh": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-03|remove_mail_rule|MR-88213": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-05|block_ip|203.0.113.45": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-05|disable_account|j.morales": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-05|revoke_sessions|j.morales": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-05|disable_account|svc_update": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-07|isolate_host|HR-WS-02": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    },
+    "SOC-07|block_domain|cdn-updates-sync.example": {
+      "decision": "approve",
+      "by": "n.obi",
+      "at": "2026-12-02T08:10:00Z"
+    }
+  }
+}

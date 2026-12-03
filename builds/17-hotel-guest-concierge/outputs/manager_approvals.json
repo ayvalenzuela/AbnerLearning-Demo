@@ -1,0 +1,22 @@
+[
+  {
+    "msg_id": "G39",
+    "room": "419",
+    "type": "credit",
+    "proposed": 189.0,
+    "approved": 150,
+    "by": "Duty manager (simulated)",
+    "note": "Credit $150 and send the plumber first thing; the guest has two nights left.",
+    "pms": "CH-5008"
+  },
+  {
+    "msg_id": "G43",
+    "room": "249",
+    "type": "credit",
+    "proposed": 200.0,
+    "approved": 200.0,
+    "by": "Duty manager (simulated)",
+    "note": "Approve as proposed; restaurant manager to call the guest.",
+    "pms": "CH-5009"
+  }
+]

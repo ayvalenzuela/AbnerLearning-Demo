@@ -1,0 +1,15 @@
+{
+  "source": "assumption",
+  "note": "Planning estimates for a mid-size bank, not measured values. Replace with the bank's own figures in a pilot.",
+  "alerts_per_month": 3000,
+  "false_positive_rate": 0.93,
+  "analyst_minutes_per_alert": 45,
+  "analyst_loaded_cost_per_hour": 72,
+  "minutes_to_review_agent_close": 10,
+  "minutes_to_review_agent_escalation": 30,
+  "officer_minutes_per_escalation": 20,
+  "officer_review_sla_days": 2,
+  "hosting_per_month": 4000,
+  "one_time_build_cost": 250000,
+  "queue_date": "2026-11-30"
+}

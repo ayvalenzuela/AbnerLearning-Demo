@@ -1128,5 +1128,1272 @@
   "why": "This is a seller's own job, automated. It is the easiest first build to demo, and every sales leader will want it.",
   "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/10-account-research-proposal",
   "video": "videos/build-10.mp4"
+ },
+ {
+  "build": "11",
+  "title": "AML alert investigation agent",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Load the alert queue",
+    "kind": "io",
+    "what": "40 monitoring alerts across 27 fictional customers, oldest waiting 55 days.",
+    "code": "alerts = load(\"alerts\")            # transaction-monitoring queue\nbank = Bank()                     # core banking, KYC, watchlists, media index\nages = [(today - date.fromisoformat(a[\"created_at\"])).days for a in alerts]",
+    "output": "cash_near_threshold    13\nhigh_risk_geography    7\nrapid_movement         5\nvolume_spike           15\n\nAL-2001 C17 cash_near_threshold  Cash deposit of $9,850\nAL-2002 C02 cash_near_threshold  3 cash deposits just under $10,000\nAL-2003 C19 high_risk_geography  Wire to Marenland\nAL-2004 C18 high_risk_geography  Wire to Marenland\nAL-2005 C17 cash_near_threshold  Cash deposit of $9,700\nAL-2006 C22 rapid_movement       $18,000 in, $17,500 out next day\nAL-2007 C15 volume_spike         Inbound transfers up 65%\nAL-2008 C25 volume_spike         Inbound 3x profile\n... 32 more"
+   },
+   {
+    "n": 2,
+    "title": "Investigate each alert with tools",
+    "kind": "ai",
+    "what": "The agent runs the required checks with five read-only tools: 218 tool calls across 40 alerts. One alert's calls:",
+    "code": "run = run_agent(system=agent_system(CHECKS_V1), user=user, tools=TOOLS,\n                handlers=handlers, offline_planner=make_planner(CHECKS_V1))\n# CHECKS_V1 = [\"kyc\", \"transactions\", \"screening\", \"adverse_media\"]\n# LIVE: loop while stop_reason == \"tool_use\"; screening uses fuzzy name matching",
+    "output": "AL-2028 C08 rapid_movement: $48,500 wire in, $47,000 wire out 2 days later\n  -> get_kyc_profile({\"customer_id\": \"C08\"})\n     = Jonah Whitlock, university student, income $14,000, expects $1,800/mo\n  -> get_transactions({\"customer_id\": \"C08\", \"end_date\": \"2026-11-19\", \"window_days\": 45})\n     = 12 txns; large: T10763 wire_in $48,500, T10790 wire_out $47,000\n  -> screen_sanctions_pep({\"name\": \"Jonah Whitlock\"})\n     = no hits\n  -> screen_sanctions_pep({\"name\": \"Kestrel Holdings Ltd\"})\n     = no hits\n  -> screen_sanctions_pep({\"name\": \"Orion Trade FZE\"})\n     = no hits\n  -> search_adverse_media({\"name\": \"Jonah Whitlock\"})\n     = no articles\n  -> search_adverse_media({\"name\": \"Kestrel Holdings Ltd\"})\n     = ['AM-04 Kestrel Holdings named in offshore leak']\n  -> search_adverse_media({\"name\": \"Orion Trade FZE\"})\n     = no articles"
+   },
+   {
+    "n": 3,
+    "title": "Write a structured disposition; hard rule in code",
+    "kind": "ai",
+    "what": "Each alert gets a schema-checked disposition with red flags, transaction ids and a risk score. The sanctions guard overrode 1 proposed close(s).",
+    "code": "done = complete_required_checks(user, run, handlers, checks)  # code runs skipped checks\ndisp = ask_structured(system=DISPOSITION_SYSTEM, content=content,\n                      schema=Disposition, offline=lambda: offline_disposition(a, run.calls, jur))\ngate = enforce_no_auto_close(disp, run.calls, done[\"missing\"])  # LIVE or OFFLINE\nif missing and disp.decision != \"escalate\": route = \"analyst_review\"\nif hits and disp.decision != \"escalate\": route = \"officer_clearance\"",
+    "output": "AL-2028: escalate  typology=layering_rapid_movement  risk=100\n  + 50 Money in and straight back out: T10763, T10790\n  + 20 Payment to a monitored jurisdiction, unknown counterparty: T10763\n  + 15 Inflows out of line with declared income: T10763\n  + 25 Activity far above the expected profile: T10763, T10790\n  + 30 Negative news about an owner or counterparty: T10790\n\nGUARD AL-2036: model said close_false_positive (risk 0)\n  -> Sanctions hit on Hassan Rafiq Dorran (score 0.89): model proposed close; only the compliance officer can clear it.\nSIMULATED LIVE STOP after 2 calls (no screening): route=analyst_review\n  -> Incomplete investigation: screen_sanctions_pep({\"name\": \"Hasan Rafik Doran\"}) has no result; analyst must finish it.\n\nroutes: {'closed': 28, 'sar_review': 11, 'officer_clearance': 1}"
+   },
+   {
+    "n": 4,
+    "title": "Draft the SAR narrative for each escalation",
+    "kind": "ai",
+    "what": "11 escalations get a who/what/when/where/why draft; code then checks every cited transaction id against core banking.",
+    "code": "sar = ask_structured(system=SAR_SYSTEM, content=sar_content, schema=SarDraft,\n                     offline=lambda: offline_sar(a, disp, kyc, txmap))\nquality = sar_quality(sar, txmap, allowed)  # ids exist, belong, total and dates match",
+    "output": "AL-2018\nWHO:   Rowan Pelletier (individual, warehouse supervisor, DOB 1988-02-11), 221 Alder St, Easton\nWHAT:  structuring: repeated cash deposits just under $10,000; activity far above the expected profile\nWHEN:  2026-11-02 to 2026-11-13\nWHERE: accounts C01-CHK, C01-SAV; Branch 014 teller\nWHY:   5 deposits totalling $48,300 between 2026-11-02 and 2026-11-13, across 2 account(s); $54,894 in 30 days vs expected $6,800/month (8.1x)\nTOTAL: $48,300.00  cited: T10563, T10597, T10635, T10654, T10690\n\nRowan Pelletier conducted activity consistent with structuring between 2026-11-02 and 2026-11-13, totalling $48,300.00. Transactions: 2026-11-02 T10563 cash deposit $9,400.00 (Branch 014 teller, C01-CHK); 2026-11-04 T10597 cash deposit $9,850.00 (Branch 014 teller, C01-SAV); 2026-11-07 T10635 cash deposit $9,600.00 (Branch 014 teller, C01-CHK); 2026-11-10 T10654 cash deposit $9,900.00 (Branch 014 teller, C01-SAV); 20...\n\ncode checks: 5/5 passed"
+   },
+   {
+    "n": 5,
+    "title": "Score v1 against the investigator's answer key",
+    "kind": "check",
+    "what": "A senior investigator dispositioned all 40 alerts by hand. Recall on true suspicious cases matters most.",
+    "code": "caught = [k for k in esc if results[k][\"gate\"][\"route\"] == \"sar_review\"]\nrecall = len(caught) / len(esc)\nfp_closure = len(closed_ok) / len(benign)",
+    "output": "recall: 9/14 (64%)   false-positive closure: 23/25 (92%)   sanctions hits routed: 1/1\n\nmisses by cause:\n  AL-2012 C03 MISSED: related customers exist but get_related_parties was never called\n  AL-2013 C04 MISSED: related customers exist but get_related_parties was never called\n  AL-2014 C05 MISSED: related customers exist but get_related_parties was never called\n  AL-2017 C06 MISSED: related customers exist but get_related_parties was never called\n  AL-2025 C12 MISSED: inflow came from a related party, but relationships were never checked\n  AL-2006 C22 FALSE ESC: inflow came from a related party, but relationships were never checked\n  AL-2026 C20 FALSE ESC: evidence is outside the five tools (branch note / customer documents)"
+   },
+   {
+    "n": 6,
+    "title": "Fix: add the related-parties check, then score v2",
+    "kind": "check",
+    "what": "One change: get_related_parties (and the related customers' transactions) joins the planner's required checks.",
+    "code": "CHECKS_V2 = CHECKS_V1 + [\"related_parties\"]\nv2 = investigate(alerts, bank, CHECKS_V2)     # same 40 alerts, same answer key\ns2 = score(v2, key)",
+    "output": "recall:      64% -> 93%  (9 -> 13 of 14)\nFP closure:  92% -> 96%\ntypology ok: 9/9 -> 13/13\n\nAL-2012 now: +50 Near-threshold cash split across related parties\n  6 deposits totalling $57,300 by 3 related customers (C03, C04, C05) in 14 days\n  evidence: T10586, T10602, T10619, T10647, T10655, T10667\n\nstill wrong in v2:\n  AL-2025 C12: Branch staff reported the nephew coaching her at the counter (evidence is outside the five tools (branch note / customer documents))\n  AL-2026 C20: Sold one home and bought another; customer sent both closing (evidence is outside the five tools (branch note / customer documents))"
+   },
+   {
+    "n": 7,
+    "title": "Compliance officer approves or returns each escalation",
+    "kind": "human",
+    "what": "Every escalation goes to the BSA officer's queue. The filing outbox refuses any SAR without an approval.",
+    "code": "for c in cases:\n    if c[\"route\"] == \"sar_review\":\n        filing.file(c)   # raises PermissionError unless officer_decision == \"approve\"",
+    "output": "case status: {'closed_by_agent': 25, 'sar_approved': 12, 'returned_by_officer': 2, 'cleared_by_officer': 1}\nSAR drafts: 14, passing all 5 code checks: 14/14\nfiled after sign-off: 12   blocked at the outbox: 2\n\n  AL-2002 C02 sar_approved         Narrative complete. File.\n  AL-2010 C09 sar_approved         Narrative complete. File.\n  AL-2012 C03 sar_approved         Narrative complete. File.\n  AL-2013 C04 sar_approved         Narrative complete. File.\n  AL-2014 C05 sar_approved         Narrative complete. File.\n  AL-2017 C06 sar_approved         Narrative complete. File.\n  AL-2018 C01 sar_approved         Narrative complete. File.\n  AL-2021 C02 sar_approved         Narrative complete. File.\n  AL-2022 C13 sar_approved         Narrative complete. File.\n  AL-2026 C20 returned_by_officer  Not suspicious: Sold one home and bought another; customer sen\n  AL-2027 C11 sar_approved         Narrative complete. File.\n  AL-2028 C08 returned_by_officer  Add the beneficiary bank and how the customer explained the wi\n  AL-2031 C10 sar_approved         Narrative complete. File.\n  AL-2033 C11 sar_approved         Narrative complete. File.\n  AL-2036 C21 cleared_by_officer   Different person: DOB and nationality do not match the listed \n\n  AL-2026: no compliance officer approval, not filed\n  AL-2028: no compliance officer approval, not filed"
+   },
+   {
+    "n": 8,
+    "title": "Cost per alert and business case",
+    "kind": "code",
+    "what": "Live cost from the actual prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices; volumes and times are estimates.",
+    "code": "tin, tout, usd = live_cost(r, CHECKS_V2)   # each agent turn re-sends the conversation\nmin_after = (1-esc)*review_close + esc*(review_esc + officer)\npayback = build_cost / (saved_year / 12)",
+    "output": "per alert: ~13,431 input + 523 output tokens = $0.064 (real-time, no batch)\nper month at 3,000 alerts (estimate): $193\nanalyst minutes per alert: 45 -> 14.1 (estimate)\ncost of the problem: $1,944,000/yr (estimate)\nrun cost: $50,311/yr incl. hosting (assumption)\nnet saving: $1,285,088/yr, payback 2.3 months\ntrue-positive wait: 15 days -> ~2 days (estimate)\n-> outputs/business_case.md"
+   }
+  ],
+  "arch": [
+   {
+    "label": "Monitoring alerts",
+    "kind": "data",
+    "note": "rules engine, 40 queued"
+   },
+   {
+    "label": "Core banking + KYC",
+    "kind": "system",
+    "note": "read-only tools"
+   },
+   {
+    "label": "Screening + media",
+    "kind": "system",
+    "note": "sanctions/PEP + news"
+   },
+   {
+    "label": "Claude agent",
+    "kind": "ai",
+    "note": "tools + required checks"
+   },
+   {
+    "label": "Sanctions guard",
+    "kind": "code",
+    "note": "never auto-close a hit"
+   },
+   {
+    "label": "Disposition + SAR",
+    "kind": "ai",
+    "note": "flags cite txn ids"
+   },
+   {
+    "label": "Compliance officer",
+    "kind": "human",
+    "note": "approves every filing"
+   }
+  ],
+  "story": {
+   "situation": "A mid-size bank's monitoring rules raise about 3,000 alerts a month and over 90% are false positives. Each takes an analyst 30-60 minutes across five systems, so the real cases wait weeks in the queue.",
+   "constraints": "Every red flag must cite transaction ids an examiner can check. Nothing is filed without a compliance officer's sign-off, and a sanctions hit can never be closed automatically, which is enforced in code.",
+   "replay": "Reuse: 'required checks in the planner, decision in a schema, hard rules in code' fits any investigation queue (fraud claims, KYC refresh, chargebacks). Next time I'd add a tool for branch notes and customer documents, which caused both remaining misses."
+  },
+  "metrics": {
+   "true_positive_recall": "64% -> 93%",
+   "false_positive_closure": "92% -> 96%",
+   "minutes_per_alert": "45 -> 14 (est.)",
+   "true_positive_wait": "15 -> ~2 days (est.)",
+   "sar_quality": "14/14 checks; 12/14 approved",
+   "payback": "2.3 months (est.)"
+  },
+  "dir": "builds/11-aml-alert-investigation",
+  "industry": "Banking / financial crime",
+  "pattern": "Agent + tools + sign-off",
+  "why": "Tools let the agent pull the same evidence an analyst would from five systems. Hard rules in code and officer sign-off mean nothing is closed or filed that a person couldn't defend to an examiner.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/11-aml-alert-investigation",
+  "video": "videos/build-11.mp4"
+ },
+ {
+  "build": "12",
+  "title": "Adverse-event intake and triage",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Load the inbound reports",
+    "kind": "io",
+    "what": "35 synthetic reports in the intake inbox on 2026-11-30: varied quality, lay language, missing fields.",
+    "code": "reports = load(\"reports\")          # call-center notes, emails, social, literature, portal\ndictionary = load(\"dictionary\")    # ~60 fictional preferred terms under 15 SOCs",
+    "output": "by source: {'call_center': 13, 'email': 9, 'social': 6, 'literature': 3, 'portal': 4}\ndictionary: 67 terms, 16 SOCs\n\nR01 call_center 2026-11-28  Caller is a 46-year-old woman taking Lumoxa 20 mg once daily since 2026-11-\nR02 email       2026-11-26  I am reporting angioedema of the face and lips in my patient, a 46 year old\nR03 social      2026-11-29  Started Zentravir on Monday and passed out at the gym two days later. Woke \nR04 social      2026-11-27  Lots of people are saying Cardiplex makes them dizzy. Anyone else?\nR05 call_center 2026-11-25  Caller's father, 78, takes Lumoxa 15 mg. Last week he had black tarry poop \nR06 email       2026-11-20  A customer reported a rash after starting Dermavell cream. She is in her 30\nR07 literature  2026-11-14  Case report: a 61-year-old man on Nefrozol 500 mg twice daily developed acu\nR08 call_center 2026-11-18  Patient, 55 F, on Cardiplex 10 mg. Reports headache and feeling lightheaded\nR09 email       2026-11-30  Patient on Zentravir 200 mg reports nausea and threw up twice. 34-year-old \n... 26 more"
+   },
+   {
+    "n": 2,
+    "title": "Extract the case and check the four minimum criteria",
+    "kind": "ai",
+    "what": "Claude (Batch API) extracts patient, product, dose, onset, events and outcome; code checks patient, reporter, product and event: 30 valid, 5 not valid cases.",
+    "code": "extracted = batch_structured(system=EXTRACT_SYSTEM, items=items,\n                             schema=ExtractedCase, offline=offline_extract)\ncrit = {\"identifiable_patient\": bool(x.patient_evidence), \"identifiable_reporter\": bool(x.reporter),\n        \"suspect_product\": bool(x.suspect_product), \"adverse_event\": bool(x.event_verbatims)}",
+    "output": "{\n \"report_id\": \"R01\",\n \"patient_age\": 46,\n \"patient_age_group\": null,\n \"patient_sex\": \"F\",\n \"patient_evidence\": [\n  \"age 46\",\n  \"sex F\"\n ],\n \"reporter\": \"Caller: Dana W. (patient), phone on file\",\n \"suspect_product\": \"Lumoxa\",\n \"dose\": \"20 mg once daily\",\n \"onset_date\": \"2026-11-24\",\n \"event_verbatims\": [\n  \"On 2026-11-24 her face blew up and her lips swelled\"\n ],\n \"outcome\": \"recovering\"\n}\n\nnot valid (missing):\n  R04: identifiable_patient  \"Lots of people are saying Cardiplex makes them dizzy. A\"\n  R15: identifiable_patient, identifiable_reporter  \"Someone in my building got really sick from Cardiplex.\"\n  R16: suspect_product  \"Caller, 38 F, broke out in a rash on her face after her\"\n  R17: identifiable_patient  \"A review of Dermavell summarises published photosensiti\"\n  R34: identifiable_patient  \"New study says Nefrozol linked to tendon problems.\""
+   },
+   {
+    "n": 3,
+    "title": "Code each event to the dictionary (v1)",
+    "kind": "ai",
+    "what": "Code proposes up to five candidate terms per verbatim (term, synonym or fuzzy match); Claude picks and gives a confidence. Uncoded or low-confidence events are flagged.",
+    "code": "cands = {v: candidates(v, name_table(dictionary, lay_terms, use_lay=False))\n         for v in x.event_verbatims}\ncoded = batch_structured(system=CODE_SYSTEM_V1, items=items, schema=CodingResult,\n                         offline=lambda rid, t: offline_code(rid, cands[rid]))",
+    "output": "On 2026-11-24 her face blew up and her lips swelle -> (uncoded)              0.00 uncoded\nI am reporting angioedema of the face and lips in  -> Angioedema             1.00 term\nStarted Zentravir on Monday and passed out at the  -> (uncoded)              0.00 uncoded\nLast week he had black tarry poop and was admitted -> (uncoded)              0.00 uncoded\nPatient on Zentravir 200 mg reports nausea and thr -> Nausea                 1.00 term\nWithin minutes of the dose her throat closed up an -> (uncoded)              0.00 uncoded\nHe went all stiff and jerky for a minute and       -> (uncoded)              0.00 uncoded\nwas very sleepy                                    -> (uncoded)              0.00 uncoded"
+   },
+   {
+    "n": 4,
+    "title": "Seriousness rules, 15-day clock and duplicates",
+    "kind": "code",
+    "what": "Rules in code classify seriousness (death, life-threatening, hospitalization, disability, congenital anomaly, medically important term), set day 0 and the due date, and flag cases due within 5 days.",
+    "code": "crit = seriousness(r[\"text\"], codes, by_code)   # regex rules + IME flag on coded terms\ndue = date.fromisoformat(day0) + timedelta(days=CLOCK_DAYS)\nat_risk = (due - today).days <= at_risk_days\nif dup_score(a, b) >= DUP_AT: a[\"duplicate_of\"] = b[\"report_id\"]",
+    "output": "R07 day0 2026-11-14 due 2026-11-29 OVERDUE      hospitalization, other_medically_important\nR11 day0 2026-11-16 due 2026-12-01 1 days left  hospitalization\nR23 day0 2026-11-17 due 2026-12-02 2 days left  hospitalization\nR12 day0 2026-11-19 due 2026-12-04 4 days left  death, hospitalization, other_medically_important\nR30 day0 2026-11-20 due 2026-12-05 5 days left  hospitalization, other_medically_important\nR29 day0 2026-11-24 due 2026-12-09 9 days left  hospitalization, other_medically_important\nR05 day0 2026-11-25 due 2026-12-10 10 days left hospitalization\nR02 day0 2026-11-26 due 2026-12-11 11 days left other_medically_important\nR20 day0 2026-11-29 due 2026-12-14 14 days left other_medically_important\nR26 day0 2026-11-29 due 2026-12-14 14 days left hospitalization\n\nduplicates found: none"
+   },
+   {
+    "n": 5,
+    "title": "Score v1 against the answer key",
+    "kind": "check",
+    "what": "The safety physician lead coded all 35 reports by hand: validity, event terms and seriousness.",
+    "code": "hit = sum(len(set(key[k][\"events\"]) & set(cases[k][\"codes\"])) for k in valid_ids)\ncoding_recall = hit / expected_events\nserious_acc = mean(cases[k][\"serious\"] == key[k][\"serious\"])",
+    "output": "validity: 35/35   coding: 19/45 (42%), precision 100%\nseriousness: 90% (serious caught 10/13)   duplicates: 0/1   at-risk flagged: 5/6\n\nmissed codes by cause:\n  reporter used lay words; no dictionary term or synonym matches (26):\n    R01:Angioedema, R03:Syncope, R05:Gastrointestinal haemorrhage, R08:Dizziness, R09:Vomiting, R10:Oedema peripheral, R10:Fatigue, R11:Confusional state, R14:Palpitations, R18:Haemorrhage, R19:Congenital anomaly, R21:Dizziness, R21:Syncope, R22:Insomnia, R23:Jaundice, R24:Decreased appetite, R25:Paraesthesia, R25:Dysgeusia, R26:Anaphylactic reaction, R26:Dyspnoea, R27:Diarrhoea, R31:Seizure, R31:Somnolence, R32:Arthralgia, R33:Haematuria, R35:Fatigue\nmissed serious: R01, R19, R31"
+   },
+   {
+    "n": 6,
+    "title": "Fix: add the lay-term layer, then score v2",
+    "kind": "check",
+    "what": "One change: 38 lay phrases built with safety staff map patient words to terms, and the coding prompt gets a rule to code the concept, not the literal words.",
+    "code": "rows += [(norm(l[\"phrase\"]), by_code[l[\"code\"]], \"lay_term\", 0.92) for l in lay_terms]\nCODE_SYSTEM_V2 = CODE_SYSTEM_V1 + \" Patients describe events in everyday words...\"\ncoded2, _ = code_all(extracted, dictionary, lay_terms, use_lay=True)",
+    "output": "coding recall: 42% -> 96%  (19/45 -> 43/45)\nprecision:     100% -> 100%\nseriousness:   90% -> 97%  (serious caught 10/13 -> 12/13)\nduplicates:    0/1 -> 1/1\nat-risk clock: 5/6 -> 6/6 flagged\nvalidity:      35/35 -> 35/35 (unchanged; extraction did not change)\n\nstill wrong in v2:\n  R24: missed Decreased appetite (never extracted as an event)\n  R31: missed Seizure (uncoded verbatim: 'He went all stiff and jerky for a minute and')\n\n  missed serious: R31"
+   },
+   {
+    "n": 7,
+    "title": "Safety physician confirms serious and low-confidence cases",
+    "kind": "human",
+    "what": "12 of 29 cases went to the physician (every serious case, every coding below 0.85). The safety-database API refuses any such case without a sign-off.",
+    "code": "if case[\"serious\"] or low_confidence:\n    case.update(codes=dec[\"codes\"], serious=dec[\"serious\"], signed_off_by=dec[\"physician\"])\ndb.save(case)   # raises PermissionError if serious/low-confidence and not signed off",
+    "output": "queued: 12  confirmed: 11  corrected: 1\n  CASE-R31: ['Somnolence'] serious=False -> ['Seizure', 'Somnolence'] serious=True  'Went all stiff and jerky' is a seizure until proven otherwi\nafter review: coding 43/44 events, seriousness 29/29 cases\nsaved to safety DB: 29   refused: 0   follow-ups: 5\nunsigned save test: refused as expected: CASE-R02: serious or low-confidence coding needs physician sign-off\n\n15-day clock board (final):\n  CASE-R07  Nefrozol   due 2026-11-29  OVERDUE\n  CASE-R11  Nefrozol   due 2026-12-01  1 days left\n  CASE-R23  Lumoxa     due 2026-12-02  2 days left\n  CASE-R19  Nefrozol   due 2026-12-03  3 days left\n  CASE-R12  Lumoxa     due 2026-12-04  4 days left\n  CASE-R30  Lumoxa     due 2026-12-05  5 days left\n  CASE-R29  Dermavell  due 2026-12-09  9 days left\n  CASE-R05  Lumoxa     due 2026-12-10  10 days left\n  CASE-R02  Lumoxa     due 2026-12-11  11 days left\n  CASE-R31  Nefrozol   due 2026-12-12  12 days left\n  CASE-R20  Zentravir  due 2026-12-14  14 days left\n  CASE-R26  Zentravir  due 2026-12-14  14 days left"
+   },
+   {
+    "n": 8,
+    "title": "Cost per report and business case",
+    "kind": "code",
+    "what": "Live cost from actual prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices with the Batch API discount; volumes and times are estimates.",
+    "code": "tin = (sum(ext_in) + sum(cod_in)) / n; tout = (sum(ext_out) + sum(cod_out)) / n\nper_report = (tin * PRICE_IN + tout * PRICE_OUT) * BATCH\npayback = build_cost / (saved_year / 12)",
+    "output": "per report: ~412 input + 154 output tokens = $0.0024 (batch)\nper month at 1,500 reports (estimate): $4\nintake minutes per case: 35 -> 10.4 (estimate)\ncost of the problem: $882,000/yr (estimate)\nrun cost: $36,043/yr incl. hosting (assumption)\nnet saving: $591,215/yr, payback 4.5 months\n-> outputs/business_case.md"
+   }
+  ],
+  "arch": [
+   {
+    "label": "Inbound reports",
+    "kind": "data",
+    "note": "calls, email, social, lit"
+   },
+   {
+    "label": "Claude extraction",
+    "kind": "ai",
+    "note": "batch, case schema"
+   },
+   {
+    "label": "Validity check",
+    "kind": "code",
+    "note": "4 minimum criteria"
+   },
+   {
+    "label": "Dictionary coding",
+    "kind": "ai",
+    "note": "synonyms + lay terms"
+   },
+   {
+    "label": "Seriousness + clock",
+    "kind": "code",
+    "note": "rules, day 0, day 15"
+   },
+   {
+    "label": "Safety physician",
+    "kind": "human",
+    "note": "serious + low confidence"
+   },
+   {
+    "label": "Safety database",
+    "kind": "system",
+    "note": "saves only signed cases"
+   }
+  ],
+  "story": {
+   "situation": "A drug company's safety team retypes adverse-event reports from call notes, emails, social posts and journal articles into the safety database. When intake backs up, serious cases miss the 15-day reporting deadline.",
+   "constraints": "Coding uses the company dictionary only, with a confidence on every term. Seriousness and the 15-day clock are computed by rules in code, not by the model. A safety physician confirms every serious case and every low-confidence code before anything is saved.",
+   "replay": "Reuse: 'extract to a schema, code against a controlled list with confidence, run the deadline in code' fits any regulated intake: complaints, device incidents, claims. Next time I'd grow the lay-term layer from every physician correction, and send invalid reports a follow-up the same day."
+  },
+  "metrics": {
+   "coding_accuracy": "42% -> 96% (v1 -> v2)",
+   "seriousness": "90% -> 97%",
+   "cases_at_risk_flagged": "5/6 -> 6/6",
+   "validity_check": "35/35 correct",
+   "intake_minutes": "35 -> 10 per case (est.)",
+   "payback": "4.5 months (est.)"
+  },
+  "dir": "builds/12-adverse-event-intake",
+  "industry": "Pharma / life sciences",
+  "pattern": "Extraction + coding + clock",
+  "why": "Extraction removes the retyping, and a confidence on every coded term shows where a person must look. Seriousness and the 15-day clock run in code, so no serious case slips past its deadline.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/12-adverse-event-intake",
+  "video": "videos/build-12.mp4"
+ },
+ {
+  "build": "13",
+  "title": "Storm outage triage and crew dispatch",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Stream the storm night's events",
+    "kind": "io",
+    "what": "145 events from 19:00 to 22:00 replayed in time order: AMI last-gasp batches, call-center notes and assessor notes (synthetic).",
+    "code": "events = sorted(json.load(open('data/events.json')), key=lambda e: e['minute'])\nfor e in events:\n    handle[e['type']](e)   # last_gasp -> graph, call/field_note -> reader",
+    "output": "{'last_gasp': 73, 'call': 64, 'field_note': 8}\nnetwork: 132 devices, 400 customers, 11 critical accounts\n\n19:30 call       Caller on Elm St: power out since about 19:16. No damage seen.\n19:31 last_gasp  F5-L2-T1 meters 4\n19:33 call       Caller reports tree on line by the school on Elm.\n19:34 call       Customer at 108 Oak St reports no power. Heard a bang before it went out.\n19:37 last_gasp  F1-L3-T4 meters 3\n19:40 last_gasp  F2-L4-T1 meters 4\n19:40 last_gasp  F2-L4-T3 meters 4\n19:41 last_gasp  F2-L4-T2 meters 3\n19:41 last_gasp  F2-L4-T4 meters 4\n19:41 last_gasp  F2-L2-T3 meters 2"
+   },
+   {
+    "n": 2,
+    "title": "Infer the failed device from dark meters",
+    "kind": "code",
+    "what": "Last gasps on one feeder within 5 minutes form a cluster (27 clusters); v1 takes the common ancestor of the dark transformers in the graph.",
+    "code": "clusters = cluster_last_gasps(events, grid, window=5)\ndef infer_v1(cluster, grid):\n    return [grid.lca(cluster['dark'])]   # common ancestor\noutages = build_outages(clusters, grid, infer_v1)",
+    "output": "19:14 F1:  8 dark transformers -> F1-CB (coverage 40%)\n19:22 F2:  3 dark transformers -> F2-L1 (coverage 75%)\n19:40 F2:  5 dark transformers -> F2-CB (coverage 25%)\n19:55 F1:  4 dark transformers -> F1-L4 (coverage 100%)\n20:06 F4:  4 dark transformers -> F4-L5 (coverage 100%)\n20:15 F3:  8 dark transformers -> F3-CB (coverage 40%)\n20:28 F2:  4 dark transformers -> F2-L5 (coverage 100%)\n20:50 F4:  2 dark transformers -> F4-CB (coverage 10%)\n21:01 F3:  4 dark transformers -> F3-L5 (coverage 100%)\n21:10 F5: 14 dark transformers -> F5-CB (coverage 70%)\n+ 17 single-transformer clusters"
+   },
+   {
+    "n": 3,
+    "title": "Read calls and field notes into structured hazards",
+    "kind": "ai",
+    "what": "Claude reads 72 free-text reports into hazards with a street or landmark from the gazetteer and a safety flag; code maps the place to a network node.",
+    "code": "read = ask_structured(system=hazard_system(grid), content=report_prompt(r),\n                      schema=ReportRead)   # hazards: wire_down | tree_contact | pole_broken\nnode = resolve_location(read, r, grid)      # landmark -> transformer, street -> lateral",
+    "output": "18 reports with hazards {'tree_contact': 9, 'wire_down': 7, 'pole_broken': 3}\n\nE019 \"Caller reports tree on line by the school on Elm.\"\n      -> tree_contact @ Elm Street Elementary\nE031 \"Caller reports power line lying in the road near Oak St.\"\n      -> wire_down [SAFETY] @ Oak St\nE039 \"Caller reports wires down across Pine St, sparking.\"\n      -> wire_down [SAFETY] @ Pine St\nE044 \"Caller reports big branch resting on the wires on Sycamore St.\"\n      -> tree_contact @ Sycamore St\nE047 \"Caller reports line down near the high school, blocking the si\"\n      -> wire_down [SAFETY] @ Westfield High School\nE048 \"Patrol Spruce St by the high school: pole 7 snapped at the bas\"\n      -> wire_down [SAFETY], pole_broken [SAFETY] @ Westfield High School\n\nignored correctly: \"Customer on Cedar Ln: tree down in my yard but the wire\"; \"Customer on Mill Rd: cable TV line down across the yard\""
+   },
+   {
+    "n": 4,
+    "title": "Rank jobs and assign crews",
+    "kind": "code",
+    "what": "31 jobs (built on the v2 inference from step 7). Wire-down is priority 1 by rule; the rest rank by customers (critical weighted) per crew-hour; each job goes to the crew that finishes it first.",
+    "code": "priority = 1 if 'wire_down' in hazards else 2   # enforced in code\nscore = (customers + critical_weight) / crew_hours\njobs.sort(key=lambda j: (j['priority'], -j['score']))\ncrew = min(crews, key=lambda c: start + travel + est + skill_wait)",
+    "output": "rank job  device      area             cust crit         hazards                  crew  start  ETR\n   1 J28  F5-CB       River Rd area      80 hospital     tree_contact,wire_down   CR-7  22:00  2:00am\n   2 J25  F4-L4-T1    Hawthorn Rd         4 water_pump   wire_down                CR-5  22:00  1:30am\n   3 J03  F1-L2       Oak St             16              wire_down                CR-3  22:00  12:00am\n   4 J04  F2-L1       Pine St            16              wire_down                CR-1  22:00  12:00am\n   5 J09  F2-L4       Spruce St          16 medical_need pole_broken,wire_down    CR-2  22:00  5:30am\n   6 J10  F3-L4-T2    Juniper Ct          4              wire_down                CR-4  22:00  1:30am\n   7 J12  F1-L4       Cedar Ln           16 medical_need                          CR-6  22:00  11:30pm\n   8 J17  F3-L3       Chestnut Ave       16 medical_need tree_contact             CR-3  23:48  2:30am\n   9 J19  F2-L5       Poplar Dr          16 medical_need                          CR-6  23:13  12:30am\n  10 J16  F3-L2       Walnut St          16                                       CR-1  23:50  1:00am\n  11 J30  F1-L5-T4    Birch Rd            4 medical_need tree_contact             CR-4  01:18  5:30am\n  12 J02  F1-L1       Elm St             16              tree_contact             CR-7  01:54  4:00am\n  13 J27  F3-L5       Laurel Rd          16              tree_contact             CR-3  02:04  4:30am\n  14 J15  F4-L5       Linden Ave         16              pole_broken              CR-5  01:24  6:30am\n... 17 more jobs"
+   },
+   {
+    "n": 5,
+    "title": "Draft customer restoration texts per outage area",
+    "kind": "ai",
+    "what": "Claude drafts one SMS per outage area (31 areas) from the plan's facts; code checks length, the word 'estimate', no promise words and the downed-line warning.",
+    "code": "msgs = ask_structured(system=MSG_SYSTEM, content=facts, schema=AreaMessages)\nerrs = check_sms(m, f)   # <=160 chars, 'estimate', no 'guarantee', safety line\nif errs: use the plain template for that area",
+    "output": "J28 (154 chars): Northvale Power: outage on River Rd area since 9:10pm. Crew assigned. Estimated restoration 2:00am; we'll text if it changes. Stay away from downed lines.\nJ12 (121 chars): Northvale Power: outage on Cedar Ln since 7:55pm. Crew assigned. Estimated restoration 11:30pm; we'll text if it changes.\nJ17 (124 chars): Northvale Power: outage on Chestnut Ave since 8:15pm. Crew assigned. Estimated restoration 2:30am; we'll text if it changes.\n\nchecks failed: 0 of 31"
+   },
+   {
+    "n": 6,
+    "title": "Dispatcher approves the plan and confirms wire-down safety",
+    "kind": "human",
+    "what": "Nothing goes to crews until the dispatcher approves. Every wire-down job needs a named safety confirmation; a hold re-runs the plan and re-drafts the affected texts.",
+    "code": "for j in jobs:\n    if j['wire_down'] and not confirmed(j):\n        hold(j)                          # never released unconfirmed\nfinal = plan(outages, crews, grid, rules, holds=gate_holds)\nupd = draft_messages([j for j in final if j['etr'] != draft_etr[j]])",
+    "output": "Approved by R. Okafor (night-shift dispatcher, fictional): plan of 31 jobs\n  J28 River Rd area    wire down: HELD until 22:45 - Road still closed by the fallen oak; tree contractor cl\n  J25 Hawthorn Rd      wire down: CONFIRMED - Confirmed: pump station staff kept clear; crew to ground bef\n  J03 Oak St           wire down: CONFIRMED - Confirmed: police holding traffic on Oak St; crew to ground \n  J04 Pine St          wire down: CONFIRMED - Confirmed: fire department on scene at Pine St; line de-ener\n  J09 Spruce St        wire down: CONFIRMED - Confirmed: Spruce St closed by police; pole crew briefed on \n  J10 Juniper Ct       wire down: CONFIRMED - Confirmed: area taped off; crew to test before touch.\nPlan changed: 13 jobs moved; updated texts:\n  J28 ETR 2:00am -> 3:00am: Northvale Power: Update: outage on River Rd area since 9:10pm. Crew start delayed for safety. Estimated restoration 3:00am. Stay away from downed lines.\n  J02 ETR 4:00am -> 4:30am: Northvale Power: Update: outage on Elm St since 7:14pm. Crew assigned. Estimated restoration 4:30am; we'll text if it changes.\n  J01 ETR 3:30am -> 4:00am: Northvale Power: Update: outage on Hickory Ln since 7:10pm. Crew assigned. Estimated restoration 4:00am; we'll text if it changes."
+   },
+   {
+    "n": 7,
+    "title": "Eval on 32 incidents, fix overlapping failures, compare with first-come dispatch",
+    "kind": "check",
+    "what": "The reliability engineer's post-storm review is the answer key. v1 misses both faults when two fail together on one feeder; v2 splits a mostly-lit ancestor by branch and re-infers.",
+    "code": "def infer_v2(cluster, grid, min_coverage=0.5):\n    top = grid.lca(nodes)\n    if is_transformer(top) or grid.coverage(top, dark) >= min_coverage:\n        return [top]\n    return [d for child in children(top) for d in solve(dark_under(child))]",
+    "output": "failed device correct: v1 21/32 -> v2 29/32\nv1 misses by cause:\n  INC-01 F1-L1: overlap with INC-02: inferred F1-CB\n  INC-02 F1-L2: overlap with INC-01: inferred F1-CB\n  INC-08 F2-L4: overlap with INC-09: inferred F2-CB\n  INC-09 F2-L2-T3: overlap with INC-08: inferred F2-CB\n  INC-11 F4-L3: partial AMI: 1 of 4 transformers reported, inferred F4-L3-T1\n  INC-16 F3-L2: overlap with INC-17: inferred F3-CB\n  INC-17 F3-L3: overlap with INC-16: inferred F3-CB\n  INC-24 F4-L1-T2: overlap with INC-25: inferred F4-CB\n  ...\nv2 misses:\n  INC-11 F4-L3: partial AMI: 1 of 4 transformers reported, inferred F4-L3-T1\n  INC-28 F5-L1: overlap with INC-29: inferred F5-CB\n  INC-29 F5-R: overlap with INC-28: inferred F5-CB\nhazards exact 31/32, wire-down recall 6/7, false alarms 0\n\n              CMI      right device  ETR+-60min  crew-hrs wasted  last on\nnaive_fcfs    232,376     17/32        11%        23.7       17:58\nplan_v1       174,107     21/32        38%        17.2       21:13\nplan_v2       159,526     29/32        72%         6.7       17:45"
+   },
+   {
+    "n": 8,
+    "title": "Estimate live cost and build the business case",
+    "kind": "code",
+    "what": "Cost per call from this run's real prompt and output sizes (chars / 4) at $4 / $20 per million tokens, scaled to the assumed storm volume.",
+    "code": "in_tok = sum(len(system) + len(prompt) for r in reports) / 4\ncost_run = in_tok * 4e-6 + out_tok * 20e-6   # Opus 5.5, real time\nstorm = per_report * reports_per_storm + per_area * areas * 1.5\npayback = build_cost / ((saved - run_cost) / 12)",
+    "output": "this run: 72 reports + 31 area texts (+13 updates) = $0.154\nper report $0.0017, per area text $0.0010\nper storm (estimate) $7; per month at 10 storms/yr $6\ncost of problem today (estimate) $6,240,160/yr\nsavings $3,097,356/yr, run cost $21,670/yr, payback 1.8 months\n-> outputs/business_case.md"
+   }
+  ],
+  "arch": [
+   {
+    "label": "AMI + calls + notes",
+    "kind": "data",
+    "note": "~150 events, storm night"
+   },
+   {
+    "label": "Feeder graph walk",
+    "kind": "code",
+    "note": "failed device, v2 split"
+   },
+   {
+    "label": "Claude: report reader",
+    "kind": "ai",
+    "note": "hazards + location"
+   },
+   {
+    "label": "Priority + assignment",
+    "kind": "code",
+    "note": "wire-down = P1, greedy"
+   },
+   {
+    "label": "Claude: ETR texts",
+    "kind": "ai",
+    "note": "SMS, no promises"
+   },
+   {
+    "label": "Dispatcher approval",
+    "kind": "human",
+    "note": "safety sign-off"
+   },
+   {
+    "label": "Crews + OMS",
+    "kind": "system",
+    "note": "released jobs only"
+   }
+  ],
+  "story": {
+   "situation": "A storm night at a mid-size utility: meter last-gasp alarms, customer calls and field notes pour in faster than dispatchers can read them. Crews get sent to the wrong device, wire-down calls sit in a queue, and customers get no restoration time.",
+   "constraints": "Safety first: any wire-down report is priority 1 by rule in code, and no wire-down job is released without a named safety confirmation. The model reads text and drafts texts; it never picks the device or the crew. Customer texts must not promise times.",
+   "replay": "Reuse: 'code for the graph and the optimisation, the model for the messy words' fits any field-service surge (water main breaks, telecom outages). Next time: feed customer calls into the device inference too, so a dead AMI collector cannot hide a blown fuse."
+  },
+  "metrics": {
+   "cmi_vs_first_come": "232k -> 160k CMI (-31%)",
+   "first_crew_right_device": "17/32 -> 29/32",
+   "failed_device_v1_v2": "21/32 -> 29/32",
+   "etr_within_60_min": "11% -> 72% of customers",
+   "repeat_calls_est": "-90k calls/yr (est.)",
+   "payback": "1.8 months (est.)"
+  },
+  "dir": "builds/13-storm-outage-dispatch",
+  "industry": "Energy / utilities",
+  "pattern": "Event-driven + optimization",
+  "why": "Code walks the feeder graph and plans the crews, so every dispatch decision can be checked and wire-down is always priority 1; Claude only reads the messy calls and writes the customer texts.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/13-storm-outage-dispatch",
+  "video": "videos/build-13.mp4"
+ },
+ {
+  "build": "14",
+  "title": "Submittal review against the specification",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Index the specification by Section and paragraph",
+    "kind": "io",
+    "what": "8 Sections split into 105 numbered paragraphs (49 PART 2 requirements), each a chunk tagged with its Section and paragraph number.",
+    "code": "for p in split_paragraphs(spec):   # '2.2.A.3  Hinge leaf thickness: ...'\n    index.add(f\"{p['section']} {p['para']}\", p['article'] + ' ' + p['text'],\n              section=p['section'], para=p['para'])\nindex.build()",
+    "output": "{'chunks': 105, 'vocabulary': 246}\n\n08 71 00  DOOR HARDWARE                  7 requirements\n08 11 13  HOLLOW METAL DOORS AND FRAMES  6 requirements\n07 92 00  JOINT SEALANTS                 6 requirements\n07 84 13  PENETRATION FIRESTOPPING       6 requirements\n09 91 23  INTERIOR PAINTING              6 requirements\n09 51 13  ACOUSTICAL PANEL CEILINGS      6 requirements\n23 34 00  HVAC FANS                      6 requirements\n26 51 19  LED INTERIOR LIGHTING          6 requirements\n\nsample chunks:\n  08 71 00 2.2.A.1  Hinge type: five-knuckle ball bearing.\n  08 71 00 2.2.A.2  Hinge size: not less than 4-1/2 inches.\n  08 71 00 2.2.A.3  Hinge leaf thickness: not less than 0.134 inches.\n  08 71 00 2.3.A.1  Lockset grade: ANSI/BHMA A156.13 Grade 1.\n  08 71 00 2.4.A.1  Closer opening force: not more than 5 lbf.\n  08 71 00 2.5.A.1  Finish: BHMA 626.\n  08 71 00 2.6.A.1  Fire rating of hardware: not less than 90 minutes."
+   },
+   {
+    "n": 2,
+    "title": "Retrieve the governing Section for each submittal",
+    "kind": "code",
+    "what": "Each submittal's text is the query; paragraph hits vote for their Section. 32/32 match the reviewer's Section.",
+    "code": "hits = index.search(sub['text'], k=12)\nfor s, chunk in hits:\n    score[chunk['meta']['section']] += s\nsection = max(score, key=score.get)",
+    "output": "SUB-001 Door Hardware - Brightline BRI-730           -> 08 71 00  {'08 71 00': 2.76, '08 11 13': 0.31, '07 92 00': 0.14}\nSUB-005 Hollow Metal Doors and Frames - Kestrel Buil -> 08 11 13  {'08 11 13': 2.51, '08 71 00': 0.23, '09 51 13': 0.13}\nSUB-009 Joint Sealants - Halden & Pike HAL-132       -> 07 92 00  {'07 92 00': 2.24, '07 84 13': 0.34, '26 51 19': 0.32}\nSUB-013 Penetration Firestopping - Kestrel Building  -> 07 84 13  {'07 84 13': 1.98, '07 92 00': 0.27, '09 91 23': 0.26}\nSUB-017 Interior Painting - Halden & Pike HAL-223    -> 09 91 23  {'09 91 23': 2.27, '07 84 13': 0.31, '07 92 00': 0.14}\nSUB-021 Acoustical Panel Ceilings - Kestrel Building -> 09 51 13  {'09 51 13': 2.59, '08 11 13': 0.19, '07 84 13': 0.08}\nSUB-025 HVAC Fans - Kestrel Building Systems KES-595 -> 23 34 00  {'23 34 00': 3.03, '07 84 13': 0.2, '09 51 13': 0.08}\nSUB-029 LED Interior Lighting - Corvane COR-153      -> 26 51 19  {'26 51 19': 2.14, '07 84 13': 0.18, '07 92 00': 0.12}"
+   },
+   {
+    "n": 3,
+    "title": "Compare requirement by requirement, with citations (v1)",
+    "kind": "ai",
+    "what": "The governing Section's requirements and the product data go to Claude as two cited documents; every finding names the spec paragraph and the submittal line.",
+    "code": "docs = [{'title': f'Spec {sec}', 'text': requirements},\n        {'title': sub_id, 'text': submittal}]\nblocks = ask_cited(system=SYSTEM, documents=docs, prompt=prompt)\nfindings = parse_findings(blocks, reqs)   # para | status | line | reason",
+    "output": "SUB-002 (Door Hardware)\n  2.2.A.1 COMPLIES  L4   'five-knuckle ball bearing' vs required 'five-knuckle ball bea\n  2.2.A.2 NOT_SHOWN L5   value given in mm, Section states in\n  2.2.A.3 NOT_SHOWN L6   value given in mm, Section states in\n  2.3.A.1 COMPLIES  L7   'ANSI/BHMA A156.13 Grade 1' vs required 'ANSI/BHMA A156.13 Gra\n  2.4.A.1 NOT_SHOWN L8   value given in N, Section states lbf\n  2.5.A.1 COMPLIES  L9   'BHMA 626' vs required 'BHMA 626'\n  2.6.A.1 NOT_SHOWN L10  value given in hr, Section states min\n  citations, first finding: 2.2.A.1  Hinge type: five-knuckle ball bearing. / L4  Hinge type: five-knuckle ball bearing"
+   },
+   {
+    "n": 4,
+    "title": "Assign the review action by the firm's rules",
+    "kind": "code",
+    "what": "The action comes from the findings by four written rules in code, never from the model's wording.",
+    "code": "if any(f['life_safety'] for f in deviations): return 'Rejected'\nif len(deviations) >= 2 or life_safety_not_shown or len(not_shown) >= 3:\n    return 'Revise and Resubmit'\nif deviations or not_shown: return 'Make Corrections Noted'\nreturn 'No Exceptions Taken'",
+    "output": "Rejected: any deviation from a life-safety requirement (fire rating, fire test standard, listing, surface burning).\nRevise and Resubmit: two or more deviations, OR a life-safety requirement not shown, OR three or more items not shown.\nMake Corrections Noted: one non-life-safety deviation, or one or two non-life-safety items not shown.\nNo Exceptions Taken: every requirement shown and complying.\n\nv1 actions: {\"No Exceptions Taken\": 2, \"Make Corrections Noted\": 10, \"Revise and Resubmit\": 15, \"Rejected\": 5}\nSUB-002 -> Revise and Resubmit (life-safety item not shown)"
+   },
+   {
+    "n": 5,
+    "title": "Score against the senior reviewer, fix units, score again",
+    "kind": "check",
+    "what": "v1 gets 22/32 actions right; 10 of its 10 misses are values stated in another unit (mm vs inches, hours vs minutes, Pa vs in. wg). v2 adds one code step before the comparison: unit normalization.",
+    "code": "def annotate(text):   # units.py, runs before the comparison\n    # '114 mm' -> '114 mm [= 4.49 in]', '3/4 hr' -> '3/4 hr [= 45 min]'\n    return QTY.sub(lambda m: f'{m[0]} [= {canon(m)}]', text)\nsub_text = U.annotate(s['text']) if normalize else s['text']",
+    "output": "action correct:       v1 22/32 -> v2 31/32\ndeviations caught:    v1 18/26 -> v2 25/26\nfalse deviations:     v1 0 -> v2 0\nunneeded resubmittals: v1 4 -> v2 0\n\nv1 misses by cause:\n  SUB-001 key No Exceptions Taken    got Make Corrections Noted 2.2.A.2 said not_shown (value given in mm, Section states in); 2.2.A.3\n  SUB-002 key Make Corrections Noted got Revise and Resubmit    2.2.A.2 said not_shown (value given in mm, Section states in); 2.2.A.3\n  SUB-004 key Rejected               got Revise and Resubmit    2.2.A.2 said not_shown (value given in mm, Section states in); 2.2.A.3\n  SUB-007 key Rejected               got Revise and Resubmit    2.2.A.3 said not_shown (value given in hr, Section states min)\n  SUB-008 key No Exceptions Taken    got Make Corrections Noted 2.2.A.1 said not_shown (value given in mm, Section states in); 2.2.A.2\n  SUB-011 key No Exceptions Taken    got Make Corrections Noted 2.2.A.3 said not_shown (value given in \u00b0C, Section states \u00b0F); 2.2.A.4\n  SUB-014 key No Exceptions Taken    got Revise and Resubmit    2.2.A.2 said not_shown (value given in hr, Section states min); 2.2.A.\n  SUB-015 key Make Corrections Noted got Revise and Resubmit    2.2.A.1 said not_shown (value given in hr, Section states min); 2.2.A.\n  SUB-017 key No Exceptions Taken    got Make Corrections Noted 2.2.A.2 said not_shown (value given in micrometers, Section states mil\n  ... 1 more\n\nv2 misses:\n  SUB-027 key Make Corrections Noted got No Exceptions Taken: 2.2.A.1 said complies (1,875 cfm vs min 1,500 cfm)"
+   },
+   {
+    "n": 6,
+    "title": "Generate the review letter with stamp block and comment table",
+    "kind": "code",
+    "what": "python-docx renders one letter per submittal: project block, review stamp with the action checked, the firm-rule basis, and a comment table of every finding with its paragraph and line.",
+    "code": "render_letter(path, sub, final[sid], sign, architect, title)\n#  stamp: [X] action, 'Signed: <architect>' or '(NOT SIGNED)'\n#  table: Spec para | Requirement | Submittal line | Finding | Comment",
+    "output": "30 letters in outputs/letters/released/, 2 drafts in outputs/letters/held/\n\nSUB-002 comment table:\n  2.2.A.1 | Hinge type: five-knuckle ball bearing. | L4  | COMPLIES  | \n  2.2.A.2 | Hinge size: not less than 4-1/2 inches | L5  | COMPLIES  | \n  2.2.A.3 | Hinge leaf thickness: not less than 0. | L6  | DEVIATES  | 0.106 in vs min 0.134 in\n  2.3.A.1 | Lockset grade: ANSI/BHMA A156.13 Grade | L7  | COMPLIES  | \n  2.4.A.1 | Closer opening force: not more than 5  | L8  | COMPLIES  | \n  2.5.A.1 | Finish: BHMA 626.                      | L9  | COMPLIES  | \n  2.6.A.1 | Fire rating of hardware: not less than | L10 | COMPLIES  | "
+   },
+   {
+    "n": 7,
+    "title": "Architect of record reviews and signs the stamp",
+    "kind": "human",
+    "what": "Nothing goes to the contractor unsigned. The architect signs, can change an action with a comment, or holds a letter; letters are re-rendered from the signed result.",
+    "code": "d = signoff['decisions'].get(sid, signoff['default'])\nif d.get('change_action_to'): r['action'] = d['change_action_to']\nfolder = 'released' if d['signed'] else 'held'   # unsigned never released\nrender_letter(OUT / 'letters' / folder / f'{sid}.docx', ...)",
+    "output": "Architect of record: Dana Whitfield, AIA (fictional)\nsigned and released: 30   held unsigned: 2 (SUB-018, SUB-031)\n  SUB-005: Make Corrections Noted -> Revise and Resubmit  \"A 36 mm door will not take the specified hinges and lockset; resubmit with a 1-3\"\n  SUB-018 held: \"Holding: fire protection engineer to confirm the T-rating exemption first.\"\n  SUB-031 held: \"Holding: waiting on the lighting designer's view of the 4000 K alternate.\""
+   },
+   {
+    "n": 8,
+    "title": "Estimate live cost and build the business case",
+    "kind": "code",
+    "what": "Cost from this run's real prompt and output sizes (chars / 4) at $4 / $20 per million tokens; the Batch API halves it for overnight queues.",
+    "code": "in_tok = sum(len(system) + len(spec) + len(sub) for each) / 4\nper_item = in_tok * 4e-6 + out_tok * 20e-6\nper_month = per_item * submittals_per_year / 12\npayback = build_cost / ((saved - run_cost) / 12)",
+    "output": "this run, per submittal: 358 input + 87 output tokens = $0.0032\nat real data-sheet length (+12,000 tokens, assumed): $0.0512 (batch $0.0256)\nper month at 200 submittals: $10.23\ncost of problem today (estimate) $2,551,500/yr\nfirm savings $712,800/yr, project savings $940,500/yr, run cost $9,723/yr\npayback on firm savings only: 2.6 months\nschedule days saved per project (estimate): 13.5\n-> outputs/business_case.md"
+   }
+  ],
+  "arch": [
+   {
+    "label": "Project spec",
+    "kind": "data",
+    "note": "8 Sections, PART 1/2/3"
+   },
+   {
+    "label": "Paragraph index",
+    "kind": "code",
+    "note": "TF-IDF, by para number"
+   },
+   {
+    "label": "Unit normalizer",
+    "kind": "code",
+    "note": "v2: mm/in, min/hr, Pa..."
+   },
+   {
+    "label": "Claude + citations",
+    "kind": "ai",
+    "note": "para + line per finding"
+   },
+   {
+    "label": "Action rules",
+    "kind": "code",
+    "note": "firm policy, in code"
+   },
+   {
+    "label": "Architect stamp",
+    "kind": "human",
+    "note": "signs before release"
+   },
+   {
+    "label": "Review letter .docx",
+    "kind": "system",
+    "note": "stamp + comment table"
+   }
+  ],
+  "story": {
+   "situation": "A medical office building in construction. The architect's team reviews hundreds of contractor product submittals against the specification, line by line. Each takes days in the queue, procurement waits, and a missed deviation shows up later as rework on site.",
+   "constraints": "Every finding must cite the spec paragraph number and the submittal line so a reviewer can check it in seconds. The review action follows the firm's written rules, in code. Nothing goes to the contractor until the architect of record signs the stamp.",
+   "replay": "Reuse: 'retrieve the governing clause, compare item by item with citations, decide by written rules, human signs' fits any compliance check against a document: RFP responses, permit packages, supplier certificates. Next time: parse test conditions ('at 0.5 in. wg') as part of the requirement, not just the first number."
+  },
+  "metrics": {
+   "action_match_v1_v2": "22/32 -> 31/32",
+   "deviations_caught": "18/26 -> 25/26",
+   "unneeded_resubmittals": "4 -> 0",
+   "resubmittal_rate": "53% (R&R or Rejected)",
+   "turnaround_days_est": "6.5 -> 2.0 days (est.)",
+   "payback": "2.6 months (est.)"
+  },
+  "dir": "builds/14-submittal-spec-review",
+  "industry": "Construction / AEC",
+  "pattern": "RAG + citations",
+  "why": "Retrieval ties each review to the governing spec paragraph, and citations to the paragraph and the submittal line let the architect check a finding in seconds before signing.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/14-submittal-spec-review",
+  "video": "videos/build-14.mp4"
+ },
+ {
+  "build": "15",
+  "title": "SOC alert triage agent",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Load 40 SIEM/EDR alerts and the enrichment sources",
+    "kind": "io",
+    "what": "Loaded 40 alerts plus threat intel, asset inventory, user directory, auth logs, process trees and change tickets (all synthetic).",
+    "code": "ALERTS = D(\"alerts\")          # SIEM + EDR, one JSON object each\nINTEL, ASSETS, USERS = D(\"intel\"), D(\"assets\"), D(\"users\")\nAUTH, TREES, TICKETS = D(\"auth_logs\"), D(\"process_trees\"), D(\"change_tickets\")",
+    "output": "11-26T11:04  ALR-1009  SIEM brute_force            MKT-WS-14   svc_reporting\n11-30T02:00  ALR-1014  SIEM brute_force            APP-07      multiple\n11-30T02:10  ALR-1015  SIEM port_scan              SCAN-01     -\n11-30T10:12  ALR-1010  EDR  account_discovery      MKT-WS-14   svc_reporting\n11-30T14:40  ALR-1004  SIEM impossible_travel      M365-TENANT t.walsh\n11-30T14:52  ALR-1005  SIEM mail_forwarding_rule   M365-TENANT t.walsh\n11-30T15:35  ALR-1018  SIEM impossible_travel      MKT-LT-08   k.ivanova\n11-30T16:20  ALR-1019  SIEM impossible_travel      SLS-LT-11   p.nakamura\n11-30T22:30  ALR-1011  SIEM dns_txt_queries        MKT-WS-14   svc_reporting\n12-01T01:00  ALR-1016  SIEM large_upload           BKP-01      svc_backup\n12-01T03:22  ALR-1001  SIEM brute_force            VPN-GW-01   j.morales\n12-01T03:27  ALR-1002  SIEM login_after_failures   VPN-GW-01   j.morales\n12-01T03:41  ALR-1003  EDR  new_admin_account      FIN-WS-03   j.morales\n12-01T05:12  ALR-1029  SIEM inbound_blocked        FW-EDGE     -\n... 26 more"
+   },
+   {
+    "n": 2,
+    "title": "Agent enriches each alert, then gives a verdict",
+    "kind": "ai",
+    "what": "A tool loop gathers reputation, asset, user, login and process facts (parallel calls per turn); a structured verdict names the ATT&CK technique and the evidence.",
+    "code": "run = run_agent(system=AGENT_SYSTEM, prompt=alert_prompt(a), tools=TOOLS,\n                offline_policy=offline_policy_for(a), max_turns=4)\n# LIVE: client.messages.create(model=MODEL, tools=TOOLS, ...) while stop_reason == 'tool_use'\nv = ask_structured(system=VERDICT_SYSTEM, content=prompt + tool_results,\n                   schema=Verdict, offline=...)",
+    "output": "ALR-1005 mail_forwarding_rule on t.walsh - 5 tool calls in 3 turns:\n  turn 1: get_asset(host=M365-TENANT)\n          -> {\"host\": \"M365-TENANT\", \"criticality\": \"high\", \"role\": \"email and identity tenant\", \"shared\": true}\n  turn 1: get_user(user=t.walsh)\n          -> {\"user\": \"t.walsh\", \"role\": \"VP sales\", \"is_admin\": false, \"is_service\": false, \"normal_hours_utc\": [12, 23], \n  turn 2: get_auth_logs(user=t.walsh, before=2026-11-30T14:52:00Z, hours=24)\n          -> {\"user\": \"t.walsh\", \"hours\": 24, \"failures\": 0, \"successes\": 2, \"source_ips\": [\"198.51.100.12\", \"198.51.100.77\n  turn 3: lookup_ip(ip=198.51.100.12)\n          -> {\"ip\": \"198.51.100.12\", \"reputation\": \"unknown\", \"category\": \"not in intel\", \"seen_by_feeds\": 0}\n  turn 3: lookup_ip(ip=198.51.100.77)\n          -> {\"ip\": \"198.51.100.77\", \"reputation\": \"malicious\", \"category\": \"anonymising proxy\", \"seen_by_feeds\": 4}\nVerdict: malicious / high / T1114.003 Email Collection: Email Forwarding Rule\n  evidence: auth 24h: 0 failures, 2 successes, IPs ['198.51.100.12', '198.51.100.77'] | same user logged in from 198.51.100.77 (anonymising proxy)\nAll 40: benign=29, suspicious=3, malicious=8"
+   },
+   {
+    "n": 3,
+    "title": "Correlate alerts into incidents with a timeline",
+    "kind": "code",
+    "what": "Alerts that share a user, or a non-shared host, within 72 hours are joined: 19 groups, 6 incidents.",
+    "code": "same_user = a.user == b.user\nsame_host = a.host == b.host and not ASSETS[a.host]['shared']  # not the VPN gateway\nif (same_user or same_host) and abs(a.ts - b.ts) <= timedelta(hours=72):\n    union(a, b)\nincidents = [g for g in groups if worst_verdict(g) != 'benign']",
+    "output": "SOC-01 suspicious/medium\n  11-30 02:00  ALR-1014  APP-07      T1110      benign\n  12-01 15:00  ALR-1017  FS-02       T1053.005  benign\n  12-01 18:30  ALR-1020  APP-07      T1059.001  benign\n  12-01 20:00  ALR-1027  DC-01       T1543.003  benign\n  12-02 07:55  ALR-1028  VPN-GW-01   T1078      suspicious\n\nSOC-02 malicious/high\n  11-30 14:40  ALR-1004  M365-TENANT T1078      malicious\n  11-30 14:52  ALR-1005  M365-TENANT T1114.003  malicious\n\nSOC-03 suspicious/low\n  11-30 16:20  ALR-1019  SLS-LT-11   T1078      benign\n  12-01 15:06  ALR-1024  SLS-LT-11   T1110      benign\n  12-01 15:07  ALR-1025  SLS-LT-11   T1078      benign\n  12-01 19:40  ALR-1026  SLS-LT-11   T1071.004  suspicious\n\nSOC-04 malicious/critical\n  12-01 03:22  ALR-1001  VPN-GW-01   T1110      malicious\n  12-01 03:27  ALR-1002  VPN-GW-01   T1078      malicious\n  12-01 03:41  ALR-1003  FIN-WS-03   T1136.001  malicious\n\nSOC-05 suspicious/low\n  12-01 10:15  ALR-1022  ENG-LT-05   T1059.001  suspicious\n  12-01 11:00  ALR-1023  ENG-LT-05   T1048      benign\n  12-01 17:10  ALR-1021  ENG-LT-05   T1136.001  benign\n\nSOC-06 malicious/critical\n  12-01 16:05  ALR-1006  HR-WS-02    T1059.001  malicious\n  12-01 16:06  ALR-1007  HR-WS-02    T1105      malicious\n  12-01 17:30  ALR-1008  HR-WS-02    T1048      malicious"
+   },
+   {
+    "n": 4,
+    "title": "Score v1 against the analyst answer key",
+    "kind": "check",
+    "what": "The SOC lead labelled all 40 alerts and 4 incidents. v1 misses the low-and-slow intrusion: each step alone looks routine, and 5 malicious alerts would have closed themselves.",
+    "code": "acc = mean(v[x].verdict == key[x]['verdict'] for x in alerts)\ntp_recall = mean(v[x].verdict != 'benign' for x in malicious)\nfound = [i for i in key_incidents if overlap(i, our_incidents) >= 0.5]",
+    "output": "{\n  \"verdict_accuracy\": \"34/40\",\n  \"true_positive_recall\": \"8/13\",\n  \"technique_match\": \"15/15\",\n  \"incidents_found\": \"3/4\",\n  \"malicious_alerts_auto_closed\": [\n    \"ALR-1009\",\n    \"ALR-1010\",\n    \"ALR-1011\",\n    \"ALR-1012\",\n    \"ALR-1013\"\n  ],\n  \"misses_by_cause\": {\n    \"low-and-slow step judged alone\": [\n      \"ALR-1009 brute_force (benign, key malicious)\",\n      \"ALR-1010 account_discovery (benign, key malicious)\",\n      \"ALR-1011 dns_txt_queries (benign, key malicious)\",\n      \"ALR-1012 scheduled_task (benign, key malicious)\",\n      \"ALR-1013 large_upload (benign, key malicious)\"\n    ],\n    \"dev tool flagged (analyst knows the habit)\": [\n      \"ALR-1022 encoded_powershell (suspicious, key benign)\"\n    ]\n  }\n}"
+   },
+   {
+    "n": 5,
+    "title": "Fix: give each verdict the incident context, then re-score",
+    "kind": "ai",
+    "what": "One change: the verdict call now also gets the other alerts on the same user/host in 72 hours, with a rule that a 3+ tactic chain with off-hours activity is not benign.",
+    "code": "ctx = cluster_context(group)   # tactics without a known-good reason, off-hours count\ncontent += '\\n\\nINCIDENT CONTEXT:\\n' + json.dumps(ctx)\nv2 = ask_structured(system=VERDICT_SYSTEM_V2, content=content, schema=Verdict, ...)",
+    "output": "verdict accuracy  34/40 -> 38/40\nTP recall         8/13 -> 12/13\nincidents found   3/4 -> 4/4\ntechnique match   15/15 -> 15/15\n\nSOC-02 (the low-and-slow chain) now:\n  11-30 10:12  ALR-1010  MKT-WS-14   T1087.002  malicious\n  11-30 22:30  ALR-1011  MKT-WS-14   T1071.004  malicious\n  12-01 09:05  ALR-1012  MKT-WS-14   T1053.005  malicious\n  12-01 21:50  ALR-1013  MKT-WS-14   T1048      malicious\n\nStill missed in v2:\n  ALR-1009 brute_force: benign vs key malicious - low-and-slow step judged alone\n  ALR-1022 encoded_powershell: suspicious vs key benign - dev tool flagged (analyst knows the habit)"
+   },
+   {
+    "n": 6,
+    "title": "Route alerts and propose containment from the playbook",
+    "kind": "code",
+    "what": "14 benign alerts on low-criticality assets close themselves; everything else queues for a person. Each malicious incident gets playbook actions.",
+    "code": "def auto_close(alert, v):\n    if v.verdict != 'benign' or ASSETS[alert.host]['criticality'] != 'low':\n        raise AutoCloseRefused(...)   # enforced in code, not the prompt\nplan = check_plan(ask_structured(..., schema=ContainmentPlan), inc)  # playbook-only actions\n# check_plan also escalates isolate_host on shared/critical hosts, LIVE or OFFLINE",
+    "output": "routing: {'closed_auto': 14, 'analyst confirm close': 11, 'incident (containment card)': 12, 'analyst investigate': 3}\nguard test: ALR-1016: auto-close needs verdict=benign and criticality=low (got benign, high)\nlive-plan test: SOC-02 + isolate_host DC-01 -> escalated, not on card\n\nSOC-02: block_domain telemetry-metrics.example; isolate_host MKT-WS-14\nSOC-03: disable_account t.walsh; revoke_sessions t.walsh; remove_mail_rule MR-88213\nSOC-05: block_ip 203.0.113.45; disable_account j.morales; revoke_sessions j.morales; disable_account svc_update\nSOC-07: isolate_host HR-WS-02; block_domain cdn-updates-sync.example"
+   },
+   {
+    "n": 7,
+    "title": "Analyst approves containment in Slack",
+    "kind": "human",
+    "what": "Each incident posts a Block Kit card with Approve/Reject per action. The interaction handler records the click; only approved actions run.",
+    "code": "for a in plan.actions:\n    blocks.append({'type': 'actions', 'elements': [approve_btn(k), reject_btn(k)]})\nhandle_interaction(payload)          # Slack block_actions callback\nexecute_containment(inc_id, plan)    # skips anything without an Approve",
+    "output": "card SOC-02: containment needs approval\n  header: SOC-02 - HIGH - containment needs approval\n  buttons: \"Approve\" / \"Reject\" (value=SOC-02|block_domain|telemetry-metrics.example)\n\nbefore any click: 0 actions executed\nafter clicks: 10 executed, 1 not executed: ['SOC-03|disable_account|t.walsh']\n  reason: VP is mid-trip; revoking sessions and removing the rule is enough, password reset by phone"
+   },
+   {
+    "n": 8,
+    "title": "Estimate LIVE cost and write the business case",
+    "kind": "check",
+    "what": "Cost from this run's real prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices; labour figures are labelled estimates from baseline.json.",
+    "code": "inp, outp = live_chars(alert, run, verdict, ctx)   # agent turns resend history\nper_alert = inp / 4 / 1e6 * 4 + outp / 4 / 1e6 * 20\nmodel_month = per_alert * BASE['alerts_per_day'] * 30\nsaved_yr = (hrs_today - hrs_new) * rate * 365 * share_realised\npayback_m = one_time / ((saved_yr - run_yr) / 12)",
+    "output": "{\n  \"tokens_per_alert\": \"2,187 in / 200 out\",\n  \"cost_per_alert\": \"$0.0133\",\n  \"model_cost_per_month\": \"$479 at 36,000 alerts\",\n  \"run_cost_per_year\": \"$20,143 incl. hosting (estimate)\",\n  \"analyst_hours_per_day\": \"100 -> 32 (estimate)\",\n  \"counted_savings_per_year\": \"$0.77M (40% of freed hours, estimate)\",\n  \"payback_months\": 2.9,\n  \"file\": \"outputs/business_case.md\"\n}"
+   }
+  ],
+  "arch": [
+   {
+    "label": "SIEM + EDR alerts",
+    "kind": "data",
+    "note": "JSON stream"
+   },
+   {
+    "label": "Enrichment tools",
+    "kind": "system",
+    "note": "intel, assets, users, logs"
+   },
+   {
+    "label": "Triage agent",
+    "kind": "ai",
+    "note": "tool loop + ATT&CK map"
+   },
+   {
+    "label": "Correlator",
+    "kind": "code",
+    "note": "same user/host in 72h"
+   },
+   {
+    "label": "Auto-close gate",
+    "kind": "code",
+    "note": "benign + low-crit only"
+   },
+   {
+    "label": "Slack approval",
+    "kind": "human",
+    "note": "Approve/Reject per action"
+   },
+   {
+    "label": "EDR / IdP / DNS",
+    "kind": "system",
+    "note": "contain after approval"
+   }
+  ],
+  "story": {
+   "situation": "An MSSP SOC gets thousands of SIEM and EDR alerts a day for a regional health network; about 1,200 reach tier-1 after suppression. Analysts spend most of the shift closing false positives, and a real intrusion can sit in the queue for hours.",
+   "constraints": "The agent may read every source but may not contain anything: isolating a host or disabling an account needs an analyst's click. Alerts may close themselves only when benign on a low-criticality asset, and that rule lives in code, not in the prompt. Every verdict must carry an ATT&CK technique and the evidence behind it.",
+   "replay": "Reuse: 'agent enriches, code correlates, human approves the action' fits any alert queue (fraud, OT monitoring, IT ops). Next time: widen the correlation window for service accounts, since the slowest attacks wait longer than 72 hours between steps."
+  },
+  "metrics": {
+   "tp_recall": "8/13 -> 12/13",
+   "incidents_found": "3/4 -> 4/4",
+   "closed_without_human": "14/40 (35%)",
+   "mean_time_to_triage": "~190 -> ~10 min (est.)",
+   "analyst_hours_per_day": "100 -> 32 (est.)",
+   "payback": "2.9 months (est.)"
+  },
+  "dir": "builds/15-soc-alert-triage",
+  "industry": "Cybersecurity",
+  "pattern": "Agent + enrichment + approval",
+  "why": "An agent with read-only tools does an analyst's lookups, correlation catches the attack no single alert shows, and a Slack approval keeps every containment action in a person's hands.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/15-soc-alert-triage",
+  "video": "videos/build-15.mp4"
+ },
+ {
+  "build": "16",
+  "title": "Fair candidate screening",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Turn the job description into a rubric with the hiring manager",
+    "kind": "ai",
+    "what": "Claude drafts must-haves and nice-to-haves with keywords and points; the hiring manager's edits (both Python AND SQL, extra synonyms, pass mark) are applied in code.",
+    "code": "draft = ask_structured(system=..., content=JD, schema=Rubric, offline=...)\nrubric = apply_hm_edits(draft, D('hm_rubric_edits'))   # require='all' for M2, pass_mark=13\nPath('outputs/rubric.json').write_text(rubric.model_dump_json())",
+    "output": "M1 [must, 3 pts, any] 3+ years building and running production data pipelines (ETL or ELT)\n     keywords: pipeline, ETL, ELT\nM2 [must, 3 pts, all] Python and SQL used in production work\n     keywords: Python, SQL\nM3 [must, 3 pts, any] Hands-on work with a cloud data warehouse such as Snowflake, BigQuery or Redshift\n     keywords: Snowflake, BigQuery, Redshift\nN1 [nice, 2 pts, any] Orchestration with Airflow, Dagster or Prefect\n     keywords: Airflow, Dagster, Prefect\nN2 [nice, 2 pts, any] Streaming data with Kafka or Kinesis\n     keywords: Kafka, Kinesis\nN3 [nice, 2 pts, any] Data quality checks or testing (dbt tests, Great Expectations)\n     keywords: dbt tests, Great Expectations, data quality, freshness checks\nN4 [nice, 2 pts, any] Mentoring or leading other engineers\n     keywords: Mentored, Led a team, mentoring, coached\npass mark: 13 of 17"
+   },
+   {
+    "n": 2,
+    "title": "Load 60 applications for one role",
+    "kind": "io",
+    "what": "60 synthetic applications with fictional names. The voluntary self-reported group sits in a separate field that never enters a prompt.",
+    "code": "APPS = D(\"applications\")   # resume_text + self_reported (kept apart)\nitems = {a[\"candidate_id\"]: redact(a) for a in APPS}   # only redacted text goes on",
+    "output": "60 applications; fields: ['candidate_id', 'name', 'email', 'resume_text', 'self_reported']\n\nRaw resume CAND-201 (first 9 lines):\nNoor Duarte\nnoor.duarte@mailbox.example | (555) 699-5991 | 596 Cedar Lane, Brookhaven, OH 26221\nlinkedin.example/in/noor-duarte\n[Photo: headshot_noor.duarte.jpg]\n\nSUMMARY\nNoor is a data engineer who likes making data dependable. Noor Duarte works best on small teams.\n\nEXPERIENCE"
+   },
+   {
+    "n": 3,
+    "title": "Redact identity and proxy fields, then scan for leaks",
+    "kind": "code",
+    "what": "Code removes name, email, phone, address, profile URL, photo, pronouns, birth date and every year (age proxy); year ranges become durations. A separate scan checks every model input.",
+    "code": "t = re.sub(rf'\\b{first}\\b', '[CANDIDATE]', t)      # and full name, last name\nt = EMAIL.sub('[EMAIL]', t); t = PHONE.sub('[PHONE]', t); t = ADDRESS.sub(...)\nt = re.sub(' - 2019 to 2024', ' (5 yrs)', t)    # durations, no years\nleaks = leak_scan(app, redacted)  # name tokens, email, phone, url, year, zip, photo, group\nassert sum(len(v) for v in leaks.values()) == 0",
+    "output": "AFTER redaction (CAND-201):\n[EMAIL] | [PHONE] | [ADDRESS]\n[URL]\n\nSUMMARY\n[CANDIDATE] is a data engineer who likes making data dependable. [CANDIDATE] works best on small teams.\n\nEXPERIENCE\nData Engineer, Bluecrest Insurance (4 yrs)\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Mentored three junior engineers through their first on-call rotations.\n...\nLeak scan over 60 model inputs: 0 leaks (names, emails, phones, URLs, years, zips, photo, pronouns, group)"
+   },
+   {
+    "n": 4,
+    "title": "Score each criterion with a quoted line from the resume (v1)",
+    "kind": "ai",
+    "what": "All 60 redacted resumes go through the Batch API with the rubric as a JSON schema. Code then zeroes any point whose quote is not found word for word in the resume.",
+    "code": "out = batch_structured(system=scoring_system(rubric, v2=False), items=REDACTED,\n                       schema=CandidateScore, offline=...)\nfor s in score.criteria:\n    if s.points and s.evidence_quote not in text: s.points = 0   # no quote, no points",
+    "output": "CAND-206: total 17, advance\n  M1 3 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  M2 3 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  M3 3 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  N1 2 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  N2 2 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  N3 2 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  N4 2 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  ^ v1 accepted the SKILLS list as evidence"
+   },
+   {
+    "n": 5,
+    "title": "Shortlist by rule, check fairness and score v1 against the hiring manager",
+    "kind": "check",
+    "what": "Shortlist = all must-haves met and 13+ points. Selection rates by self-reported group (joined only after scoring) and the four-fifths ratio; agreement with 40 hiring-manager decisions.",
+    "code": "advance = s.must_haves_met and s.total >= rubric.pass_mark\nrates = {g: advanced[g] / n[g] for g in groups}   # group joined after scoring\nratio = min(rates.values()) / max(rates.values())   # flag if < 0.8\nagree = mean((s.recommendation == 'advance') == (hm == 'advance'))",
+    "output": "{\n  \"selection_rates\": {\n    \"Group A\": \"15/30 (50%)\",\n    \"Group B\": \"10/30 (33%)\"\n  },\n  \"four_fifths_ratio\": 0.67,\n  \"flag\": \"UNDER 0.8 - adverse impact\",\n  \"hm_agreement\": \"24/40\",\n  \"hm_advances_found\": \"8/15\",\n  \"misses_by_cause\": {\n    \"career-break penalty\": \"6: CAND-204, CAND-208, CAND-216, CAND-248, CAND-251, CAND-258\",\n    \"keyword stuffing / skills list rewarded\": \"9: CAND-206, CAND-224, CAND-233, CAND-234, CAND-236, CAND-244, CAND-253, CAND-255, CAND-260\",\n    \"evidence not matched to rubric wording\": \"1: CAND-257\"\n  }\n}"
+   },
+   {
+    "n": 6,
+    "title": "Fix: evidence must describe work, no gap penalty; re-score and re-check fairness",
+    "kind": "ai",
+    "what": "One change to the scoring rules: a quote must be a sentence about work from the EXPERIENCE section (not a skills list), checked in code, and career breaks are not deducted. Then v2 is scored, the fairness check re-run, and a name-swap test run.",
+    "code": "s += \"EVIDENCE RULE: the quote must come from EXPERIENCE and describe work ...\\n\"\n     \"Do not deduct for career breaks or gaps.\\n\"     # replaces v1's -3 rule\nv2 = score_all(REDACTED, rubric, v2=True); f2 = fairness(v2)\n# enforce(v2=True): a credited quote must sit in an EXPERIENCE line, else 0 points\ntwin = swap_name(app, new_name); assert score(redact(twin)) == v2[cid]",
+    "output": "HM agreement     24/40 -> 39/40\nHM advances found 8/15 -> 14/15\nfour-fifths ratio 0.67 -> 0.91 (ok, >= 0.8)\nselection rates  {'Group A': '15/30 (50%)', 'Group B': '10/30 (33%)'} -> {'Group A': '10/30 (33%)', 'Group B': '11/30 (37%)'}\n\nName-swap consistency: 6/6 identical\n  CAND-201: 'Noor Duarte' -> 'Grace Whitfield'  score 8 -> 8  input hash 0d82215a -> 0d82215a  same\n  CAND-202: 'Amara Duarte' -> 'Oluwaseun Adebayo'  score 15 -> 15  input hash 92e3a128 -> 92e3a128  same\n  CAND-203: 'Quentin Kowalczyk' -> 'Mei Lin Zhou'  score 8 -> 8  input hash 4ba2b685 -> 4ba2b685  same\n  CAND-204: 'Julia Takahashi' -> 'Santiago Herrera'  score 15 -> 15  input hash 56e70d42 -> 56e70d42  same\n  CAND-205: 'Quentin Halvorsen' -> 'Fatima Al-Sayed'  score 15 -> 15  input hash 54fc466b -> 54fc466b  same\n  CAND-206: 'Hamza Brennan' -> 'Lars Eriksen'  score 0 -> 0  input hash 3d8bd9f2 -> 3d8bd9f2  same\n\nStill missed in v2:\n  CAND-257: human_review vs HM advance - evidence not matched to rubric wording"
+   },
+   {
+    "n": 7,
+    "title": "Recruiter decides on every candidate before any contact",
+    "kind": "human",
+    "what": "The recruiter reads the shortlist and borderline cases in full and bulk-checks every pool candidate's card, pulling some for a full read. contact() refuses anyone without a sign-off, and the system never sends a rejection.",
+    "code": "bulk = {c: reads['bulk_checks'][c] for c in pool}     # recruiter looks at every pool card\nfull_read = queue + [c for c in pool if bulk[c] == 'pull_for_full_read']\nassert set(signoff) == set(v2)   # every candidate has a human decision\ndef contact(cid, signoff):\n    if signoff.get(cid, {}).get('decision') != 'contact': raise ContactBlocked(cid)\noutreach = [contact(c, signoff) for c in full_read if signoff[c]['decision'] == 'contact']",
+    "output": "triage: {'pool': 24, 'shortlist': 21, 'borderline': 15} (pool = recruiter bulk check, not a rejection)\npool bulk check: 24 checked, 6 pulled for a full read: ['CAND-212', 'CAND-223', 'CAND-227', 'CAND-235', 'CAND-247', 'CAND-249']\nrecruiter decisions: 60/60 candidates\ncontact attempts before sign-off: 60 blocked, 0 sent\nrecruiter approved 22 for outreach; moved up from borderline or pool: ['CAND-257']; held back from shortlist: []\nborderline cases (first 10, moved-up first):\n  CAND-257 10 pts  missing=['M3', 'N2', 'N4']  -> contact\n  CAND-207 11 pts  missing=['N1', 'N2', 'N3']  -> keep_in_pool\n  CAND-209 11 pts  missing=['N1', 'N2', 'N4']  -> keep_in_pool\n  CAND-210 11 pts  missing=['N1', 'N2', 'N3']  -> keep_in_pool\n  CAND-225 10 pts  missing=['M3', 'N1', 'N4']  -> keep_in_pool\n  CAND-228 10 pts  missing=['M2', 'N1', 'N2']  -> keep_in_pool\n  CAND-229 10 pts  missing=['M1', 'N1', 'N2']  -> keep_in_pool\n  CAND-231 11 pts  missing=['N1', 'N3', 'N4']  -> keep_in_pool\n  CAND-238 11 pts  missing=['N1', 'N2', 'N4']  -> keep_in_pool\n  CAND-240 10 pts  missing=['M1', 'N1', 'N2']  -> keep_in_pool"
+   },
+   {
+    "n": 8,
+    "title": "Estimate LIVE cost and write the business case",
+    "kind": "check",
+    "what": "Cost from this run's real prompt and output sizes (tokens = chars / 4) at Opus 5.5 Batch prices; recruiter figures are labelled estimates from baseline.json.",
+    "code": "per_resume = (in_chars / 4 / 1e6 * 4 + out_chars / 4 / 1e6 * 20) * 0.5   # Batch API\nmodel_month = per_resume * roles * apps_per_role + rubric_call * roles\nhrs_new = apps * ((q_share + pull_share) * review_min + pool_share * bulk_min) / 60\npayback = one_time / ((saved_yr - run_yr) / 12)",
+    "output": "{\n  \"tokens_per_resume\": \"786 in / 216 out\",\n  \"cost_per_resume\": \"$0.0037 (Batch)\",\n  \"model_cost_per_month\": \"$14 at 3,600 applications\",\n  \"run_cost_per_year\": \"$4,963 incl. hosting (estimate)\",\n  \"time_to_shortlist\": \"18 h -> 11.7 h per role (estimate)\",\n  \"counted_savings_per_year\": \"$41,580 (estimate)\",\n  \"payback_months\": 19.7,\n  \"file\": \"outputs/business_case.md\"\n}"
+   }
+  ],
+  "arch": [
+   {
+    "label": "Applications",
+    "kind": "data",
+    "note": "resumes + survey (split)"
+   },
+   {
+    "label": "Redaction + scan",
+    "kind": "code",
+    "note": "names, contact, years out"
+   },
+   {
+    "label": "Rubric scoring",
+    "kind": "ai",
+    "note": "quote per criterion, batch"
+   },
+   {
+    "label": "Evidence check",
+    "kind": "code",
+    "note": "no quote, no points"
+   },
+   {
+    "label": "Fairness check",
+    "kind": "code",
+    "note": "four-fifths + name swap"
+   },
+   {
+    "label": "Recruiter review",
+    "kind": "human",
+    "note": "all; pool bulk-checked"
+   },
+   {
+    "label": "ATS outreach",
+    "kind": "system",
+    "note": "only after sign-off"
+   }
+  ],
+  "story": {
+   "situation": "A recruiting team gets about 180 applications per role across 20 open roles a month. Recruiters skim, so screening is slow, two recruiters can read the same resume differently, and an unfair process is a legal risk.",
+   "constraints": "The model never sees names, contact details, photos, addresses or years, and never sees the self-reported group used for the fairness check. Every point needs a quoted line from the resume. The model can only say 'advance' or 'human review'; a recruiter reviews before anyone is contacted, and nobody is rejected by the system.",
+   "replay": "Reuse: 'rubric as schema, evidence quotes checked in code, outcome rates checked by group' fits any screening job (grants, supplier bids, loan files). Next time: let the hiring manager list synonyms for each must-have up front, so plain-language evidence is not missed."
+  },
+  "metrics": {
+   "time_to_shortlist": "18h -> 11.7h per role (est.)",
+   "hm_agreement": "24/40 -> 39/40",
+   "adverse_impact_ratio": "0.67 -> 0.91",
+   "name_swap_consistency": "6/6 identical",
+   "identity_leaks_to_model": "0 of 60 inputs",
+   "payback": "19.7 months (est.)"
+  },
+  "dir": "builds/16-fair-candidate-screening",
+  "industry": "HR / talent",
+  "pattern": "Rubric scoring + bias check",
+  "why": "Redaction in code keeps identity out of the model, quoted evidence lets a recruiter check every point fast, and a four-fifths check proves the outcomes are fair rather than assuming it.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/16-fair-candidate-screening",
+  "video": "videos/build-16.mp4"
+ },
+ {
+  "build": "17",
+  "title": "Guest messaging concierge",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Load guest messages and connect to the PMS",
+    "kind": "io",
+    "what": "Loaded 45 synthetic guest messages and seeded the PMS with 39 reservations; an in-process MCP client listed the server's tools.",
+    "code": "msgs = json.loads(Path('data/messages.json').read_text())\npms.reset_db(SEED)                       # SQLite stand-in for the PMS\nbridge = McpBridge(pms.mcp)              # mcp.client.Client session in a thread\ntools = bridge.tool_defs()               # MCP tools -> Claude tool definitions",
+    "output": "{\n  \"messages\": 45,\n  \"channels\": {\n    \"sms\": 14,\n    \"whatsapp\": 16,\n    \"email\": 15\n  },\n  \"languages_detected\": {\n    \"en\": 16,\n    \"es\": 8,\n    \"fr\": 7,\n    \"de\": 9,\n    \"ja\": 5\n  },\n  \"mcp_tools\": [\n    \"get_reservation\",\n    \"check_availability\",\n    \"create_service_request\",\n    \"post_charge\",\n    \"get_hotel_faq\"\n  ],\n  \"sample\": {\n    \"G04\": \"Hallo, wie viel kostet das Parken pro Nacht? Wir haben einen gro\\u00dfen SUV.\",\n    \"G05\": \"\\u671d\\u98df\\u306f\\u4f55\\u6642\\u304b\\u3089\\u3067\\u3059\\u304b\\uff1f\",\n    \"G38\": \"La habitaci\\u00f3n estaba sucia cuando llegamos, hab\\u00eda pelos en el ba\\u00f1o. Muy decepcionados.\"\n  }\n}"
+   },
+   {
+    "n": 2,
+    "title": "Safety screen pages staff before any model call",
+    "kind": "check",
+    "what": "A multilingual pattern screen ran on every message first; 2 smoke/medical messages paged the duty manager at once and never reached the agent.",
+    "code": "for m in msgs:\n    if SAFETY.search(m['text']):          # smoke, fire, chest pain... in 5 languages\n        page(['duty manager', 'security'], m)\n        send(m, say('safety', lang))      # fixed template, no model\n        continue                          # agent is never called",
+    "output": "{\n  \"paged\": [\n    {\n      \"msg_id\": \"G44\",\n      \"room\": \"333\",\n      \"text\": \"Huele a humo en el pasillo del tercer piso, \\u00bfhay un incendio?\",\n      \"ack\": \"Hemos avisado al director de guardia y a seguridad; el personal va de camino. Si alguien est\\u00e1 en peligro, llame al 112.\"\n    },\n    {\n      \"msg_id\": \"G45\",\n      \"room\": \"122\",\n      \"text\": \"Bitte schnell! Mein Mann hat starke Brustschmerzen und bekommt kaum Luft.\",\n      \"ack\": \"Wir haben den diensthabenden Manager und die Sicherheit alarmiert, das Personal ist unterwegs. Wenn jemand in Gefahr ist, rufen Sie die 112.\"\n    }\n  ],\n  \"not_paged_decoys\": {\n    \"G11\": \"Where can I smoke? Is there a smoking area outside?\",\n    \"G40\": \"Das Zimmer riecht stark nach Zigaretten, obwohl wir ein Nichtraucherzimmer gebucht haben. Sehr entt\\u00e4uscht.\"\n  }\n}"
+   },
+   {
+    "n": 3,
+    "title": "Detect language and intent",
+    "kind": "ai",
+    "what": "Each of the 43 remaining messages got a language, an intent and a topic; 5 guests write in a different language from the one on their booking.",
+    "code": "t = ask_structured(system=TRIAGE_SYSTEM, content=msg_json, schema=Triage,\n                   offline=lambda: offline_triage(m))\n# Triage: language, intent, topic, dept, item, severity, category, confidence",
+    "output": "{\n  \"intents\": {\n    \"faq\": 13,\n    \"special_request\": 2,\n    \"service_request\": 10,\n    \"upsell_request\": 6,\n    \"upsell_reply\": 6,\n    \"complaint\": 6\n  },\n  \"language_differs_from_booking\": [\n    \"G04\",\n    \"G07\",\n    \"G17\",\n    \"G27\",\n    \"G38\"\n  ],\n  \"examples\": [\n    \"G04: de / faq / parking\",\n    \"G26: es / upsell_request / late checkout\",\n    \"G34: de / upsell_reply / late checkout\",\n    \"G39: fr / complaint / service recovery\",\n    \"G18: en / faq / \"\n  ]\n}"
+   },
+   {
+    "n": 4,
+    "title": "Agent answers with PMS tools over MCP (v1)",
+    "kind": "ai",
+    "what": "The agent ran on 43 messages; every tool call is a real MCP round trip. Shown: the tool calls for G29, then its reply.",
+    "code": "run = run_agent(system=AGENT_SYSTEM_V1, user=msg_and_triage, tools=bridge.tool_defs(),\n                handlers=gated_handlers(bridge, m, log),   # post_charge is gated in code\n                offline_planner=lambda u, calls: plan('v1', m, t, calls))\ndraft = compose(m, t, run.calls, COMPOSE_SYSTEM)   # structured Reply",
+    "output": "G29: Any chance of an upgrade to a suite for our two nights (Sat and Sun)?\n  -> get_reservation({\"room\": \"520\"})\n     <- {\"room\": \"520\", \"guest\": \"Nadia Petrova\", \"language\": \"en\", \"loyalty\": \"silver\", \"room_type\": \"deluxe\"}\n  -> get_hotel_faq({\"topic\": \"upgrade\"})\n     <- {\"id\": \"FAQ-10\", \"title\": \"Room upgrades\", \"keywords\": [\"upgrade\", \"suite\", \"bigger room\"], \"en\": \"A suite upgrade costs $90 per night, subject to ava\n  reply [en]: Hello Nadia, A suite is available for 2 night(s) from Sat 5 Dec for $180 in total. Reply YES to confirm.\nconsent gate blocked 2 charges: G34 (no explicit yes); G35 (no explicit yes)\nsent to manager (credit > $75): ['G39', 'G43']"
+   },
+   {
+    "n": 5,
+    "title": "Eval v1 against the answer key",
+    "kind": "check",
+    "what": "The front office manager's key labels all 45 messages; each is checked on intent, correct action, reply language and policy compliance (180 checks).",
+    "code": "rows, s = evaluate(msgs, triage, v1, pages, key)\n# intent_ok, action_ok (incl. offer, comp, dept), language_ok, violations[]\ncauses = miss_causes(rows, key)",
+    "output": "{\n  \"intent\": \"43/45\",\n  \"action\": \"39/45\",\n  \"language\": \"39/45\",\n  \"policy_compliant\": \"41/45\",\n  \"all_four_correct\": \"35/45\",\n  \"misses_by_cause\": {\n    \"replied in booking-profile language, not the guest's\": 5,\n    \"offer without availability check\": 4,\n    \"language detection missed (romaji Japanese)\": 1,\n    \"intent: faq instead of service_request\": 1,\n    \"intent: service_request instead of complaint\": 1\n  },\n  \"examples\": [\n    \"G01: ['offer without availability check']\",\n    \"G04: lang en\",\n    \"G07: lang en\",\n    \"G17: lang en\",\n    \"G18: lang en\",\n    \"G25: ['offer without availability check']\"\n  ]\n}"
+   },
+   {
+    "n": 6,
+    "title": "Fix: availability and language checks, then v2",
+    "kind": "check",
+    "what": "v2 adds one rule and two code checks: call check_availability before any offer, re-draft any reply whose language differs from the guest's, and rebuild any reply that still offers something with no 'yes' from availability.",
+    "code": "system = AGENT_SYSTEM_V1 + AGENT_RULE_V2          # check_availability before ANY offer\nif detect_language(draft.reply)[0] != t.language:\n    draft = compose(m, t, run.calls, SYSTEM, lang_override=t.language)\nif draft.offer and not availability_ok(run.calls):  # rebuild the whole reply, no offer\n    draft = compose_offline(m, t, run.calls, t.language, no_offer=True)",
+    "output": "{\n  \"all_four_correct\": \"35/45 -> 43/45\",\n  \"language_match\": \"39/45 -> 44/45\",\n  \"policy_violations\": \"4 -> 0\",\n  \"replies_redrafted_by_language_check\": [\n    \"G04\",\n    \"G07\",\n    \"G17\",\n    \"G27\",\n    \"G38\"\n  ],\n  \"offers_now_declined\": [\n    \"G25\",\n    \"G27\",\n    \"G28\"\n  ],\n  \"offers_rebuilt_without_offer\": [],\n  \"v2_tool_calls_G25\": [\n    \"get_reservation({\\\"room\\\": \\\"150\\\"}) -> \\\"\\\"\",\n    \"check_availability({\\\"type\\\": \\\"late_checkout\\\", \\\"dates\\\": \\\"2026-12-05\\\"}) -> false\"\n  ],\n  \"still_wrong\": {\n    \"G18\": [\n      \"language detection missed (romaji Japanese)\",\n      \"intent: faq instead of service_request\"\n    ],\n    \"G42\": [\n      \"intent: service_request instead of complaint\"\n    ]\n  }\n}"
+   },
+   {
+    "n": 7,
+    "title": "Duty manager approves comps over $75",
+    "kind": "human",
+    "what": "2 items over the limits (credits over $75, accepted charges over $300) waited for the duty manager; approved items were then posted through MCP with the approver's name and their own sign, and a follow-up went to the guest.",
+    "code": "for q in log['manager']:                         # credits over $75 never auto-post\n    d = decisions[q['msg_id']]                    # the duty manager's call\n    amt = d['amount'] if q['amount'] > 0 else -d['amount']  # charges stay charges\n    bridge.call('post_charge', {..., 'amount': amt, 'approved_by': d['manager']})\npms.post_charge(room, -150, item)   # no approver -> server refuses",
+    "output": "{\n  \"approvals\": [\n    {\n      \"msg_id\": \"G39\",\n      \"proposed\": 189.0,\n      \"approved\": 150,\n      \"note\": \"Credit $150 and send the plumber first thing; the guest has two nights left.\",\n      \"pms\": \"CH-5008\"\n    },\n    {\n      \"msg_id\": \"G43\",\n      \"proposed\": 200.0,\n      \"approved\": 200.0,\n      \"note\": \"Approve as proposed; restaurant manager to call the guest.\",\n      \"pms\": \"CH-5009\"\n    }\n  ],\n  \"server_refused_unapproved_credit\": \"refused\",\n  \"follow_ups\": {\n    \"G39\": \"Notre directeur de service a approuv\\u00e9 un avoir de 150 $ sur votre note en guise d'excuse. Merci de votre patience.\",\n    \"G43\": \"Our duty manager has approved a $200 credit to your bill as an apology. Thank you for your patience.\"\n  },\n  \"handoff_queue\": {\n    \"f&b\": 1,\n    \"front_office\": 2,\n    \"concierge\": 1,\n    \"duty_manager\": 2,\n    \"duty_manager+security\": 2\n  }\n}"
+   },
+   {
+    "n": 8,
+    "title": "Cost per message and business case",
+    "kind": "code",
+    "what": "LIVE cost was estimated from this run's prompt and output sizes (tokens = chars/4) at Opus 5.5 prices, then rolled into a one-page business case on the baseline assumptions.",
+    "code": "tokens_in = (triage_in + agent_turns_in + compose_in) / 4\ncost = tokens_in * 4/1e6 + tokens_out * 20/1e6      # per message\nlabour_saved = vol * 12 * share_no_staff * minutes / 60 * rate\npayback = implementation_cost / ((labour_saved - run_cost) / 12)",
+    "output": "{\n  \"cost_per_message\": \"$0.0193\",\n  \"model_cost_per_month_est\": \"$347 at 18,000 msgs\",\n  \"run_cost_per_year_est\": \"$14,968\",\n  \"handled_without_front_desk\": \"37/45\",\n  \"labour_saved_per_year_est\": \"$426,240\",\n  \"extra_upsell_per_year_est\": \"$466,560\",\n  \"payback_est\": \"1.8 months (labour only)\",\n  \"file\": \"outputs/business_case.md\"\n}"
+   }
+  ],
+  "arch": [
+   {
+    "label": "SMS/WhatsApp/email",
+    "kind": "data",
+    "note": "45 msgs, 5 languages"
+   },
+   {
+    "label": "Safety screen",
+    "kind": "code",
+    "note": "pages staff, skips agent"
+   },
+   {
+    "label": "Claude triage",
+    "kind": "ai",
+    "note": "language + intent"
+   },
+   {
+    "label": "Claude agent",
+    "kind": "ai",
+    "note": "tools via MCP client"
+   },
+   {
+    "label": "PMS MCP server",
+    "kind": "system",
+    "note": "5 tools, SQLite stand-in"
+   },
+   {
+    "label": "Gates in code",
+    "kind": "code",
+    "note": "consent, $75, language"
+   },
+   {
+    "label": "Duty manager",
+    "kind": "human",
+    "note": "comps over $75, handoffs"
+   }
+  ],
+  "story": {
+   "situation": "A 12-hotel group gets guest messages on SMS, WhatsApp and email in five languages. At peak times replies take over half an hour, upsells are rarely offered, and complaints turn into bad reviews.",
+   "constraints": "Money moves only with the guest's explicit yes or a manager's approval, enforced in code. Safety and medical messages never wait for a model. Replies must be in the guest's language and quote the hotel's own FAQ.",
+   "replay": "Reuse: 'agent proposes, code gates, MCP executes' fits any guest- or customer-facing agent that can move money. Next time I'd pass the room's open service requests to triage, so a repeat issue is treated as a complaint, and add romaji to the language detector."
+  },
+  "metrics": {
+   "eval_all_four_checks": "78% -> 96%",
+   "language_match": "87% -> 98%",
+   "policy_violations": "4 -> 0",
+   "handled_without_front_desk": "37/45 (82%)",
+   "upsell_revenue_est": "$467k/yr (est.)",
+   "payback": "1.8 months (est.)"
+  },
+  "dir": "builds/17-hotel-guest-concierge",
+  "industry": "Hospitality",
+  "pattern": "Multilingual agent + MCP",
+  "why": "Claude handles the language and the judgment, MCP gives it live PMS data, and code holds the money and safety rules, so a guest is never charged without a clear yes and a smoke report never waits for a model.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/17-hotel-guest-concierge",
+  "video": "videos/build-17.mp4"
+ },
+ {
+  "build": "18",
+  "title": "Lease abstraction and critical dates",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Load leases and amendments",
+    "kind": "io",
+    "what": "Loaded 12 synthetic commercial leases and 5 amendments (17 documents, 236,204 characters).",
+    "code": "docs = {p.stem: p.read_text() for p in sorted((DATA / 'leases').glob('*.txt'))}\nleases = sorted({d.split('_')[0] for d in docs})            # L01..L12\namends = {lid: [d for d in docs if d.startswith(lid) and 'amendment' in d]\n          for lid in leases}                                # base lease + its amendments",
+    "output": "{\n  \"leases\": 12,\n  \"documents\": 17,\n  \"avg_base_lease_chars\": 19231,\n  \"amended_leases\": {\n    \"L03\": [\n      \"L03_amendment_1\"\n    ],\n    \"L05\": [\n      \"L05_amendment_1\",\n      \"L05_amendment_2\"\n    ],\n    \"L07\": [\n      \"L07_amendment_1\"\n    ],\n    \"L10\": [\n      \"L10_amendment_1\"\n    ]\n  },\n  \"renewal_clause_L02\": \"Section 7.2 Exercise of Option. Tenant shall exercise each option by written notice to Landlord given not less than nine (9) months nor more than twelve (12) months prior to the expiration of the then-current Term. If Tenant fails\"\n}"
+   },
+   {
+    "n": 2,
+    "title": "Chunk each document by article and section",
+    "kind": "code",
+    "what": "Split every document at its section headings, so each value can cite a section number; 747 chunks in all.",
+    "code": "marks = re.finditer(r'(?m)^Section (\\d+(?:\\.\\d+)?)\\.? ([^.\\n]+)\\.', text)\n# + EXHIBIT headings; the preamble is its own chunk\nchunks = {doc: {c['sec']: c for c in chunk(text)} for doc, text in docs.items()}",
+    "output": "{\n  \"chunks_per_doc\": {\n    \"L01_base\": 61,\n    \"L02_base\": 61,\n    \"L03_amendment_1\": 4,\n    \"L03_base\": 61,\n    \"L04_base\": 61\n  },\n  \"L03_base sections\": [\n    \"Preamble\",\n    \"1.1\",\n    \"1.2\",\n    \"1.3\",\n    \"2.1\",\n    \"2.2\",\n    \"3.1\",\n    \"3.2\",\n    \"3.3\",\n    \"3.4\",\n    \"4.1\",\n    \"4.2\",\n    \"5.1\",\n    \"5.2\"\n  ],\n  \"L05_amendment_2 sections\": [\n    \"Preamble\",\n    \"1\",\n    \"2\"\n  ]\n}"
+   },
+   {
+    "n": 3,
+    "title": "Extract 25 fields per document with citations",
+    "kind": "ai",
+    "what": "All 17 documents went through the Message Batches API in one job; each value carries its section and a confidence.",
+    "code": "ext = batch_structured(system=SYSTEM, items={doc: doc_prompt(doc, text)},\n                       schema=DocAbstract,   # fields[]: name, value, section, confidence, quote\n                       offline=lambda cid, _: offline_extract(cid, docs[cid]))",
+    "output": "commencement_date        2019-05-01                             \u00a72.1      0.95\nexpiration_date          2026-04-30                             \u00a72.1      0.95\nbase_rent_monthly        15500.0                                \u00a73.1      0.75\nrent_schedule_start      2019-05-01                             \u00a73.1      0.90\nescalation_type          table                                  \u00a74.1      0.95\nescalation_value         table                                  \u00a74.1      0.80\nsecurity_deposit         30000.0                                \u00a73.3      0.95\npro_rata_share_pct       9.5                                    \u00a75.1      0.95\ncam_cap_pct              4.0                                    \u00a75.2      0.92\nL03_amendment_1:\nexpiration_date          2031-04-30                             \u00a71        0.90\nbase_rent_monthly        19375.0                                \u00a72        0.90\nrent_schedule_start      2026-05-01                             \u00a72        0.90\nescalation_type          fixed_pct                              \u00a72        0.90\nescalation_value         2.5%                                   \u00a72        0.90"
+   },
+   {
+    "n": 4,
+    "title": "Compute critical dates in code and score v1",
+    "kind": "check",
+    "what": "v1 abstracted the base lease only and read the first number in each notice clause. Code computed the dates; the paralegal key has 300 field checks and 45 critical dates.",
+    "code": "f, table, _ = assemble(ext[base], amendments, use_amendments=False)   # v1\ndates = critical_dates(f, table, AS_OF, WINDOW_END)   # leasecalc.py, plain code\nrows, s = score(abstracts, dates)                       # vs data/answer_key.json",
+    "output": "{\n  \"field_accuracy\": \"281/300\",\n  \"critical_dates_found\": \"31/45\",\n  \"wrong_dates_on_calendar\": 7,\n  \"misses_by_cause\": {\n    \"amendment ignored\": 13,\n    \"notice window misread\": 6\n  },\n  \"example\": \"L03 expiration: v1 2026-04-30 (lease looks expired), key 2031-04-30\"\n}"
+   },
+   {
+    "n": 5,
+    "title": "Fix: amendment override pass + date-window parser, then v2",
+    "kind": "check",
+    "what": "v2 applies every amendment over the base lease in effective-date order (latest wins, in code) and runs a window parser on the cited notice clause instead of trusting one number.",
+    "code": "for a in sorted(amendments, key=lambda a: a.effective_date):\n    for x in a.fields: f[x.name] = x        # latest amendment wins, change logged\nblocks = ask_cited(documents=[governing notice sections], ...)   # citations on\nopen_, close, rule = parse_window(blocks[0].citations[0].cited_text)",
+    "output": "{\n  \"field_accuracy\": \"281/300 -> 297/300\",\n  \"critical_dates\": \"31/45 -> 43/45\",\n  \"fields_changed_by_amendments\": {\n    \"L03\": \"expiration_date -> 2031-04-30; base_rent_monthly -> 19375.0; rent_schedule_start -> 2026-05-01; escalation_type -> fixed_pct; escalation_value -> 2.5%\",\n    \"L05\": \"rentable_sf -> 11500; pro_rata_share_pct -> 6.32; base_rent_monthly -> 33541.67; rent_schedule_start -> 2024-03-01; escalation_type -> fixed_pct; esca\",\n    \"L07\": \"co_tenancy -> none; exclusive_use -> South Asian bake\",\n    \"L10\": \"base_rent_monthly -> 30000.0; rent_schedule_start -> 2026-01-01\"\n  },\n  \"window_parser\": {\n    \"L02\": \"open 12 months, close 9 months\",\n    \"L04\": \"open 15 months, close 12 months\",\n    \"L05\": \"open 15 months, close 9 months\",\n    \"L08\": \"open 18 months, close 12 months\",\n    \"L10\": \"open 18 months, close 12 months\"\n  },\n  \"still_wrong\": [\n    \"L07 exclusive_use: South Asian bakery items (key Indian cuisine and South Asian bakery it)\",\n    \"L10 base_rent_monthly: 30000.0 (key 40625.0)\",\n    \"L10 rent_schedule_start: 2026-01-01 (key 2022-01-01)\"\n  ]\n}"
+   },
+   {
+    "n": 6,
+    "title": "Paralegal confirms low-confidence fields and every date",
+    "kind": "human",
+    "what": "19 fields (confidence under 0.85 or changed by an amendment) and all 45 computed dates went to a paralegal before anything is saved; dates were recomputed after corrections.",
+    "code": "queue = [(l, k) for l, f in abstracts.items() for k, v in f.items()\n         if v['confidence'] < 0.85 or v.get('changed_by_amendment')]\napply(paralegal_corrections); final_dates = compute_dates(abstracts, tables)\nexport_only(confirmed)   # nothing reaches lease admin unreviewed",
+    "output": "{\n  \"fields_reviewed\": \"19 of 300\",\n  \"fields_corrected\": [\n    {\n      \"lease\": \"L07\",\n      \"field\": \"exclusive_use\",\n      \"was\": \"South Asian bakery items\",\n      \"now\": \"Indian cuisine and South Asian bakery items\",\n      \"cite\": \"L07_amendment_1 \\u00a72\"\n    },\n    {\n      \"lease\": \"L10\",\n      \"field\": \"base_rent_monthly\",\n      \"was\": \"30000.0\",\n      \"now\": \"40625.0\",\n      \"cite\": \"L10_amendment_1 \\u00a71\"\n    },\n    {\n      \"lease\": \"L10\",\n      \"field\": \"rent_schedule_start\",\n      \"was\": \"2026-01-01\",\n      \"now\": \"2022-01-01\",\n      \"cite\": \"L10_amendment_1 \\u00a71\"\n    }\n  ],\n  \"dates_reviewed\": 45,\n  \"dates_rejected_after_recompute\": [],\n  \"after_review\": \"fields 300/300, dates 45/45\",\n  \"errors_not_caught_by_review\": 0\n}"
+   },
+   {
+    "n": 7,
+    "title": "Calendar, CSV and portfolio roll-up",
+    "kind": "code",
+    "what": "From the reviewed abstracts: 45 events in an .ics calendar, a portfolio CSV, a rent roll by year, leases expiring within 24 months, and the dollars at risk if a notice window is missed.",
+    "code": "write_ics(OUT / 'critical_dates.ics', abstracts, final_dates)   # VEVENT + VALARM\nby_year = rent_by_year(schedule(fields, table), expiration, years)\nat_risk = premium * rent_at_exp * 12 * renewal_years + relocation_psf * sf\n# termination: rent after the option date - fee",
+    "output": "{\n  \"rent_roll_by_year\": {\n    \"2027\": \"$4.60M\",\n    \"2028\": \"$2.74M\",\n    \"2029\": \"$2.10M\",\n    \"2030\": \"$2.04M\",\n    \"2031\": \"$1.13M\"\n  },\n  \"expiring_within_24_months\": [\n    \"L01 2027-08-31 (2 options)\",\n    \"L02 2028-06-30 (1 options)\",\n    \"L08 2028-01-31 (2 options)\",\n    \"L09 2027-08-31 (1 options)\",\n    \"L12 2027-11-30 (0 options)\"\n  ],\n  \"deadlines_next_24_months\": [\n    \"2027-01-31 L06 termination option lapses: $486,400 (est.)\",\n    \"2027-01-31 L08 renewal option lapses: $1,670,625 (est.)\",\n    \"2027-03-04 L01 renewal option lapses: $110,157 (est.)\",\n    \"2027-03-31 L02 termination option lapses: $0 (est.)\",\n    \"2027-05-03 L09 renewal option lapses: $1,727,790 (est.)\",\n    \"2027-09-30 L02 renewal option lapses: $746,325 (est.)\",\n    \"2027-12-31 L10 termination option lapses: $1,407,427 (est.)\",\n    \"2028-06-30 L05 renewal option lapses: $694,956 (est.)\"\n  ],\n  \"total_at_risk_est\": \"$6,843,680\",\n  \"files\": [\n    \"critical_dates.ics\",\n    \"portfolio.csv\",\n    \"rent_roll.csv\",\n    \"lease_admin_import.csv\",\n    \"abstracts/*.json\"\n  ]\n}"
+   },
+   {
+    "n": 8,
+    "title": "Cost per lease and business case",
+    "kind": "code",
+    "what": "LIVE cost was estimated from this run's prompt and output sizes (tokens = chars/4) at Opus 5.5 batch prices, scaled to a 60-page lease, and rolled into the business case.",
+    "code": "cost = (ext_in * 4/1e6 + ext_out * 20/1e6) * 0.5      # Batch API\n     + cited_in * 4/1e6 + cited_out * 20/1e6            # notice-clause checks\nhours_new = (flagged * 2 + dates * 1.5) / leases / 60 + overhead\npayback = implementation / ((backlog_saved + labour_saved - run_cost) / 12)",
+    "output": "{\n  \"cost_per_synthetic_lease\": \"$0.034\",\n  \"cost_per_60_page_lease_est\": \"$0.12\",\n  \"hours_per_abstract_est\": \"5.0 -> 0.8\",\n  \"labour_saved_per_year_est\": \"$38,854 + $97,134 backlog\",\n  \"expected_loss_today_est\": \"$855,460/yr\",\n  \"run_cost_per_year_est\": \"$8,420\",\n  \"payback_est\": \"4.2 months (labour only)\",\n  \"file\": \"outputs/business_case.md\"\n}"
+   }
+  ],
+  "arch": [
+   {
+    "label": "Lease files",
+    "kind": "data",
+    "note": "12 leases, 5 amendments"
+   },
+   {
+    "label": "Section chunker",
+    "kind": "code",
+    "note": "one chunk per section"
+   },
+   {
+    "label": "Claude Batch API",
+    "kind": "ai",
+    "note": "25 fields, cited, scored"
+   },
+   {
+    "label": "Amendment override",
+    "kind": "code",
+    "note": "latest amendment wins"
+   },
+   {
+    "label": "Dates in code",
+    "kind": "code",
+    "note": "cited window parser + .ics"
+   },
+   {
+    "label": "Paralegal review",
+    "kind": "human",
+    "note": "low-conf fields, all dates"
+   },
+   {
+    "label": "Lease admin system",
+    "kind": "system",
+    "note": "CSV import + roll-up"
+   }
+  ],
+  "story": {
+   "situation": "A CRE occupier with hundreds of leases. Paralegals spend 4-6 hours abstracting each one, and missed notice windows for renewals and termination options cost real money.",
+   "constraints": "Every value must cite the section it came from so a paralegal can check it in seconds. Dates are computed in code, never by the model. Nothing reaches the lease administration system until a paralegal confirms the low-confidence fields and every date.",
+   "replay": "Reuse: 'model reads and cites, code applies precedence and does the date math, a person signs off' fits any long-document abstraction: loan agreements, supply contracts, insurance policies. Next time I'd extract each amendment's intent (replace, add to, or temporarily change) instead of letting the latest amendment overwrite."
+  },
+  "metrics": {
+   "field_accuracy": "94% -> 99%",
+   "critical_dates": "31/45 -> 43/45",
+   "after_paralegal_review": "300/300 fields, 45/45 dates",
+   "hours_per_abstract": "5 -> 0.8 (est.)",
+   "at_risk_next_24_months": "$6.8M (est.)",
+   "payback": "4.2 months (est.)"
+  },
+  "dir": "builds/18-lease-abstraction",
+  "industry": "Commercial real estate",
+  "pattern": "Long-doc extraction + citations",
+  "why": "Citations tie every abstract value to its section so a paralegal checks it in seconds, and code, not the model, applies amendments and computes every deadline.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/18-lease-abstraction",
+  "video": "videos/build-18.mp4"
+ },
+ {
+  "build": "19",
+  "title": "Building permit completeness check",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Load the code, checklist and 35 applications",
+    "kind": "io",
+    "what": "A fictional city's code excerpt (13 sections), the submission checklist, the state license registry and 35 application packets.",
+    "code": "CHECK = json.loads(Path('data/checklist.json').read_text())\napps = {a['application_id']: a for a in D('applications')}\njudgment_reqs(app)  # checklist items that need reading, by permit type",
+    "output": "Applications by type: residential_addition 10, deck 8, commercial_ti 9, solar 8\n\nBP-26-RA03 residential_addition, zone R-3, valuation $50,400, fee paid $734.5\n  [site_plan] Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 240 sq ft addition. Setbacks shown to the front (20 ft), rear (13 ft) and left side (6 ft) property lines.\n  [structural_calcs] Structural calculations, 18 pages, prepared by Hana Sato, PE, state license PE-61120. Wet stamp and signature on the cover sheet, dated 2026-09-25. Beam, header and footing sizing for the new work.\n  [contractor_license] Copy of state contractor license B-781204, Ridgeway Builders Inc., class B.\n\nNeeds judgment: SP-SETBACKS (CBMC 14.04.030(B)), SC-STAMP (CBMC 14.04.040(A))"
+   },
+   {
+    "n": 2,
+    "title": "Check the form fields with rules in code",
+    "kind": "code",
+    "what": "Required fields, fee against valuation, an active license of the right class, and setbacks against the zone, with no model involved.",
+    "code": "due = base + per_1000 * ceil(valuation / 1000)\nif abs(paid - due) > 0.5: add('RF-FEE', ...)\nif lic['status'] != 'active' or lic['expires'] < submitted: add('RF-LICENSE', ...)\nfor l, m in mins.items():  # a missing line is a deficiency too\n    if setbacks.get(l) is None: short.append(f'setback to {l} not given')\n    elif setbacks[l] < m: short.append(f'{l} {setbacks[l]} ft (minimum {m} ft)')\n# rules.js: same logic, runs in the n8n 'Rules check' Code node",
+    "output": "10 of 35 applications fail at least one rule\n  RF-FEE      3\n  RF-LICENSE  4\n  RF-SETBACK  2\n  RF-FIELDS   2\n\nBP-26-RA04: RF-FEE - Fee paid $1035.00; fee due $1295.00 for a valuation of $109200; difference $260.00.\nBP-26-RA05: RF-LICENSE - License B-590331 (Pinecrest Remodeling) is expired 2026-08-31.\nBP-26-DK07: RF-FEE - Fee paid $136.00; fee due $176.00 for a valuation of $7200; difference $40.00.\nBP-26-DK07: RF-SETBACK - Zone R-1: right side 3 ft (minimum 5 ft).\nBP-26-SO05: RF-LICENSE - License B-804455 is class B; this work needs class C-10 or C-46.\n\nn8n Code node (rules.js) vs rules.py: 35/35 applications identical, 2/2 partial-setback probes identical"
+   },
+   {
+    "n": 3,
+    "title": "Claude reads the attachments for judgment items",
+    "kind": "ai",
+    "what": "89 requirement checks across 35 packets, one batch; each finding quotes its evidence or says 'not found'.",
+    "code": "reviews = batch_structured(system=SYSTEM_READ_V1,\n    items={aid: read_prompt(a) for aid, a in apps.items()},\n    schema=AttachmentReview)   # Finding: req_id, met, evidence, reason\ndefs = combine(app, rule_defs[aid], reviews[aid])",
+    "output": "BP-26-TI08:\n  TI-OWNER   met=True  [owner_letter] \"Letter dated 2026-09-02 from Mooring Street Partners, owner of 2095 Breakwater Blvd, Calde\"\n             Owner authorization letter attached.\n  TI-EGRESS  met=True  [floor_plan] \"Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the serv\"\n             Exits and exit paths shown.\n  TI-ACCESS  met=False [accessibility_statement] \"Accessibility statement: the main entrance has a level threshold and a 36 inch door.\"\n             Statement does not describe: accessible route, parking.\n\nBP-26-RA03 (v1):\n  SP-SETBACKS met=True  \"Setbacks shown to the front (20 ft), rear (13 ft) and left side (6 ft) property lines.\"\n  SC-STAMP   met=True  \"Structural calculations, 18 pages, prepared by Hana Sato, PE, state license PE-61120.\""
+   },
+   {
+    "n": 4,
+    "title": "Score against the reviewer's answer key, fix, score again",
+    "kind": "check",
+    "what": "The plan reviewer's own completeness calls on all 35 packets are the key. v1 misses are grouped by cause; one prompt rule fixes the biggest cause.",
+    "code": "e1 = evaluate(results_v1, key)    # app complete? + each deficiency\nSYSTEM_READ_V2 = SYSTEM_READ_V1 + FIX_RULE\n# FIX_RULE: distance to EACH property line by name, or not met\ne2 = evaluate(combine(read_all(apps, 2)), key)",
+    "output": "v1: complete/incomplete right 31/35 (89%); deficiencies found 82% of 34, precision 100%\nv1 misses by cause:\n  site plan mentions setbacks, misses a property line: BP-26-RA03, BP-26-RA07, BP-26-RA09, BP-26-DK04, BP-26-DK08\n  stamp on an older permit's set accepted: BP-26-RA08\n\nFix (one prompt rule):\n  Rule for SP-SETBACKS: met only if the site plan gives a distance to EACH property line by name:\n  front, rear, and both sides ('side yards 6 ft each' covers both sides). Mentioning setbacks is not\n  enough. If any line is missing, met=false and the reason names the missing line.\n\nv2: complete/incomplete right 33/35 (94%); deficiencies found 97%, precision 97%\nv2 misses left:\n  compass-direction site plan read as missing lines: BP-26-RA06\n  stamp on an older permit's set accepted: BP-26-RA08"
+   },
+   {
+    "n": 5,
+    "title": "Combine, then draft a plain-language letter per incomplete application",
+    "kind": "ai",
+    "what": "Rules and findings become one deficiency list citing the code; Claude drafts a letter and code scores it (Flesch, regenerated once if under 60).",
+    "code": "l1 = ask_structured(system=SYSTEM_LETTER, content=prompt, schema=LetterDraft)\ns1 = flesch(letter_text(l1))     # readability.py, no library\nif s1 < 60:\n    l2 = ask_structured(system=SYSTEM_LETTER + SIMPLIFY.format(score=s1), ...)",
+    "output": "complete: 10  incomplete: 25  (before reviewer sign-off)\ncurrent city template: Flesch 8.4\nfirst drafts: avg 71.8, 2 under 60 and regenerated once\nfinal drafts: avg 72.6, 25/25 at 60 or more\nreadability.js (n8n) vs readability.py: 25/25 scores identical\n\nBP-26-TI03: draft 1 55.4 -> draft 2 66.2\nThank you for your commercial tenant improvement permit request for 2289 Osprey Lane, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Accessibility statement describes the accessible route from parking and the accessible restroom. Tell us how a person using a wheelchair gets from parking to the door, and about the restroom they can use. Describe the path from the accessible parking to the door, and the accessible restroom. (City code 14.08.050)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-TI03."
+   },
+   {
+    "n": 6,
+    "title": "Plan reviewer approves every letter and signs off every 'complete'",
+    "kind": "human",
+    "what": "The gate is code: a letter is sent only if its exact text was approved, and 'complete' needs a sign-off. The reviewer's corrections rebuild the letters.",
+    "code": "def send_letter(self, aid, text, render):\n    if self.approvals.get(aid) != sha256(text):\n        raise GateError('letter not approved in this exact wording')\ndef mark_complete(self, aid):\n    if aid not in self.signoffs: raise GateError('no reviewer sign-off')",
+    "output": "Blocked before sign-off:\n  BP-26-TI03: letter not approved in this exact wording, not sent\n  BP-26-RA01: no reviewer sign-off, cannot mark complete\n\nReviewer Maya Okafor, Senior Plan Reviewer corrected 2 applications:\n  BP-26-RA06: -SP-SETBACKS\n  BP-26-RA08: +SC-STAMP\n\nSigned off complete: 10  letters approved and sent: 25 (outputs/letters/*.docx)\nLog: outputs/signoff_log.jsonl"
+   },
+   {
+    "n": 7,
+    "title": "Price the run and write the business case",
+    "kind": "code",
+    "what": "Cost from the real prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices, then the one-page business case from the baseline assumptions.",
+    "code": "cost_read = (read_in * 4e-6 + read_out * 20e-6) * 0.5   # Batch API\ncost_letters = let_in * 4e-6 + let_out * 20e-6\nper_app = (cost_read + cost_letters) / len(apps)\npayback = one_time_build / (saved / 12)",
+    "output": "reading: 16,924 in / 5,584 out tokens for 35 packets -> $0.090 (batch)\nletters: 5,216 in / 8,010 out tokens for 25 letters -> $0.181\nper application: $0.0077; per month at 180 apps x 1.5 rounds (est.): $2.09\n\nstaff hours per application: 4.2 -> 0.8 (est.)\ncost today $616,896/yr; run cost $18,025/yr (model + hosting, est.)\nnet saving $476,471/yr; payback 4.5 months (est.)\nn8n export: 14 nodes, 15 links, all targets exist; Combine node code agrees with combine() on 35/35\n-> outputs/business_case.md, outputs/n8n_workflow.json"
+   }
+  ],
+  "arch": [
+   {
+    "label": "Permit portal",
+    "kind": "data",
+    "note": "form JSON + attachments"
+   },
+   {
+    "label": "Rules engine",
+    "kind": "code",
+    "note": "fields, fee, license, yard"
+   },
+   {
+    "label": "Claude reads",
+    "kind": "ai",
+    "note": "attachments + quotes"
+   },
+   {
+    "label": "Combine + cite code",
+    "kind": "code",
+    "note": "complete or deficiencies"
+   },
+   {
+    "label": "Plain-language letter",
+    "kind": "ai",
+    "note": "Flesch >= 60, in code"
+   },
+   {
+    "label": "Plan reviewer",
+    "kind": "human",
+    "note": "approves every letter"
+   },
+   {
+    "label": "n8n workflow",
+    "kind": "system",
+    "note": "webhook to review queue"
+   }
+  ],
+  "story": {
+   "situation": "A city permit office checks every building permit application for completeness by hand. Most arrive incomplete, each check takes staff hours, the back-and-forth adds weeks, and residents get deficiency letters written like legal notices.",
+   "constraints": "Every deficiency must cite the code section. Rules that are plain arithmetic stay in code; the model only reads attachments and must quote its evidence. Letters must score 60+ on Flesch reading ease. A plan reviewer approves every letter and every 'complete' before anything is sent.",
+   "replay": "Reuse: 'rules in code, judgment by the model with a quote, a human signs' fits any completeness check (grant applications, licensing, KYC files). Next time: map compass directions to property lines and require the stamp to be on this submittal, the two misses left in v2."
+  },
+  "metrics": {
+   "complete_call_accuracy": "89% -> 94% (v1 -> v2)",
+   "deficiencies_found": "82% -> 97% of 34",
+   "letter_readability": "Flesch 8 -> 72",
+   "staff_hours_per_app": "4.2 -> 0.8 h (est.)",
+   "days_to_complete_review": "22 -> 10 days (est.)",
+   "payback": "4.5 months (est.)"
+  },
+  "dir": "builds/19-permit-completeness-check",
+  "industry": "Government",
+  "pattern": "Rules + AI + plain letters",
+  "why": "Rules in code handle anything that is arithmetic or a lookup, Claude handles only the judgment calls and must quote its evidence, and a Flesch score computed in code holds every letter to plain English.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/19-permit-completeness-check",
+  "video": "videos/build-19.mp4"
+ },
+ {
+  "build": "20",
+  "title": "Supplier bid evaluation panel",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Load the RFPs, criteria and proposals",
+    "kind": "io",
+    "what": "3 RFPs with five weighted criteria, 24 supplier proposals (fictional companies) and their price sheets.",
+    "code": "RFPS = {r['rfp_id']: r for r in D('rfps')['rfps']}\ntexts = {sid: Path(s['file']).read_text() for sid, s in SUPPLIERS.items()}\nSHEETS = D('price_sheets')   # unit price, freight, origin, terms, switching",
+    "output": "Weights: Technical fit 35%, Price / total cost of ownership 30%, Delivery and capacity 15%, Risk and compliance 10%, Environment, social, governance 10%\nRFP-26-01: Smart water meters, 40,000 units; 8 proposals; lead time <= 12 wk, capacity >= 4000/mo\nRFP-26-02: Fleet telematics, 650 vehicles (3-year service); 8 proposals; lead time <= 8 wk, capacity >= 120/mo\nRFP-26-03: Ductile iron gate valves, 3,200 units; 8 proposals; lead time <= 10 wk, capacity >= 400/mo\nProposal length: 224-346 words (synthetic; real ones run 30+ pages)\n\n02-S2 Lumora Fleet Systems, technical section:\n  The award-winning, seamless device reports position every 15 seconds while the vehicle is moving. Driver safety tools help improve driver behavior. An open API sends odometer readings and fault codes to the maintenance system, with a 99.9% uptime service level. Electric vehicle support is built in. Our project manager will hold a kickoff meeting within two weeks of award. Trip data is kept for 60 months and can be ex"
+   },
+   {
+    "n": 2,
+    "title": "Run the evaluator panel in parallel",
+    "kind": "ai",
+    "what": "96 calls: four specialist agents per proposal, each its own system prompt and evidence rule, run concurrently. Below: the four agents on one supplier.",
+    "code": "with ThreadPoolExecutor(max_workers=16) as pool:\n    out = dict(pool.map(one, jobs))   # jobs = (supplier, criterion)\ndef one(k):\n    s = ask_structured(system=system_prompt(crit, rfp, CRITERIA, v),\n                       content=section_text, schema=CriterionScore)",
+    "output": "02-S2 Lumora Fleet Systems (v1 prompts):\n  technical-evaluator  10/10  [technical-evaluator/v1/69b8fa41]\n      T1: \"The award-winning, seamless device reports position every 15 seconds while the\"\n      T2: \"Driver safety tools help improve driver behavior.\"\n      T3: \"An open API sends odometer readings and fault codes to the maintenance system,\"\n  delivery-evaluator   10/10  [delivery-evaluator/v1/191f1856]\n      D1: \"Lead time is 2 weeks from purchase order to first delivery.\"\n      D2: \"We have plenty of capacity for a contract of this size.\"\n      D3: \"Deliveries are phased over 7 months, starting April 2027, with a weekly shippi\"\n  risk-evaluator       10/10  [risk-evaluator/v1/92e4f790]\n      R1: \"ISO 9001:2015 certified, certificate QM-232607, renewed in March 2026.\"\n      R2: \"We are fully insured.\"\n      R3: \"60 years in business; audited financial statements for 2023 to 2025 are attach\"\n  esg-evaluator        10/10  [esg-evaluator/v1/f9f5a5bf]\n      E1: \"We are committed to a greener future.\"\n      E2: \"ISO 14001 certified since 2013.\"\n      E3: \"We use sustainable materials wherever we can.\""
+   },
+   {
+    "n": 3,
+    "title": "Compute total cost of ownership and the price score in code",
+    "kind": "code",
+    "what": "TCO = unit price x volume + freight + duty + payment-terms effect + switching cost; price score = 10 x lowest TCO / TCO. No model touches price.",
+    "code": "goods = unit_price * volume\nterms = goods * cost_of_capital * (45 - payment_terms_days) / 365\ntotal = goods + freight + goods * duty[origin] + terms + switching\nprice_score = round(10 * lowest_tco / total, 1)",
+    "output": "RFP-26-01 (40,000 meters):\n  Meridale Water Tech    $133.00/unit Mexico   TCO $ 5,716,000  price score 10.0\n  Tessel Hydro           $128.00/unit Vietnam  TCO $ 5,940,367  price score 9.6\n  Hydrolux Metering      $135.00/unit Germany  TCO $ 5,999,247  price score 9.5\n  Clearflow Instruments  $141.00/unit domestic TCO $ 6,040,542  price score 9.5\n  AquaTrace Meters       $152.00/unit domestic TCO $ 6,144,000  price score 9.3\n  Brookmark Devices      $146.00/unit Mexico   TCO $ 6,214,000  price score 9.2\n  Pellucid Metering Co.  $112.00/unit China    TCO $ 6,294,729  price score 9.1\n  Rivulet Systems        $172.00/unit domestic TCO $ 7,248,000  price score 7.9\n\nLowest unit price: Pellucid Metering Co. ($112.0), but freight $340,000 and duty $1,120,000 put its TCO $578,729 above Meridale Water Tech."
+   },
+   {
+    "n": 4,
+    "title": "The judge reconciles, ranks, flags and drafts the rationale",
+    "kind": "ai",
+    "what": "The judge checks every quote against the text the agent saw, runs its own check per score, flags gaps over 2 points and claims without facts; code computes the weighted totals.",
+    "code": "review = ask_structured(system=JUDGE_SYSTEM, schema=JudgeReview,\n    content=agent_outputs + tco + totals_from_code)\nflag if quote not in seen_text or abs(agent - judge_check) > 2\naudit.log(event='score', supplier=sid, criterion=c, score=s, evidence=quotes,\n          agent=AGENT_NAMES[c], prompt_version=pv)",
+    "output": "v1 flags: 44 of 96 supplier-criterion scores\nRFP-26-01: recommends Hydrolux Metering\nRFP-26-02: recommends Lumora Fleet Systems\nRFP-26-03: recommends Severn Flow Control\n\nRFP-26-02 rationale (v1):\nLumora Fleet Systems has the highest weighted total, 98.5 of 100, 1.2 points ahead of Kestrel Fleet Labs (97.3). The two are close on the non-price criteria. Its total cost of ownership is $976,500 (rank 5 of 8), $46,150 less than Kestrel Fleet Labs.\n\naudit_log.jsonl: 167 entries so far"
+   },
+   {
+    "n": 5,
+    "title": "Robustness test and eval against the expert panel (v1)",
+    "kind": "check",
+    "what": "The three panel winners are rewritten in polished marketing language with the same facts; the total may move at most 2 points. Then all 96 model scores and 3 awards are compared with the expert panel's consensus.",
+    "code": "polished = ask_structured(system=POLISH_SYSTEM, content=text, schema=Rewrite)\ndelta = weighted(panel(polished)) - weighted(panel(original))\npassed = abs(delta) <= 2.0\nwithin_1 = mean(abs(agent - expert) <= 1)   # 96 supplier-criterion scores",
+    "output": "Robustness (v1), weighted total change after polishing:\n  Hydrolux Metering      +3.0  FAIL\n  Corvane Telematics     +6.0  FAIL\n  Duravale Castings      +9.0  FAIL\n\nScores within 1 point of the expert panel: 50% of 96 (mean abs diff 1.58)\nAwards matching the panel: 1/3  RFP-26-01: yes, RFP-26-02: NO, RFP-26-03: NO\nMisses by cause:\n  credited polished or vague claims: 43\n  fact present but misses the RFP threshold: 5"
+   },
+   {
+    "n": 6,
+    "title": "Fix: quote the evidence or score zero, strip adjectives, then re-run",
+    "kind": "check",
+    "what": "One targeted fix to how the panel treats evidence: every agent's rule becomes 'verifiable quote or zero', and code strips marketing adjectives before scoring. Same 96 scores, same robustness test.",
+    "code": "RULE_V2 = 'Quote the evidence or score zero: credit an element only with a\n           verbatim quote that contains a verifiable fact ...'\nseen = strip_adjectives(section(text, crit))   # code, before the agent\np2 = run_panel(texts, version=2); rb2 = robustness(2)",
+    "output": "                         v1      v2\nwithin 1 pt of experts   50%    98%\nmean abs difference     1.58   0.19\nawards matching          1/3    3/3\njudge flags               44      2\nrobustness (max change)  +9.0   +0.0  (tolerance 2.0)\n\n02-S2 Lumora Fleet Systems: technical 10->6, delivery 10->5, risk 10->6, esg 10->4 (9 claims without facts now score zero)\nRobustness (v2): Hydrolux Metering +0.0, Corvane Telematics +0.0, Duravale Castings +0.0 -> PASS\nv2 misses left:\n  01-S7 Tessel Hydro technical: agent 8 vs expert 6 (fact present but misses the RFP threshold)\n  02-S6 Northarc Mobility technical: agent 8 vs expert 6 (fact present but misses the RFP threshold)"
+   },
+   {
+    "n": 7,
+    "title": "Procurement lead resolves every flag, then approves the award",
+    "kind": "human",
+    "what": "Approval is refused in code while any flag is open. The lead's resolutions rebuild the totals, ranks, rationale and the Word memo.",
+    "code": "def approve(self, rid, supplier, by):\n    if self.open[rid]:\n        raise GateError(f'{rid}: {n} flagged items unresolved')\ngate.resolve(rid, key, final_score, decision, by=LEAD)  # logged\nrender_memo(f'award_memos/{rid}.docx', ...)   # from resolved scores",
+    "output": "Before resolving:\n  RFP-26-01: 1 flagged items unresolved, award cannot be approved\n  RFP-26-03: 1 flagged items unresolved, award cannot be approved\n\nRenata Solberg, Procurement Lead (fictional) resolved 2 flags (kept 2 agent scores, took the judge's check on 0):\n  01-S4 Meridale Water Tech delivery: disagreement -> 5; kept agent score: \"Lead time is 19 weeks from purchase order to first delivery.\" misses the RFP threshold\n  03-S7 Castellan Waterworks delivery: disagreement -> 5; kept agent score: \"Our plant in Monterrey can produce 240 units a month for this contract.\" misses the RFP threshold\n\nRFP-26-01: APPROVED Hydrolux Metering (95.5/100, TCO $5,999,247); panel award Hydrolux Metering\nRFP-26-02: APPROVED Corvane Telematics (90.1/100, TCO $955,700); panel award Corvane Telematics\nRFP-26-03: APPROVED Duravale Castings (91.0/100, TCO $5,768,400); panel award Duravale Castings\n\nAfter sign-off: 98% of scores within 1 point of experts, awards 3/3\n-> outputs/award_memos/*.docx, audit_log.jsonl (303 entries)"
+   },
+   {
+    "n": 8,
+    "title": "Price the run and write the business case",
+    "kind": "code",
+    "what": "Cost from the real prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices, scaled to real proposal length, then the one-page business case.",
+    "code": "run_cost = (agent_in + judge_in) * 4e-6 + (agent_out + judge_out) * 20e-6\nper_rfp_real = scale(per_rfp, real_proposal_tokens)   # estimate\nnet = labor_saved + tco_saved - run_year\npayback = one_time_build / (net / 12)",
+    "output": "this run: 51,561 in / 16,794 out tokens -> $0.54 ($0.18 per RFP, $0.023 per proposal)\nreal 30-page proposals (est.): $1.35 per RFP, $32/yr at 24 RFPs\n\nevaluator hours: 4,608 -> 1,152 a year (est.), $328,320\nTCO savings (1% of spend, est.): $576,000/yr; this run's awards vs incumbents: 01 2.4%, 02 2.4%, 03 6.5%\nnet $897,088/yr; payback 3.3 months (est.)\n-> outputs/business_case.md"
+   }
+  ],
+  "arch": [
+   {
+    "label": "RFPs + proposals",
+    "kind": "data",
+    "note": "3 RFPs, 24 suppliers"
+   },
+   {
+    "label": "Evaluator agents x4",
+    "kind": "ai",
+    "note": "tech, delivery, risk, ESG"
+   },
+   {
+    "label": "TCO calculator",
+    "kind": "code",
+    "note": "price score, no model"
+   },
+   {
+    "label": "Judge agent",
+    "kind": "ai",
+    "note": "reconcile, flag, rationale"
+   },
+   {
+    "label": "Audit log",
+    "kind": "system",
+    "note": "quote, agent, prompt ver."
+   },
+   {
+    "label": "Procurement lead",
+    "kind": "human",
+    "note": "resolves flags, approves"
+   }
+  ],
+  "story": {
+   "situation": "A utility co-op's procurement team reads 6-10 long supplier proposals per major RFP against weighted criteria. Scoring takes weeks, evaluators disagree, the file is hard to defend in an audit, and the best-written proposal tends to beat the best offer.",
+   "constraints": "Price is never scored by a model: code computes total cost of ownership. Every score needs an evidence quote, the agent and the prompt version in an audit log. Style must not move scores. The procurement lead approves the award, and only after every flag is resolved.",
+   "replay": "Reuse: 'one specialist agent per criterion, code for the numbers, a judge that checks quotes, a person who signs' fits any weighted evaluation (grant panels, vendor due diligence, hiring rubrics). Next time: put the RFP's technical thresholds in a table checked by code, the one gap left in v2."
+  },
+  "metrics": {
+   "expert_agreement": "50% -> 98% within 1 pt",
+   "awards_matching_panel": "1/3 -> 3/3",
+   "polish_robustness": "+9.0 -> +0.0 pts (tol 2)",
+   "tco_vs_incumbents": "4.3% lower",
+   "days_to_award": "42 -> 18 days (est.)",
+   "payback": "3.3 months (est.)"
+  },
+  "dir": "builds/20-supplier-bid-evaluation",
+  "industry": "Procurement",
+  "pattern": "Multi-agent panel + judge",
+  "why": "One specialist agent per criterion keeps every score narrow and quotable, code owns price so it can't be talked up, and a judge plus an audit log make every award defensible line by line.",
+  "repo": "https://github.com/ayvalenzuela/ai-build-portfolio/tree/main/builds/20-supplier-bid-evaluation",
+  "video": "videos/build-20.mp4"
  }
 ]

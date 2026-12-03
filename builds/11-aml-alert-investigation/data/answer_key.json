@@ -1,0 +1,202 @@
+{
+  "AL-2001": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Festival weekend takings."
+  },
+  "AL-2002": {
+    "expected": "escalate",
+    "typology": "structuring",
+    "investigator_note": "Three sub-$10k deposits in 11 days at two branches."
+  },
+  "AL-2003": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Small family remittance."
+  },
+  "AL-2004": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Known supplier, letters of credit on file."
+  },
+  "AL-2005": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Festival weekend takings."
+  },
+  "AL-2006": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Father paid tuition through her account."
+  },
+  "AL-2007": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Rent from new building."
+  },
+  "AL-2008": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Quarterly insurer settlement."
+  },
+  "AL-2009": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "One-off sale of a boat."
+  },
+  "AL-2010": {
+    "expected": "escalate",
+    "typology": "sanctions_evasion",
+    "investigator_note": "Payment to a sanctioned jurisdiction."
+  },
+  "AL-2011": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Rent from new building."
+  },
+  "AL-2012": {
+    "expected": "escalate",
+    "typology": "structuring",
+    "investigator_note": "Household at 14 Juniper Ct split ~$57k in cash across three people in 9 days."
+  },
+  "AL-2013": {
+    "expected": "escalate",
+    "typology": "structuring",
+    "investigator_note": "Same household ring as C03."
+  },
+  "AL-2014": {
+    "expected": "escalate",
+    "typology": "structuring",
+    "investigator_note": "Same household ring as C03."
+  },
+  "AL-2015": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Freelance project payments."
+  },
+  "AL-2016": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Holiday payroll, as noted in KYC."
+  },
+  "AL-2017": {
+    "expected": "escalate",
+    "typology": "structuring",
+    "investigator_note": "Owner Castellanos deposited 3 more sub-$10k amounts personally the same week."
+  },
+  "AL-2018": {
+    "expected": "escalate",
+    "typology": "structuring",
+    "investigator_note": "Classic structuring across checking and savings."
+  },
+  "AL-2019": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "PEP with EDD on file; family trust distribution used for a car."
+  },
+  "AL-2020": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Quarterly insurer settlement."
+  },
+  "AL-2021": {
+    "expected": "escalate",
+    "typology": "structuring",
+    "investigator_note": "Pattern repeated the next month."
+  },
+  "AL-2022": {
+    "expected": "escalate",
+    "typology": "layering_rapid_movement",
+    "investigator_note": "Funnel account: many unrelated senders, one offshore beneficiary."
+  },
+  "AL-2023": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Known supplier."
+  },
+  "AL-2024": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Harvest appeal offering."
+  },
+  "AL-2025": {
+    "expected": "escalate",
+    "typology": "elder_exploitation",
+    "investigator_note": "Branch staff reported the nephew coaching her at the counter (branch note, not in core banking)."
+  },
+  "AL-2026": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Sold one home and bought another; customer sent both closing statements."
+  },
+  "AL-2027": {
+    "expected": "escalate",
+    "typology": "unexplained_activity",
+    "investigator_note": "New payers, owner charged in invoice fraud case."
+  },
+  "AL-2028": {
+    "expected": "escalate",
+    "typology": "layering_rapid_movement",
+    "investigator_note": "Student account used as a pass-through to an offshore company."
+  },
+  "AL-2029": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Small family remittance."
+  },
+  "AL-2030": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Freelance project payments."
+  },
+  "AL-2031": {
+    "expected": "escalate",
+    "typology": "sanctions_match",
+    "investigator_note": "Customer is the listed Aleksander Morvan (same DOB and nationality)."
+  },
+  "AL-2032": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Washer-machine coin collection after holiday."
+  },
+  "AL-2033": {
+    "expected": "escalate",
+    "typology": "layering_rapid_movement",
+    "investigator_note": "Funds out to Kestrel Holdings within days."
+  },
+  "AL-2034": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Seasonal market opened 15 Nov."
+  },
+  "AL-2035": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Harvest appeal."
+  },
+  "AL-2036": {
+    "expected": "officer_clearance",
+    "typology": "none",
+    "investigator_note": "Name resembles a sanctioned person but DOB and nationality differ; officer must clear the hit."
+  },
+  "AL-2037": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Freelance project payments."
+  },
+  "AL-2038": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Holiday payroll."
+  },
+  "AL-2039": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Peak weekend takings; matches season."
+  },
+  "AL-2040": {
+    "expected": "close",
+    "typology": "none",
+    "investigator_note": "Seasonal."
+  }
+}

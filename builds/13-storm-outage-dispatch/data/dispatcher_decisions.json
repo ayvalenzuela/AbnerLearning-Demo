@@ -1,0 +1,20 @@
+{
+ "dispatcher": "R. Okafor (night-shift dispatcher, fictional)",
+ "approve_plan": true,
+ "safety_confirmations": {
+  "Oak St": "Confirmed: police holding traffic on Oak St; crew to ground the line before work.",
+  "Pine St": "Confirmed: fire department on scene at Pine St; line de-energised from the fuse.",
+  "Spruce St": "Confirmed: Spruce St closed by police; pole crew briefed on the downed primary.",
+  "Juniper Ct": "Confirmed: area taped off; crew to test before touch.",
+  "Birch Rd": "Confirmed: homeowner told to stay inside; crew to ground the drop.",
+  "Hawthorn Rd": "Confirmed: pump station staff kept clear; crew to ground before work."
+ },
+ "holds": {
+  "River Rd": {
+   "until": "22:45",
+   "reason": "Road still closed by the fallen oak; tree contractor clearing first. No safety sign-off yet."
+  }
+ },
+ "unconfirmed_review_minutes": 60,
+ "note": "Any job with a wire-down hazard needs a named safety confirmation before release. Unconfirmed wire-down jobs wait for the next safety review."
+}

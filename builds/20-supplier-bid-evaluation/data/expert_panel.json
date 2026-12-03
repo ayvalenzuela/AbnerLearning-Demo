@@ -1,0 +1,173 @@
+{
+  "panel": "Three senior category managers and a finance analyst (fictional), consensus after calibration",
+  "note": "Scored before any model output was seen. Price scores are the finance team's TCO, not panel opinion.",
+  "scores": {
+    "RFP-26-01": {
+      "01-S1": {
+        "technical": 8,
+        "delivery": 8,
+        "risk": 8,
+        "esg": 6
+      },
+      "01-S2": {
+        "technical": 10,
+        "delivery": 8,
+        "risk": 10,
+        "esg": 9
+      },
+      "01-S3": {
+        "technical": 8,
+        "delivery": 10,
+        "risk": 8,
+        "esg": 4
+      },
+      "01-S4": {
+        "technical": 6,
+        "delivery": 5,
+        "risk": 6,
+        "esg": 4
+      },
+      "01-S5": {
+        "technical": 6,
+        "delivery": 5,
+        "risk": 7,
+        "esg": 2
+      },
+      "01-S6": {
+        "technical": 5,
+        "delivery": 6,
+        "risk": 6,
+        "esg": 5
+      },
+      "01-S7": {
+        "technical": 6,
+        "delivery": 8,
+        "risk": 6,
+        "esg": 6
+      },
+      "01-S8": {
+        "technical": 6,
+        "delivery": 8,
+        "risk": 8,
+        "esg": 6
+      }
+    },
+    "RFP-26-02": {
+      "02-S1": {
+        "technical": 6,
+        "delivery": 8,
+        "risk": 8,
+        "esg": 4
+      },
+      "02-S2": {
+        "technical": 6,
+        "delivery": 6,
+        "risk": 6,
+        "esg": 5
+      },
+      "02-S3": {
+        "technical": 10,
+        "delivery": 8,
+        "risk": 8,
+        "esg": 6
+      },
+      "02-S4": {
+        "technical": 8,
+        "delivery": 10,
+        "risk": 6,
+        "esg": 6
+      },
+      "02-S5": {
+        "technical": 5,
+        "delivery": 8,
+        "risk": 4,
+        "esg": 8
+      },
+      "02-S6": {
+        "technical": 6,
+        "delivery": 5,
+        "risk": 8,
+        "esg": 8
+      },
+      "02-S7": {
+        "technical": 4,
+        "delivery": 8,
+        "risk": 4,
+        "esg": 2
+      },
+      "02-S8": {
+        "technical": 5,
+        "delivery": 8,
+        "risk": 5,
+        "esg": 6
+      }
+    },
+    "RFP-26-03": {
+      "03-S1": {
+        "technical": 8,
+        "delivery": 8,
+        "risk": 8,
+        "esg": 4
+      },
+      "03-S2": {
+        "technical": 10,
+        "delivery": 8,
+        "risk": 8,
+        "esg": 6
+      },
+      "03-S3": {
+        "technical": 6,
+        "delivery": 6,
+        "risk": 6,
+        "esg": 5
+      },
+      "03-S4": {
+        "technical": 5,
+        "delivery": 9,
+        "risk": 8,
+        "esg": 4
+      },
+      "03-S5": {
+        "technical": 8,
+        "delivery": 5,
+        "risk": 6,
+        "esg": 2
+      },
+      "03-S6": {
+        "technical": 8,
+        "delivery": 8,
+        "risk": 10,
+        "esg": 8
+      },
+      "03-S7": {
+        "technical": 6,
+        "delivery": 5,
+        "risk": 6,
+        "esg": 6
+      },
+      "03-S8": {
+        "technical": 6,
+        "delivery": 8,
+        "risk": 6,
+        "esg": 4
+      }
+    }
+  },
+  "awards": {
+    "RFP-26-01": {
+      "award_to": "01-S2",
+      "supplier": "Hydrolux Metering",
+      "reason": "Highest weighted total in the panel's consensus scoring."
+    },
+    "RFP-26-02": {
+      "award_to": "02-S3",
+      "supplier": "Corvane Telematics",
+      "reason": "Highest weighted total in the panel's consensus scoring."
+    },
+    "RFP-26-03": {
+      "award_to": "03-S2",
+      "supplier": "Duravale Castings",
+      "reason": "Highest weighted total in the panel's consensus scoring."
+    }
+  }
+}

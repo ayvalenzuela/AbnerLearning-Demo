@@ -1,0 +1,122 @@
+{
+  "build": "18",
+  "title": "Lease abstraction and critical dates",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Load leases and amendments",
+      "kind": "io",
+      "what": "Loaded 12 synthetic commercial leases and 5 amendments (17 documents, 236,204 characters).",
+      "code": "docs = {p.stem: p.read_text() for p in sorted((DATA / 'leases').glob('*.txt'))}\nleases = sorted({d.split('_')[0] for d in docs})            # L01..L12\namends = {lid: [d for d in docs if d.startswith(lid) and 'amendment' in d]\n          for lid in leases}                                # base lease + its amendments",
+      "output": "{\n  \"leases\": 12,\n  \"documents\": 17,\n  \"avg_base_lease_chars\": 19231,\n  \"amended_leases\": {\n    \"L03\": [\n      \"L03_amendment_1\"\n    ],\n    \"L05\": [\n      \"L05_amendment_1\",\n      \"L05_amendment_2\"\n    ],\n    \"L07\": [\n      \"L07_amendment_1\"\n    ],\n    \"L10\": [\n      \"L10_amendment_1\"\n    ]\n  },\n  \"renewal_clause_L02\": \"Section 7.2 Exercise of Option. Tenant shall exercise each option by written notice to Landlord given not less than nine (9) months nor more than twelve (12) months prior to the expiration of the then-current Term. If Tenant fails\"\n}"
+    },
+    {
+      "n": 2,
+      "title": "Chunk each document by article and section",
+      "kind": "code",
+      "what": "Split every document at its section headings, so each value can cite a section number; 747 chunks in all.",
+      "code": "marks = re.finditer(r'(?m)^Section (\\d+(?:\\.\\d+)?)\\.? ([^.\\n]+)\\.', text)\n# + EXHIBIT headings; the preamble is its own chunk\nchunks = {doc: {c['sec']: c for c in chunk(text)} for doc, text in docs.items()}",
+      "output": "{\n  \"chunks_per_doc\": {\n    \"L01_base\": 61,\n    \"L02_base\": 61,\n    \"L03_amendment_1\": 4,\n    \"L03_base\": 61,\n    \"L04_base\": 61\n  },\n  \"L03_base sections\": [\n    \"Preamble\",\n    \"1.1\",\n    \"1.2\",\n    \"1.3\",\n    \"2.1\",\n    \"2.2\",\n    \"3.1\",\n    \"3.2\",\n    \"3.3\",\n    \"3.4\",\n    \"4.1\",\n    \"4.2\",\n    \"5.1\",\n    \"5.2\"\n  ],\n  \"L05_amendment_2 sections\": [\n    \"Preamble\",\n    \"1\",\n    \"2\"\n  ]\n}"
+    },
+    {
+      "n": 3,
+      "title": "Extract 25 fields per document with citations",
+      "kind": "ai",
+      "what": "All 17 documents went through the Message Batches API in one job; each value carries its section and a confidence.",
+      "code": "ext = batch_structured(system=SYSTEM, items={doc: doc_prompt(doc, text)},\n                       schema=DocAbstract,   # fields[]: name, value, section, confidence, quote\n                       offline=lambda cid, _: offline_extract(cid, docs[cid]))",
+      "output": "commencement_date        2019-05-01                             \u00a72.1      0.95\nexpiration_date          2026-04-30                             \u00a72.1      0.95\nbase_rent_monthly        15500.0                                \u00a73.1      0.75\nrent_schedule_start      2019-05-01                             \u00a73.1      0.90\nescalation_type          table                                  \u00a74.1      0.95\nescalation_value         table                                  \u00a74.1      0.80\nsecurity_deposit         30000.0                                \u00a73.3      0.95\npro_rata_share_pct       9.5                                    \u00a75.1      0.95\ncam_cap_pct              4.0                                    \u00a75.2      0.92\nL03_amendment_1:\nexpiration_date          2031-04-30                             \u00a71        0.90\nbase_rent_monthly        19375.0                                \u00a72        0.90\nrent_schedule_start      2026-05-01                             \u00a72        0.90\nescalation_type          fixed_pct                              \u00a72        0.90\nescalation_value         2.5%                                   \u00a72        0.90"
+    },
+    {
+      "n": 4,
+      "title": "Compute critical dates in code and score v1",
+      "kind": "check",
+      "what": "v1 abstracted the base lease only and read the first number in each notice clause. Code computed the dates; the paralegal key has 300 field checks and 45 critical dates.",
+      "code": "f, table, _ = assemble(ext[base], amendments, use_amendments=False)   # v1\ndates = critical_dates(f, table, AS_OF, WINDOW_END)   # leasecalc.py, plain code\nrows, s = score(abstracts, dates)                       # vs data/answer_key.json",
+      "output": "{\n  \"field_accuracy\": \"281/300\",\n  \"critical_dates_found\": \"31/45\",\n  \"wrong_dates_on_calendar\": 7,\n  \"misses_by_cause\": {\n    \"amendment ignored\": 13,\n    \"notice window misread\": 6\n  },\n  \"example\": \"L03 expiration: v1 2026-04-30 (lease looks expired), key 2031-04-30\"\n}"
+    },
+    {
+      "n": 5,
+      "title": "Fix: amendment override pass + date-window parser, then v2",
+      "kind": "check",
+      "what": "v2 applies every amendment over the base lease in effective-date order (latest wins, in code) and runs a window parser on the cited notice clause instead of trusting one number.",
+      "code": "for a in sorted(amendments, key=lambda a: a.effective_date):\n    for x in a.fields: f[x.name] = x        # latest amendment wins, change logged\nblocks = ask_cited(documents=[governing notice sections], ...)   # citations on\nopen_, close, rule = parse_window(blocks[0].citations[0].cited_text)",
+      "output": "{\n  \"field_accuracy\": \"281/300 -> 297/300\",\n  \"critical_dates\": \"31/45 -> 43/45\",\n  \"fields_changed_by_amendments\": {\n    \"L03\": \"expiration_date -> 2031-04-30; base_rent_monthly -> 19375.0; rent_schedule_start -> 2026-05-01; escalation_type -> fixed_pct; escalation_value -> 2.5%\",\n    \"L05\": \"rentable_sf -> 11500; pro_rata_share_pct -> 6.32; base_rent_monthly -> 33541.67; rent_schedule_start -> 2024-03-01; escalation_type -> fixed_pct; esca\",\n    \"L07\": \"co_tenancy -> none; exclusive_use -> South Asian bake\",\n    \"L10\": \"base_rent_monthly -> 30000.0; rent_schedule_start -> 2026-01-01\"\n  },\n  \"window_parser\": {\n    \"L02\": \"open 12 months, close 9 months\",\n    \"L04\": \"open 15 months, close 12 months\",\n    \"L05\": \"open 15 months, close 9 months\",\n    \"L08\": \"open 18 months, close 12 months\",\n    \"L10\": \"open 18 months, close 12 months\"\n  },\n  \"still_wrong\": [\n    \"L07 exclusive_use: South Asian bakery items (key Indian cuisine and South Asian bakery it)\",\n    \"L10 base_rent_monthly: 30000.0 (key 40625.0)\",\n    \"L10 rent_schedule_start: 2026-01-01 (key 2022-01-01)\"\n  ]\n}"
+    },
+    {
+      "n": 6,
+      "title": "Paralegal confirms low-confidence fields and every date",
+      "kind": "human",
+      "what": "19 fields (confidence under 0.85 or changed by an amendment) and all 45 computed dates went to a paralegal before anything is saved; dates were recomputed after corrections.",
+      "code": "queue = [(l, k) for l, f in abstracts.items() for k, v in f.items()\n         if v['confidence'] < 0.85 or v.get('changed_by_amendment')]\napply(paralegal_corrections); final_dates = compute_dates(abstracts, tables)\nexport_only(confirmed)   # nothing reaches lease admin unreviewed",
+      "output": "{\n  \"fields_reviewed\": \"19 of 300\",\n  \"fields_corrected\": [\n    {\n      \"lease\": \"L07\",\n      \"field\": \"exclusive_use\",\n      \"was\": \"South Asian bakery items\",\n      \"now\": \"Indian cuisine and South Asian bakery items\",\n      \"cite\": \"L07_amendment_1 \\u00a72\"\n    },\n    {\n      \"lease\": \"L10\",\n      \"field\": \"base_rent_monthly\",\n      \"was\": \"30000.0\",\n      \"now\": \"40625.0\",\n      \"cite\": \"L10_amendment_1 \\u00a71\"\n    },\n    {\n      \"lease\": \"L10\",\n      \"field\": \"rent_schedule_start\",\n      \"was\": \"2026-01-01\",\n      \"now\": \"2022-01-01\",\n      \"cite\": \"L10_amendment_1 \\u00a71\"\n    }\n  ],\n  \"dates_reviewed\": 45,\n  \"dates_rejected_after_recompute\": [],\n  \"after_review\": \"fields 300/300, dates 45/45\",\n  \"errors_not_caught_by_review\": 0\n}"
+    },
+    {
+      "n": 7,
+      "title": "Calendar, CSV and portfolio roll-up",
+      "kind": "code",
+      "what": "From the reviewed abstracts: 45 events in an .ics calendar, a portfolio CSV, a rent roll by year, leases expiring within 24 months, and the dollars at risk if a notice window is missed.",
+      "code": "write_ics(OUT / 'critical_dates.ics', abstracts, final_dates)   # VEVENT + VALARM\nby_year = rent_by_year(schedule(fields, table), expiration, years)\nat_risk = premium * rent_at_exp * 12 * renewal_years + relocation_psf * sf\n# termination: rent after the option date - fee",
+      "output": "{\n  \"rent_roll_by_year\": {\n    \"2027\": \"$4.60M\",\n    \"2028\": \"$2.74M\",\n    \"2029\": \"$2.10M\",\n    \"2030\": \"$2.04M\",\n    \"2031\": \"$1.13M\"\n  },\n  \"expiring_within_24_months\": [\n    \"L01 2027-08-31 (2 options)\",\n    \"L02 2028-06-30 (1 options)\",\n    \"L08 2028-01-31 (2 options)\",\n    \"L09 2027-08-31 (1 options)\",\n    \"L12 2027-11-30 (0 options)\"\n  ],\n  \"deadlines_next_24_months\": [\n    \"2027-01-31 L06 termination option lapses: $486,400 (est.)\",\n    \"2027-01-31 L08 renewal option lapses: $1,670,625 (est.)\",\n    \"2027-03-04 L01 renewal option lapses: $110,157 (est.)\",\n    \"2027-03-31 L02 termination option lapses: $0 (est.)\",\n    \"2027-05-03 L09 renewal option lapses: $1,727,790 (est.)\",\n    \"2027-09-30 L02 renewal option lapses: $746,325 (est.)\",\n    \"2027-12-31 L10 termination option lapses: $1,407,427 (est.)\",\n    \"2028-06-30 L05 renewal option lapses: $694,956 (est.)\"\n  ],\n  \"total_at_risk_est\": \"$6,843,680\",\n  \"files\": [\n    \"critical_dates.ics\",\n    \"portfolio.csv\",\n    \"rent_roll.csv\",\n    \"lease_admin_import.csv\",\n    \"abstracts/*.json\"\n  ]\n}"
+    },
+    {
+      "n": 8,
+      "title": "Cost per lease and business case",
+      "kind": "code",
+      "what": "LIVE cost was estimated from this run's prompt and output sizes (tokens = chars/4) at Opus 5.5 batch prices, scaled to a 60-page lease, and rolled into the business case.",
+      "code": "cost = (ext_in * 4/1e6 + ext_out * 20/1e6) * 0.5      # Batch API\n     + cited_in * 4/1e6 + cited_out * 20/1e6            # notice-clause checks\nhours_new = (flagged * 2 + dates * 1.5) / leases / 60 + overhead\npayback = implementation / ((backlog_saved + labour_saved - run_cost) / 12)",
+      "output": "{\n  \"cost_per_synthetic_lease\": \"$0.034\",\n  \"cost_per_60_page_lease_est\": \"$0.12\",\n  \"hours_per_abstract_est\": \"5.0 -> 0.8\",\n  \"labour_saved_per_year_est\": \"$38,854 + $97,134 backlog\",\n  \"expected_loss_today_est\": \"$855,460/yr\",\n  \"run_cost_per_year_est\": \"$8,420\",\n  \"payback_est\": \"4.2 months (labour only)\",\n  \"file\": \"outputs/business_case.md\"\n}"
+    }
+  ],
+  "arch": [
+    {
+      "label": "Lease files",
+      "kind": "data",
+      "note": "12 leases, 5 amendments"
+    },
+    {
+      "label": "Section chunker",
+      "kind": "code",
+      "note": "one chunk per section"
+    },
+    {
+      "label": "Claude Batch API",
+      "kind": "ai",
+      "note": "25 fields, cited, scored"
+    },
+    {
+      "label": "Amendment override",
+      "kind": "code",
+      "note": "latest amendment wins"
+    },
+    {
+      "label": "Dates in code",
+      "kind": "code",
+      "note": "cited window parser + .ics"
+    },
+    {
+      "label": "Paralegal review",
+      "kind": "human",
+      "note": "low-conf fields, all dates"
+    },
+    {
+      "label": "Lease admin system",
+      "kind": "system",
+      "note": "CSV import + roll-up"
+    }
+  ],
+  "story": {
+    "situation": "A CRE occupier with hundreds of leases. Paralegals spend 4-6 hours abstracting each one, and missed notice windows for renewals and termination options cost real money.",
+    "constraints": "Every value must cite the section it came from so a paralegal can check it in seconds. Dates are computed in code, never by the model. Nothing reaches the lease administration system until a paralegal confirms the low-confidence fields and every date.",
+    "replay": "Reuse: 'model reads and cites, code applies precedence and does the date math, a person signs off' fits any long-document abstraction: loan agreements, supply contracts, insurance policies. Next time I'd extract each amendment's intent (replace, add to, or temporarily change) instead of letting the latest amendment overwrite."
+  },
+  "metrics": {
+    "field_accuracy": "94% -> 99%",
+    "critical_dates": "31/45 -> 43/45",
+    "after_paralegal_review": "300/300 fields, 45/45 dates",
+    "hours_per_abstract": "5 -> 0.8 (est.)",
+    "at_risk_next_24_months": "$6.8M (est.)",
+    "payback": "4.2 months (est.)"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "source": "assumption",
+  "note": "Planning estimates for a mid-size employer's recruiting team, not measured. Replace in discovery.",
+  "roles_per_month": 20,
+  "applications_per_role": 180,
+  "manual_screen_minutes_per_resume": 6,
+  "review_minutes_per_queued_candidate": 5,
+  "pool_bulk_check_minutes_per_candidate": 1,
+  "recruiter_loaded_cost_per_hour_usd": 55,
+  "hosting_usd_per_month": 400,
+  "implementation_one_time_usd": 60000,
+  "share_of_freed_hours_realised": 0.5
+}

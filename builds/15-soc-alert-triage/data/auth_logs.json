@@ -1,0 +1,503 @@
+[
+  {
+    "ts": "2026-11-26T11:00:00Z",
+    "user": "svc_reporting",
+    "host": "MKT-WS-14",
+    "src_ip": "10.30.8.14",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-11-26T11:01:00Z",
+    "user": "svc_reporting",
+    "host": "MKT-WS-14",
+    "src_ip": "10.30.8.14",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-11-26T11:02:00Z",
+    "user": "svc_reporting",
+    "host": "MKT-WS-14",
+    "src_ip": "10.30.8.14",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-11-26T11:03:00Z",
+    "user": "svc_reporting",
+    "host": "MKT-WS-14",
+    "src_ip": "10.30.8.14",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-11-30T14:02:00Z",
+    "user": "t.walsh",
+    "host": "M365-TENANT",
+    "src_ip": "198.51.100.12",
+    "result": "success",
+    "geo": "Chicago, US"
+  },
+  {
+    "ts": "2026-11-30T14:40:00Z",
+    "user": "t.walsh",
+    "host": "M365-TENANT",
+    "src_ip": "198.51.100.77",
+    "result": "success",
+    "geo": "Amsterdam, NL"
+  },
+  {
+    "ts": "2026-11-30T15:10:00Z",
+    "user": "k.ivanova",
+    "host": "M365-TENANT",
+    "src_ip": "198.51.100.30",
+    "result": "success",
+    "geo": "Denver, US"
+  },
+  {
+    "ts": "2026-11-30T15:35:00Z",
+    "user": "k.ivanova",
+    "host": "M365-TENANT",
+    "src_ip": "192.0.2.10",
+    "result": "success",
+    "geo": "Frankfurt, DE"
+  },
+  {
+    "ts": "2026-12-01T03:10:00Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:10:13Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:10:26Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:10:39Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:11:05Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:11:18Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:11:31Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:11:52Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:12:10Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:12:23Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:12:44Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:12:57Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:13:02Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:13:15Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:13:36Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:13:49Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:14:07Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:14:28Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:14:41Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:14:54Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:15:20Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:15:33Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:15:46Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:15:59Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:16:12Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:16:25Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:16:38Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:16:51Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:17:04Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:17:17Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:17:30Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:17:43Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:18:09Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:18:22Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:18:35Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:18:56Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:19:01Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:19:14Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:19:27Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:19:48Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:20:06Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:20:19Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:20:40Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:20:53Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:21:11Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:21:32Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:21:45Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:21:58Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T03:27:40Z",
+    "user": "j.morales",
+    "host": "VPN-GW-01",
+    "src_ip": "203.0.113.45",
+    "result": "success"
+  },
+  {
+    "ts": "2026-12-01T15:00:00Z",
+    "user": "p.nakamura",
+    "host": "SLS-LT-11",
+    "src_ip": "10.30.4.11",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T15:01:00Z",
+    "user": "p.nakamura",
+    "host": "SLS-LT-11",
+    "src_ip": "10.30.4.11",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T15:02:00Z",
+    "user": "p.nakamura",
+    "host": "SLS-LT-11",
+    "src_ip": "10.30.4.11",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T15:03:00Z",
+    "user": "p.nakamura",
+    "host": "SLS-LT-11",
+    "src_ip": "10.30.4.11",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T15:04:00Z",
+    "user": "p.nakamura",
+    "host": "SLS-LT-11",
+    "src_ip": "10.30.4.11",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T15:05:00Z",
+    "user": "p.nakamura",
+    "host": "SLS-LT-11",
+    "src_ip": "10.30.4.11",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-01T15:07:00Z",
+    "user": "p.nakamura",
+    "host": "SLS-LT-11",
+    "src_ip": "10.30.4.11",
+    "result": "success"
+  },
+  {
+    "ts": "2026-12-02T07:55:00Z",
+    "user": "r.okafor",
+    "host": "VPN-GW-01",
+    "src_ip": "192.0.2.10",
+    "result": "success"
+  },
+  {
+    "ts": "2026-12-02T14:00:00Z",
+    "user": "s.patel",
+    "host": "HR-LT-09",
+    "src_ip": "10.30.6.27",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-02T14:01:00Z",
+    "user": "s.patel",
+    "host": "HR-LT-09",
+    "src_ip": "10.30.6.27",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-02T14:02:00Z",
+    "user": "s.patel",
+    "host": "HR-LT-09",
+    "src_ip": "10.30.6.27",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-02T14:03:00Z",
+    "user": "s.patel",
+    "host": "HR-LT-09",
+    "src_ip": "10.30.6.27",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-02T14:04:00Z",
+    "user": "s.patel",
+    "host": "HR-LT-09",
+    "src_ip": "10.30.6.27",
+    "result": "failure"
+  },
+  {
+    "ts": "2026-12-02T14:05:30Z",
+    "user": "s.patel",
+    "host": "HR-LT-09",
+    "src_ip": "10.30.6.27",
+    "result": "success"
+  }
+]

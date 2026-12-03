@@ -1,0 +1,31 @@
+{
+ "note": "Northvale Power storm restoration policy (fictional). Wire-down jobs are always priority 1.",
+ "critical_weight_customers": {
+  "hospital": 200,
+  "water_pump": 150,
+  "medical_needs": 25
+ },
+ "standard_job_minutes": {
+  "transformer": 150,
+  "fuse": 60,
+  "recloser": 120,
+  "feeder_breaker": 120
+ },
+ "hazard_extra_minutes": {
+  "tree_contact": 60,
+  "pole_broken": 240,
+  "wire_down": 45
+ },
+ "hazard_skill": {
+  "tree_contact": "tree",
+  "pole_broken": "pole",
+  "wire_down": "line"
+ },
+ "missing_skill_wait_minutes": 90,
+ "storm_travel_kmh": 30,
+ "road_factor": 1.3,
+ "crews_released_at": "22:00",
+ "etr_round_minutes": 30,
+ "today_global_etr": "04:00",
+ "today_note": "Today the utility posts one system-wide estimate for everyone out in a major storm."
+}

@@ -1,0 +1,194 @@
+{
+  "01-S1": {
+    "unit_price_usd": 152.0,
+    "freight_usd_per_unit": 1.6,
+    "origin": "domestic",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 0,
+    "incumbent": true
+  },
+  "01-S2": {
+    "unit_price_usd": 135.0,
+    "freight_usd_per_unit": 4.2,
+    "origin": "Germany",
+    "payment_terms_days": 60,
+    "switching_cost_usd": 260000,
+    "incumbent": false
+  },
+  "01-S3": {
+    "unit_price_usd": 141.0,
+    "freight_usd_per_unit": 1.8,
+    "origin": "domestic",
+    "payment_terms_days": 30,
+    "switching_cost_usd": 310000,
+    "incumbent": false
+  },
+  "01-S4": {
+    "unit_price_usd": 133.0,
+    "freight_usd_per_unit": 2.9,
+    "origin": "Mexico",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 280000,
+    "incumbent": false
+  },
+  "01-S5": {
+    "unit_price_usd": 112.0,
+    "freight_usd_per_unit": 8.5,
+    "origin": "China",
+    "payment_terms_days": 30,
+    "switching_cost_usd": 340000,
+    "incumbent": false
+  },
+  "01-S6": {
+    "unit_price_usd": 172.0,
+    "freight_usd_per_unit": 1.7,
+    "origin": "domestic",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 300000,
+    "incumbent": false
+  },
+  "01-S7": {
+    "unit_price_usd": 128.0,
+    "freight_usd_per_unit": 6.0,
+    "origin": "Vietnam",
+    "payment_terms_days": 60,
+    "switching_cost_usd": 290000,
+    "incumbent": false
+  },
+  "01-S8": {
+    "unit_price_usd": 146.0,
+    "freight_usd_per_unit": 2.6,
+    "origin": "Mexico",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 270000,
+    "incumbent": false
+  },
+  "02-S1": {
+    "unit_price_usd": 1480.0,
+    "freight_usd_per_unit": 22.0,
+    "origin": "domestic",
+    "payment_terms_days": 30,
+    "switching_cost_usd": 0,
+    "incumbent": true
+  },
+  "02-S2": {
+    "unit_price_usd": 1390.0,
+    "freight_usd_per_unit": 20.0,
+    "origin": "domestic",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 60000,
+    "incumbent": false
+  },
+  "02-S3": {
+    "unit_price_usd": 1360.0,
+    "freight_usd_per_unit": 18.0,
+    "origin": "domestic",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 60000,
+    "incumbent": false
+  },
+  "02-S4": {
+    "unit_price_usd": 1350.0,
+    "freight_usd_per_unit": 26.0,
+    "origin": "Mexico",
+    "payment_terms_days": 30,
+    "switching_cost_usd": 70000,
+    "incumbent": false
+  },
+  "02-S5": {
+    "unit_price_usd": 1310.0,
+    "freight_usd_per_unit": 19.0,
+    "origin": "domestic",
+    "payment_terms_days": 60,
+    "switching_cost_usd": 65000,
+    "incumbent": false
+  },
+  "02-S6": {
+    "unit_price_usd": 1450.0,
+    "freight_usd_per_unit": 35.0,
+    "origin": "Germany",
+    "payment_terms_days": 60,
+    "switching_cost_usd": 75000,
+    "incumbent": false
+  },
+  "02-S7": {
+    "unit_price_usd": 1050.0,
+    "freight_usd_per_unit": 48.0,
+    "origin": "China",
+    "payment_terms_days": 30,
+    "switching_cost_usd": 80000,
+    "incumbent": false
+  },
+  "02-S8": {
+    "unit_price_usd": 1460.0,
+    "freight_usd_per_unit": 21.0,
+    "origin": "domestic",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 60000,
+    "incumbent": false
+  },
+  "03-S1": {
+    "unit_price_usd": 1890.0,
+    "freight_usd_per_unit": 38.0,
+    "origin": "domestic",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 0,
+    "incumbent": true
+  },
+  "03-S2": {
+    "unit_price_usd": 1745.0,
+    "freight_usd_per_unit": 52.0,
+    "origin": "Mexico",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 18000,
+    "incumbent": false
+  },
+  "03-S3": {
+    "unit_price_usd": 1810.0,
+    "freight_usd_per_unit": 36.0,
+    "origin": "domestic",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 18000,
+    "incumbent": false
+  },
+  "03-S4": {
+    "unit_price_usd": 1795.0,
+    "freight_usd_per_unit": 35.0,
+    "origin": "domestic",
+    "payment_terms_days": 30,
+    "switching_cost_usd": 20000,
+    "incumbent": false
+  },
+  "03-S5": {
+    "unit_price_usd": 1395.0,
+    "freight_usd_per_unit": 140.0,
+    "origin": "China",
+    "payment_terms_days": 30,
+    "switching_cost_usd": 25000,
+    "incumbent": false
+  },
+  "03-S6": {
+    "unit_price_usd": 1985.0,
+    "freight_usd_per_unit": 95.0,
+    "origin": "Germany",
+    "payment_terms_days": 60,
+    "switching_cost_usd": 22000,
+    "incumbent": false
+  },
+  "03-S7": {
+    "unit_price_usd": 1760.0,
+    "freight_usd_per_unit": 40.0,
+    "origin": "domestic",
+    "payment_terms_days": 45,
+    "switching_cost_usd": 18000,
+    "incumbent": false
+  },
+  "03-S8": {
+    "unit_price_usd": 1620.0,
+    "freight_usd_per_unit": 88.0,
+    "origin": "Vietnam",
+    "payment_terms_days": 60,
+    "switching_cost_usd": 24000,
+    "incumbent": false
+  }
+}

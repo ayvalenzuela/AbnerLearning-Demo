@@ -1,0 +1,693 @@
+[
+  {
+    "code": "PT-7001",
+    "term": "Rash",
+    "soc": "SOC-SKN",
+    "soc_name": "Skin and subcutaneous tissue",
+    "synonyms": [
+      "skin rash",
+      "eruption"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7002",
+    "term": "Urticaria",
+    "soc": "SOC-SKN",
+    "soc_name": "Skin and subcutaneous tissue",
+    "synonyms": [
+      "hives"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7003",
+    "term": "Pruritus",
+    "soc": "SOC-SKN",
+    "soc_name": "Skin and subcutaneous tissue",
+    "synonyms": [
+      "itching",
+      "itch"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7004",
+    "term": "Angioedema",
+    "soc": "SOC-SKN",
+    "soc_name": "Skin and subcutaneous tissue",
+    "synonyms": [
+      "facial swelling",
+      "swelling of the lips",
+      "lip swelling"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7005",
+    "term": "Erythema",
+    "soc": "SOC-SKN",
+    "soc_name": "Skin and subcutaneous tissue",
+    "synonyms": [
+      "skin redness"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7006",
+    "term": "Photosensitivity reaction",
+    "soc": "SOC-SKN",
+    "soc_name": "Skin and subcutaneous tissue",
+    "synonyms": [
+      "sun sensitivity"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7007",
+    "term": "Alopecia",
+    "soc": "SOC-SKN",
+    "soc_name": "Skin and subcutaneous tissue",
+    "synonyms": [
+      "hair loss"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7008",
+    "term": "Severe cutaneous reaction",
+    "soc": "SOC-SKN",
+    "soc_name": "Skin and subcutaneous tissue",
+    "synonyms": [
+      "blistering skin",
+      "skin peeling",
+      "blistering rash"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7009",
+    "term": "Headache",
+    "soc": "SOC-NRV",
+    "soc_name": "Nervous system",
+    "synonyms": [
+      "cephalalgia"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7010",
+    "term": "Dizziness",
+    "soc": "SOC-NRV",
+    "soc_name": "Nervous system",
+    "synonyms": [
+      "vertigo",
+      "dizzy"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7011",
+    "term": "Syncope",
+    "soc": "SOC-NRV",
+    "soc_name": "Nervous system",
+    "synonyms": [
+      "fainting",
+      "loss of consciousness"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7012",
+    "term": "Seizure",
+    "soc": "SOC-NRV",
+    "soc_name": "Nervous system",
+    "synonyms": [
+      "convulsion",
+      "generalised seizure",
+      "epileptic fit"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7013",
+    "term": "Somnolence",
+    "soc": "SOC-NRV",
+    "soc_name": "Nervous system",
+    "synonyms": [
+      "drowsiness"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7014",
+    "term": "Paraesthesia",
+    "soc": "SOC-NRV",
+    "soc_name": "Nervous system",
+    "synonyms": [
+      "tingling",
+      "numbness"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7015",
+    "term": "Tremor",
+    "soc": "SOC-NRV",
+    "soc_name": "Nervous system",
+    "synonyms": [
+      "shaking hands"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7016",
+    "term": "Dysgeusia",
+    "soc": "SOC-NRV",
+    "soc_name": "Nervous system",
+    "synonyms": [
+      "taste disturbance",
+      "altered taste"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7017",
+    "term": "Nausea",
+    "soc": "SOC-GI",
+    "soc_name": "Gastrointestinal",
+    "synonyms": [
+      "feeling sick"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7018",
+    "term": "Vomiting",
+    "soc": "SOC-GI",
+    "soc_name": "Gastrointestinal",
+    "synonyms": [
+      "emesis"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7019",
+    "term": "Diarrhoea",
+    "soc": "SOC-GI",
+    "soc_name": "Gastrointestinal",
+    "synonyms": [
+      "diarrhea",
+      "loose stools"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7020",
+    "term": "Abdominal pain",
+    "soc": "SOC-GI",
+    "soc_name": "Gastrointestinal",
+    "synonyms": [
+      "stomach pain",
+      "abdominal cramps"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7021",
+    "term": "Constipation",
+    "soc": "SOC-GI",
+    "soc_name": "Gastrointestinal",
+    "synonyms": [],
+    "ime": false
+  },
+  {
+    "code": "PT-7022",
+    "term": "Dyspepsia",
+    "soc": "SOC-GI",
+    "soc_name": "Gastrointestinal",
+    "synonyms": [
+      "indigestion",
+      "heartburn"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7023",
+    "term": "Gastrointestinal haemorrhage",
+    "soc": "SOC-GI",
+    "soc_name": "Gastrointestinal",
+    "synonyms": [
+      "gi bleed",
+      "melaena",
+      "gastrointestinal bleeding"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7024",
+    "term": "Dry mouth",
+    "soc": "SOC-GI",
+    "soc_name": "Gastrointestinal",
+    "synonyms": [],
+    "ime": false
+  },
+  {
+    "code": "PT-7025",
+    "term": "Palpitations",
+    "soc": "SOC-CAR",
+    "soc_name": "Cardiac",
+    "synonyms": [
+      "palpitation"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7026",
+    "term": "Tachycardia",
+    "soc": "SOC-CAR",
+    "soc_name": "Cardiac",
+    "synonyms": [
+      "fast heart rate"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7027",
+    "term": "Bradycardia",
+    "soc": "SOC-CAR",
+    "soc_name": "Cardiac",
+    "synonyms": [
+      "slow heart rate"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7028",
+    "term": "Chest pain",
+    "soc": "SOC-CAR",
+    "soc_name": "Cardiac",
+    "synonyms": [],
+    "ime": false
+  },
+  {
+    "code": "PT-7029",
+    "term": "Myocardial infarction",
+    "soc": "SOC-CAR",
+    "soc_name": "Cardiac",
+    "synonyms": [
+      "heart attack"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7030",
+    "term": "Cardiac arrest",
+    "soc": "SOC-CAR",
+    "soc_name": "Cardiac",
+    "synonyms": [],
+    "ime": true
+  },
+  {
+    "code": "PT-7031",
+    "term": "Hypotension",
+    "soc": "SOC-VAS",
+    "soc_name": "Vascular",
+    "synonyms": [
+      "low blood pressure"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7032",
+    "term": "Hypertension",
+    "soc": "SOC-VAS",
+    "soc_name": "Vascular",
+    "synonyms": [
+      "high blood pressure"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7033",
+    "term": "Haemorrhage",
+    "soc": "SOC-VAS",
+    "soc_name": "Vascular",
+    "synonyms": [
+      "bleeding",
+      "epistaxis"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7034",
+    "term": "Deep vein thrombosis",
+    "soc": "SOC-VAS",
+    "soc_name": "Vascular",
+    "synonyms": [
+      "dvt",
+      "blood clot in the leg"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7035",
+    "term": "Flushing",
+    "soc": "SOC-VAS",
+    "soc_name": "Vascular",
+    "synonyms": [
+      "hot flush"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7036",
+    "term": "Dyspnoea",
+    "soc": "SOC-RSP",
+    "soc_name": "Respiratory",
+    "synonyms": [
+      "shortness of breath",
+      "breathlessness"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7037",
+    "term": "Cough",
+    "soc": "SOC-RSP",
+    "soc_name": "Respiratory",
+    "synonyms": [
+      "dry cough"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7038",
+    "term": "Bronchospasm",
+    "soc": "SOC-RSP",
+    "soc_name": "Respiratory",
+    "synonyms": [
+      "wheezing"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7039",
+    "term": "Pulmonary embolism",
+    "soc": "SOC-RSP",
+    "soc_name": "Respiratory",
+    "synonyms": [
+      "pe",
+      "lung clot"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7040",
+    "term": "Anaphylactic reaction",
+    "soc": "SOC-IMM",
+    "soc_name": "Immune system",
+    "synonyms": [
+      "anaphylaxis",
+      "anaphylactic shock"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7041",
+    "term": "Hypersensitivity",
+    "soc": "SOC-IMM",
+    "soc_name": "Immune system",
+    "synonyms": [
+      "allergic reaction"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7042",
+    "term": "Hepatic injury",
+    "soc": "SOC-HEP",
+    "soc_name": "Hepatobiliary",
+    "synonyms": [
+      "drug-induced liver injury",
+      "liver injury",
+      "liver damage"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7043",
+    "term": "Jaundice",
+    "soc": "SOC-HEP",
+    "soc_name": "Hepatobiliary",
+    "synonyms": [
+      "icterus"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7044",
+    "term": "Hepatic enzyme increased",
+    "soc": "SOC-HEP",
+    "soc_name": "Hepatobiliary",
+    "synonyms": [
+      "raised liver enzymes",
+      "elevated liver enzymes",
+      "raised alt"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7045",
+    "term": "Acute kidney injury",
+    "soc": "SOC-REN",
+    "soc_name": "Renal and urinary",
+    "synonyms": [
+      "acute renal failure",
+      "kidney injury"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7046",
+    "term": "Haematuria",
+    "soc": "SOC-REN",
+    "soc_name": "Renal and urinary",
+    "synonyms": [
+      "blood in urine",
+      "hematuria"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7047",
+    "term": "Urinary retention",
+    "soc": "SOC-REN",
+    "soc_name": "Renal and urinary",
+    "synonyms": [],
+    "ime": false
+  },
+  {
+    "code": "PT-7048",
+    "term": "Fatigue",
+    "soc": "SOC-GEN",
+    "soc_name": "General disorders",
+    "synonyms": [
+      "tiredness"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7049",
+    "term": "Pyrexia",
+    "soc": "SOC-GEN",
+    "soc_name": "General disorders",
+    "synonyms": [
+      "fever"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7050",
+    "term": "Oedema peripheral",
+    "soc": "SOC-GEN",
+    "soc_name": "General disorders",
+    "synonyms": [
+      "peripheral swelling",
+      "swollen ankles"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7051",
+    "term": "Malaise",
+    "soc": "SOC-GEN",
+    "soc_name": "General disorders",
+    "synonyms": [
+      "feeling unwell"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7052",
+    "term": "Death",
+    "soc": "SOC-GEN",
+    "soc_name": "General disorders",
+    "synonyms": [
+      "died",
+      "fatal outcome"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7053",
+    "term": "Asthenia",
+    "soc": "SOC-GEN",
+    "soc_name": "General disorders",
+    "synonyms": [
+      "weakness"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7054",
+    "term": "Insomnia",
+    "soc": "SOC-PSY",
+    "soc_name": "Psychiatric",
+    "synonyms": [
+      "sleeplessness"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7055",
+    "term": "Anxiety",
+    "soc": "SOC-PSY",
+    "soc_name": "Psychiatric",
+    "synonyms": [],
+    "ime": false
+  },
+  {
+    "code": "PT-7056",
+    "term": "Confusional state",
+    "soc": "SOC-PSY",
+    "soc_name": "Psychiatric",
+    "synonyms": [
+      "confusion",
+      "disorientation"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7057",
+    "term": "Hallucination",
+    "soc": "SOC-PSY",
+    "soc_name": "Psychiatric",
+    "synonyms": [],
+    "ime": false
+  },
+  {
+    "code": "PT-7058",
+    "term": "Myalgia",
+    "soc": "SOC-MSK",
+    "soc_name": "Musculoskeletal",
+    "synonyms": [
+      "muscle pain"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7059",
+    "term": "Arthralgia",
+    "soc": "SOC-MSK",
+    "soc_name": "Musculoskeletal",
+    "synonyms": [
+      "joint pain"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7060",
+    "term": "Muscle spasms",
+    "soc": "SOC-MSK",
+    "soc_name": "Musculoskeletal",
+    "synonyms": [
+      "muscle cramps",
+      "cramps"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7061",
+    "term": "Tendon disorder",
+    "soc": "SOC-MSK",
+    "soc_name": "Musculoskeletal",
+    "synonyms": [
+      "tendon problems",
+      "tendinitis"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7062",
+    "term": "Thrombocytopenia",
+    "soc": "SOC-BLD",
+    "soc_name": "Blood and lymphatic",
+    "synonyms": [
+      "low platelets"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7063",
+    "term": "Anaemia",
+    "soc": "SOC-BLD",
+    "soc_name": "Blood and lymphatic",
+    "synonyms": [
+      "low haemoglobin"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7064",
+    "term": "Congenital anomaly",
+    "soc": "SOC-PRG",
+    "soc_name": "Pregnancy and congenital",
+    "synonyms": [
+      "birth defect",
+      "congenital malformation"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7065",
+    "term": "Abortion spontaneous",
+    "soc": "SOC-PRG",
+    "soc_name": "Pregnancy and congenital",
+    "synonyms": [
+      "miscarriage"
+    ],
+    "ime": true
+  },
+  {
+    "code": "PT-7066",
+    "term": "Vision blurred",
+    "soc": "SOC-EYE",
+    "soc_name": "Eye",
+    "synonyms": [
+      "blurred vision"
+    ],
+    "ime": false
+  },
+  {
+    "code": "PT-7067",
+    "term": "Decreased appetite",
+    "soc": "SOC-MET",
+    "soc_name": "Metabolism and nutrition",
+    "synonyms": [
+      "loss of appetite",
+      "anorexia"
+    ],
+    "ime": false
+  }
+]

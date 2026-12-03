@@ -1,0 +1,561 @@
+[
+  {
+    "customer_id": "C01",
+    "name": "Rowan Pelletier",
+    "type": "individual",
+    "dob": "1988-02-11",
+    "nationality": "Domestic",
+    "occupation": "warehouse supervisor",
+    "annual_income": 54000,
+    "expected_monthly_volume": 6800,
+    "address": "221 Alder St, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C01-CHK",
+      "C01-SAV"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C02",
+    "name": "Lena Okafor",
+    "type": "individual",
+    "dob": "1979-07-23",
+    "nationality": "Domestic",
+    "occupation": "hair salon stylist",
+    "annual_income": 41000,
+    "expected_monthly_volume": 5200,
+    "address": "9 Brook Lane, Westford",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C02-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C03",
+    "name": "Victor Hale",
+    "type": "individual",
+    "dob": "1969-05-02",
+    "nationality": "Domestic",
+    "occupation": "contractor",
+    "annual_income": 52000,
+    "expected_monthly_volume": 6900.0,
+    "address": "14 Juniper Court, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C03-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C04",
+    "name": "Marisol Hale",
+    "type": "individual",
+    "dob": "1971-12-19",
+    "nationality": "Domestic",
+    "occupation": "retail associate",
+    "annual_income": 38000,
+    "expected_monthly_volume": 5800.0,
+    "address": "14 Juniper Court, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C04-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C05",
+    "name": "Tobias Hale-Grant",
+    "type": "individual",
+    "dob": "1995-08-30",
+    "nationality": "Domestic",
+    "occupation": "retail associate",
+    "annual_income": 31000,
+    "expected_monthly_volume": 5200.0,
+    "address": "14 Juniper Court, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C05-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C06",
+    "name": "Brightwater Auto Detailing LLC",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "car detailing",
+    "annual_income": 310000,
+    "expected_monthly_volume": 30000,
+    "address": "88 Harbor Rd, Westford",
+    "risk_rating": "medium",
+    "kyc_notes": "",
+    "beneficial_owners": [
+      "Samir Castellanos"
+    ],
+    "expected_counterparties": [],
+    "accounts": [
+      "C06-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C07",
+    "name": "Samir Castellanos",
+    "type": "individual",
+    "dob": "1983-03-14",
+    "nationality": "Domestic",
+    "occupation": "business owner",
+    "annual_income": 72000,
+    "expected_monthly_volume": 8000,
+    "address": "5 Cliffside Ave, Westford",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C07-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C08",
+    "name": "Jonah Whitlock",
+    "type": "individual",
+    "dob": "2004-01-09",
+    "nationality": "Domestic",
+    "occupation": "university student",
+    "annual_income": 14000,
+    "expected_monthly_volume": 1800,
+    "address": "Dorm 4B, Halden State University",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C08-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C09",
+    "name": "Petra Novak",
+    "type": "individual",
+    "dob": "1975-10-05",
+    "nationality": "Domestic",
+    "occupation": "import consultant",
+    "annual_income": 88000,
+    "expected_monthly_volume": 9500,
+    "address": "310 Mill Street, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C09-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C10",
+    "name": "Aleksandr Morvan",
+    "type": "individual",
+    "dob": "1971-04-12",
+    "nationality": "Kharovia",
+    "occupation": "shipping broker",
+    "annual_income": 120000,
+    "expected_monthly_volume": 14000,
+    "address": "2 Quay Terrace, Westford",
+    "risk_rating": "medium",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C10-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C11",
+    "name": "Quillon Supply Co",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "office supply wholesale",
+    "annual_income": 480000,
+    "expected_monthly_volume": 40000,
+    "address": "17 Foundry Way, Easton",
+    "risk_rating": "medium",
+    "kyc_notes": "",
+    "beneficial_owners": [
+      "Dexter Quillon"
+    ],
+    "expected_counterparties": [],
+    "accounts": [
+      "C11-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C12",
+    "name": "Harriet Bloom",
+    "type": "individual",
+    "dob": "1942-06-01",
+    "nationality": "Domestic",
+    "occupation": "retired",
+    "annual_income": 36000,
+    "expected_monthly_volume": 3500,
+    "address": "40 Willow Bend, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C12-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C13",
+    "name": "Ferro & Lane Consulting",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "management consulting",
+    "annual_income": 180000,
+    "expected_monthly_volume": 15000,
+    "address": "Suite 9, 400 Commerce Pl, Westford",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [
+      "Ines Ferro"
+    ],
+    "expected_counterparties": [],
+    "accounts": [
+      "C13-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C14",
+    "name": "Maple Street Bakery",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "bakery and cafe",
+    "annual_income": 900000,
+    "expected_monthly_volume": 95000,
+    "address": "12 Maple St, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "Payroll via ACH every second Friday. Hires seasonal holiday staff each November; payroll roughly doubles.",
+    "beneficial_owners": [
+      "June Abernathy"
+    ],
+    "expected_counterparties": [],
+    "accounts": [
+      "C14-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C15",
+    "name": "Gideon Park",
+    "type": "individual",
+    "dob": "1966-09-17",
+    "nationality": "Domestic",
+    "occupation": "landlord",
+    "annual_income": 140000,
+    "expected_monthly_volume": 16000,
+    "address": "77 Orchard Rd, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "Owns six rental units; bought a four-unit building in October 2026 (closing statement on file). Rent arrives 1st-5th.",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C15-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C16",
+    "name": "Evergreen Holiday Market LLC",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "seasonal holiday market",
+    "annual_income": 260000,
+    "expected_monthly_volume": 18000,
+    "address": "Lot 3, Fairgrounds Rd, Westford",
+    "risk_rating": "low",
+    "kyc_notes": "Seasonal: about 70% of annual sales fall between 15 Nov and 31 Dec, mostly cash.",
+    "beneficial_owners": [
+      "Clara Voss"
+    ],
+    "expected_counterparties": [],
+    "accounts": [
+      "C16-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C17",
+    "name": "Rosa's Taqueria",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "restaurant",
+    "annual_income": 700000,
+    "expected_monthly_volume": 60000,
+    "address": "5 Plaza Mercado, Westford",
+    "risk_rating": "low",
+    "kyc_notes": "Cash-heavy restaurant; weekend takings deposited Monday.",
+    "beneficial_owners": [
+      "Rosa Medina"
+    ],
+    "expected_counterparties": [],
+    "accounts": [
+      "C17-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C18",
+    "name": "Tidewater Imports Inc",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "textile importer",
+    "annual_income": 1500000,
+    "expected_monthly_volume": 140000,
+    "address": "Pier 6, Westford",
+    "risk_rating": "low",
+    "kyc_notes": "Buys fabric from one long-standing supplier in Marenland; letters of credit on file.",
+    "beneficial_owners": [
+      "Malik Osei"
+    ],
+    "expected_counterparties": [
+      "Marenland Textile Mills"
+    ],
+    "accounts": [
+      "C18-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C19",
+    "name": "Nadia Ferreira",
+    "type": "individual",
+    "dob": "1990-04-28",
+    "nationality": "Marenland",
+    "occupation": "nurse",
+    "annual_income": 76000,
+    "expected_monthly_volume": 8000,
+    "address": "61 Linden Ave, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "Sends money to her mother in Marenland monthly.",
+    "beneficial_owners": [],
+    "expected_counterparties": [
+      "Lucia Ferreira"
+    ],
+    "accounts": [
+      "C19-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C20",
+    "name": "Owen Castell",
+    "type": "individual",
+    "dob": "1982-11-02",
+    "nationality": "Domestic",
+    "occupation": "software engineer",
+    "annual_income": 95000,
+    "expected_monthly_volume": 9500,
+    "address": "18 Ridge View, Westford",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C20-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C21",
+    "name": "Hasan Rafik Doran",
+    "type": "individual",
+    "dob": "1987-02-17",
+    "nationality": "Marenland",
+    "occupation": "chef",
+    "annual_income": 58000,
+    "expected_monthly_volume": 6500,
+    "address": "3 Bay Street, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "Supports his sister in Marenland.",
+    "beneficial_owners": [],
+    "expected_counterparties": [
+      "Samira Doran"
+    ],
+    "accounts": [
+      "C21-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C22",
+    "name": "Priya Raman",
+    "type": "individual",
+    "dob": "2005-06-14",
+    "nationality": "Domestic",
+    "occupation": "university student",
+    "annual_income": 9000,
+    "expected_monthly_volume": 1500,
+    "address": "Dorm 2A, Halden State University",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C22-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C23",
+    "name": "Felix Dunmore",
+    "type": "individual",
+    "dob": "1985-01-30",
+    "nationality": "Domestic",
+    "occupation": "freelance designer",
+    "annual_income": 90000,
+    "expected_monthly_volume": 8500,
+    "address": "4 Kiln Yard, Westford",
+    "risk_rating": "low",
+    "kyc_notes": "Freelance; client payments arrive in lumps when projects close.",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C23-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C24",
+    "name": "Grace Chapel Community Church",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "church",
+    "annual_income": 220000,
+    "expected_monthly_volume": 20000,
+    "address": "1 Chapel Hill, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "Sunday offerings deposited Monday; annual harvest appeal in November.",
+    "beneficial_owners": [
+      "Board of trustees"
+    ],
+    "expected_counterparties": [],
+    "accounts": [
+      "C24-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C25",
+    "name": "Cedar Dental Group",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "dental practice",
+    "annual_income": 1100000,
+    "expected_monthly_volume": 18000,
+    "address": "200 Cedar Ave, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "Insurers settle claims quarterly; large insurer ACH batches in March, June, September, November.",
+    "beneficial_owners": [
+      "Dr. Lin Ashby"
+    ],
+    "expected_counterparties": [],
+    "accounts": [
+      "C25-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C26",
+    "name": "Marcus Ilunga",
+    "type": "individual",
+    "dob": "1970-08-08",
+    "nationality": "Domestic",
+    "occupation": "elected city councillor",
+    "annual_income": 85000,
+    "expected_monthly_volume": 9000,
+    "address": "9 Civic Row, Easton",
+    "risk_rating": "high",
+    "kyc_notes": "PEP (domestic): elected city councillor since 2022. Enhanced due diligence completed 2026-03.",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C26-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C27",
+    "name": "Hugo Brandt",
+    "type": "individual",
+    "dob": "1951-12-03",
+    "nationality": "Domestic",
+    "occupation": "retired",
+    "annual_income": 48000,
+    "expected_monthly_volume": 4500,
+    "address": "12 Shore Lane, Westford",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [],
+    "expected_counterparties": [],
+    "accounts": [
+      "C27-CHK"
+    ],
+    "onboarded": "2021-03-15"
+  },
+  {
+    "customer_id": "C28",
+    "name": "Sunrise Laundromat",
+    "type": "business",
+    "dob": null,
+    "nationality": "Domestic",
+    "occupation": "laundromat",
+    "annual_income": 210000,
+    "expected_monthly_volume": 19000,
+    "address": "33 Elm St, Easton",
+    "risk_rating": "low",
+    "kyc_notes": "",
+    "beneficial_owners": [
+      "Tomas Ruiz"
+    ],
+    "expected_counterparties": [],
+    "accounts": [
+      "C28-OPR"
+    ],
+    "onboarded": "2021-03-15"
+  }
+]

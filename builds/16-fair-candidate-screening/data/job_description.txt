@@ -1,0 +1,14 @@
+Senior Data Engineer - Lumenfield Freight (fictional)
+
+We move 30,000 shipments a day and need clean, on-time data for pricing and operations.
+
+Must have:
+- 3+ years building and running production data pipelines (ETL or ELT)
+- Python and SQL used in production work
+- Hands-on work with a cloud data warehouse such as Snowflake, BigQuery or Redshift
+
+Nice to have:
+- Orchestration with Airflow, Dagster or Prefect
+- Streaming data with Kafka or Kinesis
+- Data quality checks or testing (dbt tests, Great Expectations)
+- Mentoring or leading other engineers

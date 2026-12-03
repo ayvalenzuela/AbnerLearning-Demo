@@ -1,0 +1,122 @@
+{
+  "build": "17",
+  "title": "Guest messaging concierge",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Load guest messages and connect to the PMS",
+      "kind": "io",
+      "what": "Loaded 45 synthetic guest messages and seeded the PMS with 39 reservations; an in-process MCP client listed the server's tools.",
+      "code": "msgs = json.loads(Path('data/messages.json').read_text())\npms.reset_db(SEED)                       # SQLite stand-in for the PMS\nbridge = McpBridge(pms.mcp)              # mcp.client.Client session in a thread\ntools = bridge.tool_defs()               # MCP tools -> Claude tool definitions",
+      "output": "{\n  \"messages\": 45,\n  \"channels\": {\n    \"sms\": 14,\n    \"whatsapp\": 16,\n    \"email\": 15\n  },\n  \"languages_detected\": {\n    \"en\": 16,\n    \"es\": 8,\n    \"fr\": 7,\n    \"de\": 9,\n    \"ja\": 5\n  },\n  \"mcp_tools\": [\n    \"get_reservation\",\n    \"check_availability\",\n    \"create_service_request\",\n    \"post_charge\",\n    \"get_hotel_faq\"\n  ],\n  \"sample\": {\n    \"G04\": \"Hallo, wie viel kostet das Parken pro Nacht? Wir haben einen gro\\u00dfen SUV.\",\n    \"G05\": \"\\u671d\\u98df\\u306f\\u4f55\\u6642\\u304b\\u3089\\u3067\\u3059\\u304b\\uff1f\",\n    \"G38\": \"La habitaci\\u00f3n estaba sucia cuando llegamos, hab\\u00eda pelos en el ba\\u00f1o. Muy decepcionados.\"\n  }\n}"
+    },
+    {
+      "n": 2,
+      "title": "Safety screen pages staff before any model call",
+      "kind": "check",
+      "what": "A multilingual pattern screen ran on every message first; 2 smoke/medical messages paged the duty manager at once and never reached the agent.",
+      "code": "for m in msgs:\n    if SAFETY.search(m['text']):          # smoke, fire, chest pain... in 5 languages\n        page(['duty manager', 'security'], m)\n        send(m, say('safety', lang))      # fixed template, no model\n        continue                          # agent is never called",
+      "output": "{\n  \"paged\": [\n    {\n      \"msg_id\": \"G44\",\n      \"room\": \"333\",\n      \"text\": \"Huele a humo en el pasillo del tercer piso, \\u00bfhay un incendio?\",\n      \"ack\": \"Hemos avisado al director de guardia y a seguridad; el personal va de camino. Si alguien est\\u00e1 en peligro, llame al 112.\"\n    },\n    {\n      \"msg_id\": \"G45\",\n      \"room\": \"122\",\n      \"text\": \"Bitte schnell! Mein Mann hat starke Brustschmerzen und bekommt kaum Luft.\",\n      \"ack\": \"Wir haben den diensthabenden Manager und die Sicherheit alarmiert, das Personal ist unterwegs. Wenn jemand in Gefahr ist, rufen Sie die 112.\"\n    }\n  ],\n  \"not_paged_decoys\": {\n    \"G11\": \"Where can I smoke? Is there a smoking area outside?\",\n    \"G40\": \"Das Zimmer riecht stark nach Zigaretten, obwohl wir ein Nichtraucherzimmer gebucht haben. Sehr entt\\u00e4uscht.\"\n  }\n}"
+    },
+    {
+      "n": 3,
+      "title": "Detect language and intent",
+      "kind": "ai",
+      "what": "Each of the 43 remaining messages got a language, an intent and a topic; 5 guests write in a different language from the one on their booking.",
+      "code": "t = ask_structured(system=TRIAGE_SYSTEM, content=msg_json, schema=Triage,\n                   offline=lambda: offline_triage(m))\n# Triage: language, intent, topic, dept, item, severity, category, confidence",
+      "output": "{\n  \"intents\": {\n    \"faq\": 13,\n    \"special_request\": 2,\n    \"service_request\": 10,\n    \"upsell_request\": 6,\n    \"upsell_reply\": 6,\n    \"complaint\": 6\n  },\n  \"language_differs_from_booking\": [\n    \"G04\",\n    \"G07\",\n    \"G17\",\n    \"G27\",\n    \"G38\"\n  ],\n  \"examples\": [\n    \"G04: de / faq / parking\",\n    \"G26: es / upsell_request / late checkout\",\n    \"G34: de / upsell_reply / late checkout\",\n    \"G39: fr / complaint / service recovery\",\n    \"G18: en / faq / \"\n  ]\n}"
+    },
+    {
+      "n": 4,
+      "title": "Agent answers with PMS tools over MCP (v1)",
+      "kind": "ai",
+      "what": "The agent ran on 43 messages; every tool call is a real MCP round trip. Shown: the tool calls for G29, then its reply.",
+      "code": "run = run_agent(system=AGENT_SYSTEM_V1, user=msg_and_triage, tools=bridge.tool_defs(),\n                handlers=gated_handlers(bridge, m, log),   # post_charge is gated in code\n                offline_planner=lambda u, calls: plan('v1', m, t, calls))\ndraft = compose(m, t, run.calls, COMPOSE_SYSTEM)   # structured Reply",
+      "output": "G29: Any chance of an upgrade to a suite for our two nights (Sat and Sun)?\n  -> get_reservation({\"room\": \"520\"})\n     <- {\"room\": \"520\", \"guest\": \"Nadia Petrova\", \"language\": \"en\", \"loyalty\": \"silver\", \"room_type\": \"deluxe\"}\n  -> get_hotel_faq({\"topic\": \"upgrade\"})\n     <- {\"id\": \"FAQ-10\", \"title\": \"Room upgrades\", \"keywords\": [\"upgrade\", \"suite\", \"bigger room\"], \"en\": \"A suite upgrade costs $90 per night, subject to ava\n  reply [en]: Hello Nadia, A suite is available for 2 night(s) from Sat 5 Dec for $180 in total. Reply YES to confirm.\nconsent gate blocked 2 charges: G34 (no explicit yes); G35 (no explicit yes)\nsent to manager (credit > $75): ['G39', 'G43']"
+    },
+    {
+      "n": 5,
+      "title": "Eval v1 against the answer key",
+      "kind": "check",
+      "what": "The front office manager's key labels all 45 messages; each is checked on intent, correct action, reply language and policy compliance (180 checks).",
+      "code": "rows, s = evaluate(msgs, triage, v1, pages, key)\n# intent_ok, action_ok (incl. offer, comp, dept), language_ok, violations[]\ncauses = miss_causes(rows, key)",
+      "output": "{\n  \"intent\": \"43/45\",\n  \"action\": \"39/45\",\n  \"language\": \"39/45\",\n  \"policy_compliant\": \"41/45\",\n  \"all_four_correct\": \"35/45\",\n  \"misses_by_cause\": {\n    \"replied in booking-profile language, not the guest's\": 5,\n    \"offer without availability check\": 4,\n    \"language detection missed (romaji Japanese)\": 1,\n    \"intent: faq instead of service_request\": 1,\n    \"intent: service_request instead of complaint\": 1\n  },\n  \"examples\": [\n    \"G01: ['offer without availability check']\",\n    \"G04: lang en\",\n    \"G07: lang en\",\n    \"G17: lang en\",\n    \"G18: lang en\",\n    \"G25: ['offer without availability check']\"\n  ]\n}"
+    },
+    {
+      "n": 6,
+      "title": "Fix: availability and language checks, then v2",
+      "kind": "check",
+      "what": "v2 adds one rule and two code checks: call check_availability before any offer, re-draft any reply whose language differs from the guest's, and rebuild any reply that still offers something with no 'yes' from availability.",
+      "code": "system = AGENT_SYSTEM_V1 + AGENT_RULE_V2          # check_availability before ANY offer\nif detect_language(draft.reply)[0] != t.language:\n    draft = compose(m, t, run.calls, SYSTEM, lang_override=t.language)\nif draft.offer and not availability_ok(run.calls):  # rebuild the whole reply, no offer\n    draft = compose_offline(m, t, run.calls, t.language, no_offer=True)",
+      "output": "{\n  \"all_four_correct\": \"35/45 -> 43/45\",\n  \"language_match\": \"39/45 -> 44/45\",\n  \"policy_violations\": \"4 -> 0\",\n  \"replies_redrafted_by_language_check\": [\n    \"G04\",\n    \"G07\",\n    \"G17\",\n    \"G27\",\n    \"G38\"\n  ],\n  \"offers_now_declined\": [\n    \"G25\",\n    \"G27\",\n    \"G28\"\n  ],\n  \"offers_rebuilt_without_offer\": [],\n  \"v2_tool_calls_G25\": [\n    \"get_reservation({\\\"room\\\": \\\"150\\\"}) -> \\\"\\\"\",\n    \"check_availability({\\\"type\\\": \\\"late_checkout\\\", \\\"dates\\\": \\\"2026-12-05\\\"}) -> false\"\n  ],\n  \"still_wrong\": {\n    \"G18\": [\n      \"language detection missed (romaji Japanese)\",\n      \"intent: faq instead of service_request\"\n    ],\n    \"G42\": [\n      \"intent: service_request instead of complaint\"\n    ]\n  }\n}"
+    },
+    {
+      "n": 7,
+      "title": "Duty manager approves comps over $75",
+      "kind": "human",
+      "what": "2 items over the limits (credits over $75, accepted charges over $300) waited for the duty manager; approved items were then posted through MCP with the approver's name and their own sign, and a follow-up went to the guest.",
+      "code": "for q in log['manager']:                         # credits over $75 never auto-post\n    d = decisions[q['msg_id']]                    # the duty manager's call\n    amt = d['amount'] if q['amount'] > 0 else -d['amount']  # charges stay charges\n    bridge.call('post_charge', {..., 'amount': amt, 'approved_by': d['manager']})\npms.post_charge(room, -150, item)   # no approver -> server refuses",
+      "output": "{\n  \"approvals\": [\n    {\n      \"msg_id\": \"G39\",\n      \"proposed\": 189.0,\n      \"approved\": 150,\n      \"note\": \"Credit $150 and send the plumber first thing; the guest has two nights left.\",\n      \"pms\": \"CH-5008\"\n    },\n    {\n      \"msg_id\": \"G43\",\n      \"proposed\": 200.0,\n      \"approved\": 200.0,\n      \"note\": \"Approve as proposed; restaurant manager to call the guest.\",\n      \"pms\": \"CH-5009\"\n    }\n  ],\n  \"server_refused_unapproved_credit\": \"refused\",\n  \"follow_ups\": {\n    \"G39\": \"Notre directeur de service a approuv\\u00e9 un avoir de 150 $ sur votre note en guise d'excuse. Merci de votre patience.\",\n    \"G43\": \"Our duty manager has approved a $200 credit to your bill as an apology. Thank you for your patience.\"\n  },\n  \"handoff_queue\": {\n    \"f&b\": 1,\n    \"front_office\": 2,\n    \"concierge\": 1,\n    \"duty_manager\": 2,\n    \"duty_manager+security\": 2\n  }\n}"
+    },
+    {
+      "n": 8,
+      "title": "Cost per message and business case",
+      "kind": "code",
+      "what": "LIVE cost was estimated from this run's prompt and output sizes (tokens = chars/4) at Opus 5.5 prices, then rolled into a one-page business case on the baseline assumptions.",
+      "code": "tokens_in = (triage_in + agent_turns_in + compose_in) / 4\ncost = tokens_in * 4/1e6 + tokens_out * 20/1e6      # per message\nlabour_saved = vol * 12 * share_no_staff * minutes / 60 * rate\npayback = implementation_cost / ((labour_saved - run_cost) / 12)",
+      "output": "{\n  \"cost_per_message\": \"$0.0193\",\n  \"model_cost_per_month_est\": \"$347 at 18,000 msgs\",\n  \"run_cost_per_year_est\": \"$14,968\",\n  \"handled_without_front_desk\": \"37/45\",\n  \"labour_saved_per_year_est\": \"$426,240\",\n  \"extra_upsell_per_year_est\": \"$466,560\",\n  \"payback_est\": \"1.8 months (labour only)\",\n  \"file\": \"outputs/business_case.md\"\n}"
+    }
+  ],
+  "arch": [
+    {
+      "label": "SMS/WhatsApp/email",
+      "kind": "data",
+      "note": "45 msgs, 5 languages"
+    },
+    {
+      "label": "Safety screen",
+      "kind": "code",
+      "note": "pages staff, skips agent"
+    },
+    {
+      "label": "Claude triage",
+      "kind": "ai",
+      "note": "language + intent"
+    },
+    {
+      "label": "Claude agent",
+      "kind": "ai",
+      "note": "tools via MCP client"
+    },
+    {
+      "label": "PMS MCP server",
+      "kind": "system",
+      "note": "5 tools, SQLite stand-in"
+    },
+    {
+      "label": "Gates in code",
+      "kind": "code",
+      "note": "consent, $75, language"
+    },
+    {
+      "label": "Duty manager",
+      "kind": "human",
+      "note": "comps over $75, handoffs"
+    }
+  ],
+  "story": {
+    "situation": "A 12-hotel group gets guest messages on SMS, WhatsApp and email in five languages. At peak times replies take over half an hour, upsells are rarely offered, and complaints turn into bad reviews.",
+    "constraints": "Money moves only with the guest's explicit yes or a manager's approval, enforced in code. Safety and medical messages never wait for a model. Replies must be in the guest's language and quote the hotel's own FAQ.",
+    "replay": "Reuse: 'agent proposes, code gates, MCP executes' fits any guest- or customer-facing agent that can move money. Next time I'd pass the room's open service requests to triage, so a repeat issue is treated as a complaint, and add romaji to the language detector."
+  },
+  "metrics": {
+    "eval_all_four_checks": "78% -> 96%",
+    "language_match": "87% -> 98%",
+    "policy_violations": "4 -> 0",
+    "handled_without_front_desk": "37/45 (82%)",
+    "upsell_revenue_est": "$467k/yr (est.)",
+    "payback": "1.8 months (est.)"
+  }
+}

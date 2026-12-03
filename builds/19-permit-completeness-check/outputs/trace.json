@@ -1,0 +1,114 @@
+{
+  "build": "19",
+  "title": "Building permit completeness check",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Load the code, checklist and 35 applications",
+      "kind": "io",
+      "what": "A fictional city's code excerpt (13 sections), the submission checklist, the state license registry and 35 application packets.",
+      "code": "CHECK = json.loads(Path('data/checklist.json').read_text())\napps = {a['application_id']: a for a in D('applications')}\njudgment_reqs(app)  # checklist items that need reading, by permit type",
+      "output": "Applications by type: residential_addition 10, deck 8, commercial_ti 9, solar 8\n\nBP-26-RA03 residential_addition, zone R-3, valuation $50,400, fee paid $734.5\n  [site_plan] Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 240 sq ft addition. Setbacks shown to the front (20 ft), rear (13 ft) and left side (6 ft) property lines.\n  [structural_calcs] Structural calculations, 18 pages, prepared by Hana Sato, PE, state license PE-61120. Wet stamp and signature on the cover sheet, dated 2026-09-25. Beam, header and footing sizing for the new work.\n  [contractor_license] Copy of state contractor license B-781204, Ridgeway Builders Inc., class B.\n\nNeeds judgment: SP-SETBACKS (CBMC 14.04.030(B)), SC-STAMP (CBMC 14.04.040(A))"
+    },
+    {
+      "n": 2,
+      "title": "Check the form fields with rules in code",
+      "kind": "code",
+      "what": "Required fields, fee against valuation, an active license of the right class, and setbacks against the zone, with no model involved.",
+      "code": "due = base + per_1000 * ceil(valuation / 1000)\nif abs(paid - due) > 0.5: add('RF-FEE', ...)\nif lic['status'] != 'active' or lic['expires'] < submitted: add('RF-LICENSE', ...)\nfor l, m in mins.items():  # a missing line is a deficiency too\n    if setbacks.get(l) is None: short.append(f'setback to {l} not given')\n    elif setbacks[l] < m: short.append(f'{l} {setbacks[l]} ft (minimum {m} ft)')\n# rules.js: same logic, runs in the n8n 'Rules check' Code node",
+      "output": "10 of 35 applications fail at least one rule\n  RF-FEE      3\n  RF-LICENSE  4\n  RF-SETBACK  2\n  RF-FIELDS   2\n\nBP-26-RA04: RF-FEE - Fee paid $1035.00; fee due $1295.00 for a valuation of $109200; difference $260.00.\nBP-26-RA05: RF-LICENSE - License B-590331 (Pinecrest Remodeling) is expired 2026-08-31.\nBP-26-DK07: RF-FEE - Fee paid $136.00; fee due $176.00 for a valuation of $7200; difference $40.00.\nBP-26-DK07: RF-SETBACK - Zone R-1: right side 3 ft (minimum 5 ft).\nBP-26-SO05: RF-LICENSE - License B-804455 is class B; this work needs class C-10 or C-46.\n\nn8n Code node (rules.js) vs rules.py: 35/35 applications identical, 2/2 partial-setback probes identical"
+    },
+    {
+      "n": 3,
+      "title": "Claude reads the attachments for judgment items",
+      "kind": "ai",
+      "what": "89 requirement checks across 35 packets, one batch; each finding quotes its evidence or says 'not found'.",
+      "code": "reviews = batch_structured(system=SYSTEM_READ_V1,\n    items={aid: read_prompt(a) for aid, a in apps.items()},\n    schema=AttachmentReview)   # Finding: req_id, met, evidence, reason\ndefs = combine(app, rule_defs[aid], reviews[aid])",
+      "output": "BP-26-TI08:\n  TI-OWNER   met=True  [owner_letter] \"Letter dated 2026-09-02 from Mooring Street Partners, owner of 2095 Breakwater Blvd, Calde\"\n             Owner authorization letter attached.\n  TI-EGRESS  met=True  [floor_plan] \"Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the serv\"\n             Exits and exit paths shown.\n  TI-ACCESS  met=False [accessibility_statement] \"Accessibility statement: the main entrance has a level threshold and a 36 inch door.\"\n             Statement does not describe: accessible route, parking.\n\nBP-26-RA03 (v1):\n  SP-SETBACKS met=True  \"Setbacks shown to the front (20 ft), rear (13 ft) and left side (6 ft) property lines.\"\n  SC-STAMP   met=True  \"Structural calculations, 18 pages, prepared by Hana Sato, PE, state license PE-61120.\""
+    },
+    {
+      "n": 4,
+      "title": "Score against the reviewer's answer key, fix, score again",
+      "kind": "check",
+      "what": "The plan reviewer's own completeness calls on all 35 packets are the key. v1 misses are grouped by cause; one prompt rule fixes the biggest cause.",
+      "code": "e1 = evaluate(results_v1, key)    # app complete? + each deficiency\nSYSTEM_READ_V2 = SYSTEM_READ_V1 + FIX_RULE\n# FIX_RULE: distance to EACH property line by name, or not met\ne2 = evaluate(combine(read_all(apps, 2)), key)",
+      "output": "v1: complete/incomplete right 31/35 (89%); deficiencies found 82% of 34, precision 100%\nv1 misses by cause:\n  site plan mentions setbacks, misses a property line: BP-26-RA03, BP-26-RA07, BP-26-RA09, BP-26-DK04, BP-26-DK08\n  stamp on an older permit's set accepted: BP-26-RA08\n\nFix (one prompt rule):\n  Rule for SP-SETBACKS: met only if the site plan gives a distance to EACH property line by name:\n  front, rear, and both sides ('side yards 6 ft each' covers both sides). Mentioning setbacks is not\n  enough. If any line is missing, met=false and the reason names the missing line.\n\nv2: complete/incomplete right 33/35 (94%); deficiencies found 97%, precision 97%\nv2 misses left:\n  compass-direction site plan read as missing lines: BP-26-RA06\n  stamp on an older permit's set accepted: BP-26-RA08"
+    },
+    {
+      "n": 5,
+      "title": "Combine, then draft a plain-language letter per incomplete application",
+      "kind": "ai",
+      "what": "Rules and findings become one deficiency list citing the code; Claude drafts a letter and code scores it (Flesch, regenerated once if under 60).",
+      "code": "l1 = ask_structured(system=SYSTEM_LETTER, content=prompt, schema=LetterDraft)\ns1 = flesch(letter_text(l1))     # readability.py, no library\nif s1 < 60:\n    l2 = ask_structured(system=SYSTEM_LETTER + SIMPLIFY.format(score=s1), ...)",
+      "output": "complete: 10  incomplete: 25  (before reviewer sign-off)\ncurrent city template: Flesch 8.4\nfirst drafts: avg 71.8, 2 under 60 and regenerated once\nfinal drafts: avg 72.6, 25/25 at 60 or more\nreadability.js (n8n) vs readability.py: 25/25 scores identical\n\nBP-26-TI03: draft 1 55.4 -> draft 2 66.2\nThank you for your commercial tenant improvement permit request for 2289 Osprey Lane, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Accessibility statement describes the accessible route from parking and the accessible restroom. Tell us how a person using a wheelchair gets from parking to the door, and about the restroom they can use. Describe the path from the accessible parking to the door, and the accessible restroom. (City code 14.08.050)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-TI03."
+    },
+    {
+      "n": 6,
+      "title": "Plan reviewer approves every letter and signs off every 'complete'",
+      "kind": "human",
+      "what": "The gate is code: a letter is sent only if its exact text was approved, and 'complete' needs a sign-off. The reviewer's corrections rebuild the letters.",
+      "code": "def send_letter(self, aid, text, render):\n    if self.approvals.get(aid) != sha256(text):\n        raise GateError('letter not approved in this exact wording')\ndef mark_complete(self, aid):\n    if aid not in self.signoffs: raise GateError('no reviewer sign-off')",
+      "output": "Blocked before sign-off:\n  BP-26-TI03: letter not approved in this exact wording, not sent\n  BP-26-RA01: no reviewer sign-off, cannot mark complete\n\nReviewer Maya Okafor, Senior Plan Reviewer corrected 2 applications:\n  BP-26-RA06: -SP-SETBACKS\n  BP-26-RA08: +SC-STAMP\n\nSigned off complete: 10  letters approved and sent: 25 (outputs/letters/*.docx)\nLog: outputs/signoff_log.jsonl"
+    },
+    {
+      "n": 7,
+      "title": "Price the run and write the business case",
+      "kind": "code",
+      "what": "Cost from the real prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices, then the one-page business case from the baseline assumptions.",
+      "code": "cost_read = (read_in * 4e-6 + read_out * 20e-6) * 0.5   # Batch API\ncost_letters = let_in * 4e-6 + let_out * 20e-6\nper_app = (cost_read + cost_letters) / len(apps)\npayback = one_time_build / (saved / 12)",
+      "output": "reading: 16,924 in / 5,584 out tokens for 35 packets -> $0.090 (batch)\nletters: 5,216 in / 8,010 out tokens for 25 letters -> $0.181\nper application: $0.0077; per month at 180 apps x 1.5 rounds (est.): $2.09\n\nstaff hours per application: 4.2 -> 0.8 (est.)\ncost today $616,896/yr; run cost $18,025/yr (model + hosting, est.)\nnet saving $476,471/yr; payback 4.5 months (est.)\nn8n export: 14 nodes, 15 links, all targets exist; Combine node code agrees with combine() on 35/35\n-> outputs/business_case.md, outputs/n8n_workflow.json"
+    }
+  ],
+  "arch": [
+    {
+      "label": "Permit portal",
+      "kind": "data",
+      "note": "form JSON + attachments"
+    },
+    {
+      "label": "Rules engine",
+      "kind": "code",
+      "note": "fields, fee, license, yard"
+    },
+    {
+      "label": "Claude reads",
+      "kind": "ai",
+      "note": "attachments + quotes"
+    },
+    {
+      "label": "Combine + cite code",
+      "kind": "code",
+      "note": "complete or deficiencies"
+    },
+    {
+      "label": "Plain-language letter",
+      "kind": "ai",
+      "note": "Flesch >= 60, in code"
+    },
+    {
+      "label": "Plan reviewer",
+      "kind": "human",
+      "note": "approves every letter"
+    },
+    {
+      "label": "n8n workflow",
+      "kind": "system",
+      "note": "webhook to review queue"
+    }
+  ],
+  "story": {
+    "situation": "A city permit office checks every building permit application for completeness by hand. Most arrive incomplete, each check takes staff hours, the back-and-forth adds weeks, and residents get deficiency letters written like legal notices.",
+    "constraints": "Every deficiency must cite the code section. Rules that are plain arithmetic stay in code; the model only reads attachments and must quote its evidence. Letters must score 60+ on Flesch reading ease. A plan reviewer approves every letter and every 'complete' before anything is sent.",
+    "replay": "Reuse: 'rules in code, judgment by the model with a quote, a human signs' fits any completeness check (grant applications, licensing, KYC files). Next time: map compass directions to property lines and require the stamp to be on this submittal, the two misses left in v2."
+  },
+  "metrics": {
+    "complete_call_accuracy": "89% -> 94% (v1 -> v2)",
+    "deficiencies_found": "82% -> 97% of 34",
+    "letter_readability": "Flesch 8 -> 72",
+    "staff_hours_per_app": "4.2 -> 0.8 h (est.)",
+    "days_to_complete_review": "22 -> 10 days (est.)",
+    "payback": "4.5 months (est.)"
+  }
+}

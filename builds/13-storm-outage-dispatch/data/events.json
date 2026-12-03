@@ -1,0 +1,1459 @@
+[
+ {
+  "id": "E001",
+  "time": "19:10",
+  "minute": 10,
+  "type": "last_gasp",
+  "transformer": "F3-L1-T3",
+  "meters": [
+   "C0171",
+   "C0172"
+  ]
+ },
+ {
+  "id": "E002",
+  "time": "19:14",
+  "minute": 14,
+  "type": "last_gasp",
+  "transformer": "F1-L1-T1",
+  "meters": [
+   "C0002",
+   "C0003",
+   "C0004"
+  ]
+ },
+ {
+  "id": "E003",
+  "time": "19:14",
+  "minute": 14,
+  "type": "last_gasp",
+  "transformer": "F1-L1-T2",
+  "meters": [
+   "C0005",
+   "C0006"
+  ]
+ },
+ {
+  "id": "E004",
+  "time": "19:14",
+  "minute": 14,
+  "type": "last_gasp",
+  "transformer": "F1-L1-T3",
+  "meters": [
+   "C0009",
+   "C0012"
+  ]
+ },
+ {
+  "id": "E005",
+  "time": "19:14",
+  "minute": 14,
+  "type": "last_gasp",
+  "transformer": "F1-L1-T4",
+  "meters": [
+   "C0013",
+   "C0014",
+   "C0016"
+  ]
+ },
+ {
+  "id": "E006",
+  "time": "19:15",
+  "minute": 15,
+  "type": "last_gasp",
+  "transformer": "F1-L2-T2",
+  "meters": [
+   "C0022",
+   "C0023",
+   "C0024"
+  ]
+ },
+ {
+  "id": "E007",
+  "time": "19:15",
+  "minute": 15,
+  "type": "last_gasp",
+  "transformer": "F1-L2-T3",
+  "meters": [
+   "C0025",
+   "C0026",
+   "C0028"
+  ]
+ },
+ {
+  "id": "E008",
+  "time": "19:15",
+  "minute": 15,
+  "type": "last_gasp",
+  "transformer": "F1-L2-T4",
+  "meters": [
+   "C0030",
+   "C0031",
+   "C0032"
+  ]
+ },
+ {
+  "id": "E009",
+  "time": "19:16",
+  "minute": 16,
+  "type": "last_gasp",
+  "transformer": "F1-L2-T1",
+  "meters": [
+   "C0017",
+   "C0018",
+   "C0020"
+  ]
+ },
+ {
+  "id": "E010",
+  "time": "19:20",
+  "minute": 20,
+  "type": "call",
+  "customer": "C0014",
+  "text": "Lights out at home on Elm St. Neighbours out too."
+ },
+ {
+  "id": "E011",
+  "time": "19:20",
+  "minute": 20,
+  "type": "call",
+  "customer": "C0024",
+  "text": "Customer on Oak St says power went off around 19:13, wants an estimate."
+ },
+ {
+  "id": "E012",
+  "time": "19:22",
+  "minute": 22,
+  "type": "last_gasp",
+  "transformer": "F2-L1-T2",
+  "meters": [
+   "C0085",
+   "C0086",
+   "C0087",
+   "C0088"
+  ]
+ },
+ {
+  "id": "E013",
+  "time": "19:22",
+  "minute": 22,
+  "type": "last_gasp",
+  "transformer": "F2-L1-T4",
+  "meters": [
+   "C0093",
+   "C0094",
+   "C0095"
+  ]
+ },
+ {
+  "id": "E014",
+  "time": "19:23",
+  "minute": 23,
+  "type": "last_gasp",
+  "transformer": "F2-L1-T3",
+  "meters": [
+   "C0089",
+   "C0090",
+   "C0091",
+   "C0092"
+  ]
+ },
+ {
+  "id": "E015",
+  "time": "19:27",
+  "minute": 27,
+  "type": "last_gasp",
+  "transformer": "F4-L2-T2",
+  "meters": [
+   "C0261",
+   "C0263",
+   "C0264"
+  ]
+ },
+ {
+  "id": "E016",
+  "time": "19:28",
+  "minute": 28,
+  "type": "call",
+  "customer": "C0172",
+  "text": "Customer on Hickory Ln says power went off around 19:07, wants an estimate."
+ },
+ {
+  "id": "E017",
+  "time": "19:30",
+  "minute": 30,
+  "type": "call",
+  "customer": "C0016",
+  "text": "Caller on Elm St: power out since about 19:16. No damage seen."
+ },
+ {
+  "id": "E018",
+  "time": "19:31",
+  "minute": 31,
+  "type": "last_gasp",
+  "transformer": "F5-L2-T1",
+  "meters": [
+   "C0337",
+   "C0338",
+   "C0339",
+   "C0340"
+  ]
+ },
+ {
+  "id": "E019",
+  "time": "19:33",
+  "minute": 33,
+  "type": "call",
+  "customer": "C0004",
+  "text": "Caller reports tree on line by the school on Elm."
+ },
+ {
+  "id": "E020",
+  "time": "19:34",
+  "minute": 34,
+  "type": "call",
+  "customer": "C0032",
+  "text": "Customer at 108 Oak St reports no power. Heard a bang before it went out."
+ },
+ {
+  "id": "E021",
+  "time": "19:37",
+  "minute": 37,
+  "type": "last_gasp",
+  "transformer": "F1-L3-T4",
+  "meters": [
+   "C0045",
+   "C0046",
+   "C0047"
+  ]
+ },
+ {
+  "id": "E022",
+  "time": "19:40",
+  "minute": 40,
+  "type": "last_gasp",
+  "transformer": "F2-L4-T1",
+  "meters": [
+   "C0129",
+   "C0130",
+   "C0131",
+   "C0132"
+  ]
+ },
+ {
+  "id": "E023",
+  "time": "19:40",
+  "minute": 40,
+  "type": "last_gasp",
+  "transformer": "F2-L4-T3",
+  "meters": [
+   "C0137",
+   "C0138",
+   "C0139",
+   "C0140"
+  ]
+ },
+ {
+  "id": "E024",
+  "time": "19:41",
+  "minute": 41,
+  "type": "last_gasp",
+  "transformer": "F2-L4-T2",
+  "meters": [
+   "C0133",
+   "C0134",
+   "C0136"
+  ]
+ },
+ {
+  "id": "E025",
+  "time": "19:41",
+  "minute": 41,
+  "type": "last_gasp",
+  "transformer": "F2-L4-T4",
+  "meters": [
+   "C0141",
+   "C0142",
+   "C0143",
+   "C0144"
+  ]
+ },
+ {
+  "id": "E026",
+  "time": "19:41",
+  "minute": 41,
+  "type": "last_gasp",
+  "transformer": "F2-L2-T3",
+  "meters": [
+   "C0105",
+   "C0106"
+  ]
+ },
+ {
+  "id": "E027",
+  "time": "19:45",
+  "minute": 45,
+  "type": "last_gasp",
+  "transformer": "F3-L4-T2",
+  "meters": [
+   "C0213",
+   "C0214",
+   "C0215"
+  ]
+ },
+ {
+  "id": "E028",
+  "time": "19:48",
+  "minute": 48,
+  "type": "call",
+  "customer": "C0045",
+  "text": "Caller on Maple Ave: power out since about 19:38. No damage seen."
+ },
+ {
+  "id": "E029",
+  "time": "19:50",
+  "minute": 50,
+  "type": "last_gasp",
+  "transformer": "F4-L3-T1",
+  "meters": [
+   "C0273",
+   "C0274",
+   "C0275",
+   "C0276"
+  ]
+ },
+ {
+  "id": "E030",
+  "time": "19:54",
+  "minute": 54,
+  "type": "call",
+  "customer": "C0339",
+  "text": "Customer on Mill Rd says power went off around 19:30, wants an estimate."
+ },
+ {
+  "id": "E031",
+  "time": "19:55",
+  "minute": 55,
+  "type": "call",
+  "customer": "C0017",
+  "text": "Caller reports power line lying in the road near Oak St."
+ },
+ {
+  "id": "E032",
+  "time": "19:55",
+  "minute": 55,
+  "type": "last_gasp",
+  "transformer": "F1-L4-T3",
+  "meters": [
+   "C0057",
+   "C0058",
+   "C0059",
+   "C0060"
+  ]
+ },
+ {
+  "id": "E033",
+  "time": "19:55",
+  "minute": 55,
+  "type": "last_gasp",
+  "transformer": "F1-L4-T4",
+  "meters": [
+   "C0061",
+   "C0062",
+   "C0063"
+  ]
+ },
+ {
+  "id": "E034",
+  "time": "19:56",
+  "minute": 56,
+  "type": "call",
+  "customer": "C0216",
+  "text": "Lights out at home on Juniper Ct. Neighbours out too."
+ },
+ {
+  "id": "E035",
+  "time": "19:56",
+  "minute": 56,
+  "type": "last_gasp",
+  "transformer": "F1-L4-T1",
+  "meters": [
+   "C0049",
+   "C0051",
+   "C0052"
+  ]
+ },
+ {
+  "id": "E036",
+  "time": "19:56",
+  "minute": 56,
+  "type": "last_gasp",
+  "transformer": "F1-L4-T2",
+  "meters": [
+   "C0053",
+   "C0054",
+   "C0055",
+   "C0056"
+  ]
+ },
+ {
+  "id": "E037",
+  "time": "19:57",
+  "minute": 57,
+  "type": "call",
+  "customer": "C0264",
+  "text": "Customer at 124 Sycamore St reports no power. Heard a bang before it went out."
+ },
+ {
+  "id": "E038",
+  "time": "19:58",
+  "minute": 58,
+  "type": "call",
+  "customer": "C0090",
+  "text": "Lights out at home on Pine St. Neighbours out too."
+ },
+ {
+  "id": "E039",
+  "time": "19:58",
+  "minute": 58,
+  "type": "call",
+  "customer": "C0089",
+  "text": "Caller reports wires down across Pine St, sparking."
+ },
+ {
+  "id": "E040",
+  "time": "19:58",
+  "minute": 58,
+  "type": "last_gasp",
+  "transformer": "F5-L2-T3",
+  "meters": [
+   "C0345",
+   "C0347",
+   "C0348"
+  ]
+ },
+ {
+  "id": "E041",
+  "time": "19:59",
+  "minute": 59,
+  "type": "call",
+  "customer": "C0106",
+  "text": "Customer on Willow Way says power went off around 19:41, wants an estimate."
+ },
+ {
+  "id": "E042",
+  "time": "20:00",
+  "minute": 60,
+  "type": "call",
+  "customer": "C0033",
+  "text": "Lights flickering on Maple Ave, still have power."
+ },
+ {
+  "id": "E043",
+  "time": "20:02",
+  "minute": 62,
+  "type": "call",
+  "customer": "C0093",
+  "text": "Lights out at home on Pine St. Neighbours out too."
+ },
+ {
+  "id": "E044",
+  "time": "20:03",
+  "minute": 63,
+  "type": "call",
+  "customer": "C0264",
+  "text": "Caller reports big branch resting on the wires on Sycamore St."
+ },
+ {
+  "id": "E045",
+  "time": "20:03",
+  "minute": 63,
+  "type": "call",
+  "customer": "C0130",
+  "text": "Whole street dark on Spruce St. Asks when power will be back."
+ },
+ {
+  "id": "E046",
+  "time": "20:04",
+  "minute": 64,
+  "type": "last_gasp",
+  "transformer": "F2-L3-T1",
+  "meters": [
+   "C0113",
+   "C0114",
+   "C0115",
+   "C0116"
+  ]
+ },
+ {
+  "id": "E047",
+  "time": "20:06",
+  "minute": 66,
+  "type": "call",
+  "customer": "C0135",
+  "text": "Caller reports line down near the high school, blocking the sidewalk."
+ },
+ {
+  "id": "E048",
+  "time": "20:06",
+  "minute": 66,
+  "type": "field_note",
+  "author": "Assessor A2",
+  "text": "Patrol Spruce St by the high school: pole 7 snapped at the base, primary on the ground. Needs pole crew."
+ },
+ {
+  "id": "E049",
+  "time": "20:06",
+  "minute": 66,
+  "type": "last_gasp",
+  "transformer": "F4-L5-T1",
+  "meters": [
+   "C0305",
+   "C0306",
+   "C0307",
+   "C0308"
+  ]
+ },
+ {
+  "id": "E050",
+  "time": "20:06",
+  "minute": 66,
+  "type": "last_gasp",
+  "transformer": "F4-L5-T2",
+  "meters": [
+   "C0309",
+   "C0310",
+   "C0311",
+   "C0312"
+  ]
+ },
+ {
+  "id": "E051",
+  "time": "20:07",
+  "minute": 67,
+  "type": "last_gasp",
+  "transformer": "F4-L5-T3",
+  "meters": [
+   "C0313",
+   "C0314",
+   "C0315"
+  ]
+ },
+ {
+  "id": "E052",
+  "time": "20:07",
+  "minute": 67,
+  "type": "last_gasp",
+  "transformer": "F4-L5-T4",
+  "meters": [
+   "C0317",
+   "C0319"
+  ]
+ },
+ {
+  "id": "E053",
+  "time": "20:10",
+  "minute": 70,
+  "type": "call",
+  "customer": "C0306",
+  "text": "Caller on Linden Ave: power out since about 20:07. No damage seen."
+ },
+ {
+  "id": "E054",
+  "time": "20:11",
+  "minute": 71,
+  "type": "call",
+  "customer": "C0134",
+  "text": "Customer at 312 Spruce St reports no power. Heard a bang before it went out."
+ },
+ {
+  "id": "E055",
+  "time": "20:14",
+  "minute": 74,
+  "type": "call",
+  "customer": "C0055",
+  "text": "Lights out at home on Cedar Ln. Neighbours out too."
+ },
+ {
+  "id": "E056",
+  "time": "20:15",
+  "minute": 75,
+  "type": "call",
+  "customer": "C0050",
+  "text": "Customer on Cedar Ln: tree down in my yard but the wires look fine. Power is out."
+ },
+ {
+  "id": "E057",
+  "time": "20:15",
+  "minute": 75,
+  "type": "last_gasp",
+  "transformer": "F3-L2-T1",
+  "meters": [
+   "C0177",
+   "C0178"
+  ]
+ },
+ {
+  "id": "E058",
+  "time": "20:15",
+  "minute": 75,
+  "type": "last_gasp",
+  "transformer": "F3-L2-T2",
+  "meters": [
+   "C0181",
+   "C0182",
+   "C0183",
+   "C0184"
+  ]
+ },
+ {
+  "id": "E059",
+  "time": "20:15",
+  "minute": 75,
+  "type": "last_gasp",
+  "transformer": "F3-L2-T3",
+  "meters": [
+   "C0185",
+   "C0186",
+   "C0187"
+  ]
+ },
+ {
+  "id": "E060",
+  "time": "20:15",
+  "minute": 75,
+  "type": "last_gasp",
+  "transformer": "F3-L2-T4",
+  "meters": [
+   "C0189",
+   "C0190",
+   "C0191",
+   "C0192"
+  ]
+ },
+ {
+  "id": "E061",
+  "time": "20:16",
+  "minute": 76,
+  "type": "last_gasp",
+  "transformer": "F3-L3-T2",
+  "meters": [
+   "C0198",
+   "C0200"
+  ]
+ },
+ {
+  "id": "E062",
+  "time": "20:16",
+  "minute": 76,
+  "type": "last_gasp",
+  "transformer": "F3-L3-T3",
+  "meters": [
+   "C0201",
+   "C0202",
+   "C0203",
+   "C0204"
+  ]
+ },
+ {
+  "id": "E063",
+  "time": "20:17",
+  "minute": 77,
+  "type": "call",
+  "customer": "C0062",
+  "text": "Caller on Cedar Ln: power out since about 19:57. No damage seen."
+ },
+ {
+  "id": "E064",
+  "time": "20:17",
+  "minute": 77,
+  "type": "call",
+  "customer": "C0345",
+  "text": "Lights out at home on Mill Rd. Neighbours out too."
+ },
+ {
+  "id": "E065",
+  "time": "20:17",
+  "minute": 77,
+  "type": "last_gasp",
+  "transformer": "F3-L3-T1",
+  "meters": [
+   "C0193",
+   "C0194",
+   "C0195",
+   "C0196"
+  ]
+ },
+ {
+  "id": "E066",
+  "time": "20:17",
+  "minute": 77,
+  "type": "last_gasp",
+  "transformer": "F3-L3-T4",
+  "meters": [
+   "C0205",
+   "C0207"
+  ]
+ },
+ {
+  "id": "E067",
+  "time": "20:20",
+  "minute": 80,
+  "type": "call",
+  "customer": "C0287",
+  "text": "Whole street dark on Alder Way. Asks when power will be back."
+ },
+ {
+  "id": "E068",
+  "time": "20:22",
+  "minute": 82,
+  "type": "call",
+  "customer": "C0215",
+  "text": "Caller reports downed wire in the yard on Juniper Ct."
+ },
+ {
+  "id": "E069",
+  "time": "20:23",
+  "minute": 83,
+  "type": "field_note",
+  "author": "Assessor A2",
+  "text": "Patrol Alder Way: no visible damage on the lateral, fuse looks blown."
+ },
+ {
+  "id": "E070",
+  "time": "20:23",
+  "minute": 83,
+  "type": "last_gasp",
+  "transformer": "F1-L5-T2",
+  "meters": [
+   "C0070",
+   "C0072"
+  ]
+ },
+ {
+  "id": "E071",
+  "time": "20:25",
+  "minute": 85,
+  "type": "field_note",
+  "author": "Assessor A1",
+  "text": "Linden Ave lateral: utility pole leaning badly near number 210, crossarm cracked. Conductor still up."
+ },
+ {
+  "id": "E072",
+  "time": "20:26",
+  "minute": 86,
+  "type": "call",
+  "customer": "C0177",
+  "text": "Caller on Walnut St: power out since about 20:17. No damage seen."
+ },
+ {
+  "id": "E073",
+  "time": "20:27",
+  "minute": 87,
+  "type": "call",
+  "customer": "C0273",
+  "text": "Whole street dark on Alder Way. Asks when power will be back."
+ },
+ {
+  "id": "E074",
+  "time": "20:28",
+  "minute": 88,
+  "type": "last_gasp",
+  "transformer": "F2-L5-T2",
+  "meters": [
+   "C0149",
+   "C0150",
+   "C0152"
+  ]
+ },
+ {
+  "id": "E075",
+  "time": "20:28",
+  "minute": 88,
+  "type": "last_gasp",
+  "transformer": "F2-L5-T3",
+  "meters": [
+   "C0153",
+   "C0154",
+   "C0156"
+  ]
+ },
+ {
+  "id": "E076",
+  "time": "20:29",
+  "minute": 89,
+  "type": "last_gasp",
+  "transformer": "F2-L5-T1",
+  "meters": [
+   "C0146",
+   "C0148"
+  ]
+ },
+ {
+  "id": "E077",
+  "time": "20:29",
+  "minute": 89,
+  "type": "last_gasp",
+  "transformer": "F2-L5-T4",
+  "meters": [
+   "C0158",
+   "C0160"
+  ]
+ },
+ {
+  "id": "E078",
+  "time": "20:32",
+  "minute": 92,
+  "type": "field_note",
+  "author": "Assessor A3",
+  "text": "Patrol Cedar Ln: no visible damage on the lateral, fuse looks blown."
+ },
+ {
+  "id": "E079",
+  "time": "20:32",
+  "minute": 92,
+  "type": "last_gasp",
+  "transformer": "F4-L2-T4",
+  "meters": [
+   "C0269",
+   "C0270",
+   "C0271"
+  ]
+ },
+ {
+  "id": "E080",
+  "time": "20:34",
+  "minute": 94,
+  "type": "call",
+  "customer": "C0192",
+  "text": "Caller on Walnut St: power out since about 20:16. No damage seen."
+ },
+ {
+  "id": "E081",
+  "time": "20:35",
+  "minute": 95,
+  "type": "call",
+  "customer": "C0114",
+  "text": "Whole street dark on Ash Ct. Asks when power will be back."
+ },
+ {
+  "id": "E082",
+  "time": "20:37",
+  "minute": 97,
+  "type": "call",
+  "customer": "C0347",
+  "text": "Caller reports big branch resting on the wires on Mill Rd."
+ },
+ {
+  "id": "E083",
+  "time": "20:38",
+  "minute": 98,
+  "type": "last_gasp",
+  "transformer": "F5-L2-T4",
+  "meters": [
+   "C0349",
+   "C0350",
+   "C0351",
+   "C0352"
+  ]
+ },
+ {
+  "id": "E084",
+  "time": "20:39",
+  "minute": 99,
+  "type": "call",
+  "customer": "C0202",
+  "text": "Caller reports big branch resting on the wires on Chestnut Ave."
+ },
+ {
+  "id": "E085",
+  "time": "20:41",
+  "minute": 101,
+  "type": "last_gasp",
+  "transformer": "F3-L4-T4",
+  "meters": [
+   "C0221",
+   "C0222",
+   "C0223",
+   "C0224"
+  ]
+ },
+ {
+  "id": "E086",
+  "time": "20:42",
+  "minute": 102,
+  "type": "call",
+  "customer": "C0070",
+  "text": "Caller on Birch Rd: power out since about 20:23. No damage seen."
+ },
+ {
+  "id": "E087",
+  "time": "20:43",
+  "minute": 103,
+  "type": "call",
+  "customer": "C0071",
+  "text": "Caller reports a cable is hanging low across the driveway on Birch Rd, almost touching the ground."
+ },
+ {
+  "id": "E088",
+  "time": "20:44",
+  "minute": 104,
+  "type": "call",
+  "customer": "C0319",
+  "text": "Customer on Linden Ave says power went off around 20:08, wants an estimate."
+ },
+ {
+  "id": "E089",
+  "time": "20:45",
+  "minute": 105,
+  "type": "call",
+  "customer": "C0201",
+  "text": "Customer on Chestnut Ave says power went off around 20:17, wants an estimate."
+ },
+ {
+  "id": "E090",
+  "time": "20:45",
+  "minute": 105,
+  "type": "last_gasp",
+  "transformer": "F2-L3-T3",
+  "meters": [
+   "C0121",
+   "C0122",
+   "C0123",
+   "C0124"
+  ]
+ },
+ {
+  "id": "E091",
+  "time": "20:47",
+  "minute": 107,
+  "type": "call",
+  "customer": "C0195",
+  "text": "Customer on Chestnut Ave says power went off around 20:15, wants an estimate."
+ },
+ {
+  "id": "E092",
+  "time": "20:49",
+  "minute": 109,
+  "type": "call",
+  "customer": "C0269",
+  "text": "Customer at 498 Sycamore St reports no power. Heard a bang before it went out."
+ },
+ {
+  "id": "E093",
+  "time": "20:50",
+  "minute": 110,
+  "type": "last_gasp",
+  "transformer": "F4-L1-T2",
+  "meters": [
+   "C0245",
+   "C0246",
+   "C0248"
+  ]
+ },
+ {
+  "id": "E094",
+  "time": "20:51",
+  "minute": 111,
+  "type": "field_note",
+  "author": "Assessor A3",
+  "text": "Patrol Walnut St: no visible damage on the lateral, fuse looks blown."
+ },
+ {
+  "id": "E095",
+  "time": "20:52",
+  "minute": 112,
+  "type": "last_gasp",
+  "transformer": "F4-L4-T1",
+  "meters": [
+   "C0290",
+   "C0291"
+  ]
+ },
+ {
+  "id": "E096",
+  "time": "20:53",
+  "minute": 113,
+  "type": "call",
+  "customer": "C0352",
+  "text": "Lights out at home on Mill Rd. Neighbours out too."
+ },
+ {
+  "id": "E097",
+  "time": "20:55",
+  "minute": 115,
+  "type": "call",
+  "customer": "C0123",
+  "text": "Caller reports tree leaning on the lines at Ash Ct."
+ },
+ {
+  "id": "E098",
+  "time": "20:57",
+  "minute": 117,
+  "type": "last_gasp",
+  "transformer": "F1-L3-T1",
+  "meters": [
+   "C0033",
+   "C0034"
+  ]
+ },
+ {
+  "id": "E099",
+  "time": "20:59",
+  "minute": 119,
+  "type": "call",
+  "customer": "C0121",
+  "text": "Customer on Ash Ct says power went off around 20:45, wants an estimate."
+ },
+ {
+  "id": "E100",
+  "time": "21:00",
+  "minute": 120,
+  "type": "call",
+  "customer": "C0035",
+  "text": "Caller on Maple Ave: power out since about 20:55. No damage seen."
+ },
+ {
+  "id": "E101",
+  "time": "21:01",
+  "minute": 121,
+  "type": "call",
+  "customer": "C0156",
+  "text": "Customer on Poplar Dr says power went off around 20:26, wants an estimate."
+ },
+ {
+  "id": "E102",
+  "time": "21:01",
+  "minute": 121,
+  "type": "call",
+  "customer": "C0349",
+  "text": "Customer on Mill Rd: cable TV line down across the yard, power also out."
+ },
+ {
+  "id": "E103",
+  "time": "21:01",
+  "minute": 121,
+  "type": "last_gasp",
+  "transformer": "F3-L5-T1",
+  "meters": [
+   "C0225",
+   "C0226",
+   "C0227",
+   "C0228"
+  ]
+ },
+ {
+  "id": "E104",
+  "time": "21:01",
+  "minute": 121,
+  "type": "last_gasp",
+  "transformer": "F3-L5-T2",
+  "meters": [
+   "C0229",
+   "C0230",
+   "C0231",
+   "C0232"
+  ]
+ },
+ {
+  "id": "E105",
+  "time": "21:01",
+  "minute": 121,
+  "type": "last_gasp",
+  "transformer": "F3-L5-T3",
+  "meters": [
+   "C0234",
+   "C0236"
+  ]
+ },
+ {
+  "id": "E106",
+  "time": "21:01",
+  "minute": 121,
+  "type": "last_gasp",
+  "transformer": "F3-L5-T4",
+  "meters": [
+   "C0237",
+   "C0238",
+   "C0239"
+  ]
+ },
+ {
+  "id": "E107",
+  "time": "21:05",
+  "minute": 125,
+  "type": "call",
+  "customer": "C0209",
+  "text": "Customer on Juniper Ct asks if a storm outage is planned. Power is on."
+ },
+ {
+  "id": "E108",
+  "time": "21:08",
+  "minute": 128,
+  "type": "call",
+  "customer": "C0150",
+  "text": "Lights out at home on Poplar Dr. Neighbours out too."
+ },
+ {
+  "id": "E109",
+  "time": "21:08",
+  "minute": 128,
+  "type": "call",
+  "customer": "C0292",
+  "text": "Caller on Hawthorn Rd: power out since about 20:49. No damage seen."
+ },
+ {
+  "id": "E110",
+  "time": "21:10",
+  "minute": 130,
+  "type": "field_note",
+  "author": "Assessor A1",
+  "text": "Patrol Poplar Dr: no visible damage on the lateral, fuse looks blown."
+ },
+ {
+  "id": "E111",
+  "time": "21:10",
+  "minute": 130,
+  "type": "last_gasp",
+  "transformer": "F5-L1-T1",
+  "meters": [
+   "C0321",
+   "C0322",
+   "C0323",
+   "C0324"
+  ]
+ },
+ {
+  "id": "E112",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L1-T2",
+  "meters": [
+   "C0325",
+   "C0327",
+   "C0328"
+  ]
+ },
+ {
+  "id": "E113",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L1-T3",
+  "meters": [
+   "C0329",
+   "C0331"
+  ]
+ },
+ {
+  "id": "E114",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L1-T4",
+  "meters": [
+   "C0333",
+   "C0334",
+   "C0335"
+  ]
+ },
+ {
+  "id": "E115",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L3-T1",
+  "meters": [
+   "C0354",
+   "C0355",
+   "C0356"
+  ]
+ },
+ {
+  "id": "E116",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L3-T2",
+  "meters": [
+   "C0357",
+   "C0358",
+   "C0359",
+   "C0360"
+  ]
+ },
+ {
+  "id": "E117",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L3-T3",
+  "meters": [
+   "C0361",
+   "C0362",
+   "C0363"
+  ]
+ },
+ {
+  "id": "E118",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L3-T4",
+  "meters": [
+   "C0365",
+   "C0366",
+   "C0367"
+  ]
+ },
+ {
+  "id": "E119",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L4-T1",
+  "meters": [
+   "C0370"
+  ]
+ },
+ {
+  "id": "E120",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L4-T3",
+  "meters": [
+   "C0378",
+   "C0379",
+   "C0380"
+  ]
+ },
+ {
+  "id": "E121",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L4-T4",
+  "meters": [
+   "C0381",
+   "C0382",
+   "C0383",
+   "C0384"
+  ]
+ },
+ {
+  "id": "E122",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L5-T2",
+  "meters": [
+   "C0389",
+   "C0390",
+   "C0391"
+  ]
+ },
+ {
+  "id": "E123",
+  "time": "21:11",
+  "minute": 131,
+  "type": "last_gasp",
+  "transformer": "F5-L5-T4",
+  "meters": [
+   "C0398",
+   "C0399",
+   "C0400"
+  ]
+ },
+ {
+  "id": "E124",
+  "time": "21:12",
+  "minute": 132,
+  "type": "call",
+  "customer": "C0221",
+  "text": "Customer on Juniper Ct says power went off around 20:39, wants an estimate."
+ },
+ {
+  "id": "E125",
+  "time": "21:12",
+  "minute": 132,
+  "type": "last_gasp",
+  "transformer": "F5-L5-T3",
+  "meters": [
+   "C0396"
+  ]
+ },
+ {
+  "id": "E126",
+  "time": "21:17",
+  "minute": 137,
+  "type": "call",
+  "customer": "C0245",
+  "text": "Whole street dark on Magnolia Dr. Asks when power will be back."
+ },
+ {
+  "id": "E127",
+  "time": "21:17",
+  "minute": 137,
+  "type": "call",
+  "customer": "C0237",
+  "text": "Customer on Laurel Rd says power went off around 21:03, wants an estimate."
+ },
+ {
+  "id": "E128",
+  "time": "21:18",
+  "minute": 138,
+  "type": "last_gasp",
+  "transformer": "F2-L2-T1",
+  "meters": [
+   "C0097",
+   "C0098",
+   "C0099"
+  ]
+ },
+ {
+  "id": "E129",
+  "time": "21:19",
+  "minute": 139,
+  "type": "call",
+  "customer": "C0223",
+  "text": "Caller reports limb fell onto the power lines near Juniper Ct."
+ },
+ {
+  "id": "E130",
+  "time": "21:19",
+  "minute": 139,
+  "type": "call",
+  "customer": "C0290",
+  "text": "Caller reports downed wire in the yard on Hawthorn Rd."
+ },
+ {
+  "id": "E131",
+  "time": "21:19",
+  "minute": 139,
+  "type": "call",
+  "customer": "C0356",
+  "text": "Customer on River Rd says power went off around 21:11, wants an estimate."
+ },
+ {
+  "id": "E132",
+  "time": "21:20",
+  "minute": 140,
+  "type": "call",
+  "customer": "C0033",
+  "text": "Caller reports utility pole leaning badly near Maple Ave."
+ },
+ {
+  "id": "E133",
+  "time": "21:20",
+  "minute": 140,
+  "type": "call",
+  "customer": "C0333",
+  "text": "Whole street dark on Quarry Rd. Asks when power will be back."
+ },
+ {
+  "id": "E134",
+  "time": "21:21",
+  "minute": 141,
+  "type": "field_note",
+  "author": "Assessor A4",
+  "text": "Assessor A4 follow-up: primary conductor on the ground on River Rd, road closed. Need line crew."
+ },
+ {
+  "id": "E135",
+  "time": "21:23",
+  "minute": 143,
+  "type": "last_gasp",
+  "transformer": "F1-L5-T4",
+  "meters": [
+   "C0078",
+   "C0079",
+   "C0080"
+  ]
+ },
+ {
+  "id": "E136",
+  "time": "21:25",
+  "minute": 145,
+  "type": "call",
+  "customer": "C0228",
+  "text": "Caller on Laurel Rd: power out since about 20:59. No damage seen."
+ },
+ {
+  "id": "E137",
+  "time": "21:28",
+  "minute": 148,
+  "type": "last_gasp",
+  "transformer": "F3-L1-T1",
+  "meters": [
+   "C0161",
+   "C0162",
+   "C0163"
+  ]
+ },
+ {
+  "id": "E138",
+  "time": "21:29",
+  "minute": 149,
+  "type": "call",
+  "customer": "C0238",
+  "text": "Caller reports tree leaning on the lines at Laurel Rd."
+ },
+ {
+  "id": "E139",
+  "time": "21:31",
+  "minute": 151,
+  "type": "call",
+  "customer": "C0381",
+  "text": "Whole street dark on Ridge Rd. Asks when power will be back."
+ },
+ {
+  "id": "E140",
+  "time": "21:45",
+  "minute": 165,
+  "type": "call",
+  "customer": "C0371",
+  "text": "Customer on Ridge Rd says power went off around 21:09, wants an estimate."
+ },
+ {
+  "id": "E141",
+  "time": "21:46",
+  "minute": 166,
+  "type": "call",
+  "customer": "C0323",
+  "text": "Caller on Quarry Rd: power out since about 21:12. No damage seen."
+ },
+ {
+  "id": "E142",
+  "time": "21:48",
+  "minute": 168,
+  "type": "field_note",
+  "author": "Assessor A4",
+  "text": "Assessor A4, River Rd main line: large oak across the primary on River Rd. Recloser F5-R locked out."
+ },
+ {
+  "id": "E143",
+  "time": "21:51",
+  "minute": 171,
+  "type": "call",
+  "customer": "C0099",
+  "text": "Customer on Willow Way says power went off around 21:19, wants an estimate."
+ },
+ {
+  "id": "E144",
+  "time": "21:58",
+  "minute": 178,
+  "type": "call",
+  "customer": "C0077",
+  "text": "Whole street dark on Birch Rd. Asks when power will be back."
+ },
+ {
+  "id": "E145",
+  "time": "21:58",
+  "minute": 178,
+  "type": "call",
+  "customer": "C0079",
+  "text": "Caller reports tree leaning on the lines at Birch Rd."
+ }
+]

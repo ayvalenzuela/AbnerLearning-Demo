@@ -1,0 +1,20 @@
+{
+  "CHG-4471": {
+    "by": "r.okafor",
+    "host": "FS-02",
+    "summary": "Weekly disk clean-up task",
+    "approved": true
+  },
+  "REQ-2290": {
+    "by": "m.diaz",
+    "host": "ENG-LT-05",
+    "summary": "Temporary local admin for driver install",
+    "approved": true
+  },
+  "CHG-4480": {
+    "by": "r.okafor",
+    "host": "DC-01",
+    "summary": "Install monitoring agent service",
+    "approved": true
+  }
+}

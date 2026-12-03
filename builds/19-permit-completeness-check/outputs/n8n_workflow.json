@@ -1,0 +1,488 @@
+{
+  "name": "Permit completeness check (Calder Bay, fictional)",
+  "nodes": [
+    {
+      "name": "Permit webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        300
+      ],
+      "webhookId": "51a02223-f736-5f29-b8dc-d331b2c87212",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "permit-application",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "59818fa1-00a5-5ce9-a629-d1bed0a9e604"
+    },
+    {
+      "name": "Rules check",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// License registry snapshot is refreshed from the state board nightly; tables come from data/checklist.json\nconst CONFIG = {\"permit_types\": {\"residential_addition\": {\"label\": \"Residential addition\", \"required_fields\": [\"applicant_name\", \"applicant_phone\", \"site_address\", \"parcel_number\", \"zone\", \"valuation_usd\", \"project_description\", \"fee_paid_usd\", \"added_sq_ft\", \"stories\", \"proposed_setbacks_ft\"], \"requirements\": [\"RF-FIELDS\", \"RF-FEE\", \"RF-LICENSE\", \"RF-SETBACK\", \"SP-SETBACKS\", \"SC-STAMP\"], \"license_classes\": [\"B\"], \"owner_builder_allowed\": true, \"setbacks_apply\": true}, \"deck\": {\"label\": \"Deck\", \"required_fields\": [\"applicant_name\", \"applicant_phone\", \"site_address\", \"parcel_number\", \"zone\", \"valuation_usd\", \"project_description\", \"fee_paid_usd\", \"deck_area_sq_ft\", \"deck_height_in\", \"proposed_setbacks_ft\"], \"requirements\": [\"RF-FIELDS\", \"RF-FEE\", \"RF-LICENSE\", \"RF-SETBACK\", \"SP-SETBACKS\", \"DK-FOOTING\"], \"license_classes\": [\"B\"], \"owner_builder_allowed\": true, \"setbacks_apply\": true, \"rear_min_override_ft\": 10}, \"commercial_ti\": {\"label\": \"Commercial tenant improvement\", \"required_fields\": [\"applicant_name\", \"applicant_phone\", \"site_address\", \"parcel_number\", \"zone\", \"valuation_usd\", \"project_description\", \"fee_paid_usd\", \"tenant_name\", \"suite\", \"occupancy_group\", \"area_sq_ft\"], \"requirements\": [\"RF-FIELDS\", \"RF-FEE\", \"RF-LICENSE\", \"TI-OWNER\", \"TI-EGRESS\", \"TI-ACCESS\", \"SC-STAMP\"], \"conditional\": {\"SC-STAMP\": \"structural_changes\"}, \"license_classes\": [\"B\"], \"owner_builder_allowed\": false, \"setbacks_apply\": false}, \"solar\": {\"label\": \"Rooftop solar\", \"required_fields\": [\"applicant_name\", \"applicant_phone\", \"site_address\", \"parcel_number\", \"zone\", \"valuation_usd\", \"project_description\", \"fee_paid_usd\", \"system_kw\", \"panel_count\", \"roof_type\", \"inverter_model\"], \"requirements\": [\"RF-FIELDS\", \"RF-FEE\", \"RF-LICENSE\", \"SO-FIRE\", \"SO-ROOF\", \"SO-SLD\"], \"license_classes\": [\"C-10\", \"C-46\"], \"owner_builder_allowed\": false, \"setbacks_apply\": false}}, \"requirements\": {\"RF-FIELDS\": {\"kind\": \"rule\", \"section\": \"CBMC 14.02.010\", \"text\": \"All required form fields completed\", \"plain\": \"Some boxes on your form are blank.\", \"why\": \"The permit center is required to have complete applicant and project information on file before plan review can be initiated.\"}, \"RF-FEE\": {\"kind\": \"rule\", \"section\": \"CBMC 3.30.010\", \"text\": \"Fee paid matches the fee for the stated valuation\", \"plain\": \"The fee you paid does not match the fee for your project.\", \"why\": \"Permit fees are calculated according to the adopted fee schedule based upon the declared valuation of the proposed construction.\"}, \"RF-LICENSE\": {\"kind\": \"rule\", \"section\": \"CBMC 14.02.040\", \"text\": \"Licensed contractor of the right class, or signed owner-builder affidavit where allowed\", \"plain\": \"We could not confirm who is allowed to do the work.\", \"why\": \"Construction activities must be performed by appropriately licensed contractors except where owner-builder exemptions are specifically authorized.\"}, \"RF-SETBACK\": {\"kind\": \"rule\", \"section\": \"CBMC 17.20.040\", \"text\": \"Proposed setbacks meet the zone minimums\", \"plain\": \"Your plans put the new work too close to a property line.\", \"why\": \"Minimum yard dimensions established for each residential zoning district must be maintained by all additions and accessory structures.\"}, \"SP-SETBACKS\": {\"kind\": \"judgment\", \"section\": \"CBMC 14.04.030(B)\", \"attachment\": \"site_plan\", \"text\": \"Site plan shows dimensioned setbacks to all property lines\", \"plain\": \"Your site plan must show how far the new work is from every property line: front, back and both sides.\", \"why\": \"Dimensioned setbacks permit the plan reviewer to verify compliance with the minimum yard requirements of the applicable zoning district.\"}, \"SC-STAMP\": {\"kind\": \"judgment\", \"section\": \"CBMC 14.04.040(A)\", \"attachment\": \"structural_calcs\", \"text\": \"Structural calculations stamped and signed by a licensed engineer\", \"plain\": \"Your structural calculations need the stamp and signature of a licensed engineer.\", \"why\": \"Engineering documentation must bear the professional seal of the responsible licensed engineer to be considered for structural review.\"}, \"DK-FOOTING\": {\"kind\": \"judgment\", \"section\": \"CBMC 14.06.020\", \"attachment\": \"framing_plan\", \"text\": \"Framing plan shows footing size and depth, and the ledger attachment (or free-standing)\", \"plain\": \"Your deck plan must show the size and depth of the footings and how the deck is fixed to the house.\", \"why\": \"Foundation and ledger connection details are essential for the evaluation of structural adequacy and lateral stability.\"}, \"TI-OWNER\": {\"kind\": \"judgment\", \"section\": \"CBMC 14.08.020\", \"attachment\": \"owner_letter\", \"text\": \"Letter from the property owner authorizing the work\", \"plain\": \"We need a signed letter from the building owner that says you may do this work.\", \"why\": \"Written authorization from the property owner is necessary to establish the legitimacy of the proposed alterations.\"}, \"TI-EGRESS\": {\"kind\": \"judgment\", \"section\": \"CBMC 14.08.030\", \"attachment\": \"floor_plan\", \"text\": \"Floor plan shows exits and the exit path from every room\", \"plain\": \"Your floor plan must show every exit and the way out from each room.\", \"why\": \"Means of egress documentation is necessary to determine conformance with occupant safety provisions.\"}, \"TI-ACCESS\": {\"kind\": \"judgment\", \"section\": \"CBMC 14.08.050\", \"attachment\": \"accessibility_statement\", \"text\": \"Accessibility statement describes the accessible route from parking and the accessible restroom\", \"plain\": \"Tell us how a person using a wheelchair gets from parking to the door, and about the restroom they can use.\", \"why\": \"Accessibility documentation demonstrates compliance with applicable disability access regulations.\"}, \"SO-FIRE\": {\"kind\": \"judgment\", \"section\": \"CBMC 14.10.030\", \"attachment\": \"roof_plan\", \"text\": \"Roof plan shows 36-inch fire access pathways from the ridge and edges\", \"plain\": \"Your roof plan must show clear paths at least 36 inches wide at the ridge and the roof edges, so firefighters can walk on the roof.\", \"why\": \"Firefighter access pathways are required to facilitate emergency ventilation operations.\"}, \"SO-ROOF\": {\"kind\": \"judgment\", \"section\": \"CBMC 14.10.040\", \"attachment\": \"structural_letter\", \"text\": \"Structural letter, stamped by a licensed engineer, confirms the roof carries the panel load\", \"plain\": \"We need a letter from a licensed engineer, with their stamp, that says your roof can hold the panels.\", \"why\": \"Verification of structural capacity is necessary to ensure the existing roof framing can accommodate additional dead loads.\"}, \"SO-SLD\": {\"kind\": \"judgment\", \"section\": \"CBMC 14.10.050\", \"attachment\": \"single_line_diagram\", \"text\": \"Single-line diagram shows the inverter, AC disconnect and point of connection\", \"plain\": \"Your wiring diagram must show the inverter, the shut-off switch and where the system connects to your panel.\", \"why\": \"Electrical documentation enables verification of interconnection safety and utility coordination requirements.\"}}, \"zones\": {\"R-1\": {\"front\": 20, \"side\": 5, \"rear\": 20}, \"R-2\": {\"front\": 15, \"side\": 5, \"rear\": 15}, \"R-3\": {\"front\": 10, \"side\": 4, \"rear\": 10}}, \"fees\": {\"residential_addition\": {\"base\": 250.0, \"per_1000\": 9.5}, \"deck\": {\"base\": 120.0, \"per_1000\": 7.0}, \"commercial_ti\": {\"base\": 400.0, \"per_1000\": 11.0}, \"solar\": {\"flat\": 350.0}}, \"field_labels\": {\"applicant_name\": \"applicant name\", \"applicant_phone\": \"phone number\", \"site_address\": \"site address\", \"parcel_number\": \"parcel number\", \"zone\": \"zoning district\", \"valuation_usd\": \"project value\", \"project_description\": \"project description\", \"fee_paid_usd\": \"fee paid\", \"added_sq_ft\": \"added floor area\", \"stories\": \"number of stories\", \"proposed_setbacks_ft\": \"setback distances\", \"deck_area_sq_ft\": \"deck area\", \"deck_height_in\": \"deck height\", \"tenant_name\": \"tenant name\", \"suite\": \"suite number\", \"occupancy_group\": \"occupancy type\", \"area_sq_ft\": \"floor area\", \"system_kw\": \"system size\", \"panel_count\": \"number of panels\", \"roof_type\": \"roof type\", \"inverter_model\": \"inverter model\"}, \"registry\": {\"B-781204\": {\"name\": \"Ridgeway Builders Inc.\", \"class\": \"B\", \"status\": \"active\", \"expires\": \"2027-06-30\"}, \"B-662019\": {\"name\": \"Saltmarsh Construction\", \"class\": \"B\", \"status\": \"active\", \"expires\": \"2027-02-28\"}, \"B-590331\": {\"name\": \"Pinecrest Remodeling\", \"class\": \"B\", \"status\": \"active\", \"expires\": \"2026-08-31\"}, \"B-804455\": {\"name\": \"Tidewater General Contractors\", \"class\": \"B\", \"status\": \"active\", \"expires\": \"2028-01-31\"}, \"B-733870\": {\"name\": \"Larchmont Decks & Fences\", \"class\": \"B\", \"status\": \"active\", \"expires\": \"2027-09-30\"}, \"B-512776\": {\"name\": \"Hollins & Vey Builders\", \"class\": \"B\", \"status\": \"suspended\", \"expires\": \"2027-04-30\"}, \"C46-30218\": {\"name\": \"Brightcove Solar Co.\", \"class\": \"C-46\", \"status\": \"active\", \"expires\": \"2027-11-30\"}, \"C10-44120\": {\"name\": \"Voltline Electric\", \"class\": \"C-10\", \"status\": \"active\", \"expires\": \"2027-03-31\"}, \"C46-30777\": {\"name\": \"Sunmeadow Energy\", \"class\": \"C-46\", \"status\": \"active\", \"expires\": \"2028-05-31\"}}};\nconst CODE_SECTIONS = {\"CBMC 3.30.010\": \"Building permit fees. The fee is the base fee for the permit type plus the per-$1,000 rate times the project valuation, rounded up to the next whole $1,000. Solar permits pay a flat fee.\", \"CBMC 14.02.010\": \"Application form. Every application must complete each required field listed in the submission checklist for its permit type.\", \"CBMC 14.02.040\": \"Contractor license. Work must be done by a contractor holding an active state license of a class listed for the permit type, unless the code allows an owner-builder and the owner signs the owner-builder affidavit.\", \"CBMC 14.04.030(B)\": \"Site plan. The site plan shall show the distance from the proposed work to each property line: front, rear and both sides.\", \"CBMC 14.04.040(A)\": \"Structural calculations. Calculations shall be stamped and signed by an engineer licensed in the state, on the set submitted with this application.\", \"CBMC 14.06.020\": \"Deck framing. The framing plan shall show footing size and depth, and how the ledger is attached to the house, or state that the deck is free-standing.\", \"CBMC 14.08.020\": \"Owner authorization. A tenant improvement application shall include a letter from the property owner authorizing the work.\", \"CBMC 14.08.030\": \"Exiting. The floor plan shall show each exit and the exit path from every room.\", \"CBMC 14.08.050\": \"Accessibility. The application shall describe the accessible route from parking to the entrance, and the accessible restroom.\", \"CBMC 14.10.030\": \"Solar fire access. The roof plan shall show clear access pathways at least 36 inches wide from the ridge and roof edges.\", \"CBMC 14.10.040\": \"Solar roof load. A structural letter stamped by a licensed engineer shall confirm the roof can carry the added panel load.\", \"CBMC 14.10.050\": \"Solar electrical. A single-line diagram shall show the inverter, the AC disconnect and the point of connection.\", \"CBMC 17.20.040\": \"Setbacks. Minimum yards by zone (feet): R-1 front 20, side 5, rear 20; R-2 front 15, side 5, rear 15; R-3 front 10, side 4, rear 10. Decks may extend to 10 feet from the rear line.\"};\nconst CLAUDE_BASE = {\"model\": \"claude-opus-5-5\", \"max_tokens\": 16000, \"system\": \"You are a permit technician at the City of Calder Bay checking an application for completeness. For each requirement listed, decide whether the attachments meet it. Quote the exact sentence that shows it (evidence) and name the attachment. If no attachment covers it, set met=false and evidence='not found'. Judge completeness only; do not do the plan review itself.\\nRule for SP-SETBACKS: met only if the site plan gives a distance to EACH property line by name: front, rear, and both sides ('side yards 6 ft each' covers both sides). Mentioning setbacks is not enough. If any line is missing, met=false and the reason names the missing line.\", \"output_config\": {\"format\": {\"type\": \"json_schema\", \"schema\": {\"$defs\": {\"Finding\": {\"properties\": {\"req_id\": {\"title\": \"Req Id\", \"type\": \"string\"}, \"met\": {\"title\": \"Met\", \"type\": \"boolean\"}, \"evidence\": {\"description\": \"exact sentence quoted from the attachment, or 'not found'\", \"title\": \"Evidence\", \"type\": \"string\"}, \"attachment\": {\"description\": \"attachment type the evidence came from, or 'none'\", \"title\": \"Attachment\", \"type\": \"string\"}, \"reason\": {\"description\": \"one short sentence; if not met, say what is missing\", \"title\": \"Reason\", \"type\": \"string\"}}, \"required\": [\"req_id\", \"met\", \"evidence\", \"attachment\", \"reason\"], \"title\": \"Finding\", \"type\": \"object\", \"additionalProperties\": false}}, \"properties\": {\"application_id\": {\"title\": \"Application Id\", \"type\": \"string\"}, \"findings\": {\"items\": {\"$ref\": \"#/$defs/Finding\"}, \"title\": \"Findings\", \"type\": \"array\"}}, \"required\": [\"application_id\", \"findings\"], \"title\": \"AttachmentReview\", \"type\": \"object\", \"additionalProperties\": false}}}};\n// Checklist rules, the same logic as rules.py. pipeline.py pastes this file into the n8n\n// \"Rules check\" Code node (with CONFIG = checklist + license registry) and runs it with node\n// against every application to prove both versions agree.\nfunction blank(v) {\n  return v === null || v === undefined || v === '' || (typeof v === 'object' && Object.keys(v).length === 0);\n}\n\nfunction feeDue(ptype, valuation, fees) {\n  const f = fees[ptype];\n  if ('flat' in f) return f.flat;\n  return Math.round((f.base + f.per_1000 * Math.ceil(valuation / 1000)) * 100) / 100;\n}\n\nfunction checkRules(app, cfg) {\n  const pt = cfg.permit_types[app.permit_type];\n  const reqs = cfg.requirements;\n  const out = [];\n  const add = (rid, detail) => out.push({req_id: rid, section: reqs[rid].section, detail, source: 'rules'});\n\n  // 1. required fields\n  const missing = pt.required_fields.filter(f => blank(app[f]));\n  if (missing.length) add('RF-FIELDS', 'Blank fields: ' + missing.map(f => cfg.field_labels[f]).join(', ') + '.');\n\n  // 2. fee matches valuation\n  if (!blank(app.valuation_usd) && !blank(app.fee_paid_usd)) {\n    const due = feeDue(app.permit_type, app.valuation_usd, cfg.fees);\n    const paid = app.fee_paid_usd;\n    if (Math.abs(paid - due) > 0.5) {\n      add('RF-FEE', `Fee paid $${paid.toFixed(2)}; fee due $${due.toFixed(2)} for a valuation of $${app.valuation_usd}; difference $${(due - paid).toFixed(2)}.`);\n    }\n  }\n\n  // 3. licensed contractor where required\n  if (app.owner_builder) {\n    if (!pt.owner_builder_allowed) add('RF-LICENSE', 'Owner-builder is not allowed for this permit type; a licensed contractor is required.');\n    else if (!app.owner_builder_affidavit_signed) add('RF-LICENSE', 'Owner-builder listed, but the owner-builder affidavit is not signed.');\n  } else {\n    const licNo = app.contractor_license;\n    const lic = licNo ? cfg.registry[licNo] : undefined;\n    if (!licNo) add('RF-LICENSE', 'No contractor license number given.');\n    else if (!lic) add('RF-LICENSE', `License ${licNo} is not in the state registry.`);\n    else if (lic.status !== 'active' || lic.expires < app.submitted) {\n      const state = lic.status !== 'active' ? lic.status : 'expired ' + lic.expires;\n      add('RF-LICENSE', `License ${licNo} (${lic.name}) is ${state}.`);\n    } else if (!pt.license_classes.includes(lic.class)) {\n      add('RF-LICENSE', `License ${licNo} is class ${lic.class}; this work needs class ` + pt.license_classes.join(' or ') + '.');\n    }\n  }\n\n  // 4. setbacks against zoning\n  const sb = app.proposed_setbacks_ft;\n  if (pt.setbacks_apply && !blank(sb) && app.zone in cfg.zones) {\n    const z = cfg.zones[app.zone];\n    const mins = {front: z.front, rear: pt.rear_min_override_ft ?? z.rear, left_side: z.side, right_side: z.side};\n    const short = [];\n    for (const [line, m] of Object.entries(mins)) {\n      const v = sb[line];\n      if (typeof v !== 'number' || !Number.isFinite(v)) short.push(`setback to ${line.replace('_', ' ')} not given`);\n      else if (v < m) short.push(`${line.replace('_', ' ')} ${v} ft (minimum ${m} ft)`);\n    }\n    if (short.length) add('RF-SETBACK', `Zone ${app.zone}: ` + short.join('; ') + '.');\n  }\n  return out;\n}\n\nconst app = $input.first().json.body;\nconst rules_deficiencies = checkRules(app, CONFIG);\nconst pt = CONFIG.permit_types[app.permit_type];\nconst cond = pt.conditional || {};\nconst judgment_reqs = pt.requirements.filter(r => CONFIG.requirements[r].kind === 'judgment' && (!(r in cond) || app[cond[r]]));\nconst reqs = judgment_reqs.map(r => `- ${r}: ${CONFIG.requirements[r].text} (${CONFIG.requirements[r].section}: ${CODE_SECTIONS[CONFIG.requirements[r].section]})`).join('\\n');\nconst atts = app.attachments.map(a => `[${a.type}] ${a.text}`).join('\\n');\nconst prompt = `Application ${app.application_id} (${pt.label}), ${app.project_description}\\n\\nRequirements to check:\\n${reqs}\\n\\nAttachments:\\n${atts}`;\nconst claude_request = {...CLAUDE_BASE, messages: [{role: 'user', content: prompt}]};\nreturn [{json: {application: app, rules_deficiencies, judgment_reqs, claude_request}}];"
+      },
+      "id": "98114c33-7182-553b-9abf-c7d2e65084a8"
+    },
+    {
+      "name": "Claude: read attachments",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        180
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "anthropic-api-key",
+          "name": "Anthropic x-api-key"
+        }
+      },
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.claude_request) }}",
+        "options": {
+          "timeout": 180000
+        }
+      },
+      "id": "fda9b002-6ea6-5f26-9f45-39c719ffdcd8"
+    },
+    {
+      "name": "Merge rules + reading",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        720,
+        300
+      ],
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "id": "d5149a7c-11ee-59df-b12c-d214652b0089"
+    },
+    {
+      "name": "Combine deficiencies",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const SECTIONS = {\"RF-FIELDS\": \"CBMC 14.02.010\", \"RF-FEE\": \"CBMC 3.30.010\", \"RF-LICENSE\": \"CBMC 14.02.040\", \"RF-SETBACK\": \"CBMC 17.20.040\", \"SP-SETBACKS\": \"CBMC 14.04.030(B)\", \"SC-STAMP\": \"CBMC 14.04.040(A)\", \"DK-FOOTING\": \"CBMC 14.06.020\", \"TI-OWNER\": \"CBMC 14.08.020\", \"TI-EGRESS\": \"CBMC 14.08.030\", \"TI-ACCESS\": \"CBMC 14.08.050\", \"SO-FIRE\": \"CBMC 14.10.030\", \"SO-ROOF\": \"CBMC 14.10.040\", \"SO-SLD\": \"CBMC 14.10.050\"};\nconst ORDER = {\"residential_addition\": [\"RF-FIELDS\", \"RF-FEE\", \"RF-LICENSE\", \"RF-SETBACK\", \"SP-SETBACKS\", \"SC-STAMP\"], \"deck\": [\"RF-FIELDS\", \"RF-FEE\", \"RF-LICENSE\", \"RF-SETBACK\", \"SP-SETBACKS\", \"DK-FOOTING\"], \"commercial_ti\": [\"RF-FIELDS\", \"RF-FEE\", \"RF-LICENSE\", \"TI-OWNER\", \"TI-EGRESS\", \"TI-ACCESS\", \"SC-STAMP\"], \"solar\": [\"RF-FIELDS\", \"RF-FEE\", \"RF-LICENSE\", \"SO-FIRE\", \"SO-ROOF\", \"SO-SLD\"]};\nconst it = $input.first().json;   // merged: Rules check output + Claude response\nconst review = JSON.parse(it.content.find(b => b.type === 'text').text);\nconst judg = review.findings.filter(f => !f.met).map(f => ({req_id: f.req_id, section: SECTIONS[f.req_id], source: 'claude',\n  detail: f.reason + (f.evidence !== 'not found' ? ` Evidence: \"${f.evidence}\"` : ' Evidence: not found')}));\nconst order = ORDER[it.application.permit_type];\nconst deficiencies = [...it.rules_deficiencies, ...judg].sort((a, b) => order.indexOf(a.req_id) - order.indexOf(b.req_id));\nreturn [{json: {application_id: it.application.application_id, application: it.application, findings: review.findings,\n  deficiencies, complete: deficiencies.length === 0}}];"
+      },
+      "id": "a334ff4e-a9fb-5e42-a612-f2c752e51bf3"
+    },
+    {
+      "name": "Complete?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        300
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "b573065e-d8de-54b0-840f-ab3eb551e33c",
+              "leftValue": "={{ $json.complete }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "42e2df4c-6920-5bf8-bd32-11abec0bc8de"
+    },
+    {
+      "name": "Reviewer queue: sign off complete",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1440,
+        140
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://permits.calderbay.example/api/v1/review-queue",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({type: 'sign_off_complete', application_id: $json.application_id, findings: $json.findings, status: 'awaiting reviewer sign-off'}) }}",
+        "options": {}
+      },
+      "id": "1f8e84eb-e2e5-5990-89d4-a2503641a875"
+    },
+    {
+      "name": "Build letter request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1440,
+        460
+      ],
+      "parameters": {
+        "jsCode": "const REQ_TEXT = {\"RF-FIELDS\": \"All required form fields completed\", \"RF-FEE\": \"Fee paid matches the fee for the stated valuation\", \"RF-LICENSE\": \"Licensed contractor of the right class, or signed owner-builder affidavit where allowed\", \"RF-SETBACK\": \"Proposed setbacks meet the zone minimums\", \"SP-SETBACKS\": \"Site plan shows dimensioned setbacks to all property lines\", \"SC-STAMP\": \"Structural calculations stamped and signed by a licensed engineer\", \"DK-FOOTING\": \"Framing plan shows footing size and depth, and the ledger attachment (or free-standing)\", \"TI-OWNER\": \"Letter from the property owner authorizing the work\", \"TI-EGRESS\": \"Floor plan shows exits and the exit path from every room\", \"TI-ACCESS\": \"Accessibility statement describes the accessible route from parking and the accessible restroom\", \"SO-FIRE\": \"Roof plan shows 36-inch fire access pathways from the ridge and edges\", \"SO-ROOF\": \"Structural letter, stamped by a licensed engineer, confirms the roof carries the panel load\", \"SO-SLD\": \"Single-line diagram shows the inverter, AC disconnect and point of connection\"};\nconst LABELS = {\"residential_addition\": \"Residential addition\", \"deck\": \"Deck\", \"commercial_ti\": \"Commercial tenant improvement\", \"solar\": \"Rooftop solar\"};\nconst LETTER_BASE = {\"model\": \"claude-opus-5-5\", \"max_tokens\": 8000, \"system\": \"You write deficiency letters for the City of Calder Bay permit center to residents and small businesses. Write in plain English at about a 7th-grade level: short sentences, everyday words, 'you' and 'we'. One item per deficiency, in the order given: a short heading, what is missing, how to fix it, and the code section. Do not add requirements. Do not change any number.\", \"output_config\": {\"format\": {\"type\": \"json_schema\", \"schema\": {\"$defs\": {\"LetterItem\": {\"properties\": {\"req_id\": {\"title\": \"Req Id\", \"type\": \"string\"}, \"heading\": {\"title\": \"Heading\", \"type\": \"string\"}, \"explanation\": {\"title\": \"Explanation\", \"type\": \"string\"}, \"how_to_fix\": {\"title\": \"How To Fix\", \"type\": \"string\"}, \"code_section\": {\"title\": \"Code Section\", \"type\": \"string\"}}, \"required\": [\"req_id\", \"heading\", \"explanation\", \"how_to_fix\", \"code_section\"], \"title\": \"LetterItem\", \"type\": \"object\", \"additionalProperties\": false}}, \"properties\": {\"subject\": {\"title\": \"Subject\", \"type\": \"string\"}, \"opening\": {\"title\": \"Opening\", \"type\": \"string\"}, \"items\": {\"items\": {\"$ref\": \"#/$defs/LetterItem\"}, \"title\": \"Items\", \"type\": \"array\"}, \"closing\": {\"title\": \"Closing\", \"type\": \"string\"}}, \"required\": [\"subject\", \"opening\", \"items\", \"closing\"], \"title\": \"LetterDraft\", \"type\": \"object\", \"additionalProperties\": false}}}};\nconst it = $input.first().json;\nconst a = it.application;\nconst prompt = `Applicant: ${a.applicant_name}, ${a.site_address}\\nPermit: ${a.application_id} (${LABELS[a.permit_type]})\\nDeficiencies:\\n` +\n  it.deficiencies.map(d => `- ${d.req_id} (${d.section}): ${REQ_TEXT[d.req_id]}. ${d.detail}`).join('\\n');\nreturn [{json: {application_id: it.application_id, deficiencies: it.deficiencies,\n  letter_request: {...LETTER_BASE, messages: [{role: 'user', content: prompt}]}}}];"
+      },
+      "id": "5ca3b5ea-c749-5991-bc79-650d0b4d8f67"
+    },
+    {
+      "name": "Claude: draft letter",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1680,
+        460
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "anthropic-api-key",
+          "name": "Anthropic x-api-key"
+        }
+      },
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.letter_request) }}",
+        "options": {
+          "timeout": 180000
+        }
+      },
+      "id": "54be8ca7-1ce4-5a07-8c9f-e194eff6db1d"
+    },
+    {
+      "name": "Score readability",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1920,
+        460
+      ],
+      "parameters": {
+        "jsCode": "// Flesch reading ease, the same logic as readability.py. Pasted into the n8n \"Score readability\"\n// Code nodes; pipeline.py checks it returns the same score as Python for every letter.\nfunction syllables(word) {\n  let w = word.toLowerCase();\n  if (w.length <= 3) return 1;\n  w = w.replace(/'s$/, '');\n  w = w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/, '');\n  w = w.replace(/^y/, '');\n  const groups = w.match(/[aeiouy]{1,2}/g) || [];\n  return Math.max(1, groups.length);\n}\n\nfunction flesch(text) {\n  const WORD = /[A-Za-z]+(?:'[A-Za-z]+)?/g;\n  const sentences = text.split(/[.!?]+(?=\\s|$)/).filter(s => /[A-Za-z]/.test(s));\n  const words = text.match(WORD) || [];\n  const syl = words.reduce((a, w) => a + syllables(w), 0);\n  const ns = Math.max(1, sentences.length), nw = Math.max(1, words.length);\n  return Math.round((206.835 - 1.015 * nw / ns - 84.6 * syl / nw) * 10) / 10;\n}\nfunction letterText(l) {\n  const body = l.items.map((it, i) => `${i + 1}. ${it.heading}. ${it.explanation} ${it.how_to_fix} (City code ${it.code_section.replace('CBMC ', '')})`).join('\\n');\n  return `${l.opening}\\n${body}\\n${l.closing}`;\n}\nconst SIMPLIFY = \"\\nYour previous draft scored {score} on Flesch reading ease; the target is 60 or more. Rewrite it with sentences under 15 words and words of one or two syllables where you can. Drop explanations of why the rule exists. Keep every item, number and code section.\";\nconst prev = $('Build letter request').first().json;\nconst letter = JSON.parse($input.first().json.content.find(b => b.type === 'text').text);\nconst letter_text = letterText(letter);\nconst score = flesch(letter_text);\nconst simplify_request = {...prev.letter_request, system: prev.letter_request.system + SIMPLIFY.replace('{score}', String(score))};\nreturn [{json: {application_id: prev.application_id, deficiencies: prev.deficiencies, letter, letter_text,\n  flesch: score, first_draft_flesch: score, regenerated: false, simplify_request}}];"
+      },
+      "id": "54e0066d-bbfb-5993-ae94-9cd1a55da6f8"
+    },
+    {
+      "name": "Flesch >= 60?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        2160,
+        460
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "c022415c-8aee-50c7-bbba-f36d5b502c8e",
+              "leftValue": "={{ $json.flesch }}",
+              "rightValue": 60,
+              "operator": {
+                "type": "number",
+                "operation": "gte"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "2e22e657-7b89-55b8-8c59-1aef90c70c30"
+    },
+    {
+      "name": "Claude: simplify letter",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2400,
+        600
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "anthropic-api-key",
+          "name": "Anthropic x-api-key"
+        }
+      },
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.simplify_request) }}",
+        "options": {
+          "timeout": 180000
+        }
+      },
+      "id": "1653c808-5cb0-5976-9c38-597f217c3b7f"
+    },
+    {
+      "name": "Score simplified letter",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2640,
+        600
+      ],
+      "parameters": {
+        "jsCode": "// Flesch reading ease, the same logic as readability.py. Pasted into the n8n \"Score readability\"\n// Code nodes; pipeline.py checks it returns the same score as Python for every letter.\nfunction syllables(word) {\n  let w = word.toLowerCase();\n  if (w.length <= 3) return 1;\n  w = w.replace(/'s$/, '');\n  w = w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/, '');\n  w = w.replace(/^y/, '');\n  const groups = w.match(/[aeiouy]{1,2}/g) || [];\n  return Math.max(1, groups.length);\n}\n\nfunction flesch(text) {\n  const WORD = /[A-Za-z]+(?:'[A-Za-z]+)?/g;\n  const sentences = text.split(/[.!?]+(?=\\s|$)/).filter(s => /[A-Za-z]/.test(s));\n  const words = text.match(WORD) || [];\n  const syl = words.reduce((a, w) => a + syllables(w), 0);\n  const ns = Math.max(1, sentences.length), nw = Math.max(1, words.length);\n  return Math.round((206.835 - 1.015 * nw / ns - 84.6 * syl / nw) * 10) / 10;\n}\nfunction letterText(l) {\n  const body = l.items.map((it, i) => `${i + 1}. ${it.heading}. ${it.explanation} ${it.how_to_fix} (City code ${it.code_section.replace('CBMC ', '')})`).join('\\n');\n  return `${l.opening}\\n${body}\\n${l.closing}`;\n}\nconst prev = $('Score readability').first().json;\nconst letter = JSON.parse($input.first().json.content.find(b => b.type === 'text').text);\nconst letter_text = letterText(letter);\nreturn [{json: {application_id: prev.application_id, deficiencies: prev.deficiencies, letter, letter_text,\n  flesch: flesch(letter_text), first_draft_flesch: prev.flesch, regenerated: true}}];"
+      },
+      "id": "cdef9628-0033-5f42-bff7-c9933807d52c"
+    },
+    {
+      "name": "Reviewer queue: approve letter",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2880,
+        460
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://permits.calderbay.example/api/v1/review-queue",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({type: 'approve_letter', application_id: $json.application_id, letter: $json.letter, letter_text: $json.letter_text, flesch: $json.flesch, first_draft_flesch: $json.first_draft_flesch, regenerated: $json.regenerated, below_target: $json.flesch < 60, deficiencies: $json.deficiencies, status: 'awaiting reviewer approval'}) }}",
+        "options": {}
+      },
+      "id": "1916a3c9-7201-5bcf-b58d-12c0cf9dbc91"
+    }
+  ],
+  "connections": {
+    "Permit webhook": {
+      "main": [
+        [
+          {
+            "node": "Rules check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rules check": {
+      "main": [
+        [
+          {
+            "node": "Claude: read attachments",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge rules + reading",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude: read attachments": {
+      "main": [
+        [
+          {
+            "node": "Merge rules + reading",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Merge rules + reading": {
+      "main": [
+        [
+          {
+            "node": "Combine deficiencies",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Combine deficiencies": {
+      "main": [
+        [
+          {
+            "node": "Complete?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Complete?": {
+      "main": [
+        [
+          {
+            "node": "Reviewer queue: sign off complete",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Build letter request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build letter request": {
+      "main": [
+        [
+          {
+            "node": "Claude: draft letter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude: draft letter": {
+      "main": [
+        [
+          {
+            "node": "Score readability",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Score readability": {
+      "main": [
+        [
+          {
+            "node": "Flesch >= 60?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Flesch >= 60?": {
+      "main": [
+        [
+          {
+            "node": "Reviewer queue: approve letter",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Claude: simplify letter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude: simplify letter": {
+      "main": [
+        [
+          {
+            "node": "Score simplified letter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Score simplified letter": {
+      "main": [
+        [
+          {
+            "node": "Reviewer queue: approve letter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "tags": [],
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

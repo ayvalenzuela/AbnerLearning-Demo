@@ -1,0 +1,11 @@
+{
+ "firm": "Marlowe Hart Architects (fictional)",
+ "rules": [
+  "Rejected: any deviation from a life-safety requirement (fire rating, fire test standard, listing, surface burning).",
+  "Revise and Resubmit: two or more deviations, OR a life-safety requirement not shown, OR three or more items not shown.",
+  "Make Corrections Noted: one non-life-safety deviation, or one or two non-life-safety items not shown.",
+  "No Exceptions Taken: every requirement shown and complying."
+ ],
+ "tolerance_pct": 1.0,
+ "tolerance_note": "Values within 1% of the limit after unit conversion are treated as complying (rounding in published data)."
+}

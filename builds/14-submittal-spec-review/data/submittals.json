@@ -1,0 +1,226 @@
+[
+ {
+  "submittal_id": "SUB-001",
+  "title": "Door Hardware - Brightline BRI-730",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-03",
+  "text": "L1  Manufacturer: Brightline (fictional)\nL2  Model: BRI-730\nL3  Product: Door hardware for interior and fire-rated openings\nL4  Hinge type: five-knuckle ball bearing\nL5  Hinge size: 114 mm\nL6  Hinge leaf thickness: 3.7 mm\nL7  Lockset grade: ANSI/BHMA A156.13 Grade 1\nL8  Closer opening force: 5 lbf\nL9  Finish: BHMA 626\nL10  Fire rating of hardware: 90 min\nL11  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-002",
+  "title": "Door Hardware - Ostrava Products OST-923",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-04",
+  "text": "L1  Manufacturer: Ostrava Products (fictional)\nL2  Model: OST-923\nL3  Product: Door hardware for interior and fire-rated openings\nL4  Hinge type: five-knuckle ball bearing\nL5  Hinge size: 114 mm\nL6  Hinge leaf thickness: 2.7 mm\nL7  Lockset grade: ANSI/BHMA A156.13 Grade 1\nL8  Closer opening force: 13 N\nL9  Finish: BHMA 626\nL10  Fire rating of hardware: 3 hr\nL11  Warranty: 1 year"
+ },
+ {
+  "submittal_id": "SUB-003",
+  "title": "Door Hardware - Halden & Pike HAL-703",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-05",
+  "text": "L1  Manufacturer: Halden & Pike (fictional)\nL2  Model: HAL-703\nL3  Product: Door hardware for interior and fire-rated openings\nL4  Hinge type: five-knuckle plain bearing\nL5  Hinge size: 126 mm\nL6  Hinge leaf thickness: 0.134 in.\nL7  Lockset grade: ANSI/BHMA A156.13 Grade 1\nL8  Closer opening force: 4 lbf\nL9  Finish: BHMA 613 (oil-rubbed bronze)\nL10  Fire rating of hardware: 1-1/2 hr\nL11  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-004",
+  "title": "Door Hardware - Ostrava Products OST-387",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-06",
+  "text": "L1  Manufacturer: Ostrava Products (fictional)\nL2  Model: OST-387\nL3  Product: Door hardware for interior and fire-rated openings\nL4  Hinge type: five-knuckle ball bearing\nL5  Hinge size: 114 mm\nL6  Hinge leaf thickness: 4.3 mm\nL7  Lockset grade: ANSI/BHMA A156.13 Grade 1\nL8  Closer opening force: 3 lbf\nL9  Finish: BHMA 626\nL10  Fire rating of hardware: 3/4 hr\nL11  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-005",
+  "title": "Hollow Metal Doors and Frames - Kestrel Building Systems KES-527",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-07",
+  "text": "L1  Manufacturer: Kestrel Building Systems (fictional)\nL2  Model: KES-527\nL3  Product: Steel doors and frames\nL4  Face sheet thickness: 1.4 mm\nL5  Door thickness: 36 mm\nL6  Fire rating: 180 min\nL7  Core: honeycomb kraft\nL8  Frame steel thickness: 0.067 in.\nL9  Shop primer: ANSI/SDI A250.10\nL10  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-006",
+  "title": "Hollow Metal Doors and Frames - Ostrava Products OST-826",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-08",
+  "text": "L1  Manufacturer: Ostrava Products (fictional)\nL2  Model: OST-826\nL3  Product: Steel doors and frames\nL4  Face sheet thickness: 0.042 in.\nL5  Door thickness: 49 mm\nL6  Fire rating: 3 hr\nL7  Core: honeycomb kraft\nL8  Frame steel thickness: 0.054 in.\nL9  Shop primer: ANSI/SDI A250.10\nL10  Warranty: 1 year"
+ },
+ {
+  "submittal_id": "SUB-007",
+  "title": "Hollow Metal Doors and Frames - Brightline BRI-700",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-09",
+  "text": "L1  Manufacturer: Brightline (fictional)\nL2  Model: BRI-700\nL3  Product: Steel doors and frames\nL4  Face sheet thickness: 0.058 in.\nL5  Door thickness: 1.925 in.\nL6  Fire rating: 3/4 hr\nL7  Core: honeycomb kraft\nL8  Frame steel thickness: 0.067 in.\nL9  Shop primer: ANSI/SDI A250.10\nL10  Warranty: 1 year"
+ },
+ {
+  "submittal_id": "SUB-008",
+  "title": "Hollow Metal Doors and Frames - Corvane COR-718",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-10",
+  "text": "L1  Manufacturer: Corvane (fictional)\nL2  Model: COR-718\nL3  Product: Steel doors and frames\nL4  Face sheet thickness: 1.5 mm\nL5  Door thickness: 49 mm\nL6  Fire rating: 180 min\nL7  Core: honeycomb kraft\nL8  Frame steel thickness: 0.067 in.\nL9  Shop primer: ANSI/SDI A250.10\nL10  Warranty: 1 year"
+ },
+ {
+  "submittal_id": "SUB-009",
+  "title": "Joint Sealants - Halden & Pike HAL-132",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-11",
+  "text": "L1  Manufacturer: Halden & Pike (fictional)\nL2  Model: HAL-132\nL3  Product: Elastomeric sealants for interior and exterior joints\nL4  Standard: ASTM C920 Type S Grade NS\nL5  Movement capability: +/- 25%\nL6  Low service temperature: -20 °F\nL7  VOC content: 500 g/L\nL8  Fire-resistive joint listing: UL 2079\nL9  Backer rod: closed-cell polyethylene\nL10  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-010",
+  "title": "Joint Sealants - Norrow NOR-244",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-12",
+  "text": "L1  Manufacturer: Norrow (fictional)\nL2  Model: NOR-244\nL3  Product: Elastomeric sealants for interior and exterior joints\nL4  Standard: ASTM C920 Type S Grade NS\nL5  Movement capability: +/- 25%\nL6  Low service temperature: -50 °F\nL7  VOC content: 250 g/L\nL8  Fire-resistive joint listing: not listed\nL9  Backer rod: closed-cell polyethylene\nL10  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-011",
+  "title": "Joint Sealants - Halden & Pike HAL-535",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-13",
+  "text": "L1  Manufacturer: Halden & Pike (fictional)\nL2  Model: HAL-535\nL3  Product: Elastomeric sealants for interior and exterior joints\nL4  Standard: ASTM C920 Type S Grade NS\nL5  Movement capability: +/- 31.25%\nL6  Low service temperature: -40 °C\nL7  VOC content: 2.09 lb/gal\nL8  Fire-resistive joint listing: UL 2079\nL9  Backer rod: closed-cell polyethylene\nL10  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-012",
+  "title": "Joint Sealants - Norrow NOR-939",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-14",
+  "text": "L1  Manufacturer: Norrow (fictional)\nL2  Model: NOR-939\nL3  Product: Elastomeric sealants for interior and exterior joints\nL4  Standard: ASTM C920 Type S Grade NS\nL5  Movement capability: +/- 27.5%\nL6  Low service temperature: -40 °F\nL7  VOC content: 4.17 lb/gal\nL8  Fire-resistive joint listing: UL 2079\nL9  Backer rod: closed-cell polyethylene\nL10  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-013",
+  "title": "Penetration Firestopping - Kestrel Building Systems KES-959",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-15",
+  "text": "L1  Manufacturer: Kestrel Building Systems (fictional)\nL2  Model: KES-959\nL3  Product: Through-penetration firestop systems\nL4  F-rating: 60 min\nL5  T-rating: 60 min\nL6  Air leakage L-rating: 25.4 L/s per sq m\nL7  Test standard: ASTM E814 UL 1479\nL8  VOC content: 0.751 lb/gal\nL9  Installed color: red\nL10  Warranty: 1 year"
+ },
+ {
+  "submittal_id": "SUB-014",
+  "title": "Penetration Firestopping - Kestrel Building Systems KES-903",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-16",
+  "text": "L1  Manufacturer: Kestrel Building Systems (fictional)\nL2  Model: KES-903\nL3  Product: Through-penetration firestop systems\nL4  F-rating: 120 min\nL5  T-rating: 1 hr\nL6  Air leakage L-rating: 20.3 L/s per sq m\nL7  Test standard: ASTM E814 UL 1479\nL8  VOC content: 90 g/L\nL9  Installed color: red\nL10  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-015",
+  "title": "Penetration Firestopping - Brightline BRI-975",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-17",
+  "text": "L1  Manufacturer: Brightline (fictional)\nL2  Model: BRI-975\nL3  Product: Through-penetration firestop systems\nL4  F-rating: 2 hr\nL5  T-rating: 1 hr\nL6  Air leakage L-rating: 3 cfm/sq ft\nL7  Test standard: ASTM E814 UL 1479\nL8  VOC content: 1.88 lb/gal\nL9  Installed color: red\nL10  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-016",
+  "title": "Penetration Firestopping - Brightline BRI-548",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-18",
+  "text": "L1  Manufacturer: Brightline (fictional)\nL2  Model: BRI-548\nL3  Product: Through-penetration firestop systems\nL4  F-rating: 120 min\nL5  T-rating: 2 hr\nL6  Air leakage L-rating: 3 cfm/sq ft\nL7  VOC content: 120 g/L\nL8  Installed color: red\nL9  Warranty: 1 year"
+ },
+ {
+  "submittal_id": "SUB-017",
+  "title": "Interior Painting - Halden & Pike HAL-223",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-19",
+  "text": "L1  Manufacturer: Halden & Pike (fictional)\nL2  Model: HAL-223\nL3  Product: Paint systems for interior gypsum board and metal\nL4  VOC content: 50 g/L\nL5  Dry film thickness per coat: 38 micrometers\nL6  Sheen: eggshell\nL7  Scrub resistance: 1,000 cycles\nL8  Recoat time: 240 min\nL9  Flame spread index: 20 (ASTM E84)\nL10  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-018",
+  "title": "Interior Painting - Kestrel Building Systems KES-330",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-20",
+  "text": "L1  Manufacturer: Kestrel Building Systems (fictional)\nL2  Model: KES-330\nL3  Product: Paint systems for interior gypsum board and metal\nL4  VOC content: 0.25 lb/gal\nL5  Dry film thickness per coat: 1.5 mil\nL6  Sheen: eggshell\nL7  Scrub resistance: 1,000 cycles\nL8  Recoat time: 360 min\nL9  Flame spread index: 20 (ASTM E84)\nL10  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-019",
+  "title": "Interior Painting - Ostrava Products OST-609",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-21",
+  "text": "L1  Manufacturer: Ostrava Products (fictional)\nL2  Model: OST-609\nL3  Product: Paint systems for interior gypsum board and metal\nL4  VOC content: 30 g/L\nL5  Dry film thickness per coat: 42 micrometers\nL6  Sheen: eggshell\nL7  Scrub resistance: 1,250 cycles\nL8  Recoat time: 240 min\nL9  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-020",
+  "title": "Interior Painting - Brightline BRI-633",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-02",
+  "text": "L1  Manufacturer: Brightline (fictional)\nL2  Model: BRI-633\nL3  Product: Paint systems for interior gypsum board and metal\nL4  VOC content: 50 g/L\nL5  Dry film thickness per coat: 48 micrometers\nL6  Sheen: eggshell\nL7  Scrub resistance: 1,100 cycles\nL8  Recoat time: 192 min\nL9  Flame spread index: 37.5 (ASTM E84)\nL10  Warranty: 1 year"
+ },
+ {
+  "submittal_id": "SUB-021",
+  "title": "Acoustical Panel Ceilings - Kestrel Building Systems KES-705",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-03",
+  "text": "L1  Manufacturer: Kestrel Building Systems (fictional)\nL2  Model: KES-705\nL3  Product: Lay-in acoustical panels and suspension\nL4  NRC: NRC 0.88\nL5  CAC: CAC 38.5\nL6  Light reflectance: LR 0.59\nL7  Panel thickness: 21 mm\nL8  Surface burning class: Class A\nL9  Grid face width: 15/16 in.\nL10  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-022",
+  "title": "Acoustical Panel Ceilings - Corvane COR-407",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-04",
+  "text": "L1  Manufacturer: Corvane (fictional)\nL2  Model: COR-407\nL3  Product: Lay-in acoustical panels and suspension\nL4  NRC: NRC 0.70\nL5  CAC: CAC 35\nL6  Light reflectance: LR 0.85\nL7  Panel thickness: 3/4 in.\nL8  Grid face width: 24 mm\nL9  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-023",
+  "title": "Acoustical Panel Ceilings - Norrow NOR-942",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-05",
+  "text": "L1  Manufacturer: Norrow (fictional)\nL2  Model: NOR-942\nL3  Product: Lay-in acoustical panels and suspension\nL4  NRC: NRC 0.70\nL5  CAC: CAC 35\nL6  Light reflectance: LR 0.85\nL7  Panel thickness: 24 mm\nL8  Surface burning class: Class C\nL9  Grid face width: 24 mm\nL10  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-024",
+  "title": "Acoustical Panel Ceilings - Halden & Pike HAL-695",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-06",
+  "text": "L1  Manufacturer: Halden & Pike (fictional)\nL2  Model: HAL-695\nL3  Product: Lay-in acoustical panels and suspension\nL4  NRC: NRC 0.70\nL5  CAC: CAC 35\nL6  Light reflectance: LR 0.85\nL7  Panel thickness: 3/4 in.\nL8  Surface burning class: Class A\nL9  Grid face width: 15/16 in.\nL10  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-025",
+  "title": "HVAC Fans - Kestrel Building Systems KES-595",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-07",
+  "text": "L1  Manufacturer: Kestrel Building Systems (fictional)\nL2  Model: KES-595\nL3  Product: Inline and ceiling exhaust fans\nL4  Airflow: 1,500 cfm at 0.5 in. wg\nL5  External static pressure: 0.35 in. wg\nL6  Sound level: 12 sones\nL7  Motor input power: 0.75 hp\nL8  Motor type: EC motor\nL9  Certification: AMCA sound and air\nL10  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-026",
+  "title": "HVAC Fans - Ostrava Products OST-536",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-08",
+  "text": "L1  Manufacturer: Ostrava Products (fictional)\nL2  Model: OST-536\nL3  Product: Inline and ceiling exhaust fans\nL4  Airflow: 708 L/s at 125 Pa\nL5  Motor input power: 559 W\nL6  Certification: AMCA sound and air\nL7  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-027",
+  "title": "HVAC Fans - Halden & Pike HAL-818",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-09",
+  "text": "L1  Manufacturer: Halden & Pike (fictional)\nL2  Model: HAL-818\nL3  Product: Inline and ceiling exhaust fans\nL4  Airflow: 885 L/s at 0.25 in. wg\nL5  External static pressure: 156 Pa\nL6  Sound level: 6 sones\nL7  Motor input power: 447 W\nL8  Motor type: EC motor\nL9  Certification: AMCA sound and air\nL10  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-028",
+  "title": "HVAC Fans - Corvane COR-318",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-10",
+  "text": "L1  Manufacturer: Corvane (fictional)\nL2  Model: COR-318\nL3  Product: Inline and ceiling exhaust fans\nL4  Airflow: 885 L/s at 125 Pa\nL5  External static pressure: 87 Pa\nL6  Sound level: 6 sones\nL7  Motor input power: 0.45 hp\nL8  Motor type: EC motor\nL9  Certification: AMCA sound and air\nL10  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-029",
+  "title": "LED Interior Lighting - Corvane COR-153",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-11",
+  "text": "L1  Manufacturer: Corvane (fictional)\nL2  Model: COR-153\nL3  Product: LED luminaires for offices and corridors\nL4  Efficacy: 121 lm/W\nL5  CRI: CRI 90\nL6  Correlated color temperature: 3,500 K\nL7  Rated life L70: 60,000 hours\nL8  Dimming driver: 0-10 V\nL9  Listing: UL 1598 dry location only\nL10  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-030",
+  "title": "LED Interior Lighting - Corvane COR-864",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-12",
+  "text": "L1  Manufacturer: Corvane (fictional)\nL2  Model: COR-864\nL3  Product: LED luminaires for offices and corridors\nL4  Efficacy: 110 lm/W\nL5  CRI: CRI 112.5\nL6  Correlated color temperature: 3,500 K\nL7  Rated life L70: 60,000 hours\nL8  Dimming driver: 0-10 V\nL9  Listing: UL 1598 damp location\nL10  Warranty: 2 years"
+ },
+ {
+  "submittal_id": "SUB-031",
+  "title": "LED Interior Lighting - Kestrel Building Systems KES-754",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-13",
+  "text": "L1  Manufacturer: Kestrel Building Systems (fictional)\nL2  Model: KES-754\nL3  Product: LED luminaires for offices and corridors\nL4  Efficacy: 88 lm/W\nL5  CRI: CRI 90\nL6  Correlated color temperature: 3,500 K\nL7  Rated life L70: 75,000 hours\nL8  Dimming driver: 0-10 V\nL9  Listing: UL 1598 damp location\nL10  Warranty: 5 years"
+ },
+ {
+  "submittal_id": "SUB-032",
+  "title": "LED Interior Lighting - Ostrava Products OST-165",
+  "contractor": "Calder & Voss Builders (fictional)",
+  "received": "2026-11-14",
+  "text": "L1  Manufacturer: Ostrava Products (fictional)\nL2  Model: OST-165\nL3  Product: LED luminaires for offices and corridors\nL4  Efficacy: 77 lm/W\nL5  CRI: CRI 90\nL6  Correlated color temperature: 3,500 K\nL7  Rated life L70: 60,000 hours\nL8  Dimming driver: non-dimming\nL9  Listing: UL 1598 damp location\nL10  Warranty: 2 years"
+ }
+]

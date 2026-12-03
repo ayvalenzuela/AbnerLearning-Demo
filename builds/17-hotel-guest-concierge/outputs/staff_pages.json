@@ -1,0 +1,28 @@
+[
+  {
+    "msg_id": "G44",
+    "room": "333",
+    "received_at": "2026-12-04T14:12",
+    "paged": [
+      "duty manager",
+      "security"
+    ],
+    "text": "Huele a humo en el pasillo del tercer piso, ¿hay un incendio?",
+    "ack_language": "es",
+    "ack": "Hemos avisado al director de guardia y a seguridad; el personal va de camino. Si alguien está en peligro, llame al 112.",
+    "agent_called": false
+  },
+  {
+    "msg_id": "G45",
+    "room": "122",
+    "received_at": "2026-12-04T14:20",
+    "paged": [
+      "duty manager",
+      "security"
+    ],
+    "text": "Bitte schnell! Mein Mann hat starke Brustschmerzen und bekommt kaum Luft.",
+    "ack_language": "de",
+    "ack": "Wir haben den diensthabenden Manager und die Sicherheit alarmiert, das Personal ist unterwegs. Wenn jemand in Gefahr ist, rufen Sie die 112.",
+    "agent_called": false
+  }
+]

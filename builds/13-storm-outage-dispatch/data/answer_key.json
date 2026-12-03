@@ -1,0 +1,394 @@
+{
+ "reviewer": "M. Haddad, reliability engineer (fictional)",
+ "method": "post-storm review of work-order closeouts",
+ "incidents": [
+  {
+   "incident_id": "INC-01",
+   "failed_device": "F1-L1",
+   "device_type": "fuse",
+   "start": "19:14",
+   "customers_out": 16,
+   "hazards": [
+    "tree_contact"
+   ],
+   "wire_down": false,
+   "overlap_group": "A",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-02",
+   "failed_device": "F1-L2",
+   "device_type": "fuse",
+   "start": "19:15",
+   "customers_out": 16,
+   "hazards": [
+    "wire_down"
+   ],
+   "wire_down": true,
+   "overlap_group": "A",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-03",
+   "failed_device": "F3-L1-T3",
+   "device_type": "transformer",
+   "start": "19:09",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-04",
+   "failed_device": "F2-L1",
+   "device_type": "fuse",
+   "start": "19:22",
+   "customers_out": 16,
+   "hazards": [
+    "wire_down"
+   ],
+   "wire_down": true,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-05",
+   "failed_device": "F4-L2-T2",
+   "device_type": "transformer",
+   "start": "19:27",
+   "customers_out": 4,
+   "hazards": [
+    "tree_contact"
+   ],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-06",
+   "failed_device": "F5-L2-T1",
+   "device_type": "transformer",
+   "start": "19:31",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-07",
+   "failed_device": "F1-L3-T4",
+   "device_type": "transformer",
+   "start": "19:36",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-08",
+   "failed_device": "F2-L4",
+   "device_type": "fuse",
+   "start": "19:40",
+   "customers_out": 16,
+   "hazards": [
+    "pole_broken",
+    "wire_down"
+   ],
+   "wire_down": true,
+   "overlap_group": "B",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-09",
+   "failed_device": "F2-L2-T3",
+   "device_type": "transformer",
+   "start": "19:41",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": "B",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-10",
+   "failed_device": "F3-L4-T2",
+   "device_type": "transformer",
+   "start": "19:44",
+   "customers_out": 4,
+   "hazards": [
+    "wire_down"
+   ],
+   "wire_down": true,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-11",
+   "failed_device": "F4-L3",
+   "device_type": "fuse",
+   "start": "19:50",
+   "customers_out": 16,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": "AMI collector on this lateral lost backhaul; only one transformer's last gasps arrived."
+  },
+  {
+   "incident_id": "INC-12",
+   "failed_device": "F1-L4",
+   "device_type": "fuse",
+   "start": "19:55",
+   "customers_out": 16,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-13",
+   "failed_device": "F5-L2-T3",
+   "device_type": "transformer",
+   "start": "19:58",
+   "customers_out": 4,
+   "hazards": [
+    "tree_contact"
+   ],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-14",
+   "failed_device": "F2-L3-T1",
+   "device_type": "transformer",
+   "start": "20:03",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-15",
+   "failed_device": "F4-L5",
+   "device_type": "fuse",
+   "start": "20:06",
+   "customers_out": 16,
+   "hazards": [
+    "pole_broken"
+   ],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-16",
+   "failed_device": "F3-L2",
+   "device_type": "fuse",
+   "start": "20:15",
+   "customers_out": 16,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": "C",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-17",
+   "failed_device": "F3-L3",
+   "device_type": "fuse",
+   "start": "20:16",
+   "customers_out": 16,
+   "hazards": [
+    "tree_contact"
+   ],
+   "wire_down": false,
+   "overlap_group": "C",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-18",
+   "failed_device": "F1-L5-T2",
+   "device_type": "transformer",
+   "start": "20:22",
+   "customers_out": 4,
+   "hazards": [
+    "wire_down"
+   ],
+   "wire_down": true,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-19",
+   "failed_device": "F2-L5",
+   "device_type": "fuse",
+   "start": "20:28",
+   "customers_out": 16,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-20",
+   "failed_device": "F4-L2-T4",
+   "device_type": "transformer",
+   "start": "20:32",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-21",
+   "failed_device": "F5-L2-T4",
+   "device_type": "transformer",
+   "start": "20:37",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-22",
+   "failed_device": "F3-L4-T4",
+   "device_type": "transformer",
+   "start": "20:41",
+   "customers_out": 4,
+   "hazards": [
+    "tree_contact"
+   ],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-23",
+   "failed_device": "F2-L3-T3",
+   "device_type": "transformer",
+   "start": "20:45",
+   "customers_out": 4,
+   "hazards": [
+    "tree_contact"
+   ],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-24",
+   "failed_device": "F4-L1-T2",
+   "device_type": "transformer",
+   "start": "20:50",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": "D",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-25",
+   "failed_device": "F4-L4-T1",
+   "device_type": "transformer",
+   "start": "20:51",
+   "customers_out": 4,
+   "hazards": [
+    "wire_down"
+   ],
+   "wire_down": true,
+   "overlap_group": "D",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-26",
+   "failed_device": "F1-L3-T1",
+   "device_type": "transformer",
+   "start": "20:56",
+   "customers_out": 4,
+   "hazards": [
+    "pole_broken"
+   ],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-27",
+   "failed_device": "F3-L5",
+   "device_type": "fuse",
+   "start": "21:01",
+   "customers_out": 16,
+   "hazards": [
+    "tree_contact"
+   ],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-28",
+   "failed_device": "F5-L1",
+   "device_type": "fuse",
+   "start": "21:10",
+   "customers_out": 16,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": "E",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-29",
+   "failed_device": "F5-R",
+   "device_type": "recloser",
+   "start": "21:11",
+   "customers_out": 48,
+   "hazards": [
+    "tree_contact",
+    "wire_down"
+   ],
+   "wire_down": true,
+   "overlap_group": "E",
+   "engineer_note": "Two faults on one feeder within a minute."
+  },
+  {
+   "incident_id": "INC-30",
+   "failed_device": "F2-L2-T1",
+   "device_type": "transformer",
+   "start": "21:18",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-31",
+   "failed_device": "F1-L5-T4",
+   "device_type": "transformer",
+   "start": "21:23",
+   "customers_out": 4,
+   "hazards": [
+    "tree_contact"
+   ],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  },
+  {
+   "incident_id": "INC-32",
+   "failed_device": "F3-L1-T1",
+   "device_type": "transformer",
+   "start": "21:28",
+   "customers_out": 4,
+   "hazards": [],
+   "wire_down": false,
+   "overlap_group": null,
+   "engineer_note": ""
+  }
+ ]
+}

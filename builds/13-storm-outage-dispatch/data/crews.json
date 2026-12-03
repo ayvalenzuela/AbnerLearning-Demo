@@ -1,0 +1,69 @@
+[
+ {
+  "id": "CR-1",
+  "name": "Line crew 1",
+  "skills": [
+   "line"
+  ],
+  "x": 0.0,
+  "y": 0.0
+ },
+ {
+  "id": "CR-2",
+  "name": "Line crew 2",
+  "skills": [
+   "line"
+  ],
+  "x": 0.0,
+  "y": 0.0
+ },
+ {
+  "id": "CR-3",
+  "name": "Line + tree crew 3",
+  "skills": [
+   "line",
+   "tree"
+  ],
+  "x": 3.0,
+  "y": 2.0
+ },
+ {
+  "id": "CR-4",
+  "name": "Line + tree crew 4",
+  "skills": [
+   "line",
+   "tree"
+  ],
+  "x": -3.5,
+  "y": 1.0
+ },
+ {
+  "id": "CR-5",
+  "name": "Pole crew 5 (digger derrick)",
+  "skills": [
+   "line",
+   "pole"
+  ],
+  "x": 0.0,
+  "y": -2.0
+ },
+ {
+  "id": "CR-6",
+  "name": "Line crew 6",
+  "skills": [
+   "line"
+  ],
+  "x": 2.0,
+  "y": -3.0
+ },
+ {
+  "id": "CR-7",
+  "name": "Line + tree crew 7",
+  "skills": [
+   "line",
+   "tree"
+  ],
+  "x": -2.0,
+  "y": -3.0
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "source": "assumption",
+ "note": "Every number here is an estimate for a mid-size architecture firm, not measured data. Labelled as estimates wherever shown.",
+ "submittals_per_project": 400,
+ "projects_per_year": 6,
+ "turnaround_days_today": 6.5,
+ "turnaround_days_with_tool": 2.0,
+ "reviewer_hours_per_submittal_today": 3.0,
+ "reviewer_hours_per_submittal_with_tool": 1.2,
+ "reviewer_rate_usd_per_hour": 165,
+ "missed_deviation_rate_today": 0.1,
+ "field_rework_cost_per_missed_deviation_usd": 3000,
+ "real_data_sheet_input_tokens": 12000,
+ "real_data_sheet_note": "a real product data package runs about 8-12 pages; this demo's submittals are a few lines each",
+ "critical_path_review_rounds_per_project": 3,
+ "general_conditions_usd_per_day": 5500,
+ "hosting_usd_per_month": 800,
+ "build_and_integration_usd": 150000,
+ "build_note": "pilot build plus document-management integration and reviewer training"
+}

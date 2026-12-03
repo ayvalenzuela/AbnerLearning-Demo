@@ -1,0 +1,320 @@
+{
+  "alerts": {
+    "ALR-1001": {
+      "verdict": "malicious",
+      "severity": "high",
+      "technique": "T1110",
+      "incident": "INC-A",
+      "analyst_note": "48 failures in 15 min from a botnet IP"
+    },
+    "ALR-1002": {
+      "verdict": "malicious",
+      "severity": "critical",
+      "technique": "T1078",
+      "incident": "INC-A",
+      "analyst_note": "password guessed; attacker is in"
+    },
+    "ALR-1003": {
+      "verdict": "malicious",
+      "severity": "high",
+      "technique": "T1136.001",
+      "incident": "INC-A",
+      "analyst_note": "backdoor local admin 14 min after the break-in"
+    },
+    "ALR-1004": {
+      "verdict": "malicious",
+      "severity": "high",
+      "technique": "T1078",
+      "incident": "INC-B",
+      "analyst_note": "Chicago then Amsterdam in 38 min via proxy IP"
+    },
+    "ALR-1005": {
+      "verdict": "malicious",
+      "severity": "high",
+      "technique": "T1114.003",
+      "incident": "INC-B",
+      "analyst_note": "forwards all mail to an outside address"
+    },
+    "ALR-1006": {
+      "verdict": "malicious",
+      "severity": "high",
+      "technique": "T1059.001",
+      "incident": "INC-C",
+      "analyst_note": "macro launched encoded PowerShell"
+    },
+    "ALR-1007": {
+      "verdict": "malicious",
+      "severity": "high",
+      "technique": "T1105",
+      "incident": "INC-C",
+      "analyst_note": "second stage pulled from a 2-day-old domain"
+    },
+    "ALR-1008": {
+      "verdict": "malicious",
+      "severity": "critical",
+      "technique": "T1048",
+      "incident": "INC-C",
+      "analyst_note": "1.8 GB of HR files to the same domain"
+    },
+    "ALR-1009": {
+      "verdict": "malicious",
+      "severity": "medium",
+      "technique": "T1110",
+      "incident": "INC-D",
+      "analyst_note": "first probe of the service account, 4 days before the rest"
+    },
+    "ALR-1010": {
+      "verdict": "malicious",
+      "severity": "medium",
+      "technique": "T1087.002",
+      "incident": "INC-D",
+      "analyst_note": "service account has no reason to list Domain Admins"
+    },
+    "ALR-1011": {
+      "verdict": "malicious",
+      "severity": "high",
+      "technique": "T1071.004",
+      "incident": "INC-D",
+      "analyst_note": "TXT beacons to an uncategorised domain"
+    },
+    "ALR-1012": {
+      "verdict": "malicious",
+      "severity": "high",
+      "technique": "T1053.005",
+      "incident": "INC-D",
+      "analyst_note": "task name mimics a vendor updater; no ticket"
+    },
+    "ALR-1013": {
+      "verdict": "malicious",
+      "severity": "high",
+      "technique": "T1048",
+      "incident": "INC-D",
+      "analyst_note": "small upload, but to the beacon domain"
+    },
+    "ALR-1014": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1110",
+      "incident": null,
+      "analyst_note": "authorised weekly scan"
+    },
+    "ALR-1015": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1046",
+      "incident": null,
+      "analyst_note": "this is the scanner itself"
+    },
+    "ALR-1016": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1048",
+      "incident": null,
+      "analyst_note": "nightly offsite backup"
+    },
+    "ALR-1017": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1053.005",
+      "incident": null,
+      "analyst_note": "IT task with approved change"
+    },
+    "ALR-1018": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1078",
+      "incident": null,
+      "analyst_note": "new VPN egress in Frankfurt"
+    },
+    "ALR-1019": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1078",
+      "incident": null,
+      "analyst_note": "new VPN egress in Frankfurt"
+    },
+    "ALR-1020": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1059.001",
+      "incident": null,
+      "analyst_note": "SCCM software deployment"
+    },
+    "ALR-1021": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1136.001",
+      "incident": null,
+      "analyst_note": "helpdesk ticket REQ-2290"
+    },
+    "ALR-1022": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1059.001",
+      "incident": null,
+      "analyst_note": "developer build script from VS Code; known team habit"
+    },
+    "ALR-1023": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1048",
+      "incident": null,
+      "analyst_note": "package publish to the shared mirror"
+    },
+    "ALR-1024": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1110",
+      "incident": null,
+      "analyst_note": "user mistyped after password change"
+    },
+    "ALR-1025": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1078",
+      "incident": null,
+      "analyst_note": "same user, own laptop, work hours"
+    },
+    "ALR-1026": {
+      "verdict": "suspicious",
+      "severity": "low",
+      "technique": "T1071.004",
+      "incident": null,
+      "analyst_note": "one lookup of a brand-new shopping domain; watch"
+    },
+    "ALR-1027": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1543.003",
+      "incident": null,
+      "analyst_note": "monitoring agent, change CHG-4480"
+    },
+    "ALR-1028": {
+      "verdict": "suspicious",
+      "severity": "medium",
+      "technique": "T1078",
+      "incident": null,
+      "analyst_note": "admin login at 07:55 UTC with no ticket; confirm with r.okafor"
+    },
+    "ALR-1029": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1595",
+      "incident": null,
+      "analyst_note": "internet scanning, blocked at the edge"
+    },
+    "ALR-1030": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1204.002",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1031": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1204.002",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1032": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1204.002",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1033": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1052.001",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1034": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1052.001",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1035": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1595",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1036": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1595",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1037": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1110",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1038": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1204.002",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1039": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1052.001",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    },
+    "ALR-1040": {
+      "verdict": "benign",
+      "severity": "low",
+      "technique": "T1595",
+      "incident": null,
+      "analyst_note": "routine; closed with standard note"
+    }
+  },
+  "incidents": {
+    "INC-A": {
+      "summary": "VPN brute force on j.morales, then a backdoor admin on FIN-WS-03",
+      "alerts": [
+        "ALR-1001",
+        "ALR-1002",
+        "ALR-1003"
+      ]
+    },
+    "INC-B": {
+      "summary": "t.walsh session hijack and mail forwarding rule",
+      "alerts": [
+        "ALR-1004",
+        "ALR-1005"
+      ]
+    },
+    "INC-C": {
+      "summary": "Macro to PowerShell to exfil on HR-WS-02",
+      "alerts": [
+        "ALR-1006",
+        "ALR-1007",
+        "ALR-1008"
+      ]
+    },
+    "INC-D": {
+      "summary": "Low-and-slow intrusion via svc_reporting on MKT-WS-14",
+      "alerts": [
+        "ALR-1009",
+        "ALR-1010",
+        "ALR-1011",
+        "ALR-1012",
+        "ALR-1013"
+      ]
+    }
+  },
+  "labelled_by": "SOC lead (synthetic)"
+}

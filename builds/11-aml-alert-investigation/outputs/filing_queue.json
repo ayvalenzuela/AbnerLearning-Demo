@@ -1,0 +1,86 @@
+[
+  {
+    "alert_id": "AL-2002",
+    "customer_id": "C02",
+    "typology": "structuring",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2002.md"
+  },
+  {
+    "alert_id": "AL-2010",
+    "customer_id": "C09",
+    "typology": "sanctions_evasion",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2010.md"
+  },
+  {
+    "alert_id": "AL-2012",
+    "customer_id": "C03",
+    "typology": "structuring",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2012.md"
+  },
+  {
+    "alert_id": "AL-2013",
+    "customer_id": "C04",
+    "typology": "structuring",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2013.md"
+  },
+  {
+    "alert_id": "AL-2014",
+    "customer_id": "C05",
+    "typology": "structuring",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2014.md"
+  },
+  {
+    "alert_id": "AL-2017",
+    "customer_id": "C06",
+    "typology": "structuring",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2017.md"
+  },
+  {
+    "alert_id": "AL-2018",
+    "customer_id": "C01",
+    "typology": "structuring",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2018.md"
+  },
+  {
+    "alert_id": "AL-2021",
+    "customer_id": "C02",
+    "typology": "structuring",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2021.md"
+  },
+  {
+    "alert_id": "AL-2022",
+    "customer_id": "C13",
+    "typology": "layering_rapid_movement",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2022.md"
+  },
+  {
+    "alert_id": "AL-2027",
+    "customer_id": "C11",
+    "typology": "unexplained_activity",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2027.md"
+  },
+  {
+    "alert_id": "AL-2031",
+    "customer_id": "C10",
+    "typology": "sanctions_match",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2031.md"
+  },
+  {
+    "alert_id": "AL-2033",
+    "customer_id": "C11",
+    "typology": "layering_rapid_movement",
+    "approved_by": "R. Achebe (BSA Officer)",
+    "sar": "sar_drafts/AL-2033.md"
+  }
+]

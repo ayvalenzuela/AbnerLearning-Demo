@@ -15,6 +15,16 @@ META = {
     "08": ("Logistics", "Event-driven agent", "The agent wakes on a signal instead of waiting to be asked. That is the jump from assistant to operator."),
     "09": ("Insurance", "Vision + workflow", "Claude reads messy documents, and the workflow keeps every step fixed and auditable. Confidence decides where people step in."),
     "10": ("B2B sales", "Skill + MCP", "This is a seller's own job, automated. It is the easiest first build to demo, and every sales leader will want it."),
+    "11": ("Banking / financial crime", "Agent + tools + sign-off", "Tools let the agent pull the same evidence an analyst would from five systems. Hard rules in code and officer sign-off mean nothing is closed or filed that a person couldn't defend to an examiner."),
+    "12": ("Pharma / life sciences", "Extraction + coding + clock", "Extraction removes the retyping, and a confidence on every coded term shows where a person must look. Seriousness and the 15-day clock run in code, so no serious case slips past its deadline."),
+    "13": ("Energy / utilities", "Event-driven + optimization", "Code walks the feeder graph and plans the crews, so every dispatch decision can be checked and wire-down is always priority 1; Claude only reads the messy calls and writes the customer texts."),
+    "14": ("Construction / AEC", "RAG + citations", "Retrieval ties each review to the governing spec paragraph, and citations to the paragraph and the submittal line let the architect check a finding in seconds before signing."),
+    "15": ("Cybersecurity", "Agent + enrichment + approval", "An agent with read-only tools does an analyst's lookups, correlation catches the attack no single alert shows, and a Slack approval keeps every containment action in a person's hands."),
+    "16": ("HR / talent", "Rubric scoring + bias check", "Redaction in code keeps identity out of the model, quoted evidence lets a recruiter check every point fast, and a four-fifths check proves the outcomes are fair rather than assuming it."),
+    "17": ("Hospitality", "Multilingual agent + MCP", "Claude handles the language and the judgment, MCP gives it live PMS data, and code holds the money and safety rules, so a guest is never charged without a clear yes and a smoke report never waits for a model."),
+    "18": ("Commercial real estate", "Long-doc extraction + citations", "Citations tie every abstract value to its section so a paralegal checks it in seconds, and code, not the model, applies amendments and computes every deadline."),
+    "19": ("Government", "Rules + AI + plain letters", "Rules in code handle anything that is arithmetic or a lookup, Claude handles only the judgment calls and must quote its evidence, and a Flesch score computed in code holds every letter to plain English."),
+    "20": ("Procurement", "Multi-agent panel + judge", "One specialist agent per criterion keeps every score narrow and quotable, code owns price so it can't be talked up, and a judge plus an audit log make every award defensible line by line."),
 }
 out = []
 for d in sorted((ROOT / "builds").iterdir()):

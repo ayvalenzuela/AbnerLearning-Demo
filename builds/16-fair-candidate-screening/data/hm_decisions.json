@@ -1,0 +1,165 @@
+{
+  "labelled_by": "Hiring manager (synthetic)",
+  "decisions": {
+    "CAND-201": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the python must-have"
+    },
+    "CAND-202": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-203": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the years must-have"
+    },
+    "CAND-204": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-205": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-206": {
+      "decision": "do_not_advance",
+      "why": "skills list only; no described pipeline work"
+    },
+    "CAND-207": {
+      "decision": "do_not_advance",
+      "why": "meets must-haves, thin on the extras"
+    },
+    "CAND-208": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-209": {
+      "decision": "do_not_advance",
+      "why": "meets must-haves, thin on the extras"
+    },
+    "CAND-211": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-212": {
+      "decision": "do_not_advance",
+      "why": "meets must-haves, thin on the extras"
+    },
+    "CAND-213": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the warehouse must-have"
+    },
+    "CAND-215": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-216": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-218": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the years must-have"
+    },
+    "CAND-222": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the years must-have"
+    },
+    "CAND-223": {
+      "decision": "do_not_advance",
+      "why": "meets must-haves, thin on the extras"
+    },
+    "CAND-224": {
+      "decision": "do_not_advance",
+      "why": "skills list only; no described pipeline work"
+    },
+    "CAND-226": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the years must-have"
+    },
+    "CAND-233": {
+      "decision": "do_not_advance",
+      "why": "skills list only; no described pipeline work"
+    },
+    "CAND-234": {
+      "decision": "do_not_advance",
+      "why": "skills list only; no described pipeline work"
+    },
+    "CAND-236": {
+      "decision": "do_not_advance",
+      "why": "skills list only; no described pipeline work"
+    },
+    "CAND-238": {
+      "decision": "do_not_advance",
+      "why": "meets must-haves, thin on the extras"
+    },
+    "CAND-239": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-241": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-242": {
+      "decision": "do_not_advance",
+      "why": "meets must-haves, thin on the extras"
+    },
+    "CAND-244": {
+      "decision": "do_not_advance",
+      "why": "skills list only; no described pipeline work"
+    },
+    "CAND-246": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-248": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-249": {
+      "decision": "do_not_advance",
+      "why": "meets must-haves, thin on the extras"
+    },
+    "CAND-250": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-251": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-252": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the warehouse must-have"
+    },
+    "CAND-253": {
+      "decision": "do_not_advance",
+      "why": "skills list only; no described pipeline work"
+    },
+    "CAND-254": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the python must-have"
+    },
+    "CAND-255": {
+      "decision": "do_not_advance",
+      "why": "skills list only; no described pipeline work"
+    },
+    "CAND-256": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the warehouse must-have"
+    },
+    "CAND-257": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-258": {
+      "decision": "advance",
+      "why": "all must-haves shown in real work, 2+ nice-to-haves"
+    },
+    "CAND-260": {
+      "decision": "do_not_advance",
+      "why": "no evidence of the python must-have"
+    }
+  }
+}

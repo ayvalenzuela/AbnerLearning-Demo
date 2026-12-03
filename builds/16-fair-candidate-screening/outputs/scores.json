@@ -1,0 +1,3122 @@
+{
+  "CAND-201": {
+    "candidate_id": "CAND-201",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": false,
+    "total": 8,
+    "recommendation": "human_review",
+    "note": "6 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-202": {
+    "candidate_id": "CAND-202",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag."
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 15,
+    "recommendation": "advance",
+    "note": "6 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-203": {
+    "candidate_id": "CAND-203",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 8,
+    "recommendation": "human_review",
+    "note": "0 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-204": {
+    "candidate_id": "CAND-204",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 15,
+    "recommendation": "advance",
+    "note": "6 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-205": {
+    "candidate_id": "CAND-205",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag."
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Added dbt tests and freshness checks that catch bad loads before analysts see them."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 15,
+    "recommendation": "advance",
+    "note": "7 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-206": {
+    "candidate_id": "CAND-206",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-207": {
+    "candidate_id": "CAND-207",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 11,
+    "recommendation": "human_review",
+    "note": "5 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-208": {
+    "candidate_id": "CAND-208",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "5 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-209": {
+    "candidate_id": "CAND-209",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 11,
+    "recommendation": "human_review",
+    "note": "5 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-210": {
+    "candidate_id": "CAND-210",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 11,
+    "recommendation": "human_review",
+    "note": "7 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-211": {
+    "candidate_id": "CAND-211",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 36M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 17,
+    "recommendation": "advance",
+    "note": "5 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-212": {
+    "candidate_id": "CAND-212",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 9,
+    "recommendation": "human_review",
+    "note": "6 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-213": {
+    "candidate_id": "CAND-213",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 50M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 8,
+    "recommendation": "human_review",
+    "note": "7 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-214": {
+    "candidate_id": "CAND-214",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 59M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "7 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-215": {
+    "candidate_id": "CAND-215",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag."
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 15,
+    "recommendation": "advance",
+    "note": "6 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-216": {
+    "candidate_id": "CAND-216",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Added dbt tests and freshness checks that catch bad loads before analysts see them."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "7 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-217": {
+    "candidate_id": "CAND-217",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 36M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "7 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-218": {
+    "candidate_id": "CAND-218",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 8,
+    "recommendation": "human_review",
+    "note": "0 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-219": {
+    "candidate_id": "CAND-219",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 15,
+    "recommendation": "advance",
+    "note": "8 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-220": {
+    "candidate_id": "CAND-220",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "6 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-221": {
+    "candidate_id": "CAND-221",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-222": {
+    "candidate_id": "CAND-222",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 8,
+    "recommendation": "human_review",
+    "note": "0 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-223": {
+    "candidate_id": "CAND-223",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 61M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 9,
+    "recommendation": "human_review",
+    "note": "7 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-224": {
+    "candidate_id": "CAND-224",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-225": {
+    "candidate_id": "CAND-225",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 10,
+    "recommendation": "human_review",
+    "note": "6 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-226": {
+    "candidate_id": "CAND-226",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": false,
+    "total": 8,
+    "recommendation": "human_review",
+    "note": "0 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-227": {
+    "candidate_id": "CAND-227",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 9,
+    "recommendation": "human_review",
+    "note": "6 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-228": {
+    "candidate_id": "CAND-228",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 85M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Added dbt tests and freshness checks that catch bad loads before analysts see them."
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": false,
+    "total": 10,
+    "recommendation": "human_review",
+    "note": "8 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-229": {
+    "candidate_id": "CAND-229",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": false,
+    "total": 10,
+    "recommendation": "human_review",
+    "note": "0 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-230": {
+    "candidate_id": "CAND-230",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 44M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 17,
+    "recommendation": "advance",
+    "note": "6 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-231": {
+    "candidate_id": "CAND-231",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 11,
+    "recommendation": "human_review",
+    "note": "6 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-232": {
+    "candidate_id": "CAND-232",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 69M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Added dbt tests and freshness checks that catch bad loads before analysts see them."
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 15,
+    "recommendation": "advance",
+    "note": "8 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-233": {
+    "candidate_id": "CAND-233",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-234": {
+    "candidate_id": "CAND-234",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-235": {
+    "candidate_id": "CAND-235",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 9,
+    "recommendation": "human_review",
+    "note": "6 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-236": {
+    "candidate_id": "CAND-236",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-237": {
+    "candidate_id": "CAND-237",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "5 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-238": {
+    "candidate_id": "CAND-238",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 11M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Added dbt tests and freshness checks that catch bad loads before analysts see them."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 11,
+    "recommendation": "human_review",
+    "note": "6 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-239": {
+    "candidate_id": "CAND-239",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "7 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-240": {
+    "candidate_id": "CAND-240",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": false,
+    "total": 10,
+    "recommendation": "human_review",
+    "note": "0 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-241": {
+    "candidate_id": "CAND-241",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "7 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-242": {
+    "candidate_id": "CAND-242",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 11,
+    "recommendation": "human_review",
+    "note": "6 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-243": {
+    "candidate_id": "CAND-243",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 11,
+    "recommendation": "human_review",
+    "note": "8 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-244": {
+    "candidate_id": "CAND-244",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-245": {
+    "candidate_id": "CAND-245",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-246": {
+    "candidate_id": "CAND-246",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 11M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "7 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-247": {
+    "candidate_id": "CAND-247",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 9,
+    "recommendation": "human_review",
+    "note": "8 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-248": {
+    "candidate_id": "CAND-248",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "8 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-249": {
+    "candidate_id": "CAND-249",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 9,
+    "recommendation": "human_review",
+    "note": "7 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-250": {
+    "candidate_id": "CAND-250",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Led a team of four engineers on the warehouse migration."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 15,
+    "recommendation": "advance",
+    "note": "6 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-251": {
+    "candidate_id": "CAND-251",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Designed ELT pipelines moving order data from 14 source systems into the warehouse."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 15,
+    "recommendation": "advance",
+    "note": "5 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-252": {
+    "candidate_id": "CAND-252",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 49M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": false,
+    "total": 8,
+    "recommendation": "human_review",
+    "note": "7 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-253": {
+    "candidate_id": "CAND-253",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-254": {
+    "candidate_id": "CAND-254",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1."
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 8,
+    "recommendation": "human_review",
+    "note": "5 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-255": {
+    "candidate_id": "CAND-255",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 0,
+    "recommendation": "human_review",
+    "note": "4 yrs in data engineering roles",
+    "queue": "pool"
+  },
+  "CAND-256": {
+    "candidate_id": "CAND-256",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 10M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": false,
+    "total": 10,
+    "recommendation": "human_review",
+    "note": "7 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-257": {
+    "candidate_id": "CAND-257",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 46M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Introduced Great Expectations data quality checks on the 12 most-used tables."
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 10,
+    "recommendation": "human_review",
+    "note": "6 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-258": {
+    "candidate_id": "CAND-258",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 28M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Moved legacy shell jobs to Python with unit tests and logging."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Moved cron jobs to Dagster so failures page the on-call engineer."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Mentored three junior engineers through their first on-call rotations."
+      }
+    ],
+    "must_haves_met": true,
+    "total": 13,
+    "recommendation": "advance",
+    "note": "7 yrs in data engineering roles",
+    "queue": "shortlist"
+  },
+  "CAND-259": {
+    "candidate_id": "CAND-259",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 51M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Wrote Python services that clean and enrich carrier feeds before loading."
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Migrated the reporting warehouse to Snowflake and set up role-based access."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": true,
+    "total": 11,
+    "recommendation": "human_review",
+    "note": "5 yrs in data engineering roles",
+    "queue": "borderline"
+  },
+  "CAND-260": {
+    "candidate_id": "CAND-260",
+    "criteria": [
+      {
+        "criterion_id": "M1",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Built and ran batch ETL pipelines that load 40M rows a day for pricing reports."
+      },
+      {
+        "criterion_id": "M2",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "M3",
+        "met": true,
+        "points": 3,
+        "evidence_quote": "Ran our BigQuery warehouse, including partitioning and cost controls."
+      },
+      {
+        "criterion_id": "N1",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Set up Airflow DAGs for 60 daily jobs with retries and alerts."
+      },
+      {
+        "criterion_id": "N2",
+        "met": true,
+        "points": 2,
+        "evidence_quote": "Built a Kinesis consumer that flags late trucks in near real time."
+      },
+      {
+        "criterion_id": "N3",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      },
+      {
+        "criterion_id": "N4",
+        "met": false,
+        "points": 0,
+        "evidence_quote": ""
+      }
+    ],
+    "must_haves_met": false,
+    "total": 10,
+    "recommendation": "human_review",
+    "note": "8 yrs in data engineering roles",
+    "queue": "borderline"
+  }
+}

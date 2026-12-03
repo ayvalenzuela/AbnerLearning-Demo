@@ -1,0 +1,91 @@
+{
+  "role": "Senior Data Engineer",
+  "criteria": [
+    {
+      "id": "M1",
+      "kind": "must",
+      "text": "3+ years building and running production data pipelines (ETL or ELT)",
+      "keywords": [
+        "pipeline",
+        "ETL",
+        "ELT"
+      ],
+      "require": "any",
+      "points": 3
+    },
+    {
+      "id": "M2",
+      "kind": "must",
+      "text": "Python and SQL used in production work",
+      "keywords": [
+        "Python",
+        "SQL"
+      ],
+      "require": "all",
+      "points": 3
+    },
+    {
+      "id": "M3",
+      "kind": "must",
+      "text": "Hands-on work with a cloud data warehouse such as Snowflake, BigQuery or Redshift",
+      "keywords": [
+        "Snowflake",
+        "BigQuery",
+        "Redshift"
+      ],
+      "require": "any",
+      "points": 3
+    },
+    {
+      "id": "N1",
+      "kind": "nice",
+      "text": "Orchestration with Airflow, Dagster or Prefect",
+      "keywords": [
+        "Airflow",
+        "Dagster",
+        "Prefect"
+      ],
+      "require": "any",
+      "points": 2
+    },
+    {
+      "id": "N2",
+      "kind": "nice",
+      "text": "Streaming data with Kafka or Kinesis",
+      "keywords": [
+        "Kafka",
+        "Kinesis"
+      ],
+      "require": "any",
+      "points": 2
+    },
+    {
+      "id": "N3",
+      "kind": "nice",
+      "text": "Data quality checks or testing (dbt tests, Great Expectations)",
+      "keywords": [
+        "dbt tests",
+        "Great Expectations",
+        "data quality",
+        "freshness checks"
+      ],
+      "require": "any",
+      "points": 2
+    },
+    {
+      "id": "N4",
+      "kind": "nice",
+      "text": "Mentoring or leading other engineers",
+      "keywords": [
+        "Mentored",
+        "Led a team",
+        "mentoring",
+        "coached"
+      ],
+      "require": "any",
+      "points": 2
+    }
+  ],
+  "evidence_rule": "Quote the resume line that shows the skill. No quote, no points.",
+  "pass_mark": 13
+}

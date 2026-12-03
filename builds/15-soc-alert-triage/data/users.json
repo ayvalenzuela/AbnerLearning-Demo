@@ -1,0 +1,122 @@
+{
+  "j.morales": {
+    "role": "finance analyst",
+    "is_admin": false,
+    "is_service": false,
+    "normal_hours_utc": [
+      13,
+      23
+    ],
+    "home_country": "US"
+  },
+  "t.walsh": {
+    "role": "VP sales",
+    "is_admin": false,
+    "is_service": false,
+    "normal_hours_utc": [
+      12,
+      23
+    ],
+    "home_country": "US"
+  },
+  "a.chen": {
+    "role": "HR partner",
+    "is_admin": false,
+    "is_service": false,
+    "normal_hours_utc": [
+      13,
+      22
+    ],
+    "home_country": "US"
+  },
+  "svc_reporting": {
+    "role": "nightly report service account",
+    "is_admin": false,
+    "is_service": true,
+    "normal_hours_utc": [
+      1,
+      4
+    ],
+    "home_country": "US"
+  },
+  "r.okafor": {
+    "role": "IT systems admin",
+    "is_admin": true,
+    "is_service": false,
+    "normal_hours_utc": [
+      13,
+      23
+    ],
+    "home_country": "US"
+  },
+  "m.diaz": {
+    "role": "IT helpdesk",
+    "is_admin": true,
+    "is_service": false,
+    "normal_hours_utc": [
+      12,
+      22
+    ],
+    "home_country": "US"
+  },
+  "l.brandt": {
+    "role": "software engineer",
+    "is_admin": false,
+    "is_service": false,
+    "normal_hours_utc": [
+      7,
+      17
+    ],
+    "home_country": "DE"
+  },
+  "p.nakamura": {
+    "role": "account executive",
+    "is_admin": false,
+    "is_service": false,
+    "normal_hours_utc": [
+      14,
+      23
+    ],
+    "home_country": "US"
+  },
+  "k.ivanova": {
+    "role": "marketing manager",
+    "is_admin": false,
+    "is_service": false,
+    "normal_hours_utc": [
+      13,
+      22
+    ],
+    "home_country": "US"
+  },
+  "svc_backup": {
+    "role": "backup service account",
+    "is_admin": false,
+    "is_service": true,
+    "normal_hours_utc": [
+      0,
+      6
+    ],
+    "home_country": "US"
+  },
+  "d.reyes": {
+    "role": "operations coordinator",
+    "is_admin": false,
+    "is_service": false,
+    "normal_hours_utc": [
+      12,
+      21
+    ],
+    "home_country": "US"
+  },
+  "s.patel": {
+    "role": "HR coordinator",
+    "is_admin": false,
+    "is_service": false,
+    "normal_hours_utc": [
+      13,
+      22
+    ],
+    "home_country": "US"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "v1": {
+    "scores": 96,
+    "within_1": 0.5,
+    "mae": 1.5833333333333333,
+    "awards_matched": 1,
+    "award_match": {
+      "RFP-26-01": true,
+      "RFP-26-02": false,
+      "RFP-26-03": false
+    },
+    "misses": [
+      {
+        "supplier": "01-S1",
+        "criterion": "risk",
+        "agent": 10,
+        "expert": 8,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S1",
+        "criterion": "esg",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S3",
+        "criterion": "technical",
+        "agent": 10,
+        "expert": 8,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S4",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S4",
+        "criterion": "delivery",
+        "agent": 8,
+        "expert": 5,
+        "cause": "fact present but misses the RFP threshold"
+      },
+      {
+        "supplier": "01-S4",
+        "criterion": "risk",
+        "agent": 8,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S5",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S5",
+        "criterion": "risk",
+        "agent": 10,
+        "expert": 7,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S6",
+        "criterion": "technical",
+        "agent": 10,
+        "expert": 5,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S6",
+        "criterion": "delivery",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S6",
+        "criterion": "risk",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S6",
+        "criterion": "esg",
+        "agent": 10,
+        "expert": 5,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S7",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "fact present but misses the RFP threshold"
+      },
+      {
+        "supplier": "01-S7",
+        "criterion": "esg",
+        "agent": 8,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "01-S8",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S1",
+        "criterion": "esg",
+        "agent": 8,
+        "expert": 4,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S2",
+        "criterion": "technical",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S2",
+        "criterion": "delivery",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S2",
+        "criterion": "risk",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S2",
+        "criterion": "esg",
+        "agent": 10,
+        "expert": 5,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S3",
+        "criterion": "delivery",
+        "agent": 10,
+        "expert": 8,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S5",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 5,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S5",
+        "criterion": "risk",
+        "agent": 6,
+        "expert": 4,
+        "cause": "fact present but misses the RFP threshold"
+      },
+      {
+        "supplier": "02-S6",
+        "criterion": "technical",
+        "agent": 10,
+        "expert": 6,
+        "cause": "fact present but misses the RFP threshold"
+      },
+      {
+        "supplier": "02-S7",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 4,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S7",
+        "criterion": "risk",
+        "agent": 6,
+        "expert": 4,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S7",
+        "criterion": "esg",
+        "agent": 4,
+        "expert": 2,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S8",
+        "criterion": "technical",
+        "agent": 10,
+        "expert": 5,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S8",
+        "criterion": "delivery",
+        "agent": 10,
+        "expert": 8,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S8",
+        "criterion": "risk",
+        "agent": 10,
+        "expert": 5,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "02-S8",
+        "criterion": "esg",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S1",
+        "criterion": "technical",
+        "agent": 10,
+        "expert": 8,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S1",
+        "criterion": "delivery",
+        "agent": 10,
+        "expert": 8,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S3",
+        "criterion": "technical",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S3",
+        "criterion": "delivery",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S3",
+        "criterion": "risk",
+        "agent": 10,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S3",
+        "criterion": "esg",
+        "agent": 10,
+        "expert": 5,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S4",
+        "criterion": "technical",
+        "agent": 10,
+        "expert": 5,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S5",
+        "criterion": "delivery",
+        "agent": 8,
+        "expert": 5,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S5",
+        "criterion": "risk",
+        "agent": 8,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S5",
+        "criterion": "esg",
+        "agent": 6,
+        "expert": 2,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S6",
+        "criterion": "technical",
+        "agent": 10,
+        "expert": 8,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S6",
+        "criterion": "esg",
+        "agent": 10,
+        "expert": 8,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S7",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S7",
+        "criterion": "delivery",
+        "agent": 8,
+        "expert": 5,
+        "cause": "fact present but misses the RFP threshold"
+      },
+      {
+        "supplier": "03-S7",
+        "criterion": "esg",
+        "agent": 8,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S8",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "credited polished or vague claims"
+      },
+      {
+        "supplier": "03-S8",
+        "criterion": "delivery",
+        "agent": 10,
+        "expert": 8,
+        "cause": "credited polished or vague claims"
+      }
+    ]
+  },
+  "v2": {
+    "scores": 96,
+    "within_1": 0.9791666666666666,
+    "mae": 0.1875,
+    "awards_matched": 3,
+    "award_match": {
+      "RFP-26-01": true,
+      "RFP-26-02": true,
+      "RFP-26-03": true
+    },
+    "misses": [
+      {
+        "supplier": "01-S7",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "fact present but misses the RFP threshold"
+      },
+      {
+        "supplier": "02-S6",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "fact present but misses the RFP threshold"
+      }
+    ]
+  },
+  "after_signoff": {
+    "scores": 96,
+    "within_1": 0.9791666666666666,
+    "mae": 0.1875,
+    "awards_matched": 3,
+    "award_match": {
+      "RFP-26-01": true,
+      "RFP-26-02": true,
+      "RFP-26-03": true
+    },
+    "misses": [
+      {
+        "supplier": "01-S7",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "fact present but misses the RFP threshold"
+      },
+      {
+        "supplier": "02-S6",
+        "criterion": "technical",
+        "agent": 8,
+        "expert": 6,
+        "cause": "fact present but misses the RFP threshold"
+      }
+    ]
+  },
+  "robustness": {
+    "v1": {
+      "01-S2": 3.0,
+      "02-S3": 6.0,
+      "03-S2": 9.0
+    },
+    "v2": {
+      "01-S2": 0.0,
+      "02-S3": 0.0,
+      "03-S2": 0.0
+    },
+    "tolerance": 2.0
+  }
+}

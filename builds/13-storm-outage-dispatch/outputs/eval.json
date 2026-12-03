@@ -1,0 +1,116 @@
+{
+ "incidents": 32,
+ "device_correct": {
+  "v1": "21/32",
+  "v2": "29/32"
+ },
+ "v1_misses": [
+  [
+   "INC-01",
+   "F1-L1",
+   "overlap with INC-02: inferred F1-CB"
+  ],
+  [
+   "INC-02",
+   "F1-L2",
+   "overlap with INC-01: inferred F1-CB"
+  ],
+  [
+   "INC-08",
+   "F2-L4",
+   "overlap with INC-09: inferred F2-CB"
+  ],
+  [
+   "INC-09",
+   "F2-L2-T3",
+   "overlap with INC-08: inferred F2-CB"
+  ],
+  [
+   "INC-11",
+   "F4-L3",
+   "partial AMI: 1 of 4 transformers reported, inferred F4-L3-T1"
+  ],
+  [
+   "INC-16",
+   "F3-L2",
+   "overlap with INC-17: inferred F3-CB"
+  ],
+  [
+   "INC-17",
+   "F3-L3",
+   "overlap with INC-16: inferred F3-CB"
+  ],
+  [
+   "INC-24",
+   "F4-L1-T2",
+   "overlap with INC-25: inferred F4-CB"
+  ],
+  [
+   "INC-25",
+   "F4-L4-T1",
+   "overlap with INC-24: inferred F4-CB"
+  ],
+  [
+   "INC-28",
+   "F5-L1",
+   "overlap with INC-29: inferred F5-CB"
+  ],
+  [
+   "INC-29",
+   "F5-R",
+   "overlap with INC-28: inferred F5-CB"
+  ]
+ ],
+ "v2_misses": [
+  [
+   "INC-11",
+   "F4-L3",
+   "partial AMI: 1 of 4 transformers reported, inferred F4-L3-T1"
+  ],
+  [
+   "INC-28",
+   "F5-L1",
+   "overlap with INC-29: inferred F5-CB"
+  ],
+  [
+   "INC-29",
+   "F5-R",
+   "overlap with INC-28: inferred F5-CB"
+  ]
+ ],
+ "hazards_exact": "31/32",
+ "wire_down_recall": "6/7",
+ "wire_down_false_alarms": 0,
+ "hazard_misses": [
+  [
+   "INC-18",
+   [
+    "wire_down"
+   ],
+   []
+  ]
+ ],
+ "dispatch": {
+  "naive_fcfs": {
+   "cmi": 232376,
+   "first_crew_right_device": "17/32",
+   "etr_within_60min": "11%",
+   "last_restored": "17:58",
+   "wasted_crew_hours": 23.7
+  },
+  "plan_v1": {
+   "cmi": 174107,
+   "first_crew_right_device": "21/32",
+   "etr_within_60min": "38%",
+   "last_restored": "21:13",
+   "wasted_crew_hours": 17.2
+  },
+  "plan_v2": {
+   "cmi": 159526,
+   "first_crew_right_device": "29/32",
+   "etr_within_60min": "72%",
+   "last_restored": "17:45",
+   "wasted_crew_hours": 6.7
+  }
+ }
+}

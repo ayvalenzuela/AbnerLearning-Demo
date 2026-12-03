@@ -1,0 +1,20 @@
+{
+  "G39": {
+    "approve": true,
+    "amount": 150,
+    "manager": "Duty manager (simulated)",
+    "note": "Credit $150 and send the plumber first thing; the guest has two nights left."
+  },
+  "G42": {
+    "approve": true,
+    "amount": 100,
+    "manager": "Duty manager (simulated)",
+    "note": "Repeat issue: credit $100 and move the room today."
+  },
+  "G43": {
+    "approve": true,
+    "amount": null,
+    "manager": "Duty manager (simulated)",
+    "note": "Approve as proposed; restaurant manager to call the guest."
+  }
+}
