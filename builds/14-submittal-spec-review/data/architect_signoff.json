@@ -1,0 +1,23 @@
+{
+ "architect_of_record": "Dana Whitfield, AIA (fictional)",
+ "decisions": {
+  "SUB-005": {
+   "signed": true,
+   "change_action_to": "Revise and Resubmit",
+   "comment": "A 36 mm door will not take the specified hinges and lockset; resubmit with a 1-3/4 inch door rather than correcting in the field."
+  },
+  "SUB-031": {
+   "signed": false,
+   "comment": "Holding: waiting on the lighting designer's view of the 4000 K alternate."
+  },
+  "SUB-018": {
+   "signed": false,
+   "comment": "Holding: fire protection engineer to confirm the T-rating exemption first."
+  }
+ },
+ "default": {
+  "signed": true,
+  "comment": ""
+ },
+ "note": "Every letter needs the architect's signature on the stamp. Unsigned letters stay in held/ and never go to the contractor."
+}

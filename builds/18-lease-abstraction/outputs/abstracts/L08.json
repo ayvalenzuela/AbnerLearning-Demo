@@ -1,0 +1,193 @@
+{
+  "lease": "L08",
+  "fields": {
+    "tenant": {
+      "value": "Copperline Home Goods Inc.",
+      "cite": "L08_base \u00a7Preamble",
+      "confidence": 0.95,
+      "quote": "RETAIL LEASE\n\nUNION SQUARE WEST\n\nTHIS RETAIL LEASE (this \"Lease\") is made as of February 1, 2018 by and between Union Square West Owner LLC, a Delaware limited liability company (\"Landlord\"), and Copperline Home Goods Inc. (\"Tenant\"). All names, entities and addresses in this document are fictional."
+    },
+    "landlord": {
+      "value": "Union Square West Owner LLC",
+      "cite": "L08_base \u00a7Preamble",
+      "confidence": 0.95,
+      "quote": "RETAIL LEASE\n\nUNION SQUARE WEST\n\nTHIS RETAIL LEASE (this \"Lease\") is made as of February 1, 2018 by and between Union Square West Owner LLC, a Delaware limited liability company (\"Landlord\"), and Copperline Home Goods Inc. (\"Tenant\"). All names, entities and addresses in this document are fictional."
+    },
+    "premises_address": {
+      "value": "1201 Market Lane, Ravenport, IL 60999",
+      "cite": "L08_base \u00a71.1",
+      "confidence": 0.95,
+      "quote": "Section 1.1 Premises. Landlord leases to Tenant, and Tenant leases from Landlord, the premises commonly known as 1201 Market Lane, Ravenport, IL 60999 (the \"Premises\"), located in Union Square West, containing approximately 22,500 rentable square feet."
+    },
+    "rentable_sf": {
+      "value": "22500",
+      "cite": "L08_base \u00a71.1",
+      "confidence": 0.95,
+      "quote": "Section 1.1 Premises. Landlord leases to Tenant, and Tenant leases from Landlord, the premises commonly known as 1201 Market Lane, Ravenport, IL 60999 (the \"Premises\"), located in Union Square West, containing approximately 22,500 rentable square feet."
+    },
+    "lease_type": {
+      "value": "NNN",
+      "cite": "L08_base \u00a71.3",
+      "confidence": 0.95,
+      "quote": "Section 1.3 Nature of Lease. This Lease is a triple net (NNN) lease, and Tenant shall pay its Proportionate Share of all Operating Expenses, Taxes and insurance costs in addition to Base Rent."
+    },
+    "commencement_date": {
+      "value": "2018-02-01",
+      "cite": "L08_base \u00a72.1",
+      "confidence": 0.95,
+      "quote": "Section 2.1 Term. The term of this Lease (the \"Term\") shall commence on February 1, 2018 (the \"Commencement Date\") and shall expire on January 31, 2028 (the \"Expiration Date\"), unless sooner terminated as provided in this Lease."
+    },
+    "expiration_date": {
+      "value": "2028-01-31",
+      "cite": "L08_base \u00a72.1",
+      "confidence": 0.95,
+      "quote": "Section 2.1 Term. The term of this Lease (the \"Term\") shall commence on February 1, 2018 (the \"Commencement Date\") and shall expire on January 31, 2028 (the \"Expiration Date\"), unless sooner terminated as provided in this Lease."
+    },
+    "base_rent_monthly": {
+      "value": "93750.0",
+      "cite": "L08_base \u00a73.1",
+      "confidence": 0.95,
+      "quote": "Section 3.1 Base Rent. Beginning on the Commencement Date, Tenant shall pay monthly base rent (\"Base Rent\") of $93,750.00 per month, in advance on the first day of each calendar month, subject to adjustment as provided in Article 4."
+    },
+    "rent_schedule_start": {
+      "value": "2018-02-01",
+      "cite": "L08_base \u00a73.1",
+      "confidence": 0.9,
+      "quote": "Section 3.1 Base Rent. Beginning on the Commencement Date, Tenant shall pay monthly base rent (\"Base Rent\") of $93,750.00 per month, in advance on the first day of each calendar month, subject to adjustment as provided in Article 4."
+    },
+    "escalation_type": {
+      "value": "fixed_step_psf",
+      "cite": "L08_base \u00a74.1",
+      "confidence": 0.95,
+      "quote": "Section 4.1 Scheduled Increases. On each anniversary of the Commencement Date during the Term, the annual Base Rent rate shall increase by one dollar ($1.00) per rentable square foot, and monthly Base Rent shall be adjusted accordingly."
+    },
+    "escalation_value": {
+      "value": "$1.00/SF",
+      "cite": "L08_base \u00a74.1",
+      "confidence": 0.95,
+      "quote": "Section 4.1 Scheduled Increases. On each anniversary of the Commencement Date during the Term, the annual Base Rent rate shall increase by one dollar ($1.00) per rentable square foot, and monthly Base Rent shall be adjusted accordingly."
+    },
+    "security_deposit": {
+      "value": "187500.0",
+      "cite": "L08_base \u00a73.3",
+      "confidence": 0.95,
+      "quote": "Section 3.3 Security Deposit. Upon execution of this Lease, Tenant shall deposit with Landlord the sum of $187,500.00 as a security deposit, to be held as security for Tenant's performance and returned within thirty days after the end of the Term, less any amounts properly applied."
+    },
+    "pro_rata_share_pct": {
+      "value": "15.0",
+      "cite": "L08_base \u00a75.1",
+      "confidence": 0.95,
+      "quote": "Section 5.1 Proportionate Share. Tenant's proportionate share (\"Proportionate Share\") of Operating Expenses, including common area maintenance (\"CAM\"), is 15.00%."
+    },
+    "cam_cap_pct": {
+      "value": "4.0",
+      "cite": "L08_base \u00a75.2",
+      "confidence": 0.92,
+      "quote": "Section 5.2 Controllable Expenses. Tenant's Proportionate Share of Controllable Operating Expenses shall not increase by more than four percent (4%) per year over the prior year, on a non-cumulative basis."
+    },
+    "renewal_options": {
+      "value": "2",
+      "cite": "L08_base \u00a77.1",
+      "confidence": 0.95,
+      "quote": "Section 7.1 Option to Extend. Provided no Event of Default then exists, Tenant shall have two (2) options to extend the Term for five (5) years each (each, an \"Extension Term\")."
+    },
+    "renewal_term_years": {
+      "value": "5",
+      "cite": "L08_base \u00a77.1",
+      "confidence": 0.95,
+      "quote": "Section 7.1 Option to Extend. Provided no Event of Default then exists, Tenant shall have two (2) options to extend the Term for five (5) years each (each, an \"Extension Term\")."
+    },
+    "renewal_notice_open": {
+      "value": "18 months",
+      "cite": "L08_base \u00a77.2",
+      "confidence": 0.9,
+      "quote": "Tenant shall exercise each option by written notice to Landlord given during the period commencing eighteen (18) months and ending twelve (12) months before the Expiration Date."
+    },
+    "renewal_notice_close": {
+      "value": "12 months",
+      "cite": "L08_base \u00a77.2",
+      "confidence": 0.9,
+      "quote": "Tenant shall exercise each option by written notice to Landlord given during the period commencing eighteen (18) months and ending twelve (12) months before the Expiration Date."
+    },
+    "renewal_rent_basis": {
+      "value": "greater of current rent and 95% FMV",
+      "cite": "L08_base \u00a77.3",
+      "confidence": 0.9,
+      "quote": "Section 7.3 Extension Rent. Base Rent for each Extension Term shall be the greater of (a) the Base Rent in effect immediately before the Extension Term and (b) ninety-five percent (95%) of the Fair Market Rent."
+    },
+    "termination_option_date": {
+      "value": "none",
+      "cite": "L08_base \u00a78.1",
+      "confidence": 0.95,
+      "quote": "Section 8.1 No Termination Option. Tenant shall have no right to terminate this Lease before the Expiration Date except as expressly provided in Articles 16 and 17."
+    },
+    "termination_notice_months": {
+      "value": "0",
+      "cite": "L08_base \u00a78.1",
+      "confidence": 0.95,
+      "quote": "Section 8.1 No Termination Option. Tenant shall have no right to terminate this Lease before the Expiration Date except as expressly provided in Articles 16 and 17."
+    },
+    "termination_fee": {
+      "value": "0.0",
+      "cite": "L08_base \u00a78.1",
+      "confidence": 0.95,
+      "quote": "Section 8.1 No Termination Option. Tenant shall have no right to terminate this Lease before the Expiration Date except as expressly provided in Articles 16 and 17."
+    },
+    "assignment_standard": {
+      "value": "landlord sole discretion",
+      "cite": "L08_base \u00a79.1",
+      "confidence": 0.92,
+      "quote": "Section 9.1 Consent Required. Tenant shall not assign this Lease or sublet all or any part of the Premises without Landlord's prior written consent, which consent may be granted or withheld in Landlord's sole discretion."
+    },
+    "co_tenancy": {
+      "value": "Northfield Department Store: 60% of Base Rent after 180 days dark",
+      "cite": "L08_base \u00a710.1",
+      "confidence": 0.8,
+      "quote": "Section 10.1 Anchor Co-Tenancy. If Northfield Department Store ceases to operate in the Union Square West for more than one hundred eighty (180) consecutive days, Tenant may pay sixty percent (60%) of Base Rent in lieu of Base Rent until Northfield Department Store or a replacement anchor reopens.",
+      "reviewed": true
+    },
+    "exclusive_use": {
+      "value": "none",
+      "cite": "L08_base \u00a76.2",
+      "confidence": 0.9,
+      "quote": "Section 6.2 Exclusive Use. Tenant shall have no exclusive use rights under this Lease."
+    }
+  },
+  "critical_dates": [
+    {
+      "type": "expiration",
+      "date": "2028-01-31",
+      "confirmed": true
+    },
+    {
+      "type": "renewal_window_open",
+      "date": "2026-07-31",
+      "confirmed": true
+    },
+    {
+      "type": "renewal_notice_deadline",
+      "date": "2027-01-31",
+      "confirmed": true
+    },
+    {
+      "type": "rent_escalation",
+      "date": "2027-02-01",
+      "new_monthly_rent": 110625.0,
+      "confirmed": true
+    }
+  ],
+  "amendment_changes": [
+    {
+      "field": "renewal_notice_open",
+      "from": "none",
+      "to": "18 months",
+      "by": "window parser (commencing X and ending Y)"
+    },
+    {
+      "field": "renewal_notice_close",
+      "from": "18 months",
+      "to": "12 months",
+      "by": "window parser (commencing X and ending Y)"
+    }
+  ]
+}

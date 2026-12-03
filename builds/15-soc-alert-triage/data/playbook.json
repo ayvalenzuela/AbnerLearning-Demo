@@ -1,0 +1,77 @@
+{
+  "T1110": [
+    {
+      "action": "block_ip",
+      "target": "src_ip",
+      "system": "firewall"
+    }
+  ],
+  "T1078": [
+    {
+      "action": "disable_account",
+      "target": "user",
+      "system": "identity provider"
+    },
+    {
+      "action": "revoke_sessions",
+      "target": "user",
+      "system": "identity provider"
+    }
+  ],
+  "T1136": [
+    {
+      "action": "disable_account",
+      "target": "details.new_account",
+      "system": "EDR"
+    }
+  ],
+  "T1114": [
+    {
+      "action": "remove_mail_rule",
+      "target": "details.rule_id",
+      "system": "M365"
+    }
+  ],
+  "T1059": [
+    {
+      "action": "isolate_host",
+      "target": "host",
+      "system": "EDR"
+    }
+  ],
+  "T1105": [
+    {
+      "action": "block_domain",
+      "target": "dest_domain",
+      "system": "DNS filter"
+    }
+  ],
+  "T1071": [
+    {
+      "action": "block_domain",
+      "target": "dest_domain",
+      "system": "DNS filter"
+    }
+  ],
+  "T1048": [
+    {
+      "action": "block_domain",
+      "target": "dest_domain",
+      "system": "DNS filter"
+    },
+    {
+      "action": "isolate_host",
+      "target": "host",
+      "system": "EDR"
+    }
+  ],
+  "T1053": [
+    {
+      "action": "isolate_host",
+      "target": "host",
+      "system": "EDR"
+    }
+  ],
+  "T1087": [],
+  "_rules": "Never isolate a shared or critical asset (VPN gateway, domain controller, tenant) from the playbook; escalate to the incident lead instead."
+}

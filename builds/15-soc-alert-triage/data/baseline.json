@@ -1,0 +1,15 @@
+{
+  "source": "assumption",
+  "note": "Planning estimates for a mid-size MSSP customer, not measured. Replace with the SOC's own numbers in discovery.",
+  "alerts_per_day": 1200,
+  "manual_triage_minutes_per_alert": 5,
+  "share_of_freed_hours_realised": 0.4,
+  "implementation_one_time_usd": 180000,
+  "review_minutes_per_enriched_alert": 2.5,
+  "analyst_loaded_cost_per_hour_usd": 78,
+  "current_mean_time_to_triage_min": 190,
+  "agent_seconds_per_turn": 9,
+  "analyst_pickup_minutes_for_escalations": 12,
+  "hosting_usd_per_month": 1200,
+  "pilot_weeks": 6
+}

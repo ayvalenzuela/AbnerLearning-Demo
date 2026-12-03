@@ -1,9 +1,9 @@
 # AI Build Portfolio — Abner Yegres Valenzuela
 
-Ten working AI builds across ten industries, each following the same method:
+Twenty working AI builds across twenty industries, each following the same method:
 **discover → map → choose the simplest pattern → architect → prototype → evaluate → prove.**
 
-Every build is runnable Python on synthetic data, and each one has a step-by-step trace, a case-study README, and a short screen recording.
+Every build is runnable Python on synthetic data, and each one has a step-by-step trace, a case-study README, and a short screen recording. Builds 11–20 go further: each has an eval of at least 30 labelled cases, one failure analysis and fix with before → after scores, a named human approval gate, a cost estimate at Opus 5.5 prices, and a one-page business case (`outputs/business_case.md`).
 
 | # | Industry | Build | Pattern | Video |
 |---|---|---|---|---|
@@ -17,6 +17,16 @@ Every build is runnable Python on synthetic data, and each one has a step-by-ste
 | 08 | Logistics | [Shipment exception agent](builds/08-shipment-exception-agent) | Event-driven agent | [mp4](site/videos/build-08.mp4) |
 | 09 | Insurance | [Claims intake and extraction](builds/09-claims-intake) | Vision + workflow | [mp4](site/videos/build-09.mp4) |
 | 10 | B2B sales | [Account research to proposal](builds/10-account-research-proposal) | Skill + MCP | [mp4](site/videos/build-10.mp4) |
+| 11 | Banking / financial crime | [AML alert investigation agent](builds/11-aml-alert-investigation) | Agent + tools + sign-off | [mp4](site/videos/build-11.mp4) |
+| 12 | Pharma / life sciences | [Adverse-event intake and triage](builds/12-adverse-event-intake) | Extraction + coding + clock | [mp4](site/videos/build-12.mp4) |
+| 13 | Energy / utilities | [Storm outage triage and dispatch](builds/13-storm-outage-dispatch) | Event-driven + optimization | [mp4](site/videos/build-13.mp4) |
+| 14 | Construction / AEC | [Submittal review against the spec](builds/14-submittal-spec-review) | RAG + citations | [mp4](site/videos/build-14.mp4) |
+| 15 | Cybersecurity | [SOC alert triage agent](builds/15-soc-alert-triage) | Agent + enrichment + approval | [mp4](site/videos/build-15.mp4) |
+| 16 | HR / talent | [Fair candidate screening](builds/16-fair-candidate-screening) | Rubric scoring + bias check | [mp4](site/videos/build-16.mp4) |
+| 17 | Hospitality | [Guest messaging concierge](builds/17-hotel-guest-concierge) | Multilingual agent + MCP | [mp4](site/videos/build-17.mp4) |
+| 18 | Commercial real estate | [Lease abstraction and critical dates](builds/18-lease-abstraction) | Long-doc extraction + citations | [mp4](site/videos/build-18.mp4) |
+| 19 | Government | [Permit completeness check](builds/19-permit-completeness-check) | Rules + AI + plain letters | [mp4](site/videos/build-19.mp4) |
+| 20 | Procurement | [Supplier bid evaluation panel](builds/20-supplier-bid-evaluation) | Multi-agent panel + judge | [mp4](site/videos/build-20.mp4) |
 
 ## Run any build
 ```bash

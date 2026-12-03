@@ -1,0 +1,198 @@
+{
+  "lease": "L07",
+  "fields": {
+    "tenant": {
+      "value": "Saffron Table Restaurant Group LLC",
+      "cite": "L07_base \u00a7Preamble",
+      "confidence": 0.95,
+      "quote": "SHOPPING CENTER LEASE\n\nBRIGHTWATER COMMONS\n\nTHIS SHOPPING CENTER LEASE (this \"Lease\") is made as of November 1, 2021 by and between Brightwater Retail Holdings LLC, a Delaware limited liability company (\"Landlord\"), and Saffron Table Restaurant Group LLC (\"Tenant\"). All names, entities and addresses"
+    },
+    "landlord": {
+      "value": "Brightwater Retail Holdings LLC",
+      "cite": "L07_base \u00a7Preamble",
+      "confidence": 0.95,
+      "quote": "SHOPPING CENTER LEASE\n\nBRIGHTWATER COMMONS\n\nTHIS SHOPPING CENTER LEASE (this \"Lease\") is made as of November 1, 2021 by and between Brightwater Retail Holdings LLC, a Delaware limited liability company (\"Landlord\"), and Saffron Table Restaurant Group LLC (\"Tenant\"). All names, entities and addresses"
+    },
+    "premises_address": {
+      "value": "Suite 112, 2210 Alder Creek Parkway, Fernhollow, OR 97999",
+      "cite": "L07_base \u00a71.1",
+      "confidence": 0.95,
+      "quote": "Section 1.1 Premises. Landlord leases to Tenant, and Tenant leases from Landlord, the premises commonly known as Suite 112, 2210 Alder Creek Parkway, Fernhollow, OR 97999 (the \"Premises\"), located in Brightwater Commons, containing approximately 3,900 rentable square feet."
+    },
+    "rentable_sf": {
+      "value": "3900",
+      "cite": "L07_base \u00a71.1",
+      "confidence": 0.95,
+      "quote": "Section 1.1 Premises. Landlord leases to Tenant, and Tenant leases from Landlord, the premises commonly known as Suite 112, 2210 Alder Creek Parkway, Fernhollow, OR 97999 (the \"Premises\"), located in Brightwater Commons, containing approximately 3,900 rentable square feet."
+    },
+    "lease_type": {
+      "value": "NNN",
+      "cite": "L07_base \u00a71.3",
+      "confidence": 0.95,
+      "quote": "Section 1.3 Nature of Lease. This Lease is a triple net (NNN) lease, and Tenant shall pay its Proportionate Share of all Operating Expenses, Taxes and insurance costs in addition to Base Rent."
+    },
+    "commencement_date": {
+      "value": "2021-11-01",
+      "cite": "L07_base \u00a72.1",
+      "confidence": 0.95,
+      "quote": "Section 2.1 Term. The term of this Lease (the \"Term\") shall commence on November 1, 2021 (the \"Commencement Date\") and shall expire on October 31, 2031 (the \"Expiration Date\"), unless sooner terminated as provided in this Lease."
+    },
+    "expiration_date": {
+      "value": "2031-10-31",
+      "cite": "L07_base \u00a72.1",
+      "confidence": 0.95,
+      "quote": "Section 2.1 Term. The term of this Lease (the \"Term\") shall commence on November 1, 2021 (the \"Commencement Date\") and shall expire on October 31, 2031 (the \"Expiration Date\"), unless sooner terminated as provided in this Lease."
+    },
+    "base_rent_monthly": {
+      "value": "12350.0",
+      "cite": "L07_base \u00a73.1",
+      "confidence": 0.95,
+      "quote": "Section 3.1 Base Rent. Beginning on the Commencement Date, Tenant shall pay monthly base rent (\"Base Rent\") of $12,350.00 per month, in advance on the first day of each calendar month, subject to adjustment as provided in Article 4."
+    },
+    "rent_schedule_start": {
+      "value": "2021-11-01",
+      "cite": "L07_base \u00a73.1",
+      "confidence": 0.9,
+      "quote": "Section 3.1 Base Rent. Beginning on the Commencement Date, Tenant shall pay monthly base rent (\"Base Rent\") of $12,350.00 per month, in advance on the first day of each calendar month, subject to adjustment as provided in Article 4."
+    },
+    "escalation_type": {
+      "value": "fixed_pct",
+      "cite": "L07_base \u00a74.1",
+      "confidence": 0.95,
+      "quote": "Section 4.1 Scheduled Increases. On each anniversary of the Commencement Date during the Term, Base Rent shall increase by three percent (3%) over the Base Rent in effect immediately before such anniversary."
+    },
+    "escalation_value": {
+      "value": "3%",
+      "cite": "L07_base \u00a74.1",
+      "confidence": 0.95,
+      "quote": "Section 4.1 Scheduled Increases. On each anniversary of the Commencement Date during the Term, Base Rent shall increase by three percent (3%) over the Base Rent in effect immediately before such anniversary."
+    },
+    "security_deposit": {
+      "value": "24700.0",
+      "cite": "L07_base \u00a73.3",
+      "confidence": 0.95,
+      "quote": "Section 3.3 Security Deposit. Upon execution of this Lease, Tenant shall deposit with Landlord the sum of $24,700.00 as a security deposit, to be held as security for Tenant's performance and returned within thirty days after the end of the Term, less any amounts properly applied."
+    },
+    "pro_rata_share_pct": {
+      "value": "8.7",
+      "cite": "L07_base \u00a75.1",
+      "confidence": 0.95,
+      "quote": "Section 5.1 Proportionate Share. Tenant's proportionate share (\"Proportionate Share\") of Operating Expenses, including common area maintenance (\"CAM\"), is 8.70%."
+    },
+    "cam_cap_pct": {
+      "value": "5.0",
+      "cite": "L07_base \u00a75.2",
+      "confidence": 0.92,
+      "quote": "Section 5.2 Controllable Expenses. Tenant's Proportionate Share of Controllable Operating Expenses shall not increase by more than five percent (5%) per year over the prior year, on a non-cumulative basis."
+    },
+    "renewal_options": {
+      "value": "2",
+      "cite": "L07_base \u00a77.1",
+      "confidence": 0.95,
+      "quote": "Section 7.1 Option to Extend. Provided no Event of Default then exists, Tenant shall have two (2) options to extend the Term for five (5) years each (each, an \"Extension Term\")."
+    },
+    "renewal_term_years": {
+      "value": "5",
+      "cite": "L07_base \u00a77.1",
+      "confidence": 0.95,
+      "quote": "Section 7.1 Option to Extend. Provided no Event of Default then exists, Tenant shall have two (2) options to extend the Term for five (5) years each (each, an \"Extension Term\")."
+    },
+    "renewal_notice_open": {
+      "value": "none",
+      "cite": "L07_base \u00a77.2",
+      "confidence": 0.9,
+      "quote": "Tenant shall exercise each option by written notice to Landlord given no later than twelve (12) months prior to the expiration of the then-current Term."
+    },
+    "renewal_notice_close": {
+      "value": "12 months",
+      "cite": "L07_base \u00a77.2",
+      "confidence": 0.9,
+      "quote": "Tenant shall exercise each option by written notice to Landlord given no later than twelve (12) months prior to the expiration of the then-current Term."
+    },
+    "renewal_rent_basis": {
+      "value": "100% FMV",
+      "cite": "L07_base \u00a77.3",
+      "confidence": 0.9,
+      "quote": "Section 7.3 Extension Rent. Base Rent for each Extension Term shall be the Fair Market Rent for the Premises, determined as provided in Section 7.4."
+    },
+    "termination_option_date": {
+      "value": "none",
+      "cite": "L07_base \u00a78.1",
+      "confidence": 0.95,
+      "quote": "Section 8.1 No Termination Option. Tenant shall have no right to terminate this Lease before the Expiration Date except as expressly provided in Articles 16 and 17."
+    },
+    "termination_notice_months": {
+      "value": "0",
+      "cite": "L07_base \u00a78.1",
+      "confidence": 0.95,
+      "quote": "Section 8.1 No Termination Option. Tenant shall have no right to terminate this Lease before the Expiration Date except as expressly provided in Articles 16 and 17."
+    },
+    "termination_fee": {
+      "value": "0.0",
+      "cite": "L07_base \u00a78.1",
+      "confidence": 0.95,
+      "quote": "Section 8.1 No Termination Option. Tenant shall have no right to terminate this Lease before the Expiration Date except as expressly provided in Articles 16 and 17."
+    },
+    "assignment_standard": {
+      "value": "consent not unreasonably withheld",
+      "cite": "L07_base \u00a79.1",
+      "confidence": 0.92,
+      "quote": "Section 9.1 Consent Required. Tenant shall not assign this Lease or sublet all or any part of the Premises without Landlord's prior written consent, which consent shall not be unreasonably withheld, conditioned or delayed."
+    },
+    "co_tenancy": {
+      "value": "none",
+      "cite": "L07_amendment_1 \u00a71",
+      "confidence": 0.9,
+      "quote": "Section 1. Co-Tenancy. Article 10 of the Lease is deleted in its entirety, and Tenant shall have no co-tenancy rights.",
+      "changed_by_amendment": true,
+      "reviewed": true
+    },
+    "exclusive_use": {
+      "value": "Indian cuisine and South Asian bakery items",
+      "cite": "L07_amendment_1 \u00a72",
+      "confidence": 0.88,
+      "quote": "Section 2. Exclusive Use. Section 6.2 of the Lease is amended by adding \"South Asian bakery items\" to the exclusive use described in that Section.",
+      "changed_by_amendment": true,
+      "corrected_by": "paralegal",
+      "reviewed": true
+    }
+  },
+  "critical_dates": [
+    {
+      "type": "expiration",
+      "date": "2031-10-31",
+      "confirmed": true
+    },
+    {
+      "type": "renewal_notice_deadline",
+      "date": "2030-10-31",
+      "confirmed": true
+    },
+    {
+      "type": "rent_escalation",
+      "date": "2027-11-01",
+      "new_monthly_rent": 14746.55,
+      "confirmed": true
+    },
+    {
+      "type": "rent_escalation",
+      "date": "2028-11-01",
+      "new_monthly_rent": 15188.94,
+      "confirmed": true
+    }
+  ],
+  "amendment_changes": [
+    {
+      "field": "co_tenancy",
+      "from": "Harvest Basket Market: 50% of Base Rent after 120 days dark",
+      "to": "none",
+      "by": "L07_amendment_1 \u00a71"
+    },
+    {
+      "field": "exclusive_use",
+      "from": "Indian cuisine",
+      "to": "South Asian bakery items",
+      "by": "L07_amendment_1 \u00a72"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "permit_types": {
+    "residential_addition": {
+      "label": "Residential addition",
+      "required_fields": [
+        "applicant_name",
+        "applicant_phone",
+        "site_address",
+        "parcel_number",
+        "zone",
+        "valuation_usd",
+        "project_description",
+        "fee_paid_usd",
+        "added_sq_ft",
+        "stories",
+        "proposed_setbacks_ft"
+      ],
+      "requirements": [
+        "RF-FIELDS",
+        "RF-FEE",
+        "RF-LICENSE",
+        "RF-SETBACK",
+        "SP-SETBACKS",
+        "SC-STAMP"
+      ],
+      "license_classes": [
+        "B"
+      ],
+      "owner_builder_allowed": true,
+      "setbacks_apply": true
+    },
+    "deck": {
+      "label": "Deck",
+      "required_fields": [
+        "applicant_name",
+        "applicant_phone",
+        "site_address",
+        "parcel_number",
+        "zone",
+        "valuation_usd",
+        "project_description",
+        "fee_paid_usd",
+        "deck_area_sq_ft",
+        "deck_height_in",
+        "proposed_setbacks_ft"
+      ],
+      "requirements": [
+        "RF-FIELDS",
+        "RF-FEE",
+        "RF-LICENSE",
+        "RF-SETBACK",
+        "SP-SETBACKS",
+        "DK-FOOTING"
+      ],
+      "license_classes": [
+        "B"
+      ],
+      "owner_builder_allowed": true,
+      "setbacks_apply": true,
+      "rear_min_override_ft": 10
+    },
+    "commercial_ti": {
+      "label": "Commercial tenant improvement",
+      "required_fields": [
+        "applicant_name",
+        "applicant_phone",
+        "site_address",
+        "parcel_number",
+        "zone",
+        "valuation_usd",
+        "project_description",
+        "fee_paid_usd",
+        "tenant_name",
+        "suite",
+        "occupancy_group",
+        "area_sq_ft"
+      ],
+      "requirements": [
+        "RF-FIELDS",
+        "RF-FEE",
+        "RF-LICENSE",
+        "TI-OWNER",
+        "TI-EGRESS",
+        "TI-ACCESS",
+        "SC-STAMP"
+      ],
+      "conditional": {
+        "SC-STAMP": "structural_changes"
+      },
+      "license_classes": [
+        "B"
+      ],
+      "owner_builder_allowed": false,
+      "setbacks_apply": false
+    },
+    "solar": {
+      "label": "Rooftop solar",
+      "required_fields": [
+        "applicant_name",
+        "applicant_phone",
+        "site_address",
+        "parcel_number",
+        "zone",
+        "valuation_usd",
+        "project_description",
+        "fee_paid_usd",
+        "system_kw",
+        "panel_count",
+        "roof_type",
+        "inverter_model"
+      ],
+      "requirements": [
+        "RF-FIELDS",
+        "RF-FEE",
+        "RF-LICENSE",
+        "SO-FIRE",
+        "SO-ROOF",
+        "SO-SLD"
+      ],
+      "license_classes": [
+        "C-10",
+        "C-46"
+      ],
+      "owner_builder_allowed": false,
+      "setbacks_apply": false
+    }
+  },
+  "requirements": {
+    "RF-FIELDS": {
+      "kind": "rule",
+      "section": "CBMC 14.02.010",
+      "text": "All required form fields completed",
+      "plain": "Some boxes on your form are blank.",
+      "why": "The permit center is required to have complete applicant and project information on file before plan review can be initiated."
+    },
+    "RF-FEE": {
+      "kind": "rule",
+      "section": "CBMC 3.30.010",
+      "text": "Fee paid matches the fee for the stated valuation",
+      "plain": "The fee you paid does not match the fee for your project.",
+      "why": "Permit fees are calculated according to the adopted fee schedule based upon the declared valuation of the proposed construction."
+    },
+    "RF-LICENSE": {
+      "kind": "rule",
+      "section": "CBMC 14.02.040",
+      "text": "Licensed contractor of the right class, or signed owner-builder affidavit where allowed",
+      "plain": "We could not confirm who is allowed to do the work.",
+      "why": "Construction activities must be performed by appropriately licensed contractors except where owner-builder exemptions are specifically authorized."
+    },
+    "RF-SETBACK": {
+      "kind": "rule",
+      "section": "CBMC 17.20.040",
+      "text": "Proposed setbacks meet the zone minimums",
+      "plain": "Your plans put the new work too close to a property line.",
+      "why": "Minimum yard dimensions established for each residential zoning district must be maintained by all additions and accessory structures."
+    },
+    "SP-SETBACKS": {
+      "kind": "judgment",
+      "section": "CBMC 14.04.030(B)",
+      "attachment": "site_plan",
+      "text": "Site plan shows dimensioned setbacks to all property lines",
+      "plain": "Your site plan must show how far the new work is from every property line: front, back and both sides.",
+      "why": "Dimensioned setbacks permit the plan reviewer to verify compliance with the minimum yard requirements of the applicable zoning district."
+    },
+    "SC-STAMP": {
+      "kind": "judgment",
+      "section": "CBMC 14.04.040(A)",
+      "attachment": "structural_calcs",
+      "text": "Structural calculations stamped and signed by a licensed engineer",
+      "plain": "Your structural calculations need the stamp and signature of a licensed engineer.",
+      "why": "Engineering documentation must bear the professional seal of the responsible licensed engineer to be considered for structural review."
+    },
+    "DK-FOOTING": {
+      "kind": "judgment",
+      "section": "CBMC 14.06.020",
+      "attachment": "framing_plan",
+      "text": "Framing plan shows footing size and depth, and the ledger attachment (or free-standing)",
+      "plain": "Your deck plan must show the size and depth of the footings and how the deck is fixed to the house.",
+      "why": "Foundation and ledger connection details are essential for the evaluation of structural adequacy and lateral stability."
+    },
+    "TI-OWNER": {
+      "kind": "judgment",
+      "section": "CBMC 14.08.020",
+      "attachment": "owner_letter",
+      "text": "Letter from the property owner authorizing the work",
+      "plain": "We need a signed letter from the building owner that says you may do this work.",
+      "why": "Written authorization from the property owner is necessary to establish the legitimacy of the proposed alterations."
+    },
+    "TI-EGRESS": {
+      "kind": "judgment",
+      "section": "CBMC 14.08.030",
+      "attachment": "floor_plan",
+      "text": "Floor plan shows exits and the exit path from every room",
+      "plain": "Your floor plan must show every exit and the way out from each room.",
+      "why": "Means of egress documentation is necessary to determine conformance with occupant safety provisions."
+    },
+    "TI-ACCESS": {
+      "kind": "judgment",
+      "section": "CBMC 14.08.050",
+      "attachment": "accessibility_statement",
+      "text": "Accessibility statement describes the accessible route from parking and the accessible restroom",
+      "plain": "Tell us how a person using a wheelchair gets from parking to the door, and about the restroom they can use.",
+      "why": "Accessibility documentation demonstrates compliance with applicable disability access regulations."
+    },
+    "SO-FIRE": {
+      "kind": "judgment",
+      "section": "CBMC 14.10.030",
+      "attachment": "roof_plan",
+      "text": "Roof plan shows 36-inch fire access pathways from the ridge and edges",
+      "plain": "Your roof plan must show clear paths at least 36 inches wide at the ridge and the roof edges, so firefighters can walk on the roof.",
+      "why": "Firefighter access pathways are required to facilitate emergency ventilation operations."
+    },
+    "SO-ROOF": {
+      "kind": "judgment",
+      "section": "CBMC 14.10.040",
+      "attachment": "structural_letter",
+      "text": "Structural letter, stamped by a licensed engineer, confirms the roof carries the panel load",
+      "plain": "We need a letter from a licensed engineer, with their stamp, that says your roof can hold the panels.",
+      "why": "Verification of structural capacity is necessary to ensure the existing roof framing can accommodate additional dead loads."
+    },
+    "SO-SLD": {
+      "kind": "judgment",
+      "section": "CBMC 14.10.050",
+      "attachment": "single_line_diagram",
+      "text": "Single-line diagram shows the inverter, AC disconnect and point of connection",
+      "plain": "Your wiring diagram must show the inverter, the shut-off switch and where the system connects to your panel.",
+      "why": "Electrical documentation enables verification of interconnection safety and utility coordination requirements."
+    }
+  },
+  "zones": {
+    "R-1": {
+      "front": 20,
+      "side": 5,
+      "rear": 20
+    },
+    "R-2": {
+      "front": 15,
+      "side": 5,
+      "rear": 15
+    },
+    "R-3": {
+      "front": 10,
+      "side": 4,
+      "rear": 10
+    }
+  },
+  "fees": {
+    "residential_addition": {
+      "base": 250.0,
+      "per_1000": 9.5
+    },
+    "deck": {
+      "base": 120.0,
+      "per_1000": 7.0
+    },
+    "commercial_ti": {
+      "base": 400.0,
+      "per_1000": 11.0
+    },
+    "solar": {
+      "flat": 350.0
+    }
+  },
+  "field_labels": {
+    "applicant_name": "applicant name",
+    "applicant_phone": "phone number",
+    "site_address": "site address",
+    "parcel_number": "parcel number",
+    "zone": "zoning district",
+    "valuation_usd": "project value",
+    "project_description": "project description",
+    "fee_paid_usd": "fee paid",
+    "added_sq_ft": "added floor area",
+    "stories": "number of stories",
+    "proposed_setbacks_ft": "setback distances",
+    "deck_area_sq_ft": "deck area",
+    "deck_height_in": "deck height",
+    "tenant_name": "tenant name",
+    "suite": "suite number",
+    "occupancy_group": "occupancy type",
+    "area_sq_ft": "floor area",
+    "system_kw": "system size",
+    "panel_count": "number of panels",
+    "roof_type": "roof type",
+    "inverter_model": "inverter model"
+  }
+}

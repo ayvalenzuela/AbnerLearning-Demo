@@ -1,0 +1,21 @@
+{
+  "by": "Hiring manager, Data Platform (synthetic)",
+  "edits": {
+    "M2": {
+      "require": "all",
+      "note": "Both Python and SQL, not either"
+    },
+    "N3": {
+      "keywords_add": [
+        "freshness checks"
+      ]
+    },
+    "N4": {
+      "keywords_add": [
+        "coached"
+      ]
+    }
+  },
+  "pass_mark": 13,
+  "note": "Must-haves are 3 points each, nice-to-haves 2 each (max 17). Advance = all must-haves and 13+."
+}

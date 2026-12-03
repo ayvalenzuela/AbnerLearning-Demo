@@ -1,0 +1,18 @@
+{
+  "source": "assumption",
+  "note": "Planning estimates for a mid-size fictional permit office. Not measured. Replace with the city's own numbers in a pilot.",
+  "applications_per_month": 180,
+  "staff_hours_per_completeness_check": 1.5,
+  "staff_hours_per_check_with_tool": 0.5,
+  "staff_hours_per_letter_today": 0.75,
+  "reviewer_minutes_to_approve_letter": 10,
+  "review_rounds_today": 2.2,
+  "review_rounds_with_tool": 1.5,
+  "days_per_round_today": 10,
+  "days_per_round_with_tool": 7,
+  "first_time_complete_rate_today": 0.29,
+  "loaded_staff_cost_per_hour_usd": 68,
+  "hosting_usd_per_month": 1500,
+  "one_time_build_usd": 180000,
+  "build_note": "one-time cost covers integration with the permit system, reviewer queue, testing and staff training"
+}

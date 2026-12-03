@@ -1,0 +1,558 @@
+[
+  {
+    "alert_id": "ALR-1009",
+    "ts": "2026-11-26T11:04:00Z",
+    "source": "SIEM",
+    "rule": "brute_force",
+    "host": "MKT-WS-14",
+    "user": "svc_reporting",
+    "src_ip": "10.30.8.14",
+    "dest_domain": null,
+    "details": {
+      "failures": 4,
+      "window_min": 4
+    }
+  },
+  {
+    "alert_id": "ALR-1014",
+    "ts": "2026-11-30T02:00:00Z",
+    "source": "SIEM",
+    "rule": "brute_force",
+    "host": "APP-07",
+    "user": "multiple",
+    "src_ip": "10.20.0.5",
+    "dest_domain": null,
+    "details": {
+      "failures": 310,
+      "window_min": 30
+    }
+  },
+  {
+    "alert_id": "ALR-1015",
+    "ts": "2026-11-30T02:10:00Z",
+    "source": "SIEM",
+    "rule": "port_scan",
+    "host": "SCAN-01",
+    "user": null,
+    "src_ip": "10.20.0.5",
+    "dest_domain": null,
+    "details": {
+      "ports": 1024
+    }
+  },
+  {
+    "alert_id": "ALR-1010",
+    "ts": "2026-11-30T10:12:00Z",
+    "source": "EDR",
+    "rule": "account_discovery",
+    "host": "MKT-WS-14",
+    "user": "svc_reporting",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "queries": 6,
+      "target": "Domain Admins"
+    }
+  },
+  {
+    "alert_id": "ALR-1004",
+    "ts": "2026-11-30T14:40:00Z",
+    "source": "SIEM",
+    "rule": "impossible_travel",
+    "host": "M365-TENANT",
+    "user": "t.walsh",
+    "src_ip": "198.51.100.77",
+    "dest_domain": null,
+    "details": {
+      "from_geo": "Chicago, US",
+      "to_geo": "Amsterdam, NL",
+      "km": 6600,
+      "minutes": 38
+    }
+  },
+  {
+    "alert_id": "ALR-1005",
+    "ts": "2026-11-30T14:52:00Z",
+    "source": "SIEM",
+    "rule": "mail_forwarding_rule",
+    "host": "M365-TENANT",
+    "user": "t.walsh",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "rule_id": "MR-88213",
+      "forward_to": "archive.tw@freemail.example"
+    }
+  },
+  {
+    "alert_id": "ALR-1018",
+    "ts": "2026-11-30T15:35:00Z",
+    "source": "SIEM",
+    "rule": "impossible_travel",
+    "host": "MKT-LT-08",
+    "user": "k.ivanova",
+    "src_ip": "192.0.2.10",
+    "dest_domain": null,
+    "details": {
+      "from_geo": "Denver, US",
+      "to_geo": "Frankfurt, DE",
+      "km": 8200,
+      "minutes": 25
+    }
+  },
+  {
+    "alert_id": "ALR-1019",
+    "ts": "2026-11-30T16:20:00Z",
+    "source": "SIEM",
+    "rule": "impossible_travel",
+    "host": "SLS-LT-11",
+    "user": "p.nakamura",
+    "src_ip": "192.0.2.10",
+    "dest_domain": null,
+    "details": {
+      "from_geo": "Austin, US",
+      "to_geo": "Frankfurt, DE",
+      "km": 8500,
+      "minutes": 40
+    }
+  },
+  {
+    "alert_id": "ALR-1011",
+    "ts": "2026-11-30T22:30:00Z",
+    "source": "SIEM",
+    "rule": "dns_txt_queries",
+    "host": "MKT-WS-14",
+    "user": "svc_reporting",
+    "src_ip": null,
+    "dest_domain": "telemetry-metrics.example",
+    "details": {
+      "queries": 35
+    }
+  },
+  {
+    "alert_id": "ALR-1016",
+    "ts": "2026-12-01T01:00:00Z",
+    "source": "SIEM",
+    "rule": "large_upload",
+    "host": "BKP-01",
+    "user": "svc_backup",
+    "src_ip": null,
+    "dest_domain": "backup.vaultline.example",
+    "details": {
+      "mb": 225000
+    }
+  },
+  {
+    "alert_id": "ALR-1001",
+    "ts": "2026-12-01T03:22:00Z",
+    "source": "SIEM",
+    "rule": "brute_force",
+    "host": "VPN-GW-01",
+    "user": "j.morales",
+    "src_ip": "203.0.113.45",
+    "dest_domain": null,
+    "details": {
+      "failures": 48,
+      "window_min": 15
+    }
+  },
+  {
+    "alert_id": "ALR-1002",
+    "ts": "2026-12-01T03:27:40Z",
+    "source": "SIEM",
+    "rule": "login_after_failures",
+    "host": "VPN-GW-01",
+    "user": "j.morales",
+    "src_ip": "203.0.113.45",
+    "dest_domain": null,
+    "details": {
+      "prior_failures": 48
+    }
+  },
+  {
+    "alert_id": "ALR-1003",
+    "ts": "2026-12-01T03:41:12Z",
+    "source": "EDR",
+    "rule": "new_admin_account",
+    "host": "FIN-WS-03",
+    "user": "j.morales",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "new_account": "svc_update",
+      "ticket": null
+    }
+  },
+  {
+    "alert_id": "ALR-1029",
+    "ts": "2026-12-01T05:12:00Z",
+    "source": "SIEM",
+    "rule": "inbound_blocked",
+    "host": "FW-EDGE",
+    "user": null,
+    "src_ip": "203.0.113.200",
+    "dest_domain": null,
+    "details": {
+      "blocked": true,
+      "port": 3389
+    }
+  },
+  {
+    "alert_id": "ALR-1012",
+    "ts": "2026-12-01T09:05:00Z",
+    "source": "EDR",
+    "rule": "scheduled_task",
+    "host": "MKT-WS-14",
+    "user": "svc_reporting",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "task": "AdobeUpdateCheck",
+      "ticket": null,
+      "pid": 7720
+    }
+  },
+  {
+    "alert_id": "ALR-1022",
+    "ts": "2026-12-01T10:15:00Z",
+    "source": "EDR",
+    "rule": "encoded_powershell",
+    "host": "ENG-LT-05",
+    "user": "l.brandt",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "pid": 5120,
+      "cmd": "powershell.exe -EncodedCommand JABlAG4AdgA6AEIAVQBJAEwARAA..."
+    }
+  },
+  {
+    "alert_id": "ALR-1023",
+    "ts": "2026-12-01T11:00:00Z",
+    "source": "SIEM",
+    "rule": "large_upload",
+    "host": "ENG-LT-05",
+    "user": "l.brandt",
+    "src_ip": null,
+    "dest_domain": "pkg.devmirror.example",
+    "details": {
+      "mb": 900
+    }
+  },
+  {
+    "alert_id": "ALR-1030",
+    "ts": "2026-12-01T14:00:00Z",
+    "source": "EDR",
+    "rule": "pua_quarantined",
+    "host": "KIOSK-03",
+    "user": null,
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "file": "toolbar_setup.exe",
+      "action": "quarantined"
+    }
+  },
+  {
+    "alert_id": "ALR-1017",
+    "ts": "2026-12-01T15:00:00Z",
+    "source": "EDR",
+    "rule": "scheduled_task",
+    "host": "FS-02",
+    "user": "r.okafor",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "task": "WeeklyDiskCleanup",
+      "ticket": "CHG-4471",
+      "pid": 2210
+    }
+  },
+  {
+    "alert_id": "ALR-1024",
+    "ts": "2026-12-01T15:06:00Z",
+    "source": "SIEM",
+    "rule": "brute_force",
+    "host": "SLS-LT-11",
+    "user": "p.nakamura",
+    "src_ip": "10.30.4.11",
+    "dest_domain": null,
+    "details": {
+      "failures": 6,
+      "window_min": 6
+    }
+  },
+  {
+    "alert_id": "ALR-1025",
+    "ts": "2026-12-01T15:07:00Z",
+    "source": "SIEM",
+    "rule": "login_after_failures",
+    "host": "SLS-LT-11",
+    "user": "p.nakamura",
+    "src_ip": "10.30.4.11",
+    "dest_domain": null,
+    "details": {
+      "prior_failures": 6
+    }
+  },
+  {
+    "alert_id": "ALR-1038",
+    "ts": "2026-12-01T15:56:00Z",
+    "source": "EDR",
+    "rule": "pua_quarantined",
+    "host": "MKT-LT-08",
+    "user": "k.ivanova",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "file": "font_pack_installer.exe",
+      "action": "quarantined"
+    }
+  },
+  {
+    "alert_id": "ALR-1006",
+    "ts": "2026-12-01T16:05:00Z",
+    "source": "EDR",
+    "rule": "encoded_powershell",
+    "host": "HR-WS-02",
+    "user": "a.chen",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "pid": 4412,
+      "cmd": "powershell.exe -nop -w hidden -EncodedCommand SQBFAFgAIAAoAE4A..."
+    }
+  },
+  {
+    "alert_id": "ALR-1007",
+    "ts": "2026-12-01T16:06:30Z",
+    "source": "EDR",
+    "rule": "suspicious_download",
+    "host": "HR-WS-02",
+    "user": "a.chen",
+    "src_ip": null,
+    "dest_domain": "cdn-updates-sync.example",
+    "details": {
+      "pid": 4412,
+      "file": "upd.dll"
+    }
+  },
+  {
+    "alert_id": "ALR-1032",
+    "ts": "2026-12-01T16:14:00Z",
+    "source": "EDR",
+    "rule": "pua_quarantined",
+    "host": "HR-LT-09",
+    "user": "s.patel",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "file": "coupon_helper.msi",
+      "action": "quarantined"
+    }
+  },
+  {
+    "alert_id": "ALR-1021",
+    "ts": "2026-12-01T17:10:00Z",
+    "source": "EDR",
+    "rule": "new_admin_account",
+    "host": "ENG-LT-05",
+    "user": "m.diaz",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "new_account": "tmp_admin_lb",
+      "ticket": "REQ-2290"
+    }
+  },
+  {
+    "alert_id": "ALR-1040",
+    "ts": "2026-12-01T17:10:00Z",
+    "source": "SIEM",
+    "rule": "inbound_blocked",
+    "host": "FW-EDGE",
+    "user": null,
+    "src_ip": "203.0.113.200",
+    "dest_domain": null,
+    "details": {
+      "blocked": true,
+      "port": 1433
+    }
+  },
+  {
+    "alert_id": "ALR-1008",
+    "ts": "2026-12-01T17:30:00Z",
+    "source": "SIEM",
+    "rule": "large_upload",
+    "host": "HR-WS-02",
+    "user": "a.chen",
+    "src_ip": null,
+    "dest_domain": "cdn-updates-sync.example",
+    "details": {
+      "mb": 1840
+    }
+  },
+  {
+    "alert_id": "ALR-1034",
+    "ts": "2026-12-01T18:28:00Z",
+    "source": "EDR",
+    "rule": "usb_mass_storage",
+    "host": "SLS-LT-20",
+    "user": null,
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "device": "corp-issued encrypted USB",
+      "corp_issued": true
+    }
+  },
+  {
+    "alert_id": "ALR-1020",
+    "ts": "2026-12-01T18:30:00Z",
+    "source": "EDR",
+    "rule": "encoded_powershell",
+    "host": "APP-07",
+    "user": "r.okafor",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "pid": 3301,
+      "cmd": "powershell.exe -EncodedCommand JABzAGMAYwBtAA..."
+    }
+  },
+  {
+    "alert_id": "ALR-1026",
+    "ts": "2026-12-01T19:40:00Z",
+    "source": "SIEM",
+    "rule": "dns_newly_registered",
+    "host": "SLS-LT-11",
+    "user": "p.nakamura",
+    "src_ip": null,
+    "dest_domain": "promo-deals-24.example",
+    "details": {
+      "queries": 1
+    }
+  },
+  {
+    "alert_id": "ALR-1027",
+    "ts": "2026-12-01T20:00:00Z",
+    "source": "EDR",
+    "rule": "new_service",
+    "host": "DC-01",
+    "user": "r.okafor",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "service": "CorvMonAgent",
+      "ticket": "CHG-4480"
+    }
+  },
+  {
+    "alert_id": "ALR-1036",
+    "ts": "2026-12-01T20:42:00Z",
+    "source": "SIEM",
+    "rule": "inbound_blocked",
+    "host": "FW-EDGE",
+    "user": null,
+    "src_ip": "203.0.113.200",
+    "dest_domain": null,
+    "details": {
+      "blocked": true,
+      "port": 445
+    }
+  },
+  {
+    "alert_id": "ALR-1013",
+    "ts": "2026-12-01T21:50:00Z",
+    "source": "SIEM",
+    "rule": "large_upload",
+    "host": "MKT-WS-14",
+    "user": "svc_reporting",
+    "src_ip": null,
+    "dest_domain": "telemetry-metrics.example",
+    "details": {
+      "mb": 45
+    }
+  },
+  {
+    "alert_id": "ALR-1028",
+    "ts": "2026-12-02T07:55:00Z",
+    "source": "SIEM",
+    "rule": "off_hours_admin_login",
+    "host": "VPN-GW-01",
+    "user": "r.okafor",
+    "src_ip": "192.0.2.10",
+    "dest_domain": null,
+    "details": {}
+  },
+  {
+    "alert_id": "ALR-1037",
+    "ts": "2026-12-02T14:49:00Z",
+    "source": "EDR",
+    "rule": "brute_force",
+    "host": "HR-LT-09",
+    "user": "s.patel",
+    "src_ip": "10.30.6.27",
+    "dest_domain": null,
+    "details": {
+      "failures": 5,
+      "window_min": 3
+    }
+  },
+  {
+    "alert_id": "ALR-1031",
+    "ts": "2026-12-02T15:07:00Z",
+    "source": "EDR",
+    "rule": "pua_quarantined",
+    "host": "OPS-LT-31",
+    "user": "d.reyes",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "file": "pdf_converter_free.exe",
+      "action": "quarantined"
+    }
+  },
+  {
+    "alert_id": "ALR-1039",
+    "ts": "2026-12-02T16:03:00Z",
+    "source": "EDR",
+    "rule": "usb_mass_storage",
+    "host": "HR-LT-09",
+    "user": "s.patel",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "device": "corp-issued encrypted USB",
+      "corp_issued": true
+    }
+  },
+  {
+    "alert_id": "ALR-1033",
+    "ts": "2026-12-02T17:21:00Z",
+    "source": "EDR",
+    "rule": "usb_mass_storage",
+    "host": "OPS-LT-31",
+    "user": "d.reyes",
+    "src_ip": null,
+    "dest_domain": null,
+    "details": {
+      "device": "corp-issued encrypted USB",
+      "corp_issued": true
+    }
+  },
+  {
+    "alert_id": "ALR-1035",
+    "ts": "2026-12-02T19:35:00Z",
+    "source": "SIEM",
+    "rule": "inbound_blocked",
+    "host": "FW-EDGE",
+    "user": null,
+    "src_ip": "203.0.113.200",
+    "dest_domain": null,
+    "details": {
+      "blocked": true,
+      "port": 22
+    }
+  }
+]

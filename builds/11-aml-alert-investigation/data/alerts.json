@@ -1,0 +1,362 @@
+[
+  {
+    "alert_id": "AL-2001",
+    "customer_id": "C17",
+    "account_id": "C17-OPR",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-10-05",
+    "created_at": "2026-10-06",
+    "summary": "Cash deposit of $9,850"
+  },
+  {
+    "alert_id": "AL-2002",
+    "customer_id": "C02",
+    "account_id": "C02-CHK",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-10-17",
+    "created_at": "2026-10-18",
+    "summary": "3 cash deposits just under $10,000"
+  },
+  {
+    "alert_id": "AL-2003",
+    "customer_id": "C19",
+    "account_id": "C19-CHK",
+    "rule": "high_risk_geography",
+    "triggered_on": "2026-10-20",
+    "created_at": "2026-10-21",
+    "summary": "Wire to Marenland"
+  },
+  {
+    "alert_id": "AL-2004",
+    "customer_id": "C18",
+    "account_id": "C18-OPR",
+    "rule": "high_risk_geography",
+    "triggered_on": "2026-10-20",
+    "created_at": "2026-10-21",
+    "summary": "Wire to Marenland"
+  },
+  {
+    "alert_id": "AL-2005",
+    "customer_id": "C17",
+    "account_id": "C17-OPR",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-02",
+    "created_at": "2026-11-03",
+    "summary": "Cash deposit of $9,700"
+  },
+  {
+    "alert_id": "AL-2006",
+    "customer_id": "C22",
+    "account_id": "C22-CHK",
+    "rule": "rapid_movement",
+    "triggered_on": "2026-11-04",
+    "created_at": "2026-11-05",
+    "summary": "$18,000 in, $17,500 out next day"
+  },
+  {
+    "alert_id": "AL-2007",
+    "customer_id": "C15",
+    "account_id": "C15-CHK",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-05",
+    "created_at": "2026-11-06",
+    "summary": "Inbound transfers up 65%"
+  },
+  {
+    "alert_id": "AL-2008",
+    "customer_id": "C25",
+    "account_id": "C25-OPR",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-05",
+    "created_at": "2026-11-06",
+    "summary": "Inbound 3x profile"
+  },
+  {
+    "alert_id": "AL-2009",
+    "customer_id": "C27",
+    "account_id": "C27-CHK",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-09",
+    "created_at": "2026-11-10",
+    "summary": "Cash deposit of $9,000"
+  },
+  {
+    "alert_id": "AL-2010",
+    "customer_id": "C09",
+    "account_id": "C09-CHK",
+    "rule": "high_risk_geography",
+    "triggered_on": "2026-11-12",
+    "created_at": "2026-11-12",
+    "summary": "Wire to Veloria"
+  },
+  {
+    "alert_id": "AL-2011",
+    "customer_id": "C15",
+    "account_id": "C15-CHK",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-11",
+    "created_at": "2026-11-12",
+    "summary": "Inbound transfers up 65%"
+  },
+  {
+    "alert_id": "AL-2012",
+    "customer_id": "C03",
+    "account_id": "C03-CHK",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-12",
+    "created_at": "2026-11-13",
+    "summary": "2 cash deposits just under $10,000"
+  },
+  {
+    "alert_id": "AL-2013",
+    "customer_id": "C04",
+    "account_id": "C04-CHK",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-12",
+    "created_at": "2026-11-13",
+    "summary": "2 cash deposits just under $10,000"
+  },
+  {
+    "alert_id": "AL-2014",
+    "customer_id": "C05",
+    "account_id": "C05-CHK",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-12",
+    "created_at": "2026-11-13",
+    "summary": "2 cash deposits just under $10,000"
+  },
+  {
+    "alert_id": "AL-2015",
+    "customer_id": "C23",
+    "account_id": "C23-CHK",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-12",
+    "created_at": "2026-11-13",
+    "summary": "Inbound 3x profile"
+  },
+  {
+    "alert_id": "AL-2016",
+    "customer_id": "C14",
+    "account_id": "C14-OPR",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-13",
+    "created_at": "2026-11-14",
+    "summary": "Outbound ACH volume 2x"
+  },
+  {
+    "alert_id": "AL-2017",
+    "customer_id": "C06",
+    "account_id": "C06-OPR",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-13",
+    "created_at": "2026-11-14",
+    "summary": "2 cash deposits just under $10,000"
+  },
+  {
+    "alert_id": "AL-2018",
+    "customer_id": "C01",
+    "account_id": "C01-CHK",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-14",
+    "created_at": "2026-11-15",
+    "summary": "5 cash deposits between $9,400 and $9,900 in 12 days"
+  },
+  {
+    "alert_id": "AL-2019",
+    "customer_id": "C26",
+    "account_id": "C26-CHK",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-14",
+    "created_at": "2026-11-15",
+    "summary": "Wire in and car purchase"
+  },
+  {
+    "alert_id": "AL-2020",
+    "customer_id": "C25",
+    "account_id": "C25-OPR",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-14",
+    "created_at": "2026-11-15",
+    "summary": "Inbound 3x profile"
+  },
+  {
+    "alert_id": "AL-2021",
+    "customer_id": "C02",
+    "account_id": "C02-CHK",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-16",
+    "created_at": "2026-11-17",
+    "summary": "4 cash deposits just under $10,000"
+  },
+  {
+    "alert_id": "AL-2022",
+    "customer_id": "C13",
+    "account_id": "C13-OPR",
+    "rule": "rapid_movement",
+    "triggered_on": "2026-11-17",
+    "created_at": "2026-11-18",
+    "summary": "9 inbound payments then one offshore wire"
+  },
+  {
+    "alert_id": "AL-2023",
+    "customer_id": "C18",
+    "account_id": "C18-OPR",
+    "rule": "high_risk_geography",
+    "triggered_on": "2026-11-17",
+    "created_at": "2026-11-18",
+    "summary": "Wire to Marenland"
+  },
+  {
+    "alert_id": "AL-2024",
+    "customer_id": "C24",
+    "account_id": "C24-OPR",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-17",
+    "created_at": "2026-11-18",
+    "summary": "Cash deposit of $9,400"
+  },
+  {
+    "alert_id": "AL-2025",
+    "customer_id": "C12",
+    "account_id": "C12-CHK",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-18",
+    "created_at": "2026-11-19",
+    "summary": "Outbound transfers 4x profile"
+  },
+  {
+    "alert_id": "AL-2026",
+    "customer_id": "C20",
+    "account_id": "C20-CHK",
+    "rule": "rapid_movement",
+    "triggered_on": "2026-11-18",
+    "created_at": "2026-11-19",
+    "summary": "$412,000 in, $395,000 out in 2 days"
+  },
+  {
+    "alert_id": "AL-2027",
+    "customer_id": "C11",
+    "account_id": "C11-OPR",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-19",
+    "created_at": "2026-11-20",
+    "summary": "Inbound volume 5x profile"
+  },
+  {
+    "alert_id": "AL-2028",
+    "customer_id": "C08",
+    "account_id": "C08-CHK",
+    "rule": "rapid_movement",
+    "triggered_on": "2026-11-19",
+    "created_at": "2026-11-20",
+    "summary": "$48,500 wire in, $47,000 wire out 2 days later"
+  },
+  {
+    "alert_id": "AL-2029",
+    "customer_id": "C19",
+    "account_id": "C19-CHK",
+    "rule": "high_risk_geography",
+    "triggered_on": "2026-11-20",
+    "created_at": "2026-11-21",
+    "summary": "Wire to Marenland"
+  },
+  {
+    "alert_id": "AL-2030",
+    "customer_id": "C23",
+    "account_id": "C23-CHK",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-20",
+    "created_at": "2026-11-21",
+    "summary": "Inbound 3x profile"
+  },
+  {
+    "alert_id": "AL-2031",
+    "customer_id": "C10",
+    "account_id": "C10-CHK",
+    "rule": "high_risk_geography",
+    "triggered_on": "2026-11-21",
+    "created_at": "2026-11-22",
+    "summary": "Wire to Port Celeste"
+  },
+  {
+    "alert_id": "AL-2032",
+    "customer_id": "C28",
+    "account_id": "C28-OPR",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-23",
+    "created_at": "2026-11-24",
+    "summary": "Cash deposit of $9,100"
+  },
+  {
+    "alert_id": "AL-2033",
+    "customer_id": "C11",
+    "account_id": "C11-OPR",
+    "rule": "rapid_movement",
+    "triggered_on": "2026-11-24",
+    "created_at": "2026-11-25",
+    "summary": "Inbound ACH followed by offshore wires"
+  },
+  {
+    "alert_id": "AL-2034",
+    "customer_id": "C16",
+    "account_id": "C16-OPR",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-24",
+    "created_at": "2026-11-25",
+    "summary": "Cash volume 6x prior months"
+  },
+  {
+    "alert_id": "AL-2035",
+    "customer_id": "C24",
+    "account_id": "C24-OPR",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-24",
+    "created_at": "2026-11-25",
+    "summary": "Cash volume up 40%"
+  },
+  {
+    "alert_id": "AL-2036",
+    "customer_id": "C21",
+    "account_id": "C21-CHK",
+    "rule": "high_risk_geography",
+    "triggered_on": "2026-11-25",
+    "created_at": "2026-11-26",
+    "summary": "Monthly wire to Marenland"
+  },
+  {
+    "alert_id": "AL-2037",
+    "customer_id": "C23",
+    "account_id": "C23-CHK",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-26",
+    "created_at": "2026-11-27",
+    "summary": "Inbound 3x profile"
+  },
+  {
+    "alert_id": "AL-2038",
+    "customer_id": "C14",
+    "account_id": "C14-OPR",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-27",
+    "created_at": "2026-11-28",
+    "summary": "Outbound ACH volume 2x"
+  },
+  {
+    "alert_id": "AL-2039",
+    "customer_id": "C16",
+    "account_id": "C16-OPR",
+    "rule": "cash_near_threshold",
+    "triggered_on": "2026-11-27",
+    "created_at": "2026-11-28",
+    "summary": "2 cash deposits just under $10,000"
+  },
+  {
+    "alert_id": "AL-2040",
+    "customer_id": "C16",
+    "account_id": "C16-OPR",
+    "rule": "volume_spike",
+    "triggered_on": "2026-11-28",
+    "created_at": "2026-11-29",
+    "summary": "Cash volume 6x prior months"
+  }
+]

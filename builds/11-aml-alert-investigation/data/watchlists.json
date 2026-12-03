@@ -1,0 +1,73 @@
+{
+  "sanctions": [
+    {
+      "name": "Aleksander Morvan",
+      "aliases": [
+        "A. Morvan",
+        "Aleksandr Morvan"
+      ],
+      "dob": "1971-04-12",
+      "nationality": "Kharovia",
+      "program": "Fictional Kharovia regime list"
+    },
+    {
+      "name": "Hassan Rafiq Dorran",
+      "aliases": [
+        "H. R. Dorran"
+      ],
+      "dob": "1965-09-30",
+      "nationality": "Veloria",
+      "program": "Fictional Veloria arms list"
+    },
+    {
+      "name": "Velor Agro Export",
+      "aliases": [],
+      "dob": null,
+      "nationality": "Veloria",
+      "program": "Fictional Veloria state entities"
+    },
+    {
+      "name": "Ostrova Shipping Group",
+      "aliases": [
+        "Ostrova Lines"
+      ],
+      "dob": null,
+      "nationality": "Kharovia",
+      "program": "Fictional Kharovia regime list"
+    },
+    {
+      "name": "Ivo Teodorescu",
+      "aliases": [],
+      "dob": "1958-01-22",
+      "nationality": "Kharovia",
+      "program": "Fictional Kharovia regime list"
+    },
+    {
+      "name": "Nadim Karsh",
+      "aliases": [
+        "N. Karsh"
+      ],
+      "dob": "1977-05-09",
+      "nationality": "Veloria",
+      "program": "Fictional Veloria arms list"
+    }
+  ],
+  "pep": [
+    {
+      "name": "Marcus Ilunga",
+      "role": "City councillor, Easton",
+      "dob": "1970-08-08"
+    },
+    {
+      "name": "Helena Varga",
+      "role": "Deputy minister, Port Celeste",
+      "dob": "1964-02-14"
+    }
+  ],
+  "jurisdictions": {
+    "Veloria": "sanctioned",
+    "Kharovia": "sanctioned",
+    "Marenland": "monitored",
+    "Port Celeste": "monitored"
+  }
+}

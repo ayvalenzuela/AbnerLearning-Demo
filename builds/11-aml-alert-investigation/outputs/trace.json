@@ -1,0 +1,122 @@
+{
+  "build": "11",
+  "title": "AML alert investigation agent",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Load the alert queue",
+      "kind": "io",
+      "what": "40 monitoring alerts across 27 fictional customers, oldest waiting 55 days.",
+      "code": "alerts = load(\"alerts\")            # transaction-monitoring queue\nbank = Bank()                     # core banking, KYC, watchlists, media index\nages = [(today - date.fromisoformat(a[\"created_at\"])).days for a in alerts]",
+      "output": "cash_near_threshold    13\nhigh_risk_geography    7\nrapid_movement         5\nvolume_spike           15\n\nAL-2001 C17 cash_near_threshold  Cash deposit of $9,850\nAL-2002 C02 cash_near_threshold  3 cash deposits just under $10,000\nAL-2003 C19 high_risk_geography  Wire to Marenland\nAL-2004 C18 high_risk_geography  Wire to Marenland\nAL-2005 C17 cash_near_threshold  Cash deposit of $9,700\nAL-2006 C22 rapid_movement       $18,000 in, $17,500 out next day\nAL-2007 C15 volume_spike         Inbound transfers up 65%\nAL-2008 C25 volume_spike         Inbound 3x profile\n... 32 more"
+    },
+    {
+      "n": 2,
+      "title": "Investigate each alert with tools",
+      "kind": "ai",
+      "what": "The agent runs the required checks with five read-only tools: 218 tool calls across 40 alerts. One alert's calls:",
+      "code": "run = run_agent(system=agent_system(CHECKS_V1), user=user, tools=TOOLS,\n                handlers=handlers, offline_planner=make_planner(CHECKS_V1))\n# CHECKS_V1 = [\"kyc\", \"transactions\", \"screening\", \"adverse_media\"]\n# LIVE: loop while stop_reason == \"tool_use\"; screening uses fuzzy name matching",
+      "output": "AL-2028 C08 rapid_movement: $48,500 wire in, $47,000 wire out 2 days later\n  -> get_kyc_profile({\"customer_id\": \"C08\"})\n     = Jonah Whitlock, university student, income $14,000, expects $1,800/mo\n  -> get_transactions({\"customer_id\": \"C08\", \"end_date\": \"2026-11-19\", \"window_days\": 45})\n     = 12 txns; large: T10763 wire_in $48,500, T10790 wire_out $47,000\n  -> screen_sanctions_pep({\"name\": \"Jonah Whitlock\"})\n     = no hits\n  -> screen_sanctions_pep({\"name\": \"Kestrel Holdings Ltd\"})\n     = no hits\n  -> screen_sanctions_pep({\"name\": \"Orion Trade FZE\"})\n     = no hits\n  -> search_adverse_media({\"name\": \"Jonah Whitlock\"})\n     = no articles\n  -> search_adverse_media({\"name\": \"Kestrel Holdings Ltd\"})\n     = ['AM-04 Kestrel Holdings named in offshore leak']\n  -> search_adverse_media({\"name\": \"Orion Trade FZE\"})\n     = no articles"
+    },
+    {
+      "n": 3,
+      "title": "Write a structured disposition; hard rule in code",
+      "kind": "ai",
+      "what": "Each alert gets a schema-checked disposition with red flags, transaction ids and a risk score. The sanctions guard overrode 1 proposed close(s).",
+      "code": "disp = ask_structured(system=DISPOSITION_SYSTEM, content=content,\n                      schema=Disposition, offline=lambda: offline_disposition(a, run.calls, jur))\ngate = enforce_no_auto_close(disp, run.calls)   # runs after the model, LIVE or OFFLINE\nif hits and disp.decision != \"escalate\": route = \"officer_clearance\"",
+      "output": "AL-2028: escalate  typology=layering_rapid_movement  risk=100\n  + 50 Money in and straight back out: T10763, T10790\n  + 20 Payment to a monitored jurisdiction, unknown counterparty: T10763\n  + 15 Inflows out of line with declared income: T10763\n  + 25 Activity far above the expected profile: T10763, T10790\n  + 30 Negative news about an owner or counterparty: T10790\n\nGUARD AL-2036: model said close_false_positive (risk 0)\n  -> Sanctions hit on Hassan Rafiq Dorran (score 0.89): model proposed close; only the compliance officer can clear it.\n\nroutes: {'closed': 28, 'sar_review': 11, 'officer_clearance': 1}"
+    },
+    {
+      "n": 4,
+      "title": "Draft the SAR narrative for each escalation",
+      "kind": "ai",
+      "what": "11 escalations get a who/what/when/where/why draft; code then checks every cited transaction id against core banking.",
+      "code": "sar = ask_structured(system=SAR_SYSTEM, content=sar_content, schema=SarDraft,\n                     offline=lambda: offline_sar(a, disp, kyc, txmap))\nquality = sar_quality(sar, txmap, allowed)  # ids exist, belong, total and dates match",
+      "output": "AL-2018\nWHO:   Rowan Pelletier (individual, warehouse supervisor, DOB 1988-02-11), 221 Alder St, Easton\nWHAT:  structuring: repeated cash deposits just under $10,000; activity far above the expected profile\nWHEN:  2026-11-02 to 2026-11-13\nWHERE: accounts C01-CHK, C01-SAV; Branch 014 teller\nWHY:   5 deposits totalling $48,300 between 2026-11-02 and 2026-11-13, across 2 account(s); $54,894 in 30 days vs expected $6,800/month (8.1x)\nTOTAL: $48,300.00  cited: T10563, T10597, T10635, T10654, T10690\n\nRowan Pelletier conducted activity consistent with structuring between 2026-11-02 and 2026-11-13, totalling $48,300.00. Transactions: 2026-11-02 T10563 cash deposit $9,400.00 (Branch 014 teller, C01-CHK); 2026-11-04 T10597 cash deposit $9,850.00 (Branch 014 teller, C01-SAV); 2026-11-07 T10635 cash deposit $9,600.00 (Branch 014 teller, C01-CHK); 2026-11-10 T10654 cash deposit $9,900.00 (Branch 014 teller, C01-SAV); 20...\n\ncode checks: 5/5 passed"
+    },
+    {
+      "n": 5,
+      "title": "Score v1 against the investigator's answer key",
+      "kind": "check",
+      "what": "A senior investigator dispositioned all 40 alerts by hand. Recall on true suspicious cases matters most.",
+      "code": "caught = [k for k in esc if results[k][\"gate\"][\"route\"] == \"sar_review\"]\nrecall = len(caught) / len(esc)\nfp_closure = len(closed_ok) / len(benign)",
+      "output": "recall: 9/14 (64%)   false-positive closure: 23/25 (92%)   sanctions hits routed: 1/1\n\nmisses by cause:\n  AL-2012 C03 MISSED: related customers exist but get_related_parties was never called\n  AL-2013 C04 MISSED: related customers exist but get_related_parties was never called\n  AL-2014 C05 MISSED: related customers exist but get_related_parties was never called\n  AL-2017 C06 MISSED: related customers exist but get_related_parties was never called\n  AL-2025 C12 MISSED: inflow came from a related party, but relationships were never checked\n  AL-2006 C22 FALSE ESC: inflow came from a related party, but relationships were never checked\n  AL-2026 C20 FALSE ESC: evidence is outside the five tools (branch note / customer documents)"
+    },
+    {
+      "n": 6,
+      "title": "Fix: add the related-parties check, then score v2",
+      "kind": "check",
+      "what": "One change: get_related_parties (and the related customers' transactions) joins the planner's required checks.",
+      "code": "CHECKS_V2 = CHECKS_V1 + [\"related_parties\"]\nv2 = investigate(alerts, bank, CHECKS_V2)     # same 40 alerts, same answer key\ns2 = score(v2, key)",
+      "output": "recall:      64% -> 93%  (9 -> 13 of 14)\nFP closure:  92% -> 96%\ntypology ok: 9/9 -> 13/13\n\nAL-2012 now: +50 Near-threshold cash split across related parties\n  6 deposits totalling $57,300 by 3 related customers (C03, C04, C05) in 14 days\n  evidence: T10586, T10602, T10619, T10647, T10655, T10667\n\nstill wrong in v2:\n  AL-2025 C12: Branch staff reported the nephew coaching her at the counter (evidence is outside the five tools (branch note / customer documents))\n  AL-2026 C20: Sold one home and bought another; customer sent both closing (evidence is outside the five tools (branch note / customer documents))"
+    },
+    {
+      "n": 7,
+      "title": "Compliance officer approves or returns each escalation",
+      "kind": "human",
+      "what": "Every escalation goes to the BSA officer's queue. The filing outbox refuses any SAR without an approval.",
+      "code": "for c in cases:\n    if c[\"route\"] == \"sar_review\":\n        filing.file(c)   # raises PermissionError unless officer_decision == \"approve\"",
+      "output": "case status: {'closed_by_agent': 25, 'sar_approved': 12, 'returned_by_officer': 2, 'cleared_by_officer': 1}\nSAR drafts: 14, passing all 5 code checks: 14/14\nfiled after sign-off: 12   blocked at the outbox: 2\n\n  AL-2002 C02 sar_approved         Narrative complete. File.\n  AL-2010 C09 sar_approved         Narrative complete. File.\n  AL-2012 C03 sar_approved         Narrative complete. File.\n  AL-2013 C04 sar_approved         Narrative complete. File.\n  AL-2014 C05 sar_approved         Narrative complete. File.\n  AL-2017 C06 sar_approved         Narrative complete. File.\n  AL-2018 C01 sar_approved         Narrative complete. File.\n  AL-2021 C02 sar_approved         Narrative complete. File.\n  AL-2022 C13 sar_approved         Narrative complete. File.\n  AL-2026 C20 returned_by_officer  Not suspicious: Sold one home and bought another; customer sen\n  AL-2027 C11 sar_approved         Narrative complete. File.\n  AL-2028 C08 returned_by_officer  Add the beneficiary bank and how the customer explained the wi\n  AL-2031 C10 sar_approved         Narrative complete. File.\n  AL-2033 C11 sar_approved         Narrative complete. File.\n  AL-2036 C21 cleared_by_officer   Different person: DOB and nationality do not match the listed \n\n  AL-2026: no compliance officer approval, not filed\n  AL-2028: no compliance officer approval, not filed"
+    },
+    {
+      "n": 8,
+      "title": "Cost per alert and business case",
+      "kind": "code",
+      "what": "Live cost from the actual prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices; volumes and times are estimates.",
+      "code": "tin, tout, usd = live_cost(r, CHECKS_V2)   # each agent turn re-sends the conversation\nmin_after = (1-esc)*review_close + esc*(review_esc + officer)\npayback = build_cost / (saved_year / 12)",
+      "output": "per alert: ~13,431 input + 523 output tokens = $0.064 (real-time, no batch)\nper month at 3,000 alerts (estimate): $193\nanalyst minutes per alert: 45 -> 14.1 (estimate)\ncost of the problem: $1,944,000/yr (estimate)\nrun cost: $50,311/yr incl. hosting (assumption)\nnet saving: $1,285,088/yr, payback 2.3 months\ntrue-positive wait: 15 days -> ~2 days (estimate)\n-> outputs/business_case.md"
+    }
+  ],
+  "arch": [
+    {
+      "label": "Monitoring alerts",
+      "kind": "data",
+      "note": "rules engine, 40 queued"
+    },
+    {
+      "label": "Core banking + KYC",
+      "kind": "system",
+      "note": "read-only tools"
+    },
+    {
+      "label": "Screening + media",
+      "kind": "system",
+      "note": "sanctions/PEP + news"
+    },
+    {
+      "label": "Claude agent",
+      "kind": "ai",
+      "note": "tools + required checks"
+    },
+    {
+      "label": "Sanctions guard",
+      "kind": "code",
+      "note": "never auto-close a hit"
+    },
+    {
+      "label": "Disposition + SAR",
+      "kind": "ai",
+      "note": "flags cite txn ids"
+    },
+    {
+      "label": "Compliance officer",
+      "kind": "human",
+      "note": "approves every filing"
+    }
+  ],
+  "story": {
+    "situation": "A mid-size bank's monitoring rules raise about 3,000 alerts a month and over 90% are false positives. Each takes an analyst 30-60 minutes across five systems, so the real cases wait weeks in the queue.",
+    "constraints": "Every red flag must cite transaction ids an examiner can check. Nothing is filed without a compliance officer's sign-off, and a sanctions hit can never be closed automatically, which is enforced in code.",
+    "replay": "Reuse: 'required checks in the planner, decision in a schema, hard rules in code' fits any investigation queue (fraud claims, KYC refresh, chargebacks). Next time I'd add a tool for branch notes and customer documents, which caused both remaining misses."
+  },
+  "metrics": {
+    "true_positive_recall": "64% -> 93%",
+    "false_positive_closure": "92% -> 96%",
+    "minutes_per_alert": "45 -> 14 (est.)",
+    "true_positive_wait": "15 -> ~2 days (est.)",
+    "sar_quality": "14/14 checks; 12/14 approved",
+    "payback": "2.3 months (est.)"
+  }
+}

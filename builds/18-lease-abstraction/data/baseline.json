@@ -1,0 +1,18 @@
+{
+  "source": "assumption",
+  "note": "Planning estimates for a fictional CRE occupier, not measured data. Replace with the client's numbers in discovery.",
+  "portfolio_leases": 400,
+  "abstracts_per_year": 160,
+  "manual_hours_per_abstract": 5.0,
+  "paralegal_cost_per_hour_usd": 58,
+  "review_minutes_per_flagged_field": 2.0,
+  "review_minutes_per_critical_date": 1.5,
+  "review_minutes_per_lease_overhead": 40,
+  "avg_pages_per_lease": 60,
+  "chars_per_page": 3000,
+  "missed_critical_dates_per_100_leases_per_year": 0.25,
+  "market_rent_premium_if_renewal_lost_pct": 15.0,
+  "relocation_cost_per_sf_usd": 30,
+  "hosting_and_lease_admin_integration_per_month_usd": 700,
+  "implementation_cost_usd": 45000
+}

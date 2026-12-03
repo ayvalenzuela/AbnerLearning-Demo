@@ -1,0 +1,292 @@
+{
+  "R01": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7004"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ]
+  },
+  "R02": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7004"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ]
+  },
+  "R03": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7011"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R05": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7023"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ]
+  },
+  "R06": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7001"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R07": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7045"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ]
+  },
+  "R08": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7009",
+      "PT-7010"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R09": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7017",
+      "PT-7018"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R10": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7050",
+      "PT-7048"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R11": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7056"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization"
+    ]
+  },
+  "R12": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7039",
+      "PT-7052"
+    ],
+    "serious": true,
+    "criteria": [
+      "death",
+      "hospitalization",
+      "other_medically_important"
+    ]
+  },
+  "R13": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7002"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R14": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7009",
+      "PT-7025"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R18": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7033"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R19": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7064"
+    ],
+    "serious": true,
+    "criteria": [
+      "congenital_anomaly",
+      "other_medically_important"
+    ]
+  },
+  "R20": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7012"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ]
+  },
+  "R21": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7010",
+      "PT-7011"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R22": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7003",
+      "PT-7054"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R23": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7043",
+      "PT-7044"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization"
+    ]
+  },
+  "R24": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7019",
+      "PT-7049",
+      "PT-7067"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R25": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7014",
+      "PT-7016"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R26": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7040",
+      "PT-7036"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ]
+  },
+  "R27": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7019"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R28": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7037"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R29": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7008"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ]
+  },
+  "R30": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7042"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ]
+  },
+  "R31": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7012",
+      "PT-7013"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ],
+    "note": "'Went all stiff and jerky' is a seizure until proven otherwise; serious as medically important."
+  },
+  "R32": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7060",
+      "PT-7059"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R33": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7046"
+    ],
+    "serious": false,
+    "criteria": []
+  },
+  "R35": {
+    "physician": "Dr. E. Navarro (safety physician)",
+    "codes": [
+      "PT-7017",
+      "PT-7048"
+    ],
+    "serious": false,
+    "criteria": []
+  }
+}

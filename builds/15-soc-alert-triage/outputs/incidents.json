@@ -1,0 +1,240 @@
+{
+  "incidents": [
+    {
+      "incident_id": "SOC-01",
+      "verdict": "suspicious",
+      "severity": "medium",
+      "alerts": [
+        "ALR-1014",
+        "ALR-1017",
+        "ALR-1020",
+        "ALR-1027",
+        "ALR-1028"
+      ],
+      "techniques": [
+        "T1078"
+      ],
+      "timeline": [
+        "11-30 02:00  ALR-1014  APP-07      T1110      benign",
+        "12-01 15:00  ALR-1017  FS-02       T1053.005  benign",
+        "12-01 18:30  ALR-1020  APP-07      T1059.001  benign",
+        "12-01 20:00  ALR-1027  DC-01       T1543.003  benign",
+        "12-02 07:55  ALR-1028  VPN-GW-01   T1078      suspicious"
+      ]
+    },
+    {
+      "incident_id": "SOC-02",
+      "verdict": "malicious",
+      "severity": "high",
+      "alerts": [
+        "ALR-1010",
+        "ALR-1011",
+        "ALR-1012",
+        "ALR-1013"
+      ],
+      "techniques": [
+        "T1048",
+        "T1053.005",
+        "T1071.004",
+        "T1087.002"
+      ],
+      "timeline": [
+        "11-30 10:12  ALR-1010  MKT-WS-14   T1087.002  malicious",
+        "11-30 22:30  ALR-1011  MKT-WS-14   T1071.004  malicious",
+        "12-01 09:05  ALR-1012  MKT-WS-14   T1053.005  malicious",
+        "12-01 21:50  ALR-1013  MKT-WS-14   T1048      malicious"
+      ]
+    },
+    {
+      "incident_id": "SOC-03",
+      "verdict": "malicious",
+      "severity": "high",
+      "alerts": [
+        "ALR-1004",
+        "ALR-1005"
+      ],
+      "techniques": [
+        "T1078",
+        "T1114.003"
+      ],
+      "timeline": [
+        "11-30 14:40  ALR-1004  M365-TENANT T1078      malicious",
+        "11-30 14:52  ALR-1005  M365-TENANT T1114.003  malicious"
+      ]
+    },
+    {
+      "incident_id": "SOC-04",
+      "verdict": "suspicious",
+      "severity": "low",
+      "alerts": [
+        "ALR-1019",
+        "ALR-1024",
+        "ALR-1025",
+        "ALR-1026"
+      ],
+      "techniques": [
+        "T1071.004"
+      ],
+      "timeline": [
+        "11-30 16:20  ALR-1019  SLS-LT-11   T1078      benign",
+        "12-01 15:06  ALR-1024  SLS-LT-11   T1110      benign",
+        "12-01 15:07  ALR-1025  SLS-LT-11   T1078      benign",
+        "12-01 19:40  ALR-1026  SLS-LT-11   T1071.004  suspicious"
+      ]
+    },
+    {
+      "incident_id": "SOC-05",
+      "verdict": "malicious",
+      "severity": "critical",
+      "alerts": [
+        "ALR-1001",
+        "ALR-1002",
+        "ALR-1003"
+      ],
+      "techniques": [
+        "T1078",
+        "T1110",
+        "T1136.001"
+      ],
+      "timeline": [
+        "12-01 03:22  ALR-1001  VPN-GW-01   T1110      malicious",
+        "12-01 03:27  ALR-1002  VPN-GW-01   T1078      malicious",
+        "12-01 03:41  ALR-1003  FIN-WS-03   T1136.001  malicious"
+      ]
+    },
+    {
+      "incident_id": "SOC-06",
+      "verdict": "suspicious",
+      "severity": "low",
+      "alerts": [
+        "ALR-1022",
+        "ALR-1023",
+        "ALR-1021"
+      ],
+      "techniques": [
+        "T1059.001"
+      ],
+      "timeline": [
+        "12-01 10:15  ALR-1022  ENG-LT-05   T1059.001  suspicious",
+        "12-01 11:00  ALR-1023  ENG-LT-05   T1048      benign",
+        "12-01 17:10  ALR-1021  ENG-LT-05   T1136.001  benign"
+      ]
+    },
+    {
+      "incident_id": "SOC-07",
+      "verdict": "malicious",
+      "severity": "critical",
+      "alerts": [
+        "ALR-1006",
+        "ALR-1007",
+        "ALR-1008"
+      ],
+      "techniques": [
+        "T1048",
+        "T1059.001",
+        "T1105"
+      ],
+      "timeline": [
+        "12-01 16:05  ALR-1006  HR-WS-02    T1059.001  malicious",
+        "12-01 16:06  ALR-1007  HR-WS-02    T1105      malicious",
+        "12-01 17:30  ALR-1008  HR-WS-02    T1048      malicious"
+      ]
+    }
+  ],
+  "plans": {
+    "SOC-02": {
+      "incident_id": "SOC-02",
+      "summary": "4 alerts on svc_reporting, MKT-WS-14: T1048 Exfiltration Over Alternative Protocol, T1053.005 Scheduled Task/Job, T1071.004 Application Layer Protocol, T1087.002 Account Discovery",
+      "actions": [
+        {
+          "action": "block_domain",
+          "target": "telemetry-metrics.example",
+          "system": "DNS filter",
+          "reason": "ALR-1011: T1071.004 Application Layer Protocol: DNS"
+        },
+        {
+          "action": "isolate_host",
+          "target": "MKT-WS-14",
+          "system": "EDR",
+          "reason": "ALR-1012: T1053.005 Scheduled Task/Job: Scheduled Task"
+        }
+      ],
+      "escalate_to_lead": []
+    },
+    "SOC-03": {
+      "incident_id": "SOC-03",
+      "summary": "2 alerts on t.walsh, M365-TENANT: T1078 Valid Accounts, T1114.003 Email Collection",
+      "actions": [
+        {
+          "action": "disable_account",
+          "target": "t.walsh",
+          "system": "identity provider",
+          "reason": "ALR-1004: T1078 Valid Accounts"
+        },
+        {
+          "action": "revoke_sessions",
+          "target": "t.walsh",
+          "system": "identity provider",
+          "reason": "ALR-1004: T1078 Valid Accounts"
+        },
+        {
+          "action": "remove_mail_rule",
+          "target": "MR-88213",
+          "system": "M365",
+          "reason": "ALR-1005: T1114.003 Email Collection: Email Forwarding Rule"
+        }
+      ],
+      "escalate_to_lead": []
+    },
+    "SOC-05": {
+      "incident_id": "SOC-05",
+      "summary": "3 alerts on j.morales, FIN-WS-03, VPN-GW-01: T1078 Valid Accounts, T1110 Brute Force, T1136.001 Create Account",
+      "actions": [
+        {
+          "action": "block_ip",
+          "target": "203.0.113.45",
+          "system": "firewall",
+          "reason": "ALR-1001: T1110 Brute Force"
+        },
+        {
+          "action": "disable_account",
+          "target": "j.morales",
+          "system": "identity provider",
+          "reason": "ALR-1002: T1078 Valid Accounts"
+        },
+        {
+          "action": "revoke_sessions",
+          "target": "j.morales",
+          "system": "identity provider",
+          "reason": "ALR-1002: T1078 Valid Accounts"
+        },
+        {
+          "action": "disable_account",
+          "target": "svc_update",
+          "system": "EDR",
+          "reason": "ALR-1003: T1136.001 Create Account: Local Account"
+        }
+      ],
+      "escalate_to_lead": []
+    },
+    "SOC-07": {
+      "incident_id": "SOC-07",
+      "summary": "3 alerts on a.chen, HR-WS-02: T1048 Exfiltration Over Alternative Protocol, T1059.001 Command and Scripting Interpreter, T1105 Ingress Tool Transfer",
+      "actions": [
+        {
+          "action": "isolate_host",
+          "target": "HR-WS-02",
+          "system": "EDR",
+          "reason": "ALR-1006: T1059.001 Command and Scripting Interpreter: PowerShell"
+        },
+        {
+          "action": "block_domain",
+          "target": "cdn-updates-sync.example",
+          "system": "DNS filter",
+          "reason": "ALR-1007: T1105 Ingress Tool Transfer"
+        }
+      ],
+      "escalate_to_lead": []
+    }
+  }
+}

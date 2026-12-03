@@ -1,0 +1,1136 @@
+[
+  {
+    "case_id": "CASE-R02",
+    "report_ids": [
+      "R02",
+      "R01"
+    ],
+    "product": "Lumoxa",
+    "dose": "20 mg daily",
+    "patient": {
+      "age": 46,
+      "sex": "F"
+    },
+    "onset": "2026-11-24",
+    "outcome": "recovered",
+    "codes": [
+      "PT-7004"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-26",
+    "due": "2026-12-11",
+    "days_left": 11,
+    "at_risk": false,
+    "clock": "11 days left",
+    "events": [
+      {
+        "code": "PT-7004",
+        "term": "Angioedema",
+        "soc": "Skin and subcutaneous tissue"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R03",
+    "report_ids": [
+      "R03"
+    ],
+    "product": "Zentravir",
+    "dose": null,
+    "patient": {
+      "age": 29,
+      "sex": "F"
+    },
+    "onset": null,
+    "outcome": "recovered",
+    "codes": [
+      "PT-7011"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-29",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7011",
+        "term": "Syncope",
+        "soc": "Nervous system"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R05",
+    "report_ids": [
+      "R05"
+    ],
+    "product": "Lumoxa",
+    "dose": "15 mg",
+    "patient": {
+      "age": 78,
+      "sex": "M"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7023"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-25",
+    "due": "2026-12-10",
+    "days_left": 10,
+    "at_risk": false,
+    "clock": "10 days left",
+    "events": [
+      {
+        "code": "PT-7023",
+        "term": "Gastrointestinal haemorrhage",
+        "soc": "Gastrointestinal"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R06",
+    "report_ids": [
+      "R06"
+    ],
+    "product": "Dermavell",
+    "dose": null,
+    "patient": {
+      "age": null,
+      "sex": "F"
+    },
+    "onset": null,
+    "outcome": "recovered",
+    "codes": [
+      "PT-7001"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-20",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7001",
+        "term": "Rash",
+        "soc": "Skin and subcutaneous tissue"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R07",
+    "report_ids": [
+      "R07"
+    ],
+    "product": "Nefrozol",
+    "dose": "500 mg twice daily",
+    "patient": {
+      "age": 61,
+      "sex": "M"
+    },
+    "onset": null,
+    "outcome": "recovered",
+    "codes": [
+      "PT-7045"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-14",
+    "due": "2026-11-29",
+    "days_left": -1,
+    "at_risk": true,
+    "clock": "OVERDUE",
+    "events": [
+      {
+        "code": "PT-7045",
+        "term": "Acute kidney injury",
+        "soc": "Renal and urinary"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R08",
+    "report_ids": [
+      "R08"
+    ],
+    "product": "Cardiplex",
+    "dose": "10 mg",
+    "patient": {
+      "age": 55,
+      "sex": "F"
+    },
+    "onset": "2026-11-10",
+    "outcome": "not_recovered",
+    "codes": [
+      "PT-7009",
+      "PT-7010"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-18",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7009",
+        "term": "Headache",
+        "soc": "Nervous system"
+      },
+      {
+        "code": "PT-7010",
+        "term": "Dizziness",
+        "soc": "Nervous system"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R09",
+    "report_ids": [
+      "R09"
+    ],
+    "product": "Zentravir",
+    "dose": "200 mg",
+    "patient": {
+      "age": 34,
+      "sex": "M"
+    },
+    "onset": null,
+    "outcome": "recovering",
+    "codes": [
+      "PT-7017",
+      "PT-7018"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-30",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7017",
+        "term": "Nausea",
+        "soc": "Gastrointestinal"
+      },
+      {
+        "code": "PT-7018",
+        "term": "Vomiting",
+        "soc": "Gastrointestinal"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R10",
+    "report_ids": [
+      "R10"
+    ],
+    "product": "Cardiplex",
+    "dose": null,
+    "patient": {
+      "age": 67,
+      "sex": null
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7048",
+      "PT-7050"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-22",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7048",
+        "term": "Fatigue",
+        "soc": "General disorders"
+      },
+      {
+        "code": "PT-7050",
+        "term": "Oedema peripheral",
+        "soc": "General disorders"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R11",
+    "report_ids": [
+      "R11"
+    ],
+    "product": "Nefrozol",
+    "dose": null,
+    "patient": {
+      "age": 81,
+      "sex": "F"
+    },
+    "onset": "2026-11-13",
+    "outcome": "recovered",
+    "codes": [
+      "PT-7056"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-16",
+    "due": "2026-12-01",
+    "days_left": 1,
+    "at_risk": true,
+    "clock": "1 days left",
+    "events": [
+      {
+        "code": "PT-7056",
+        "term": "Confusional state",
+        "soc": "Psychiatric"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R12",
+    "report_ids": [
+      "R12"
+    ],
+    "product": "Lumoxa",
+    "dose": null,
+    "patient": {
+      "age": 65,
+      "sex": "M"
+    },
+    "onset": "2026-11-15",
+    "outcome": "fatal",
+    "codes": [
+      "PT-7039",
+      "PT-7052"
+    ],
+    "serious": true,
+    "criteria": [
+      "death",
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-19",
+    "due": "2026-12-04",
+    "days_left": 4,
+    "at_risk": true,
+    "clock": "4 days left",
+    "events": [
+      {
+        "code": "PT-7039",
+        "term": "Pulmonary embolism",
+        "soc": "Respiratory"
+      },
+      {
+        "code": "PT-7052",
+        "term": "Death",
+        "soc": "General disorders"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R13",
+    "report_ids": [
+      "R13"
+    ],
+    "product": "Nefrozol",
+    "dose": null,
+    "patient": {
+      "age": 8,
+      "sex": null
+    },
+    "onset": null,
+    "outcome": "recovered",
+    "codes": [
+      "PT-7002"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-28",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7002",
+        "term": "Urticaria",
+        "soc": "Skin and subcutaneous tissue"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R14",
+    "report_ids": [
+      "R14"
+    ],
+    "product": "Zentravir",
+    "dose": null,
+    "patient": {
+      "age": 52,
+      "sex": "M"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7009",
+      "PT-7025"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-21",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7009",
+        "term": "Headache",
+        "soc": "Nervous system"
+      },
+      {
+        "code": "PT-7025",
+        "term": "Palpitations",
+        "soc": "Cardiac"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R18",
+    "report_ids": [
+      "R18"
+    ],
+    "product": "Lumoxa",
+    "dose": "15 mg",
+    "patient": {
+      "age": 44,
+      "sex": null
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7033"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-27",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7033",
+        "term": "Haemorrhage",
+        "soc": "Vascular"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R19",
+    "report_ids": [
+      "R19"
+    ],
+    "product": "Nefrozol",
+    "dose": null,
+    "patient": {
+      "age": 31,
+      "sex": "F"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7064"
+    ],
+    "serious": true,
+    "criteria": [
+      "congenital_anomaly",
+      "other_medically_important"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-18",
+    "due": "2026-12-03",
+    "days_left": 3,
+    "at_risk": true,
+    "clock": "3 days left",
+    "events": [
+      {
+        "code": "PT-7064",
+        "term": "Congenital anomaly",
+        "soc": "Pregnancy and congenital"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R20",
+    "report_ids": [
+      "R20"
+    ],
+    "product": "Zentravir",
+    "dose": "200 mg",
+    "patient": {
+      "age": 27,
+      "sex": "F"
+    },
+    "onset": "2026-11-25",
+    "outcome": "unknown",
+    "codes": [
+      "PT-7012"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-29",
+    "due": "2026-12-14",
+    "days_left": 14,
+    "at_risk": false,
+    "clock": "14 days left",
+    "events": [
+      {
+        "code": "PT-7012",
+        "term": "Seizure",
+        "soc": "Nervous system"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R21",
+    "report_ids": [
+      "R21"
+    ],
+    "product": "Cardiplex",
+    "dose": "20 mg",
+    "patient": {
+      "age": 60,
+      "sex": "M"
+    },
+    "onset": "2026-11-29",
+    "outcome": "unknown",
+    "codes": [
+      "PT-7011",
+      "PT-7010"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-30",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7011",
+        "term": "Syncope",
+        "soc": "Nervous system"
+      },
+      {
+        "code": "PT-7010",
+        "term": "Dizziness",
+        "soc": "Nervous system"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R22",
+    "report_ids": [
+      "R22"
+    ],
+    "product": "Dermavell",
+    "dose": null,
+    "patient": {
+      "age": 70,
+      "sex": "M"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7003",
+      "PT-7054"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-25",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7003",
+        "term": "Pruritus",
+        "soc": "Skin and subcutaneous tissue"
+      },
+      {
+        "code": "PT-7054",
+        "term": "Insomnia",
+        "soc": "Psychiatric"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R23",
+    "report_ids": [
+      "R23"
+    ],
+    "product": "Lumoxa",
+    "dose": null,
+    "patient": {
+      "age": 49,
+      "sex": "F"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7043",
+      "PT-7044"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-17",
+    "due": "2026-12-02",
+    "days_left": 2,
+    "at_risk": true,
+    "clock": "2 days left",
+    "events": [
+      {
+        "code": "PT-7043",
+        "term": "Jaundice",
+        "soc": "Hepatobiliary"
+      },
+      {
+        "code": "PT-7044",
+        "term": "Hepatic enzyme increased",
+        "soc": "Hepatobiliary"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R24",
+    "report_ids": [
+      "R24"
+    ],
+    "product": "Nefrozol",
+    "dose": "500 mg",
+    "patient": {
+      "age": 72,
+      "sex": "F"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7019",
+      "PT-7049"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-28",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7019",
+        "term": "Diarrhoea",
+        "soc": "Gastrointestinal"
+      },
+      {
+        "code": "PT-7049",
+        "term": "Pyrexia",
+        "soc": "General disorders"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R25",
+    "report_ids": [
+      "R25"
+    ],
+    "product": "Cardiplex",
+    "dose": null,
+    "patient": {
+      "age": 58,
+      "sex": "F"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7014",
+      "PT-7016"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-26",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7014",
+        "term": "Paraesthesia",
+        "soc": "Nervous system"
+      },
+      {
+        "code": "PT-7016",
+        "term": "Dysgeusia",
+        "soc": "Nervous system"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R26",
+    "report_ids": [
+      "R26"
+    ],
+    "product": "Zentravir",
+    "dose": null,
+    "patient": {
+      "age": 66,
+      "sex": "F"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7040",
+      "PT-7036"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-29",
+    "due": "2026-12-14",
+    "days_left": 14,
+    "at_risk": false,
+    "clock": "14 days left",
+    "events": [
+      {
+        "code": "PT-7040",
+        "term": "Anaphylactic reaction",
+        "soc": "Immune system"
+      },
+      {
+        "code": "PT-7036",
+        "term": "Dyspnoea",
+        "soc": "Respiratory"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R27",
+    "report_ids": [
+      "R27"
+    ],
+    "product": "Zentravir",
+    "dose": null,
+    "patient": {
+      "age": 41,
+      "sex": null
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7019"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-30",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7019",
+        "term": "Diarrhoea",
+        "soc": "Gastrointestinal"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R28",
+    "report_ids": [
+      "R28"
+    ],
+    "product": "Cardiplex",
+    "dose": null,
+    "patient": {
+      "age": null,
+      "sex": "M"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7037"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-21",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7037",
+        "term": "Cough",
+        "soc": "Respiratory"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R29",
+    "report_ids": [
+      "R29"
+    ],
+    "product": "Dermavell",
+    "dose": null,
+    "patient": {
+      "age": 35,
+      "sex": "M"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7008"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-24",
+    "due": "2026-12-09",
+    "days_left": 9,
+    "at_risk": false,
+    "clock": "9 days left",
+    "events": [
+      {
+        "code": "PT-7008",
+        "term": "Severe cutaneous reaction",
+        "soc": "Skin and subcutaneous tissue"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R30",
+    "report_ids": [
+      "R30"
+    ],
+    "product": "Lumoxa",
+    "dose": null,
+    "patient": {
+      "age": 44,
+      "sex": "F"
+    },
+    "onset": null,
+    "outcome": "recovered",
+    "codes": [
+      "PT-7042"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "confirmed",
+    "day0": "2026-11-20",
+    "due": "2026-12-05",
+    "days_left": 5,
+    "at_risk": true,
+    "clock": "5 days left",
+    "events": [
+      {
+        "code": "PT-7042",
+        "term": "Hepatic injury",
+        "soc": "Hepatobiliary"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R31",
+    "report_ids": [
+      "R31"
+    ],
+    "product": "Nefrozol",
+    "dose": null,
+    "patient": {
+      "age": 16,
+      "sex": "M"
+    },
+    "onset": null,
+    "outcome": "recovered",
+    "codes": [
+      "PT-7012",
+      "PT-7013"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ],
+    "needs_review": true,
+    "low_confidence": [
+      "He went all stiff and jerky for a minute and"
+    ],
+    "signed_off_by": "Dr. E. Navarro (safety physician)",
+    "review": "corrected",
+    "day0": "2026-11-27",
+    "due": "2026-12-12",
+    "days_left": 12,
+    "at_risk": false,
+    "clock": "12 days left",
+    "events": [
+      {
+        "code": "PT-7012",
+        "term": "Seizure",
+        "soc": "Nervous system"
+      },
+      {
+        "code": "PT-7013",
+        "term": "Somnolence",
+        "soc": "Nervous system"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R32",
+    "report_ids": [
+      "R32"
+    ],
+    "product": "Cardiplex",
+    "dose": null,
+    "patient": {
+      "age": 45,
+      "sex": null
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7060",
+      "PT-7059"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-23",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7060",
+        "term": "Muscle spasms",
+        "soc": "Musculoskeletal"
+      },
+      {
+        "code": "PT-7059",
+        "term": "Arthralgia",
+        "soc": "Musculoskeletal"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R33",
+    "report_ids": [
+      "R33"
+    ],
+    "product": "Lumoxa",
+    "dose": null,
+    "patient": {
+      "age": 53,
+      "sex": null
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7046"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-25",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7046",
+        "term": "Haematuria",
+        "soc": "Renal and urinary"
+      }
+    ]
+  },
+  {
+    "case_id": "CASE-R35",
+    "report_ids": [
+      "R35"
+    ],
+    "product": "Zentravir",
+    "dose": "200 mg",
+    "patient": {
+      "age": 42,
+      "sex": "F"
+    },
+    "onset": null,
+    "outcome": "unknown",
+    "codes": [
+      "PT-7017",
+      "PT-7048"
+    ],
+    "serious": false,
+    "criteria": [],
+    "needs_review": false,
+    "low_confidence": [],
+    "signed_off_by": null,
+    "review": null,
+    "day0": "2026-11-22",
+    "due": null,
+    "days_left": null,
+    "at_risk": false,
+    "clock": "periodic report",
+    "events": [
+      {
+        "code": "PT-7017",
+        "term": "Nausea",
+        "soc": "Gastrointestinal"
+      },
+      {
+        "code": "PT-7048",
+        "term": "Fatigue",
+        "soc": "General disorders"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1354 @@
+[
+  {
+    "application_id": "BP-26-RA01",
+    "permit_type": "residential_addition",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setbacks from the new work: front property line 21 ft, rear property line 14 ft, left side property line 7 ft, right side property line 5 ft.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": true,
+        "evidence": "Structural calculations, 12 pages, prepared by Owen Achterberg, PE, state license PE-47302.",
+        "attachment": "structural_calcs",
+        "reason": "Stamped by a licensed engineer."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-RA02",
+    "permit_type": "residential_addition",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setback dimensions: front 23 ft, rear 18 ft, side yards 6 ft each.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": true,
+        "evidence": "Structural calculations, 20 pages, prepared by Lucia Ferreira, PE, state license PE-66041.",
+        "attachment": "structural_calcs",
+        "reason": "Stamped by a licensed engineer."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-RA03",
+    "permit_type": "residential_addition",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SP-SETBACKS",
+        "section": "CBMC 14.04.030(B)",
+        "source": "claude",
+        "detail": "No distance to the right side property line. Evidence: \"Setbacks shown to the front (20 ft), rear (13 ft) and left side (6 ft) property lines.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": false,
+        "evidence": "Setbacks shown to the front (20 ft), rear (13 ft) and left side (6 ft) property lines.",
+        "attachment": "site_plan",
+        "reason": "No distance to the right side property line."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": true,
+        "evidence": "Structural calculations, 18 pages, prepared by Hana Sato, PE, state license PE-61120.",
+        "attachment": "structural_calcs",
+        "reason": "Stamped by a licensed engineer."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-RA03.docx",
+      "flesch": 73.3,
+      "first_draft_flesch": 73.3,
+      "regenerated": false,
+      "text": "Thank you for your residential addition permit request for 2157 Harbor View Dr, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Site plan shows dimensioned setbacks to all property lines. Your site plan must show how far the new work is from every property line: front, back and both sides. Dimensioned setbacks permit the plan reviewer to verify compliance with the minimum yard requirements of the applicable zoning district. Add the distance from the new work to the front, back and both side property lines. We could not find the right side distance. (City code 14.04.030(B))\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-RA03."
+    }
+  },
+  {
+    "application_id": "BP-26-RA04",
+    "permit_type": "residential_addition",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-FEE",
+        "section": "CBMC 3.30.010",
+        "detail": "Fee paid $1035.00; fee due $1295.00 for a valuation of $109200; difference $260.00.",
+        "source": "rules"
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setbacks from the new work: front property line 20 ft, rear property line 19 ft, left side property line 7 ft, right side property line 8 ft.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": true,
+        "evidence": "Structural calculations, 11 pages, prepared by Priya Natarajan, PE, state license PE-58213.",
+        "attachment": "structural_calcs",
+        "reason": "Stamped by a licensed engineer."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-RA04.docx",
+      "flesch": 82.5,
+      "first_draft_flesch": 82.5,
+      "regenerated": false,
+      "text": "Thank you for your residential addition permit request for 1961 Breakwater Blvd, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Fee paid matches the fee for the stated valuation. The fee you paid does not match the fee for your project. You paid $1035.00. The fee for your project is $1295.00. Please pay the $260.00 that is left, online or at the permit counter. (City code 3.30.010)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-RA04."
+    }
+  },
+  {
+    "application_id": "BP-26-RA05",
+    "permit_type": "residential_addition",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-LICENSE",
+        "section": "CBMC 14.02.040",
+        "detail": "License B-590331 (Pinecrest Remodeling) is expired 2026-08-31.",
+        "source": "rules"
+      },
+      {
+        "req_id": "SC-STAMP",
+        "section": "CBMC 14.04.040(A)",
+        "source": "claude",
+        "detail": "No licensed engineer's stamp on these calculations. Evidence: \"No engineer stamp.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setbacks from the new work: front property line 21 ft, rear property line 19 ft, left side property line 9 ft, right side property line 9 ft.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": false,
+        "evidence": "No engineer stamp.",
+        "attachment": "structural_calcs",
+        "reason": "No licensed engineer's stamp on these calculations."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-RA05.docx",
+      "flesch": 63.7,
+      "first_draft_flesch": 63.7,
+      "regenerated": false,
+      "text": "Thank you for your residential addition permit request for 2868 Driftwood Ct, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 2 more items before a plan reviewer can start.\n1. Licensed contractor of the right class, or signed owner-builder affidavit where allowed. We could not confirm who is allowed to do the work. The license for your contractor is not active. Ask them to renew it, or name a contractor whose license is active. (City code 14.02.040)\n2. Structural calculations stamped and signed by a licensed engineer. Your structural calculations need the stamp and signature of a licensed engineer. Engineering documentation must bear the professional seal of the responsible licensed engineer to be considered for structural review. Send calculations that a licensed engineer has stamped and signed for this project. (City code 14.04.040(A))\nPlease send these items within 30 days, by December 2, 2026. You can upload them on the permit portal or bring them to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-RA05."
+    }
+  },
+  {
+    "application_id": "BP-26-RA06",
+    "permit_type": "residential_addition",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": false,
+        "evidence": "Distances to property lines: north line (street) 22 ft, south line 24 ft, east line 9 ft, west line 8 ft.",
+        "attachment": "site_plan",
+        "reason": "No distance to the front and rear and left side and right side property lines."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": true,
+        "evidence": "Structural calculations, 10 pages, prepared by Hana Sato, PE, state license PE-61120.",
+        "attachment": "structural_calcs",
+        "reason": "Stamped by a licensed engineer."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-RA07",
+    "permit_type": "residential_addition",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-SETBACK",
+        "section": "CBMC 17.20.040",
+        "detail": "Zone R-2: right side 3 ft (minimum 5 ft).",
+        "source": "rules"
+      },
+      {
+        "req_id": "SP-SETBACKS",
+        "section": "CBMC 14.04.030(B)",
+        "source": "claude",
+        "detail": "No distance to the right side property line. Evidence: \"Setbacks shown to the front (19 ft), rear (17 ft) and left side (9 ft) property lines.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": false,
+        "evidence": "Setbacks shown to the front (19 ft), rear (17 ft) and left side (9 ft) property lines.",
+        "attachment": "site_plan",
+        "reason": "No distance to the right side property line."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": true,
+        "evidence": "Structural calculations, 12 pages, prepared by Owen Achterberg, PE, state license PE-47302.",
+        "attachment": "structural_calcs",
+        "reason": "Stamped by a licensed engineer."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-RA07.docx",
+      "flesch": 78.3,
+      "first_draft_flesch": 78.3,
+      "regenerated": false,
+      "text": "Thank you for your residential addition permit request for 2640 Breakwater Blvd, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 2 more items before a plan reviewer can start.\n1. Proposed setbacks meet the zone minimums. Your plans put the new work too close to a property line. Your plans show the work 3 feet from the right side property line. Your zone needs at least 5 feet. Please move the work back, or ask us about a variance. (City code 17.20.040)\n2. Site plan shows dimensioned setbacks to all property lines. Your site plan must show how far the new work is from every property line: front, back and both sides. Dimensioned setbacks permit the plan reviewer to verify compliance with the minimum yard requirements of the applicable zoning district. Add the distance from the new work to the front, back and both side property lines. We could not find the right side distance. (City code 14.04.030(B))\nPlease send these items within 30 days, by December 2, 2026. You can upload them on the permit portal or bring them to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-RA07."
+    }
+  },
+  {
+    "application_id": "BP-26-RA08",
+    "permit_type": "residential_addition",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SC-STAMP",
+        "section": "CBMC 14.04.040(A)",
+        "source": "reviewer",
+        "detail": "Added by reviewer: no engineer's stamp on this submittal."
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setbacks from the new work: front property line 20 ft, rear property line 19 ft, left side property line 6 ft, right side property line 7 ft.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": true,
+        "evidence": "Brennan, PE (license PE-40977);",
+        "attachment": "structural_calcs",
+        "reason": "Stamped by a licensed engineer."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-RA08.docx",
+      "flesch": 69.8,
+      "first_draft_flesch": 59.7,
+      "regenerated": true,
+      "text": "Thank you for your home addition permit request for 200 Driftwood Ct, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Structural calculations stamped and signed by a licensed engineer. Your structural calculations need the stamp and signature of a licensed engineer. Send calculations that a licensed engineer has stamped and signed for this project. (City code 14.04.040(A))\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-RA08."
+    }
+  },
+  {
+    "application_id": "BP-26-RA09",
+    "permit_type": "residential_addition",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SP-SETBACKS",
+        "section": "CBMC 14.04.030(B)",
+        "source": "claude",
+        "detail": "No distance to the right side property line. Evidence: \"Setbacks shown to the front (13 ft), rear (20 ft) and left side (5 ft) property lines.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": false,
+        "evidence": "Setbacks shown to the front (13 ft), rear (20 ft) and left side (5 ft) property lines.",
+        "attachment": "site_plan",
+        "reason": "No distance to the right side property line."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": true,
+        "evidence": "Structural calculations, 18 pages, prepared by Lucia Ferreira, PE, state license PE-66041.",
+        "attachment": "structural_calcs",
+        "reason": "Stamped by a licensed engineer."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-RA09.docx",
+      "flesch": 72.6,
+      "first_draft_flesch": 72.6,
+      "regenerated": false,
+      "text": "Thank you for your residential addition permit request for 1858 Breakwater Blvd, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Site plan shows dimensioned setbacks to all property lines. Your site plan must show how far the new work is from every property line: front, back and both sides. Dimensioned setbacks permit the plan reviewer to verify compliance with the minimum yard requirements of the applicable zoning district. Add the distance from the new work to the front, back and both side property lines. We could not find the right side distance. (City code 14.04.030(B))\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-RA09."
+    }
+  },
+  {
+    "application_id": "BP-26-RA10",
+    "permit_type": "residential_addition",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SP-SETBACKS",
+        "section": "CBMC 14.04.030(B)",
+        "source": "claude",
+        "detail": "No distance to the front and rear and left side and right side property lines. Evidence: not found"
+      },
+      {
+        "req_id": "SC-STAMP",
+        "section": "CBMC 14.04.040(A)",
+        "source": "claude",
+        "detail": "No licensed engineer's stamp on these calculations. Evidence: \"Delgado, engineering intern, under the supervision of a licensed engineer (PE-51290).\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": false,
+        "evidence": "not found",
+        "attachment": "site_plan",
+        "reason": "No distance to the front and rear and left side and right side property lines."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": false,
+        "evidence": "Delgado, engineering intern, under the supervision of a licensed engineer (PE-51290).",
+        "attachment": "structural_calcs",
+        "reason": "No licensed engineer's stamp on these calculations."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-RA10.docx",
+      "flesch": 65.3,
+      "first_draft_flesch": 65.3,
+      "regenerated": false,
+      "text": "Thank you for your residential addition permit request for 1458 Osprey Lane, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 2 more items before a plan reviewer can start.\n1. Site plan shows dimensioned setbacks to all property lines. Your site plan must show how far the new work is from every property line: front, back and both sides. Dimensioned setbacks permit the plan reviewer to verify compliance with the minimum yard requirements of the applicable zoning district. Add the distance from the new work to the front, back and both side property lines. We could not find the front and rear and left side and right side distance. (City code 14.04.030(B))\n2. Structural calculations stamped and signed by a licensed engineer. Your structural calculations need the stamp and signature of a licensed engineer. Engineering documentation must bear the professional seal of the responsible licensed engineer to be considered for structural review. Send calculations that a licensed engineer has stamped and signed for this project. (City code 14.04.040(A))\nPlease send these items within 30 days, by December 2, 2026. You can upload them on the permit portal or bring them to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-RA10."
+    }
+  },
+  {
+    "application_id": "BP-26-DK01",
+    "permit_type": "deck",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setbacks from the new work: front property line 14 ft, rear property line 14 ft, left side property line 8 ft, right side property line 5 ft.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "DK-FOOTING",
+        "met": true,
+        "evidence": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center.",
+        "attachment": "framing_plan",
+        "reason": "Footing size, depth and ledger shown."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-DK02",
+    "permit_type": "deck",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setback dimensions: front 14 ft, rear 15 ft, side yards 5 ft each.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "DK-FOOTING",
+        "met": true,
+        "evidence": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center.",
+        "attachment": "framing_plan",
+        "reason": "Footing size, depth and ledger shown."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-DK03",
+    "permit_type": "deck",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "DK-FOOTING",
+        "section": "CBMC 14.06.020",
+        "source": "claude",
+        "detail": "Ledger attachment not shown, and the deck is not free-standing. Evidence: \"Framing plan: 12 inch diameter footings, 24 inches deep, 6 feet apart.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setbacks from the new work: front property line 19 ft, rear property line 17 ft, left side property line 9 ft, right side property line 7 ft.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "DK-FOOTING",
+        "met": false,
+        "evidence": "Framing plan: 12 inch diameter footings, 24 inches deep, 6 feet apart.",
+        "attachment": "framing_plan",
+        "reason": "Ledger attachment not shown, and the deck is not free-standing."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-DK03.docx",
+      "flesch": 76.4,
+      "first_draft_flesch": 76.4,
+      "regenerated": false,
+      "text": "Thank you for your deck permit request for 2470 Kelp Street, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Framing plan shows footing size and depth, and the ledger attachment (or free-standing). Your deck plan must show the size and depth of the footings and how the deck is fixed to the house. Foundation and ledger connection details are essential for the evaluation of structural adequacy and lateral stability. Add the size and depth of each footing, and show how the deck is fixed to the house. (City code 14.06.020)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-DK03."
+    }
+  },
+  {
+    "application_id": "BP-26-DK04",
+    "permit_type": "deck",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SP-SETBACKS",
+        "section": "CBMC 14.04.030(B)",
+        "source": "claude",
+        "detail": "No distance to the rear property line. Evidence: \"Setback dimensions: front 27 ft, side yards 6 ft each.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": false,
+        "evidence": "Setback dimensions: front 27 ft, side yards 6 ft each.",
+        "attachment": "site_plan",
+        "reason": "No distance to the rear property line."
+      },
+      {
+        "req_id": "DK-FOOTING",
+        "met": true,
+        "evidence": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center.",
+        "attachment": "framing_plan",
+        "reason": "Footing size, depth and ledger shown."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-DK04.docx",
+      "flesch": 75.1,
+      "first_draft_flesch": 75.1,
+      "regenerated": false,
+      "text": "Thank you for your deck permit request for 361 Breakwater Blvd, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Site plan shows dimensioned setbacks to all property lines. Your site plan must show how far the new work is from every property line: front, back and both sides. Dimensioned setbacks permit the plan reviewer to verify compliance with the minimum yard requirements of the applicable zoning district. Add the distance from the new work to the front, back and both side property lines. We could not find the rear distance. (City code 14.04.030(B))\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-DK04."
+    }
+  },
+  {
+    "application_id": "BP-26-DK05",
+    "permit_type": "deck",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-LICENSE",
+        "section": "CBMC 14.02.040",
+        "detail": "Owner-builder listed, but the owner-builder affidavit is not signed.",
+        "source": "rules"
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setbacks from the new work: front property line 14 ft, rear property line 19 ft, left side property line 6 ft, right side property line 8 ft.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "DK-FOOTING",
+        "met": true,
+        "evidence": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center.",
+        "attachment": "framing_plan",
+        "reason": "Footing size, depth and ledger shown."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-DK05.docx",
+      "flesch": 79.2,
+      "first_draft_flesch": 79.2,
+      "regenerated": false,
+      "text": "Thank you for your deck permit request for 1737 Marigold Rd, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Licensed contractor of the right class, or signed owner-builder affidavit where allowed. We could not confirm who is allowed to do the work. If you will do the work yourself, sign the owner-builder form and send it to us. (City code 14.02.040)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-DK05."
+    }
+  },
+  {
+    "application_id": "BP-26-DK06",
+    "permit_type": "deck",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setbacks from the new work: front property line 24 ft, rear property line 14 ft, left side property line 9 ft, right side property line 8 ft.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "DK-FOOTING",
+        "met": true,
+        "evidence": "10 inch diameter footings, 30 inches deep, at each post.",
+        "attachment": "framing_plan",
+        "reason": "Footing size, depth and ledger shown."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-DK07",
+    "permit_type": "deck",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-FEE",
+        "section": "CBMC 3.30.010",
+        "detail": "Fee paid $136.00; fee due $176.00 for a valuation of $7200; difference $40.00.",
+        "source": "rules"
+      },
+      {
+        "req_id": "RF-SETBACK",
+        "section": "CBMC 17.20.040",
+        "detail": "Zone R-1: right side 3 ft (minimum 5 ft).",
+        "source": "rules"
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": true,
+        "evidence": "Setbacks from the new work: front property line 26 ft, rear property line 14 ft, left side property line 6 ft, right side property line 3 ft.",
+        "attachment": "site_plan",
+        "reason": "Distances given to front, rear and both side lines."
+      },
+      {
+        "req_id": "DK-FOOTING",
+        "met": true,
+        "evidence": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center.",
+        "attachment": "framing_plan",
+        "reason": "Footing size, depth and ledger shown."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-DK07.docx",
+      "flesch": 88.9,
+      "first_draft_flesch": 88.9,
+      "regenerated": false,
+      "text": "Thank you for your deck permit request for 177 Driftwood Ct, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 2 more items before a plan reviewer can start.\n1. Fee paid matches the fee for the stated valuation. The fee you paid does not match the fee for your project. You paid $136.00. The fee for your project is $176.00. Please pay the $40.00 that is left, online or at the permit counter. (City code 3.30.010)\n2. Proposed setbacks meet the zone minimums. Your plans put the new work too close to a property line. Your plans show the work 3 feet from the right side property line. Your zone needs at least 5 feet. Please move the work back, or ask us about a variance. (City code 17.20.040)\nPlease send these items within 30 days, by December 2, 2026. You can upload them on the permit portal or bring them to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-DK07."
+    }
+  },
+  {
+    "application_id": "BP-26-DK08",
+    "permit_type": "deck",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SP-SETBACKS",
+        "section": "CBMC 14.04.030(B)",
+        "source": "claude",
+        "detail": "No distance to the right side property line. Evidence: \"Setbacks shown to the front (27 ft), rear (17 ft) and left side (8 ft) property lines.\""
+      },
+      {
+        "req_id": "DK-FOOTING",
+        "section": "CBMC 14.06.020",
+        "source": "claude",
+        "detail": "Footing depth not shown. Evidence: \"Framing plan: footings per standard detail.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SP-SETBACKS",
+        "met": false,
+        "evidence": "Setbacks shown to the front (27 ft), rear (17 ft) and left side (8 ft) property lines.",
+        "attachment": "site_plan",
+        "reason": "No distance to the right side property line."
+      },
+      {
+        "req_id": "DK-FOOTING",
+        "met": false,
+        "evidence": "Framing plan: footings per standard detail.",
+        "attachment": "framing_plan",
+        "reason": "Footing depth not shown."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-DK08.docx",
+      "flesch": 74.3,
+      "first_draft_flesch": 74.3,
+      "regenerated": false,
+      "text": "Thank you for your deck permit request for 358 Juniper Way, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 2 more items before a plan reviewer can start.\n1. Site plan shows dimensioned setbacks to all property lines. Your site plan must show how far the new work is from every property line: front, back and both sides. Dimensioned setbacks permit the plan reviewer to verify compliance with the minimum yard requirements of the applicable zoning district. Add the distance from the new work to the front, back and both side property lines. We could not find the right side distance. (City code 14.04.030(B))\n2. Framing plan shows footing size and depth, and the ledger attachment (or free-standing). Your deck plan must show the size and depth of the footings and how the deck is fixed to the house. Foundation and ledger connection details are essential for the evaluation of structural adequacy and lateral stability. Add the size and depth of each footing, and show how the deck is fixed to the house. (City code 14.06.020)\nPlease send these items within 30 days, by December 2, 2026. You can upload them on the permit portal or bring them to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-DK08."
+    }
+  },
+  {
+    "application_id": "BP-26-TI01",
+    "permit_type": "commercial_ti",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "TI-OWNER",
+        "met": true,
+        "evidence": "Letter dated 2026-09-02 from Seabright Properties LLC, owner of 576 Seacliff Ave, Calder Bay, authorizing the tenant improvement work in Suite B.",
+        "attachment": "owner_letter",
+        "reason": "Owner authorization letter attached."
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "met": true,
+        "evidence": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor.",
+        "attachment": "floor_plan",
+        "reason": "Exits and exit paths shown."
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "met": true,
+        "evidence": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps.",
+        "attachment": "accessibility_statement",
+        "reason": "Route, parking and restroom described."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-TI02",
+    "permit_type": "commercial_ti",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "TI-OWNER",
+        "section": "CBMC 14.08.020",
+        "source": "claude",
+        "detail": "No owner letter was attached. Evidence: not found"
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "TI-OWNER",
+        "met": false,
+        "evidence": "not found",
+        "attachment": "none",
+        "reason": "No owner letter was attached."
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "met": true,
+        "evidence": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor.",
+        "attachment": "floor_plan",
+        "reason": "Exits and exit paths shown."
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "met": true,
+        "evidence": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps.",
+        "attachment": "accessibility_statement",
+        "reason": "Route, parking and restroom described."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-TI02.docx",
+      "flesch": 65.3,
+      "first_draft_flesch": 65.3,
+      "regenerated": false,
+      "text": "Thank you for your commercial tenant improvement permit request for 1391 Juniper Way, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Letter from the property owner authorizing the work. We need a signed letter from the building owner that says you may do this work. Written authorization from the property owner is necessary to establish the legitimacy of the proposed alterations. Send a signed letter from the building owner that allows the work. (City code 14.08.020)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-TI02."
+    }
+  },
+  {
+    "application_id": "BP-26-TI03",
+    "permit_type": "commercial_ti",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "TI-ACCESS",
+        "section": "CBMC 14.08.050",
+        "source": "claude",
+        "detail": "Statement does not describe: accessible route, restroom, parking. Evidence: \"The space will meet all accessibility requirements.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "TI-OWNER",
+        "met": true,
+        "evidence": "Letter dated 2026-09-02 from Harborline Holdings, owner of 2289 Osprey Lane, Calder Bay, authorizing the tenant improvement work in Suite B.",
+        "attachment": "owner_letter",
+        "reason": "Owner authorization letter attached."
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "met": true,
+        "evidence": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor.",
+        "attachment": "floor_plan",
+        "reason": "Exits and exit paths shown."
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "met": false,
+        "evidence": "The space will meet all accessibility requirements.",
+        "attachment": "accessibility_statement",
+        "reason": "Statement does not describe: accessible route, restroom, parking."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-TI03.docx",
+      "flesch": 66.2,
+      "first_draft_flesch": 55.4,
+      "regenerated": true,
+      "text": "Thank you for your commercial tenant improvement permit request for 2289 Osprey Lane, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Accessibility statement describes the accessible route from parking and the accessible restroom. Tell us how a person using a wheelchair gets from parking to the door, and about the restroom they can use. Describe the path from the accessible parking to the door, and the accessible restroom. (City code 14.08.050)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-TI03."
+    }
+  },
+  {
+    "application_id": "BP-26-TI04",
+    "permit_type": "commercial_ti",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-LICENSE",
+        "section": "CBMC 14.02.040",
+        "detail": "No contractor license number given.",
+        "source": "rules"
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "TI-OWNER",
+        "met": true,
+        "evidence": "Letter dated 2026-09-02 from Kestrel Point Realty, owner of 1890 Seacliff Ave, Calder Bay, authorizing the tenant improvement work in Suite 100.",
+        "attachment": "owner_letter",
+        "reason": "Owner authorization letter attached."
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "met": true,
+        "evidence": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor.",
+        "attachment": "floor_plan",
+        "reason": "Exits and exit paths shown."
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "met": true,
+        "evidence": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps.",
+        "attachment": "accessibility_statement",
+        "reason": "Route, parking and restroom described."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-TI04.docx",
+      "flesch": 74.6,
+      "first_draft_flesch": 74.6,
+      "regenerated": false,
+      "text": "Thank you for your commercial tenant improvement permit request for 1890 Seacliff Ave, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Licensed contractor of the right class, or signed owner-builder affidavit where allowed. We could not confirm who is allowed to do the work. This work must be done by a licensed contractor. Please send us the contractor's name and license number. (City code 14.02.040)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-TI04."
+    }
+  },
+  {
+    "application_id": "BP-26-TI05",
+    "permit_type": "commercial_ti",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "TI-EGRESS",
+        "section": "CBMC 14.08.030",
+        "source": "claude",
+        "detail": "Exits and exit paths are not shown. Evidence: not found"
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "TI-OWNER",
+        "met": true,
+        "evidence": "Letter dated 2026-09-02 from Mooring Street Partners, owner of 2918 Cormorant Pl, Calder Bay, authorizing the tenant improvement work in Suite B.",
+        "attachment": "owner_letter",
+        "reason": "Owner authorization letter attached."
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "met": false,
+        "evidence": "not found",
+        "attachment": "floor_plan",
+        "reason": "Exits and exit paths are not shown."
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "met": true,
+        "evidence": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps.",
+        "attachment": "accessibility_statement",
+        "reason": "Route, parking and restroom described."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-TI05.docx",
+      "flesch": 69.9,
+      "first_draft_flesch": 69.9,
+      "regenerated": false,
+      "text": "Thank you for your commercial tenant improvement permit request for 2918 Cormorant Pl, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Floor plan shows exits and the exit path from every room. Your floor plan must show every exit and the way out from each room. Means of egress documentation is necessary to determine conformance with occupant safety provisions. Mark each exit on the floor plan, and draw the way out from every room. (City code 14.08.030)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-TI05."
+    }
+  },
+  {
+    "application_id": "BP-26-TI06",
+    "permit_type": "commercial_ti",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "TI-OWNER",
+        "met": true,
+        "evidence": "Letter dated 2026-09-02 from Mooring Street Partners, owner of 1241 Breakwater Blvd, Calder Bay, authorizing the tenant improvement work in Suite 120.",
+        "attachment": "owner_letter",
+        "reason": "Owner authorization letter attached."
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "met": true,
+        "evidence": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor.",
+        "attachment": "floor_plan",
+        "reason": "Exits and exit paths shown."
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "met": true,
+        "evidence": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps.",
+        "attachment": "accessibility_statement",
+        "reason": "Route, parking and restroom described."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": true,
+        "evidence": "Structural calculations, 19 pages, prepared by Priya Natarajan, PE, state license PE-58213.",
+        "attachment": "structural_calcs",
+        "reason": "Stamped by a licensed engineer."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-TI07",
+    "permit_type": "commercial_ti",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SC-STAMP",
+        "section": "CBMC 14.04.040(A)",
+        "source": "claude",
+        "detail": "No licensed engineer's stamp on these calculations. Evidence: \"No engineer stamp.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "TI-OWNER",
+        "met": true,
+        "evidence": "Letter dated 2026-09-02 from Seabright Properties LLC, owner of 432 Seacliff Ave, Calder Bay, authorizing the tenant improvement work in Suite B.",
+        "attachment": "owner_letter",
+        "reason": "Owner authorization letter attached."
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "met": true,
+        "evidence": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor.",
+        "attachment": "floor_plan",
+        "reason": "Exits and exit paths shown."
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "met": true,
+        "evidence": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps.",
+        "attachment": "accessibility_statement",
+        "reason": "Route, parking and restroom described."
+      },
+      {
+        "req_id": "SC-STAMP",
+        "met": false,
+        "evidence": "No engineer stamp.",
+        "attachment": "structural_calcs",
+        "reason": "No licensed engineer's stamp on these calculations."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-TI07.docx",
+      "flesch": 67.2,
+      "first_draft_flesch": 59.4,
+      "regenerated": true,
+      "text": "Thank you for your commercial tenant improvement permit request for 432 Seacliff Ave, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Structural calculations stamped and signed by a licensed engineer. Your structural calculations need the stamp and signature of a licensed engineer. Send calculations that a licensed engineer has stamped and signed for this project. (City code 14.04.040(A))\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-TI07."
+    }
+  },
+  {
+    "application_id": "BP-26-TI08",
+    "permit_type": "commercial_ti",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-FIELDS",
+        "section": "CBMC 14.02.010",
+        "detail": "Blank fields: phone number, parcel number.",
+        "source": "rules"
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "section": "CBMC 14.08.050",
+        "source": "claude",
+        "detail": "Statement does not describe: accessible route, parking. Evidence: \"Accessibility statement: the main entrance has a level threshold and a 36 inch door.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "TI-OWNER",
+        "met": true,
+        "evidence": "Letter dated 2026-09-02 from Mooring Street Partners, owner of 2095 Breakwater Blvd, Calder Bay, authorizing the tenant improvement work in Suite B.",
+        "attachment": "owner_letter",
+        "reason": "Owner authorization letter attached."
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "met": true,
+        "evidence": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor.",
+        "attachment": "floor_plan",
+        "reason": "Exits and exit paths shown."
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "met": false,
+        "evidence": "Accessibility statement: the main entrance has a level threshold and a 36 inch door.",
+        "attachment": "accessibility_statement",
+        "reason": "Statement does not describe: accessible route, parking."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-TI08.docx",
+      "flesch": 61.0,
+      "first_draft_flesch": 61.0,
+      "regenerated": false,
+      "text": "Thank you for your commercial tenant improvement permit request for 2095 Breakwater Blvd, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 2 more items before a plan reviewer can start.\n1. All required form fields completed. Some boxes on your form are blank. Please fill in these boxes: phone number, parcel number. (City code 14.02.010)\n2. Accessibility statement describes the accessible route from parking and the accessible restroom. Tell us how a person using a wheelchair gets from parking to the door, and about the restroom they can use. Accessibility documentation demonstrates compliance with applicable disability access regulations. Describe the path from the accessible parking to the door, and the accessible restroom. (City code 14.08.050)\nPlease send these items within 30 days, by December 2, 2026. You can upload them on the permit portal or bring them to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-TI08."
+    }
+  },
+  {
+    "application_id": "BP-26-TI09",
+    "permit_type": "commercial_ti",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-FEE",
+        "section": "CBMC 3.30.010",
+        "detail": "Fee paid $1012.00; fee due $1192.00 for a valuation of $72000; difference $180.00.",
+        "source": "rules"
+      },
+      {
+        "req_id": "TI-OWNER",
+        "section": "CBMC 14.08.020",
+        "source": "claude",
+        "detail": "No owner letter was attached. Evidence: not found"
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "section": "CBMC 14.08.030",
+        "source": "claude",
+        "detail": "Exits and exit paths are not shown. Evidence: not found"
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "TI-OWNER",
+        "met": false,
+        "evidence": "not found",
+        "attachment": "none",
+        "reason": "No owner letter was attached."
+      },
+      {
+        "req_id": "TI-EGRESS",
+        "met": false,
+        "evidence": "not found",
+        "attachment": "floor_plan",
+        "reason": "Exits and exit paths are not shown."
+      },
+      {
+        "req_id": "TI-ACCESS",
+        "met": true,
+        "evidence": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps.",
+        "attachment": "accessibility_statement",
+        "reason": "Route, parking and restroom described."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-TI09.docx",
+      "flesch": 72.1,
+      "first_draft_flesch": 72.1,
+      "regenerated": false,
+      "text": "Thank you for your commercial tenant improvement permit request for 1030 Cormorant Pl, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 3 more items before a plan reviewer can start.\n1. Fee paid matches the fee for the stated valuation. The fee you paid does not match the fee for your project. You paid $1012.00. The fee for your project is $1192.00. Please pay the $180.00 that is left, online or at the permit counter. (City code 3.30.010)\n2. Letter from the property owner authorizing the work. We need a signed letter from the building owner that says you may do this work. Written authorization from the property owner is necessary to establish the legitimacy of the proposed alterations. Send a signed letter from the building owner that allows the work. (City code 14.08.020)\n3. Floor plan shows exits and the exit path from every room. Your floor plan must show every exit and the way out from each room. Means of egress documentation is necessary to determine conformance with occupant safety provisions. Mark each exit on the floor plan, and draw the way out from every room. (City code 14.08.030)\nPlease send these items within 30 days, by December 2, 2026. You can upload them on the permit portal or bring them to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-TI09."
+    }
+  },
+  {
+    "application_id": "BP-26-SO01",
+    "permit_type": "solar",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "SO-FIRE",
+        "met": true,
+        "evidence": "36 inch clear access pathways kept from the ridge and from both roof edges.",
+        "attachment": "roof_plan",
+        "reason": "36 inch pathways at ridge and edges."
+      },
+      {
+        "req_id": "SO-ROOF",
+        "met": true,
+        "evidence": "Structural letter by Owen Achterberg, PE (PE-47302), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf.",
+        "attachment": "structural_letter",
+        "reason": "Stamped engineer's roof load letter."
+      },
+      {
+        "req_id": "SO-SLD",
+        "met": true,
+        "evidence": "Single-line diagram: 5.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker.",
+        "attachment": "single_line_diagram",
+        "reason": "Inverter, disconnect and connection shown."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-SO02",
+    "permit_type": "solar",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SO-FIRE",
+        "section": "CBMC 14.10.030",
+        "source": "claude",
+        "detail": "Pathways narrower than 36 inches. Evidence: \"18 inch clear path along the ridge;\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SO-FIRE",
+        "met": false,
+        "evidence": "18 inch clear path along the ridge;",
+        "attachment": "roof_plan",
+        "reason": "Pathways narrower than 36 inches."
+      },
+      {
+        "req_id": "SO-ROOF",
+        "met": true,
+        "evidence": "Structural letter by Owen Achterberg, PE (PE-47302), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf.",
+        "attachment": "structural_letter",
+        "reason": "Stamped engineer's roof load letter."
+      },
+      {
+        "req_id": "SO-SLD",
+        "met": true,
+        "evidence": "Single-line diagram: 7.4 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker.",
+        "attachment": "single_line_diagram",
+        "reason": "Inverter, disconnect and connection shown."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-SO02.docx",
+      "flesch": 77.4,
+      "first_draft_flesch": 77.4,
+      "regenerated": false,
+      "text": "Thank you for your rooftop solar permit request for 719 Seacliff Ave, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Roof plan shows 36-inch fire access pathways from the ridge and edges. Your roof plan must show clear paths at least 36 inches wide at the ridge and the roof edges, so firefighters can walk on the roof. Firefighter access pathways are required to facilitate emergency ventilation operations. Show 36 inch clear paths at the ridge and at the roof edges on your roof plan. (City code 14.10.030)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-SO02."
+    }
+  },
+  {
+    "application_id": "BP-26-SO03",
+    "permit_type": "solar",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SO-ROOF",
+        "section": "CBMC 14.10.040",
+        "source": "claude",
+        "detail": "No stamped engineer's letter on the roof load. Evidence: \"Installer statement: the roof is in good condition and can hold the panels.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SO-FIRE",
+        "met": true,
+        "evidence": "36 inch clear access pathways kept from the ridge and from both roof edges.",
+        "attachment": "roof_plan",
+        "reason": "36 inch pathways at ridge and edges."
+      },
+      {
+        "req_id": "SO-ROOF",
+        "met": false,
+        "evidence": "Installer statement: the roof is in good condition and can hold the panels.",
+        "attachment": "structural_letter",
+        "reason": "No stamped engineer's letter on the roof load."
+      },
+      {
+        "req_id": "SO-SLD",
+        "met": true,
+        "evidence": "Single-line diagram: 5.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker.",
+        "attachment": "single_line_diagram",
+        "reason": "Inverter, disconnect and connection shown."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-SO03.docx",
+      "flesch": 68.0,
+      "first_draft_flesch": 68.0,
+      "regenerated": false,
+      "text": "Thank you for your rooftop solar permit request for 1992 Driftwood Ct, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Structural letter, stamped by a licensed engineer, confirms the roof carries the panel load. We need a letter from a licensed engineer, with their stamp, that says your roof can hold the panels. Verification of structural capacity is necessary to ensure the existing roof framing can accommodate additional dead loads. Send a letter from a licensed engineer, with their stamp, that says the roof can hold the panels. (City code 14.10.040)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-SO03."
+    }
+  },
+  {
+    "application_id": "BP-26-SO04",
+    "permit_type": "solar",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SO-SLD",
+        "section": "CBMC 14.10.050",
+        "source": "claude",
+        "detail": "Diagram does not show: AC disconnect. Evidence: \"Single-line diagram: 10.7 kW system, string inverter model SV-7600 in the garage, connects at the main panel through a 40 amp breaker.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SO-FIRE",
+        "met": true,
+        "evidence": "36 inch clear access pathways kept from the ridge and from both roof edges.",
+        "attachment": "roof_plan",
+        "reason": "36 inch pathways at ridge and edges."
+      },
+      {
+        "req_id": "SO-ROOF",
+        "met": true,
+        "evidence": "Structural letter by Owen Achterberg, PE (PE-47302), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf.",
+        "attachment": "structural_letter",
+        "reason": "Stamped engineer's roof load letter."
+      },
+      {
+        "req_id": "SO-SLD",
+        "met": false,
+        "evidence": "Single-line diagram: 10.7 kW system, string inverter model SV-7600 in the garage, connects at the main panel through a 40 amp breaker.",
+        "attachment": "single_line_diagram",
+        "reason": "Diagram does not show: AC disconnect."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-SO04.docx",
+      "flesch": 62.6,
+      "first_draft_flesch": 62.6,
+      "regenerated": false,
+      "text": "Thank you for your rooftop solar permit request for 2478 Kelp Street, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Single-line diagram shows the inverter, AC disconnect and point of connection. Your wiring diagram must show the inverter, the shut-off switch and where the system connects to your panel. Electrical documentation enables verification of interconnection safety and utility coordination requirements. Add the inverter, the shut-off switch and the point where the system connects to your panel. (City code 14.10.050)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-SO04."
+    }
+  },
+  {
+    "application_id": "BP-26-SO05",
+    "permit_type": "solar",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-LICENSE",
+        "section": "CBMC 14.02.040",
+        "detail": "License B-804455 is class B; this work needs class C-10 or C-46.",
+        "source": "rules"
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SO-FIRE",
+        "met": true,
+        "evidence": "36 inch clear access pathways kept from the ridge and from both roof edges.",
+        "attachment": "roof_plan",
+        "reason": "36 inch pathways at ridge and edges."
+      },
+      {
+        "req_id": "SO-ROOF",
+        "met": true,
+        "evidence": "Structural letter by Owen Achterberg, PE (PE-47302), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf.",
+        "attachment": "structural_letter",
+        "reason": "Stamped engineer's roof load letter."
+      },
+      {
+        "req_id": "SO-SLD",
+        "met": true,
+        "evidence": "Single-line diagram: 10.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker.",
+        "attachment": "single_line_diagram",
+        "reason": "Inverter, disconnect and connection shown."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-SO05.docx",
+      "flesch": 75.5,
+      "first_draft_flesch": 75.5,
+      "regenerated": false,
+      "text": "Thank you for your rooftop solar permit request for 2957 Cormorant Pl, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. Licensed contractor of the right class, or signed owner-builder affidavit where allowed. We could not confirm who is allowed to do the work. This work needs a contractor with a solar or electrical license. Please name one and send us the license number. (City code 14.02.040)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-SO05."
+    }
+  },
+  {
+    "application_id": "BP-26-SO06",
+    "permit_type": "solar",
+    "status": "complete",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [],
+    "findings": [
+      {
+        "req_id": "SO-FIRE",
+        "met": true,
+        "evidence": "36 inch clear access pathways kept from the ridge and from both roof edges.",
+        "attachment": "roof_plan",
+        "reason": "36 inch pathways at ridge and edges."
+      },
+      {
+        "req_id": "SO-ROOF",
+        "met": true,
+        "evidence": "Structural letter by Lucia Ferreira, PE (PE-66041), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf.",
+        "attachment": "structural_letter",
+        "reason": "Stamped engineer's roof load letter."
+      },
+      {
+        "req_id": "SO-SLD",
+        "met": true,
+        "evidence": "Single-line diagram: 7.4 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker.",
+        "attachment": "single_line_diagram",
+        "reason": "Inverter, disconnect and connection shown."
+      }
+    ],
+    "letter": null
+  },
+  {
+    "application_id": "BP-26-SO07",
+    "permit_type": "solar",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "SO-FIRE",
+        "section": "CBMC 14.10.030",
+        "source": "claude",
+        "detail": "No fire access pathways shown. Evidence: not found"
+      },
+      {
+        "req_id": "SO-ROOF",
+        "section": "CBMC 14.10.040",
+        "source": "claude",
+        "detail": "No stamped engineer's letter on the roof load. Evidence: \"Installer statement: the roof is in good condition and can hold the panels.\""
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SO-FIRE",
+        "met": false,
+        "evidence": "not found",
+        "attachment": "roof_plan",
+        "reason": "No fire access pathways shown."
+      },
+      {
+        "req_id": "SO-ROOF",
+        "met": false,
+        "evidence": "Installer statement: the roof is in good condition and can hold the panels.",
+        "attachment": "structural_letter",
+        "reason": "No stamped engineer's letter on the roof load."
+      },
+      {
+        "req_id": "SO-SLD",
+        "met": true,
+        "evidence": "Single-line diagram: 5.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker.",
+        "attachment": "single_line_diagram",
+        "reason": "Inverter, disconnect and connection shown."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-SO07.docx",
+      "flesch": 70.6,
+      "first_draft_flesch": 70.6,
+      "regenerated": false,
+      "text": "Thank you for your rooftop solar permit request for 1140 Sandpiper Loop, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 2 more items before a plan reviewer can start.\n1. Roof plan shows 36-inch fire access pathways from the ridge and edges. Your roof plan must show clear paths at least 36 inches wide at the ridge and the roof edges, so firefighters can walk on the roof. Firefighter access pathways are required to facilitate emergency ventilation operations. Show 36 inch clear paths at the ridge and at the roof edges on your roof plan. (City code 14.10.030)\n2. Structural letter, stamped by a licensed engineer, confirms the roof carries the panel load. We need a letter from a licensed engineer, with their stamp, that says your roof can hold the panels. Verification of structural capacity is necessary to ensure the existing roof framing can accommodate additional dead loads. Send a letter from a licensed engineer, with their stamp, that says the roof can hold the panels. (City code 14.10.040)\nPlease send these items within 30 days, by December 2, 2026. You can upload them on the permit portal or bring them to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-SO07."
+    }
+  },
+  {
+    "application_id": "BP-26-SO08",
+    "permit_type": "solar",
+    "status": "incomplete - letter sent",
+    "signed_off_by": "Maya Okafor, Senior Plan Reviewer",
+    "deficiencies": [
+      {
+        "req_id": "RF-FIELDS",
+        "section": "CBMC 14.02.010",
+        "detail": "Blank fields: phone number, parcel number.",
+        "source": "rules"
+      }
+    ],
+    "findings": [
+      {
+        "req_id": "SO-FIRE",
+        "met": true,
+        "evidence": "36 inch clear access pathways kept from the ridge and from both roof edges.",
+        "attachment": "roof_plan",
+        "reason": "36 inch pathways at ridge and edges."
+      },
+      {
+        "req_id": "SO-ROOF",
+        "met": true,
+        "evidence": "Structural letter by Priya Natarajan, PE (PE-58213), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf.",
+        "attachment": "structural_letter",
+        "reason": "Stamped engineer's roof load letter."
+      },
+      {
+        "req_id": "SO-SLD",
+        "met": true,
+        "evidence": "Single-line diagram: 10.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker.",
+        "attachment": "single_line_diagram",
+        "reason": "Inverter, disconnect and connection shown."
+      }
+    ],
+    "letter": {
+      "file": "letters/BP-26-SO08.docx",
+      "flesch": 80.9,
+      "first_draft_flesch": 80.9,
+      "regenerated": false,
+      "text": "Thank you for your rooftop solar permit request for 1282 Breakwater Blvd, Calder Bay. We checked it on November 2, 2026 to see if it has everything we need. It is not complete yet. We need 1 more item before a plan reviewer can start.\n1. All required form fields completed. Some boxes on your form are blank. Please fill in these boxes: phone number, parcel number. (City code 14.02.010)\nPlease send this item within 30 days, by December 2, 2026. You can upload it on the permit portal or bring it to the permit counter at City Hall. If you have questions, call Maya Okafor at 555-0142. Your permit number is BP-26-SO08."
+    }
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "build": "12",
+  "title": "Adverse-event intake and triage",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Load the inbound reports",
+      "kind": "io",
+      "what": "35 synthetic reports in the intake inbox on 2026-11-30: varied quality, lay language, missing fields.",
+      "code": "reports = load(\"reports\")          # call-center notes, emails, social, literature, portal\ndictionary = load(\"dictionary\")    # ~60 fictional preferred terms under 15 SOCs",
+      "output": "by source: {'call_center': 13, 'email': 9, 'social': 6, 'literature': 3, 'portal': 4}\ndictionary: 67 terms, 16 SOCs\n\nR01 call_center 2026-11-28  Caller is a 46-year-old woman taking Lumoxa 20 mg once daily since 2026-11-\nR02 email       2026-11-26  I am reporting angioedema of the face and lips in my patient, a 46 year old\nR03 social      2026-11-29  Started Zentravir on Monday and passed out at the gym two days later. Woke \nR04 social      2026-11-27  Lots of people are saying Cardiplex makes them dizzy. Anyone else?\nR05 call_center 2026-11-25  Caller's father, 78, takes Lumoxa 15 mg. Last week he had black tarry poop \nR06 email       2026-11-20  A customer reported a rash after starting Dermavell cream. She is in her 30\nR07 literature  2026-11-14  Case report: a 61-year-old man on Nefrozol 500 mg twice daily developed acu\nR08 call_center 2026-11-18  Patient, 55 F, on Cardiplex 10 mg. Reports headache and feeling lightheaded\nR09 email       2026-11-30  Patient on Zentravir 200 mg reports nausea and threw up twice. 34-year-old \n... 26 more"
+    },
+    {
+      "n": 2,
+      "title": "Extract the case and check the four minimum criteria",
+      "kind": "ai",
+      "what": "Claude (Batch API) extracts patient, product, dose, onset, events and outcome; code checks patient, reporter, product and event: 30 valid, 5 not valid cases.",
+      "code": "extracted = batch_structured(system=EXTRACT_SYSTEM, items=items,\n                             schema=ExtractedCase, offline=offline_extract)\ncrit = {\"identifiable_patient\": bool(x.patient_evidence), \"identifiable_reporter\": bool(x.reporter),\n        \"suspect_product\": bool(x.suspect_product), \"adverse_event\": bool(x.event_verbatims)}",
+      "output": "{\n \"report_id\": \"R01\",\n \"patient_age\": 46,\n \"patient_age_group\": null,\n \"patient_sex\": \"F\",\n \"patient_evidence\": [\n  \"age 46\",\n  \"sex F\"\n ],\n \"reporter\": \"Caller: Dana W. (patient), phone on file\",\n \"suspect_product\": \"Lumoxa\",\n \"dose\": \"20 mg once daily\",\n \"onset_date\": \"2026-11-24\",\n \"event_verbatims\": [\n  \"On 2026-11-24 her face blew up and her lips swelled\"\n ],\n \"outcome\": \"recovering\"\n}\n\nnot valid (missing):\n  R04: identifiable_patient  \"Lots of people are saying Cardiplex makes them dizzy. A\"\n  R15: identifiable_patient, identifiable_reporter  \"Someone in my building got really sick from Cardiplex.\"\n  R16: suspect_product  \"Caller, 38 F, broke out in a rash on her face after her\"\n  R17: identifiable_patient  \"A review of Dermavell summarises published photosensiti\"\n  R34: identifiable_patient  \"New study says Nefrozol linked to tendon problems.\""
+    },
+    {
+      "n": 3,
+      "title": "Code each event to the dictionary (v1)",
+      "kind": "ai",
+      "what": "Code proposes up to five candidate terms per verbatim (term, synonym or fuzzy match); Claude picks and gives a confidence. Uncoded or low-confidence events are flagged.",
+      "code": "cands = {v: candidates(v, name_table(dictionary, lay_terms, use_lay=False))\n         for v in x.event_verbatims}\ncoded = batch_structured(system=CODE_SYSTEM_V1, items=items, schema=CodingResult,\n                         offline=lambda rid, t: offline_code(rid, cands[rid]))",
+      "output": "On 2026-11-24 her face blew up and her lips swelle -> (uncoded)              0.00 uncoded\nI am reporting angioedema of the face and lips in  -> Angioedema             1.00 term\nStarted Zentravir on Monday and passed out at the  -> (uncoded)              0.00 uncoded\nLast week he had black tarry poop and was admitted -> (uncoded)              0.00 uncoded\nPatient on Zentravir 200 mg reports nausea and thr -> Nausea                 1.00 term\nWithin minutes of the dose her throat closed up an -> (uncoded)              0.00 uncoded\nHe went all stiff and jerky for a minute and       -> (uncoded)              0.00 uncoded\nwas very sleepy                                    -> (uncoded)              0.00 uncoded"
+    },
+    {
+      "n": 4,
+      "title": "Seriousness rules, 15-day clock and duplicates",
+      "kind": "code",
+      "what": "Rules in code classify seriousness (death, life-threatening, hospitalization, disability, congenital anomaly, medically important term), set day 0 and the due date, and flag cases due within 5 days.",
+      "code": "crit = seriousness(r[\"text\"], codes, by_code)   # regex rules + IME flag on coded terms\ndue = date.fromisoformat(day0) + timedelta(days=CLOCK_DAYS)\nat_risk = (due - today).days <= at_risk_days\nif dup_score(a, b) >= DUP_AT: a[\"duplicate_of\"] = b[\"report_id\"]",
+      "output": "R07 day0 2026-11-14 due 2026-11-29 OVERDUE      hospitalization, other_medically_important\nR11 day0 2026-11-16 due 2026-12-01 1 days left  hospitalization\nR23 day0 2026-11-17 due 2026-12-02 2 days left  hospitalization\nR12 day0 2026-11-19 due 2026-12-04 4 days left  death, hospitalization, other_medically_important\nR30 day0 2026-11-20 due 2026-12-05 5 days left  hospitalization, other_medically_important\nR29 day0 2026-11-24 due 2026-12-09 9 days left  hospitalization, other_medically_important\nR05 day0 2026-11-25 due 2026-12-10 10 days left hospitalization\nR02 day0 2026-11-26 due 2026-12-11 11 days left other_medically_important\nR20 day0 2026-11-29 due 2026-12-14 14 days left other_medically_important\nR26 day0 2026-11-29 due 2026-12-14 14 days left hospitalization\n\nduplicates found: none"
+    },
+    {
+      "n": 5,
+      "title": "Score v1 against the answer key",
+      "kind": "check",
+      "what": "The safety physician lead coded all 35 reports by hand: validity, event terms and seriousness.",
+      "code": "hit = sum(len(set(key[k][\"events\"]) & set(cases[k][\"codes\"])) for k in valid_ids)\ncoding_recall = hit / expected_events\nserious_acc = mean(cases[k][\"serious\"] == key[k][\"serious\"])",
+      "output": "validity: 35/35   coding: 19/45 (42%), precision 100%\nseriousness: 90% (serious caught 10/13)   duplicates: 0/1   at-risk flagged: 5/6\n\nmissed codes by cause:\n  reporter used lay words; no dictionary term or synonym matches (26):\n    R01:Angioedema, R03:Syncope, R05:Gastrointestinal haemorrhage, R08:Dizziness, R09:Vomiting, R10:Oedema peripheral, R10:Fatigue, R11:Confusional state, R14:Palpitations, R18:Haemorrhage, R19:Congenital anomaly, R21:Dizziness, R21:Syncope, R22:Insomnia, R23:Jaundice, R24:Decreased appetite, R25:Paraesthesia, R25:Dysgeusia, R26:Anaphylactic reaction, R26:Dyspnoea, R27:Diarrhoea, R31:Seizure, R31:Somnolence, R32:Arthralgia, R33:Haematuria, R35:Fatigue\nmissed serious: R01, R19, R31"
+    },
+    {
+      "n": 6,
+      "title": "Fix: add the lay-term layer, then score v2",
+      "kind": "check",
+      "what": "One change: 38 lay phrases built with safety staff map patient words to terms, and the coding prompt gets a rule to code the concept, not the literal words.",
+      "code": "rows += [(norm(l[\"phrase\"]), by_code[l[\"code\"]], \"lay_term\", 0.92) for l in lay_terms]\nCODE_SYSTEM_V2 = CODE_SYSTEM_V1 + \" Patients describe events in everyday words...\"\ncoded2, _ = code_all(extracted, dictionary, lay_terms, use_lay=True)",
+      "output": "coding recall: 42% -> 96%  (19/45 -> 43/45)\nprecision:     100% -> 100%\nseriousness:   90% -> 97%  (serious caught 10/13 -> 12/13)\nduplicates:    0/1 -> 1/1\nat-risk clock: 5/6 -> 6/6 flagged\nvalidity:      35/35 -> 35/35 (unchanged; extraction did not change)\n\nstill wrong in v2:\n  R24: missed Decreased appetite (never extracted as an event)\n  R31: missed Seizure (uncoded verbatim: 'He went all stiff and jerky for a minute and')\n\n  missed serious: R31"
+    },
+    {
+      "n": 7,
+      "title": "Safety physician confirms serious and low-confidence cases",
+      "kind": "human",
+      "what": "12 of 29 cases went to the physician (every serious case, every coding below 0.85). The safety-database API refuses any such case without a sign-off.",
+      "code": "if case[\"serious\"] or low_confidence:\n    case.update(codes=dec[\"codes\"], serious=dec[\"serious\"], signed_off_by=dec[\"physician\"])\ndb.save(case)   # raises PermissionError if serious/low-confidence and not signed off",
+      "output": "queued: 12  confirmed: 11  corrected: 1\n  CASE-R31: ['Somnolence'] serious=False -> ['Seizure', 'Somnolence'] serious=True  'Went all stiff and jerky' is a seizure until proven otherwi\nafter review: coding 43/44 events, seriousness 29/29 cases\nsaved to safety DB: 29   refused: 0   follow-ups: 5\nunsigned save test: refused as expected: CASE-R02: serious or low-confidence coding needs physician sign-off\n\n15-day clock board (final):\n  CASE-R07  Nefrozol   due 2026-11-29  OVERDUE\n  CASE-R11  Nefrozol   due 2026-12-01  1 days left\n  CASE-R23  Lumoxa     due 2026-12-02  2 days left\n  CASE-R19  Nefrozol   due 2026-12-03  3 days left\n  CASE-R12  Lumoxa     due 2026-12-04  4 days left\n  CASE-R30  Lumoxa     due 2026-12-05  5 days left\n  CASE-R29  Dermavell  due 2026-12-09  9 days left\n  CASE-R05  Lumoxa     due 2026-12-10  10 days left\n  CASE-R02  Lumoxa     due 2026-12-11  11 days left\n  CASE-R31  Nefrozol   due 2026-12-12  12 days left\n  CASE-R20  Zentravir  due 2026-12-14  14 days left\n  CASE-R26  Zentravir  due 2026-12-14  14 days left"
+    },
+    {
+      "n": 8,
+      "title": "Cost per report and business case",
+      "kind": "code",
+      "what": "Live cost from actual prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices with the Batch API discount; volumes and times are estimates.",
+      "code": "tin = (sum(ext_in) + sum(cod_in)) / n; tout = (sum(ext_out) + sum(cod_out)) / n\nper_report = (tin * PRICE_IN + tout * PRICE_OUT) * BATCH\npayback = build_cost / (saved_year / 12)",
+      "output": "per report: ~412 input + 154 output tokens = $0.0024 (batch)\nper month at 1,500 reports (estimate): $4\nintake minutes per case: 35 -> 10.4 (estimate)\ncost of the problem: $882,000/yr (estimate)\nrun cost: $36,043/yr incl. hosting (assumption)\nnet saving: $591,215/yr, payback 4.5 months\n-> outputs/business_case.md"
+    }
+  ],
+  "arch": [
+    {
+      "label": "Inbound reports",
+      "kind": "data",
+      "note": "calls, email, social, lit"
+    },
+    {
+      "label": "Claude extraction",
+      "kind": "ai",
+      "note": "batch, case schema"
+    },
+    {
+      "label": "Validity check",
+      "kind": "code",
+      "note": "4 minimum criteria"
+    },
+    {
+      "label": "Dictionary coding",
+      "kind": "ai",
+      "note": "synonyms + lay terms"
+    },
+    {
+      "label": "Seriousness + clock",
+      "kind": "code",
+      "note": "rules, day 0, day 15"
+    },
+    {
+      "label": "Safety physician",
+      "kind": "human",
+      "note": "serious + low confidence"
+    },
+    {
+      "label": "Safety database",
+      "kind": "system",
+      "note": "saves only signed cases"
+    }
+  ],
+  "story": {
+    "situation": "A drug company's safety team retypes adverse-event reports from call notes, emails, social posts and journal articles into the safety database. When intake backs up, serious cases miss the 15-day reporting deadline.",
+    "constraints": "Coding uses the company dictionary only, with a confidence on every term. Seriousness and the 15-day clock are computed by rules in code, not by the model. A safety physician confirms every serious case and every low-confidence code before anything is saved.",
+    "replay": "Reuse: 'extract to a schema, code against a controlled list with confidence, run the deadline in code' fits any regulated intake: complaints, device incidents, claims. Next time I'd grow the lay-term layer from every physician correction, and send invalid reports a follow-up the same day."
+  },
+  "metrics": {
+    "coding_accuracy": "42% -> 96% (v1 -> v2)",
+    "seriousness": "90% -> 97%",
+    "cases_at_risk_flagged": "5/6 -> 6/6",
+    "validity_check": "35/35 correct",
+    "intake_minutes": "35 -> 10 per case (est.)",
+    "payback": "4.5 months (est.)"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "ips": {
+    "203.0.113.45": {
+      "reputation": "malicious",
+      "category": "brute-force botnet",
+      "seen_by_feeds": 7
+    },
+    "198.51.100.77": {
+      "reputation": "malicious",
+      "category": "anonymising proxy",
+      "seen_by_feeds": 4
+    },
+    "203.0.113.200": {
+      "reputation": "malicious",
+      "category": "mass scanner",
+      "seen_by_feeds": 9
+    },
+    "192.0.2.10": {
+      "reputation": "known_good",
+      "category": "corp VPN egress (Frankfurt, added 2026-11-28)",
+      "seen_by_feeds": 0
+    },
+    "10.20.0.5": {
+      "reputation": "known_good",
+      "category": "authorised vulnerability scanner",
+      "seen_by_feeds": 0
+    }
+  },
+  "domains": {
+    "cdn-updates-sync.example": {
+      "reputation": "malicious",
+      "first_seen_days": 2,
+      "org_prevalence_hosts": 1,
+      "category": "newly registered, payload host"
+    },
+    "backup.vaultline.example": {
+      "reputation": "known_good",
+      "first_seen_days": 900,
+      "org_prevalence_hosts": 3,
+      "category": "contracted backup vendor"
+    },
+    "telemetry-metrics.example": {
+      "reputation": "neutral",
+      "first_seen_days": 18,
+      "org_prevalence_hosts": 1,
+      "category": "uncategorised"
+    },
+    "pkg.devmirror.example": {
+      "reputation": "neutral",
+      "first_seen_days": 400,
+      "org_prevalence_hosts": 41,
+      "category": "software package mirror"
+    },
+    "promo-deals-24.example": {
+      "reputation": "neutral",
+      "first_seen_days": 1,
+      "org_prevalence_hosts": 1,
+      "category": "newly registered, shopping"
+    }
+  }
+}

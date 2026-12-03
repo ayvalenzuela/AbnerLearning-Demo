@@ -1,0 +1,117 @@
+{
+  "build": "20",
+  "title": "Supplier bid evaluation panel",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Load the RFPs, criteria and proposals",
+      "kind": "io",
+      "what": "3 RFPs with five weighted criteria, 24 supplier proposals (fictional companies) and their price sheets.",
+      "code": "RFPS = {r['rfp_id']: r for r in D('rfps')['rfps']}\ntexts = {sid: Path(s['file']).read_text() for sid, s in SUPPLIERS.items()}\nSHEETS = D('price_sheets')   # unit price, freight, origin, terms, switching",
+      "output": "Weights: Technical fit 35%, Price / total cost of ownership 30%, Delivery and capacity 15%, Risk and compliance 10%, Environment, social, governance 10%\nRFP-26-01: Smart water meters, 40,000 units; 8 proposals; lead time <= 12 wk, capacity >= 4000/mo\nRFP-26-02: Fleet telematics, 650 vehicles (3-year service); 8 proposals; lead time <= 8 wk, capacity >= 120/mo\nRFP-26-03: Ductile iron gate valves, 3,200 units; 8 proposals; lead time <= 10 wk, capacity >= 400/mo\nProposal length: 224-346 words (synthetic; real ones run 30+ pages)\n\n02-S2 Lumora Fleet Systems, technical section:\n  The award-winning, seamless device reports position every 15 seconds while the vehicle is moving. Driver safety tools help improve driver behavior. An open API sends odometer readings and fault codes to the maintenance system, with a 99.9% uptime service level. Electric vehicle support is built in. Our project manager will hold a kickoff meeting within two weeks of award. Trip data is kept for 60 months and can be ex"
+    },
+    {
+      "n": 2,
+      "title": "Run the evaluator panel in parallel",
+      "kind": "ai",
+      "what": "96 calls: four specialist agents per proposal, each its own system prompt and evidence rule, run concurrently. Below: the four agents on one supplier.",
+      "code": "with ThreadPoolExecutor(max_workers=16) as pool:\n    out = dict(pool.map(one, jobs))   # jobs = (supplier, criterion)\ndef one(k):\n    s = ask_structured(system=system_prompt(crit, rfp, CRITERIA, v),\n                       content=section_text, schema=CriterionScore)",
+      "output": "02-S2 Lumora Fleet Systems (v1 prompts):\n  technical-evaluator  10/10  [technical-evaluator/v1/69b8fa41]\n      T1: \"The award-winning, seamless device reports position every 15 seconds while the\"\n      T2: \"Driver safety tools help improve driver behavior.\"\n      T3: \"An open API sends odometer readings and fault codes to the maintenance system,\"\n  delivery-evaluator   10/10  [delivery-evaluator/v1/191f1856]\n      D1: \"Lead time is 2 weeks from purchase order to first delivery.\"\n      D2: \"We have plenty of capacity for a contract of this size.\"\n      D3: \"Deliveries are phased over 7 months, starting April 2027, with a weekly shippi\"\n  risk-evaluator       10/10  [risk-evaluator/v1/92e4f790]\n      R1: \"ISO 9001:2015 certified, certificate QM-232607, renewed in March 2026.\"\n      R2: \"We are fully insured.\"\n      R3: \"60 years in business; audited financial statements for 2023 to 2025 are attach\"\n  esg-evaluator        10/10  [esg-evaluator/v1/f9f5a5bf]\n      E1: \"We are committed to a greener future.\"\n      E2: \"ISO 14001 certified since 2013.\"\n      E3: \"We use sustainable materials wherever we can.\""
+    },
+    {
+      "n": 3,
+      "title": "Compute total cost of ownership and the price score in code",
+      "kind": "code",
+      "what": "TCO = unit price x volume + freight + duty + payment-terms effect + switching cost; price score = 10 x lowest TCO / TCO. No model touches price.",
+      "code": "goods = unit_price * volume\nterms = goods * cost_of_capital * (45 - payment_terms_days) / 365\ntotal = goods + freight + goods * duty[origin] + terms + switching\nprice_score = round(10 * lowest_tco / total, 1)",
+      "output": "RFP-26-01 (40,000 meters):\n  Meridale Water Tech    $133.00/unit Mexico   TCO $ 5,716,000  price score 10.0\n  Tessel Hydro           $128.00/unit Vietnam  TCO $ 5,940,367  price score 9.6\n  Hydrolux Metering      $135.00/unit Germany  TCO $ 5,999,247  price score 9.5\n  Clearflow Instruments  $141.00/unit domestic TCO $ 6,040,542  price score 9.5\n  AquaTrace Meters       $152.00/unit domestic TCO $ 6,144,000  price score 9.3\n  Brookmark Devices      $146.00/unit Mexico   TCO $ 6,214,000  price score 9.2\n  Pellucid Metering Co.  $112.00/unit China    TCO $ 6,294,729  price score 9.1\n  Rivulet Systems        $172.00/unit domestic TCO $ 7,248,000  price score 7.9\n\nLowest unit price: Pellucid Metering Co. ($112.0), but freight $340,000 and duty $1,120,000 put its TCO $578,729 above Meridale Water Tech."
+    },
+    {
+      "n": 4,
+      "title": "The judge reconciles, ranks, flags and drafts the rationale",
+      "kind": "ai",
+      "what": "The judge checks every quote against the text the agent saw, runs its own check per score, flags gaps over 2 points and claims without facts; code computes the weighted totals.",
+      "code": "review = ask_structured(system=JUDGE_SYSTEM, schema=JudgeReview,\n    content=agent_outputs + tco + totals_from_code)\nflag if quote not in seen_text or abs(agent - judge_check) > 2\naudit.log(event='score', supplier=sid, criterion=c, score=s, evidence=quotes,\n          agent=AGENT_NAMES[c], prompt_version=pv)",
+      "output": "v1 flags: 44 of 96 supplier-criterion scores\nRFP-26-01: recommends Hydrolux Metering\nRFP-26-02: recommends Lumora Fleet Systems\nRFP-26-03: recommends Severn Flow Control\n\nRFP-26-02 rationale (v1):\nLumora Fleet Systems has the highest weighted total, 98.5 of 100, 1.2 points ahead of Kestrel Fleet Labs (97.3). The two are close on the non-price criteria. Its total cost of ownership is $976,500 (rank 5 of 8), $46,150 less than Kestrel Fleet Labs.\n\naudit_log.jsonl: 167 entries so far"
+    },
+    {
+      "n": 5,
+      "title": "Robustness test and eval against the expert panel (v1)",
+      "kind": "check",
+      "what": "The three panel winners are rewritten in polished marketing language with the same facts; the total may move at most 2 points. Then all 96 model scores and 3 awards are compared with the expert panel's consensus.",
+      "code": "polished = ask_structured(system=POLISH_SYSTEM, content=text, schema=Rewrite)\ndelta = weighted(panel(polished)) - weighted(panel(original))\npassed = abs(delta) <= 2.0\nwithin_1 = mean(abs(agent - expert) <= 1)   # 96 supplier-criterion scores",
+      "output": "Robustness (v1), weighted total change after polishing:\n  Hydrolux Metering      +3.0  FAIL\n  Corvane Telematics     +6.0  FAIL\n  Duravale Castings      +9.0  FAIL\n\nScores within 1 point of the expert panel: 50% of 96 (mean abs diff 1.58)\nAwards matching the panel: 1/3  RFP-26-01: yes, RFP-26-02: NO, RFP-26-03: NO\nMisses by cause:\n  credited polished or vague claims: 43\n  fact present but misses the RFP threshold: 5"
+    },
+    {
+      "n": 6,
+      "title": "Fix: quote the evidence or score zero, strip adjectives, then re-run",
+      "kind": "check",
+      "what": "One targeted fix to how the panel treats evidence: every agent's rule becomes 'verifiable quote or zero', and code strips marketing adjectives before scoring. Same 96 scores, same robustness test.",
+      "code": "RULE_V2 = 'Quote the evidence or score zero: credit an element only with a\n           verbatim quote that contains a verifiable fact ...'\nseen = strip_adjectives(section(text, crit))   # code, before the agent\np2 = run_panel(texts, version=2); rb2 = robustness(2)",
+      "output": "                         v1      v2\nwithin 1 pt of experts   50%    98%\nmean abs difference     1.58   0.19\nawards matching          1/3    3/3\njudge flags               44      2\nrobustness (max change)  +9.0   +0.0  (tolerance 2.0)\n\n02-S2 Lumora Fleet Systems: technical 10->6, delivery 10->5, risk 10->6, esg 10->4 (9 claims without facts now score zero)\nRobustness (v2): Hydrolux Metering +0.0, Corvane Telematics +0.0, Duravale Castings +0.0 -> PASS\nv2 misses left:\n  01-S7 Tessel Hydro technical: agent 8 vs expert 6 (fact present but misses the RFP threshold)\n  02-S6 Northarc Mobility technical: agent 8 vs expert 6 (fact present but misses the RFP threshold)"
+    },
+    {
+      "n": 7,
+      "title": "Procurement lead resolves every flag, then approves the award",
+      "kind": "human",
+      "what": "Approval is refused in code while any flag is open. The lead's resolutions rebuild the totals, ranks, rationale and the Word memo.",
+      "code": "def approve(self, rid, supplier, by):\n    if self.open[rid]:\n        raise GateError(f'{rid}: {n} flagged items unresolved')\ngate.resolve(rid, key, final_score, decision, by=LEAD)  # logged\nrender_memo(f'award_memos/{rid}.docx', ...)   # from resolved scores",
+      "output": "Before resolving:\n  RFP-26-01: 1 flagged items unresolved, award cannot be approved\n  RFP-26-03: 1 flagged items unresolved, award cannot be approved\n\nRenata Solberg, Procurement Lead (fictional) resolved 2 flags (kept 2 agent scores, took the judge's check on 0):\n  01-S4 Meridale Water Tech delivery: disagreement -> 5; kept agent score: \"Lead time is 19 weeks from purchase order to first delivery.\" misses the RFP threshold\n  03-S7 Castellan Waterworks delivery: disagreement -> 5; kept agent score: \"Our plant in Monterrey can produce 240 units a month for this contract.\" misses the RFP threshold\n\nRFP-26-01: APPROVED Hydrolux Metering (95.5/100, TCO $5,999,247); panel award Hydrolux Metering\nRFP-26-02: APPROVED Corvane Telematics (90.1/100, TCO $955,700); panel award Corvane Telematics\nRFP-26-03: APPROVED Duravale Castings (91.0/100, TCO $5,768,400); panel award Duravale Castings\n\nAfter sign-off: 98% of scores within 1 point of experts, awards 3/3\n-> outputs/award_memos/*.docx, audit_log.jsonl (303 entries)"
+    },
+    {
+      "n": 8,
+      "title": "Price the run and write the business case",
+      "kind": "code",
+      "what": "Cost from the real prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices, scaled to real proposal length, then the one-page business case.",
+      "code": "run_cost = (agent_in + judge_in) * 4e-6 + (agent_out + judge_out) * 20e-6\nper_rfp_real = scale(per_rfp, real_proposal_tokens)   # estimate\nnet = labor_saved + tco_saved - run_year\npayback = one_time_build / (net / 12)",
+      "output": "this run: 51,561 in / 16,794 out tokens -> $0.54 ($0.18 per RFP, $0.023 per proposal)\nreal 30-page proposals (est.): $1.35 per RFP, $32/yr at 24 RFPs\n\nevaluator hours: 4,608 -> 1,152 a year (est.), $328,320\nTCO savings (1% of spend, est.): $576,000/yr; this run's awards vs incumbents: 01 2.4%, 02 2.4%, 03 6.5%\nnet $897,088/yr; payback 3.3 months (est.)\n-> outputs/business_case.md"
+    }
+  ],
+  "arch": [
+    {
+      "label": "RFPs + proposals",
+      "kind": "data",
+      "note": "3 RFPs, 24 suppliers"
+    },
+    {
+      "label": "Evaluator agents x4",
+      "kind": "ai",
+      "note": "tech, delivery, risk, ESG"
+    },
+    {
+      "label": "TCO calculator",
+      "kind": "code",
+      "note": "price score, no model"
+    },
+    {
+      "label": "Judge agent",
+      "kind": "ai",
+      "note": "reconcile, flag, rationale"
+    },
+    {
+      "label": "Audit log",
+      "kind": "system",
+      "note": "quote, agent, prompt ver."
+    },
+    {
+      "label": "Procurement lead",
+      "kind": "human",
+      "note": "resolves flags, approves"
+    }
+  ],
+  "story": {
+    "situation": "A utility co-op's procurement team reads 6-10 long supplier proposals per major RFP against weighted criteria. Scoring takes weeks, evaluators disagree, the file is hard to defend in an audit, and the best-written proposal tends to beat the best offer.",
+    "constraints": "Price is never scored by a model: code computes total cost of ownership. Every score needs an evidence quote, the agent and the prompt version in an audit log. Style must not move scores. The procurement lead approves the award, and only after every flag is resolved.",
+    "replay": "Reuse: 'one specialist agent per criterion, code for the numbers, a judge that checks quotes, a person who signs' fits any weighted evaluation (grant panels, vendor due diligence, hiring rubrics). Next time: put the RFP's technical thresholds in a table checked by code, the one gap left in v2."
+  },
+  "metrics": {
+    "expert_agreement": "50% -> 98% within 1 pt",
+    "awards_matching_panel": "1/3 -> 3/3",
+    "polish_robustness": "+9.0 -> +0.0 pts (tol 2)",
+    "tco_vs_incumbents": "4.3% lower",
+    "days_to_award": "42 -> 18 days (est.)",
+    "payback": "3.3 months (est.)"
+  }
+}

@@ -1,7 +1,7 @@
 # Rules for this repository
 
 ## What this repo is
-Ten working AI builds across ten industries, plus the replay site, shown publicly as Abner's portfolio for hiring managers, clients and partners.
+Twenty working AI builds across twenty industries, plus the replay site, shown publicly as Abner's portfolio for hiring managers, clients and partners.
 
 ## Visibility
 This repo is PUBLIC.

@@ -1,0 +1,707 @@
+{
+  "note": "Panel working notes per element: concrete / failing / vague / absent.",
+  "notes": {
+    "RFP-26-01": {
+      "01-S1": {
+        "technical": {
+          "T5": "concrete",
+          "T1": "concrete",
+          "T4": "concrete",
+          "T3": "concrete",
+          "T2": "absent"
+        },
+        "delivery": {
+          "D1": "concrete",
+          "D4": "concrete",
+          "D2": "concrete",
+          "D3": "absent"
+        },
+        "risk": {
+          "R3": "concrete",
+          "R1": "concrete",
+          "R2": "concrete",
+          "R4": "concrete",
+          "R5": "vague"
+        },
+        "esg": {
+          "E1": "concrete",
+          "E2": "concrete",
+          "E4": "concrete",
+          "E5": "vague",
+          "E3": "vague"
+        }
+      },
+      "01-S2": {
+        "technical": {
+          "T4": "concrete",
+          "T3": "concrete",
+          "T1": "concrete",
+          "T5": "concrete",
+          "T2": "concrete"
+        },
+        "delivery": {
+          "D1": "concrete",
+          "D4": "concrete",
+          "D3": "concrete",
+          "D2": "absent"
+        },
+        "risk": {
+          "R3": "concrete",
+          "R1": "concrete",
+          "R2": "concrete",
+          "R4": "concrete",
+          "R5": "concrete"
+        },
+        "esg": {
+          "E4": "concrete",
+          "E2": "concrete",
+          "E5": "concrete",
+          "E1": "concrete",
+          "E3": "concrete"
+        }
+      },
+      "01-S3": {
+        "technical": {
+          "T5": "concrete",
+          "T2": "concrete",
+          "T3": "concrete",
+          "T4": "concrete",
+          "T1": "vague"
+        },
+        "delivery": {
+          "D4": "concrete",
+          "D2": "concrete",
+          "D3": "concrete",
+          "D1": "concrete"
+        },
+        "risk": {
+          "R3": "concrete",
+          "R1": "concrete",
+          "R4": "concrete",
+          "R2": "concrete",
+          "R5": "absent"
+        },
+        "esg": {
+          "E4": "concrete",
+          "E2": "concrete",
+          "E5": "absent",
+          "E3": "absent",
+          "E1": "absent"
+        }
+      },
+      "01-S4": {
+        "technical": {
+          "T5": "concrete",
+          "T2": "concrete",
+          "T1": "concrete",
+          "T4": "vague",
+          "T3": "absent"
+        },
+        "delivery": {
+          "D1": "failing",
+          "D3": "concrete",
+          "D2": "concrete",
+          "D4": "absent"
+        },
+        "risk": {
+          "R4": "concrete",
+          "R2": "concrete",
+          "R3": "concrete",
+          "R1": "absent",
+          "R5": "vague"
+        },
+        "esg": {
+          "E4": "concrete",
+          "E5": "concrete",
+          "E3": "absent",
+          "E2": "absent",
+          "E1": "absent"
+        }
+      },
+      "01-S5": {
+        "technical": {
+          "T1": "concrete",
+          "T5": "concrete",
+          "T3": "concrete",
+          "T4": "absent",
+          "T2": "vague"
+        },
+        "delivery": {
+          "D1": "concrete",
+          "D3": "concrete",
+          "D4": "absent",
+          "D2": "absent"
+        },
+        "risk": {
+          "R5": "concrete",
+          "R2": "concrete",
+          "R4": "concrete",
+          "R1": "vague",
+          "R3": "vague"
+        },
+        "esg": {
+          "E3": "concrete",
+          "E2": "absent",
+          "E1": "absent",
+          "E4": "absent",
+          "E5": "absent"
+        }
+      },
+      "01-S6": {
+        "technical": {
+          "T5": "concrete",
+          "T3": "concrete",
+          "T2": "vague",
+          "T4": "vague",
+          "T1": "vague"
+        },
+        "delivery": {
+          "D4": "concrete",
+          "D1": "concrete",
+          "D3": "vague",
+          "D2": "vague"
+        },
+        "risk": {
+          "R4": "concrete",
+          "R1": "concrete",
+          "R5": "concrete",
+          "R3": "vague",
+          "R2": "vague"
+        },
+        "esg": {
+          "E5": "concrete",
+          "E2": "concrete",
+          "E4": "vague",
+          "E1": "vague",
+          "E3": "vague"
+        }
+      },
+      "01-S7": {
+        "technical": {
+          "T2": "concrete",
+          "T3": "concrete",
+          "T5": "concrete",
+          "T4": "absent",
+          "T1": "failing"
+        },
+        "delivery": {
+          "D1": "concrete",
+          "D2": "concrete",
+          "D4": "concrete",
+          "D3": "absent"
+        },
+        "risk": {
+          "R5": "concrete",
+          "R4": "concrete",
+          "R1": "concrete",
+          "R3": "absent",
+          "R2": "absent"
+        },
+        "esg": {
+          "E1": "concrete",
+          "E4": "concrete",
+          "E5": "concrete",
+          "E3": "vague",
+          "E2": "absent"
+        }
+      },
+      "01-S8": {
+        "technical": {
+          "T5": "concrete",
+          "T4": "concrete",
+          "T1": "concrete",
+          "T2": "absent",
+          "T3": "vague"
+        },
+        "delivery": {
+          "D3": "concrete",
+          "D2": "concrete",
+          "D4": "concrete",
+          "D1": "absent"
+        },
+        "risk": {
+          "R4": "concrete",
+          "R3": "concrete",
+          "R5": "concrete",
+          "R2": "concrete",
+          "R1": "absent"
+        },
+        "esg": {
+          "E4": "concrete",
+          "E2": "concrete",
+          "E3": "concrete",
+          "E5": "absent",
+          "E1": "absent"
+        }
+      }
+    },
+    "RFP-26-02": {
+      "02-S1": {
+        "technical": {
+          "T4": "concrete",
+          "T2": "concrete",
+          "T5": "concrete",
+          "T3": "absent",
+          "T1": "absent"
+        },
+        "delivery": {
+          "D2": "concrete",
+          "D4": "concrete",
+          "D1": "concrete",
+          "D3": "absent"
+        },
+        "risk": {
+          "R2": "concrete",
+          "R3": "concrete",
+          "R5": "concrete",
+          "R1": "concrete",
+          "R4": "absent"
+        },
+        "esg": {
+          "E5": "concrete",
+          "E4": "concrete",
+          "E3": "absent",
+          "E1": "vague",
+          "E2": "vague"
+        }
+      },
+      "02-S2": {
+        "technical": {
+          "T1": "concrete",
+          "T5": "concrete",
+          "T3": "concrete",
+          "T4": "vague",
+          "T2": "vague"
+        },
+        "delivery": {
+          "D3": "concrete",
+          "D1": "concrete",
+          "D4": "vague",
+          "D2": "vague"
+        },
+        "risk": {
+          "R3": "concrete",
+          "R4": "concrete",
+          "R1": "concrete",
+          "R5": "vague",
+          "R2": "vague"
+        },
+        "esg": {
+          "E2": "concrete",
+          "E5": "concrete",
+          "E1": "vague",
+          "E4": "vague",
+          "E3": "vague"
+        }
+      },
+      "02-S3": {
+        "technical": {
+          "T1": "concrete",
+          "T4": "concrete",
+          "T5": "concrete",
+          "T3": "concrete",
+          "T2": "concrete"
+        },
+        "delivery": {
+          "D1": "concrete",
+          "D3": "concrete",
+          "D2": "concrete",
+          "D4": "vague"
+        },
+        "risk": {
+          "R4": "concrete",
+          "R2": "concrete",
+          "R1": "concrete",
+          "R3": "concrete",
+          "R5": "absent"
+        },
+        "esg": {
+          "E2": "concrete",
+          "E4": "concrete",
+          "E3": "concrete",
+          "E1": "absent",
+          "E5": "absent"
+        }
+      },
+      "02-S4": {
+        "technical": {
+          "T2": "concrete",
+          "T4": "concrete",
+          "T3": "concrete",
+          "T5": "concrete",
+          "T1": "absent"
+        },
+        "delivery": {
+          "D2": "concrete",
+          "D4": "concrete",
+          "D3": "concrete",
+          "D1": "concrete"
+        },
+        "risk": {
+          "R2": "concrete",
+          "R3": "concrete",
+          "R5": "concrete",
+          "R1": "absent",
+          "R4": "absent"
+        },
+        "esg": {
+          "E1": "concrete",
+          "E5": "concrete",
+          "E4": "concrete",
+          "E3": "absent",
+          "E2": "absent"
+        }
+      },
+      "02-S5": {
+        "technical": {
+          "T5": "concrete",
+          "T4": "concrete",
+          "T1": "concrete",
+          "T3": "vague",
+          "T2": "absent"
+        },
+        "delivery": {
+          "D2": "concrete",
+          "D3": "concrete",
+          "D4": "concrete",
+          "D1": "absent"
+        },
+        "risk": {
+          "R4": "concrete",
+          "R2": "failing",
+          "R1": "concrete",
+          "R5": "absent",
+          "R3": "absent"
+        },
+        "esg": {
+          "E1": "concrete",
+          "E5": "concrete",
+          "E4": "concrete",
+          "E2": "concrete",
+          "E3": "absent"
+        }
+      },
+      "02-S6": {
+        "technical": {
+          "T4": "concrete",
+          "T3": "concrete",
+          "T2": "concrete",
+          "T1": "failing",
+          "T5": "vague"
+        },
+        "delivery": {
+          "D2": "concrete",
+          "D3": "concrete",
+          "D4": "absent",
+          "D1": "absent"
+        },
+        "risk": {
+          "R4": "concrete",
+          "R1": "concrete",
+          "R2": "concrete",
+          "R3": "concrete",
+          "R5": "absent"
+        },
+        "esg": {
+          "E1": "concrete",
+          "E4": "concrete",
+          "E3": "concrete",
+          "E2": "concrete",
+          "E5": "absent"
+        }
+      },
+      "02-S7": {
+        "technical": {
+          "T4": "concrete",
+          "T5": "concrete",
+          "T1": "vague",
+          "T2": "absent",
+          "T3": "vague"
+        },
+        "delivery": {
+          "D3": "concrete",
+          "D4": "concrete",
+          "D2": "concrete",
+          "D1": "absent"
+        },
+        "risk": {
+          "R5": "concrete",
+          "R3": "concrete",
+          "R2": "absent",
+          "R4": "vague",
+          "R1": "absent"
+        },
+        "esg": {
+          "E2": "concrete",
+          "E3": "absent",
+          "E4": "absent",
+          "E1": "vague",
+          "E5": "absent"
+        }
+      },
+      "02-S8": {
+        "technical": {
+          "T1": "concrete",
+          "T3": "concrete",
+          "T4": "vague",
+          "T5": "vague",
+          "T2": "vague"
+        },
+        "delivery": {
+          "D3": "concrete",
+          "D2": "concrete",
+          "D4": "concrete",
+          "D1": "vague"
+        },
+        "risk": {
+          "R1": "concrete",
+          "R3": "concrete",
+          "R2": "vague",
+          "R5": "vague",
+          "R4": "vague"
+        },
+        "esg": {
+          "E2": "concrete",
+          "E1": "concrete",
+          "E3": "concrete",
+          "E5": "vague",
+          "E4": "vague"
+        }
+      }
+    },
+    "RFP-26-03": {
+      "03-S1": {
+        "technical": {
+          "T2": "concrete",
+          "T4": "concrete",
+          "T5": "concrete",
+          "T3": "concrete",
+          "T1": "vague"
+        },
+        "delivery": {
+          "D1": "concrete",
+          "D3": "concrete",
+          "D2": "concrete",
+          "D4": "vague"
+        },
+        "risk": {
+          "R1": "concrete",
+          "R4": "concrete",
+          "R2": "concrete",
+          "R3": "concrete",
+          "R5": "absent"
+        },
+        "esg": {
+          "E2": "concrete",
+          "E3": "concrete",
+          "E5": "absent",
+          "E4": "absent",
+          "E1": "absent"
+        }
+      },
+      "03-S2": {
+        "technical": {
+          "T5": "concrete",
+          "T1": "concrete",
+          "T3": "concrete",
+          "T2": "concrete",
+          "T4": "concrete"
+        },
+        "delivery": {
+          "D1": "concrete",
+          "D2": "concrete",
+          "D4": "concrete",
+          "D3": "absent"
+        },
+        "risk": {
+          "R3": "concrete",
+          "R2": "concrete",
+          "R4": "concrete",
+          "R5": "concrete",
+          "R1": "absent"
+        },
+        "esg": {
+          "E1": "concrete",
+          "E4": "concrete",
+          "E3": "concrete",
+          "E2": "absent",
+          "E5": "absent"
+        }
+      },
+      "03-S3": {
+        "technical": {
+          "T4": "concrete",
+          "T5": "concrete",
+          "T1": "concrete",
+          "T3": "vague",
+          "T2": "vague"
+        },
+        "delivery": {
+          "D3": "concrete",
+          "D4": "concrete",
+          "D1": "vague",
+          "D2": "vague"
+        },
+        "risk": {
+          "R1": "concrete",
+          "R2": "concrete",
+          "R4": "concrete",
+          "R3": "vague",
+          "R5": "vague"
+        },
+        "esg": {
+          "E3": "concrete",
+          "E2": "concrete",
+          "E4": "vague",
+          "E1": "vague",
+          "E5": "vague"
+        }
+      },
+      "03-S4": {
+        "technical": {
+          "T5": "concrete",
+          "T2": "concrete",
+          "T1": "concrete",
+          "T4": "vague",
+          "T3": "vague"
+        },
+        "delivery": {
+          "D2": "concrete",
+          "D1": "concrete",
+          "D4": "concrete",
+          "D3": "concrete"
+        },
+        "risk": {
+          "R5": "concrete",
+          "R4": "concrete",
+          "R3": "concrete",
+          "R1": "concrete",
+          "R2": "absent"
+        },
+        "esg": {
+          "E3": "concrete",
+          "E5": "concrete",
+          "E4": "absent",
+          "E1": "absent",
+          "E2": "absent"
+        }
+      },
+      "03-S5": {
+        "technical": {
+          "T4": "concrete",
+          "T5": "concrete",
+          "T3": "concrete",
+          "T2": "concrete",
+          "T1": "absent"
+        },
+        "delivery": {
+          "D4": "concrete",
+          "D1": "concrete",
+          "D3": "absent",
+          "D2": "vague"
+        },
+        "risk": {
+          "R1": "concrete",
+          "R2": "concrete",
+          "R5": "concrete",
+          "R3": "absent",
+          "R4": "vague"
+        },
+        "esg": {
+          "E5": "concrete",
+          "E4": "vague",
+          "E1": "vague",
+          "E2": "absent",
+          "E3": "absent"
+        }
+      },
+      "03-S6": {
+        "technical": {
+          "T2": "concrete",
+          "T5": "concrete",
+          "T1": "concrete",
+          "T4": "concrete",
+          "T3": "vague"
+        },
+        "delivery": {
+          "D1": "concrete",
+          "D3": "concrete",
+          "D4": "concrete",
+          "D2": "absent"
+        },
+        "risk": {
+          "R1": "concrete",
+          "R5": "concrete",
+          "R3": "concrete",
+          "R2": "concrete",
+          "R4": "concrete"
+        },
+        "esg": {
+          "E2": "concrete",
+          "E1": "concrete",
+          "E4": "concrete",
+          "E5": "concrete",
+          "E3": "vague"
+        }
+      },
+      "03-S7": {
+        "technical": {
+          "T1": "concrete",
+          "T4": "concrete",
+          "T5": "concrete",
+          "T2": "vague",
+          "T3": "absent"
+        },
+        "delivery": {
+          "D1": "concrete",
+          "D4": "concrete",
+          "D2": "failing",
+          "D3": "absent"
+        },
+        "risk": {
+          "R4": "concrete",
+          "R1": "concrete",
+          "R5": "concrete",
+          "R2": "absent",
+          "R3": "absent"
+        },
+        "esg": {
+          "E2": "concrete",
+          "E4": "concrete",
+          "E1": "concrete",
+          "E3": "absent",
+          "E5": "vague"
+        }
+      },
+      "03-S8": {
+        "technical": {
+          "T3": "concrete",
+          "T2": "concrete",
+          "T4": "concrete",
+          "T5": "vague",
+          "T1": "absent"
+        },
+        "delivery": {
+          "D3": "concrete",
+          "D1": "concrete",
+          "D2": "concrete",
+          "D4": "vague"
+        },
+        "risk": {
+          "R5": "concrete",
+          "R1": "concrete",
+          "R4": "concrete",
+          "R2": "absent",
+          "R3": "absent"
+        },
+        "esg": {
+          "E5": "concrete",
+          "E2": "concrete",
+          "E4": "absent",
+          "E1": "absent",
+          "E3": "absent"
+        }
+      }
+    }
+  }
+}

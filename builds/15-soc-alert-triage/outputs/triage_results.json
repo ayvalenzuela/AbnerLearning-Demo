@@ -1,0 +1,603 @@
+[
+  {
+    "alert_id": "ALR-1009",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1110",
+    "technique_name": "Brute Force",
+    "evidence": [
+      "10.30.8.14: internal (internal address)",
+      "svc_reporting: nightly report service account - OFF HOURS",
+      "auth 24h: 4 failures, 0 successes, IPs ['10.30.8.14']"
+    ],
+    "known_good_explanation": "",
+    "status": "closed_auto",
+    "note": "Benign: auth 24h: 4 failures, 0 successes, IPs ['10.30.8.14']",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1014",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1110",
+    "technique_name": "Brute Force",
+    "evidence": [
+      "10.20.0.5: known_good (authorised vulnerability scanner)"
+    ],
+    "known_good_explanation": "10.20.0.5 is authorised vulnerability scanner",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": "SOC-01"
+  },
+  {
+    "alert_id": "ALR-1015",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1046",
+    "technique_name": "Network Service Discovery",
+    "evidence": [
+      "10.20.0.5: known_good (authorised vulnerability scanner)"
+    ],
+    "known_good_explanation": "10.20.0.5 is authorised vulnerability scanner",
+    "status": "closed_auto",
+    "note": "Benign: 10.20.0.5 is authorised vulnerability scanner",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1010",
+    "verdict": "malicious",
+    "severity": "medium",
+    "technique_id": "T1087.002",
+    "technique_name": "Account Discovery: Domain Account",
+    "evidence": [
+      "svc_reporting: nightly report service account - OFF HOURS",
+      "6 directory queries: low volume, common for reporting tools",
+      "part of a chain on MKT-WS-14/svc_reporting: Command and Control, Discovery, Exfiltration, Persistence within 72h"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-02"
+  },
+  {
+    "alert_id": "ALR-1004",
+    "verdict": "malicious",
+    "severity": "high",
+    "technique_id": "T1078",
+    "technique_name": "Valid Accounts",
+    "evidence": [
+      "198.51.100.77: malicious (anonymising proxy)",
+      "t.walsh: VP sales - normal hours",
+      "auth 24h: 0 failures, 2 successes, IPs ['198.51.100.12', '198.51.100.77']"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-03"
+  },
+  {
+    "alert_id": "ALR-1005",
+    "verdict": "malicious",
+    "severity": "high",
+    "technique_id": "T1114.003",
+    "technique_name": "Email Collection: Email Forwarding Rule",
+    "evidence": [
+      "t.walsh: VP sales - normal hours",
+      "auth 24h: 0 failures, 2 successes, IPs ['198.51.100.12', '198.51.100.77']",
+      "same user logged in from 198.51.100.77 (anonymising proxy)"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-03"
+  },
+  {
+    "alert_id": "ALR-1018",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1078",
+    "technique_name": "Valid Accounts",
+    "evidence": [
+      "192.0.2.10: known_good (corp VPN egress (Frankfurt, added 2026-11-28))",
+      "k.ivanova: marketing manager - normal hours",
+      "auth 24h: 0 failures, 2 successes, IPs ['192.0.2.10', '198.51.100.30']"
+    ],
+    "known_good_explanation": "192.0.2.10 is corp VPN egress (Frankfurt, added 2026-11-28)",
+    "status": "closed_auto",
+    "note": "Benign: 192.0.2.10 is corp VPN egress (Frankfurt, added 2026-11-28)",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1019",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1078",
+    "technique_name": "Valid Accounts",
+    "evidence": [
+      "192.0.2.10: known_good (corp VPN egress (Frankfurt, added 2026-11-28))",
+      "p.nakamura: account executive - normal hours",
+      "auth 24h: 0 failures, 0 successes, IPs []"
+    ],
+    "known_good_explanation": "192.0.2.10 is corp VPN egress (Frankfurt, added 2026-11-28)",
+    "status": "closed_auto",
+    "note": "Benign: 192.0.2.10 is corp VPN egress (Frankfurt, added 2026-11-28)",
+    "incident": "SOC-04"
+  },
+  {
+    "alert_id": "ALR-1011",
+    "verdict": "malicious",
+    "severity": "high",
+    "technique_id": "T1071.004",
+    "technique_name": "Application Layer Protocol: DNS",
+    "evidence": [
+      "telemetry-metrics.example: neutral, first seen 18d ago, on 1 host(s)",
+      "svc_reporting: nightly report service account - OFF HOURS",
+      "part of a chain on MKT-WS-14/svc_reporting: Command and Control, Discovery, Exfiltration, Persistence within 72h"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-02"
+  },
+  {
+    "alert_id": "ALR-1016",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1048",
+    "technique_name": "Exfiltration Over Alternative Protocol",
+    "evidence": [
+      "backup.vaultline.example: known_good, first seen 900d ago, on 3 host(s)",
+      "svc_backup: backup service account - normal hours"
+    ],
+    "known_good_explanation": "backup.vaultline.example is a contracted backup vendor",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1001",
+    "verdict": "malicious",
+    "severity": "high",
+    "technique_id": "T1110",
+    "technique_name": "Brute Force",
+    "evidence": [
+      "203.0.113.45: malicious (brute-force botnet)",
+      "j.morales: finance analyst - OFF HOURS",
+      "auth 24h: 48 failures, 0 successes, IPs ['203.0.113.45']"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-05"
+  },
+  {
+    "alert_id": "ALR-1002",
+    "verdict": "malicious",
+    "severity": "critical",
+    "technique_id": "T1078",
+    "technique_name": "Valid Accounts",
+    "evidence": [
+      "203.0.113.45: malicious (brute-force botnet)",
+      "j.morales: finance analyst - OFF HOURS",
+      "auth 24h: 48 failures, 1 successes, IPs ['203.0.113.45']"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-05"
+  },
+  {
+    "alert_id": "ALR-1003",
+    "verdict": "malicious",
+    "severity": "high",
+    "technique_id": "T1136.001",
+    "technique_name": "Create Account: Local Account",
+    "evidence": [
+      "j.morales: finance analyst - OFF HOURS"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-05"
+  },
+  {
+    "alert_id": "ALR-1029",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1595",
+    "technique_name": "Active Scanning",
+    "evidence": [
+      "203.0.113.200: malicious (mass scanner)"
+    ],
+    "known_good_explanation": "blocked at the edge firewall",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1012",
+    "verdict": "malicious",
+    "severity": "high",
+    "technique_id": "T1053.005",
+    "technique_name": "Scheduled Task/Job: Scheduled Task",
+    "evidence": [
+      "svc_reporting: nightly report service account - OFF HOURS",
+      "process tree: svchost.exe > cmd.exe /c schtasks /create /tn AdobeUpdateCheck > powershell.exe -w hidden",
+      "created by a service/admin account",
+      "part of a chain on MKT-WS-14/svc_reporting: Command and Control, Discovery, Exfiltration, Persistence within 72h"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-02"
+  },
+  {
+    "alert_id": "ALR-1022",
+    "verdict": "suspicious",
+    "severity": "low",
+    "technique_id": "T1059.001",
+    "technique_name": "Command and Scripting Interpreter: PowerShell",
+    "evidence": [
+      "l.brandt: software engineer - normal hours",
+      "process tree: Code.exe (VS Code) > pwsh.exe build.ps1 > powershell.exe -EncodedCommand ..."
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "analyst investigate",
+    "incident": "SOC-06"
+  },
+  {
+    "alert_id": "ALR-1023",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1048",
+    "technique_name": "Exfiltration Over Alternative Protocol",
+    "evidence": [
+      "pkg.devmirror.example: neutral, first seen 400d ago, on 41 host(s)",
+      "l.brandt: software engineer - normal hours"
+    ],
+    "known_good_explanation": "pkg.devmirror.example is used by 41 of our hosts",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": "SOC-06"
+  },
+  {
+    "alert_id": "ALR-1030",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1204.002",
+    "technique_name": "User Execution: Malicious File",
+    "evidence": [],
+    "known_good_explanation": "EDR already quarantined the file",
+    "status": "closed_auto",
+    "note": "Benign: EDR already quarantined the file",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1017",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1053.005",
+    "technique_name": "Scheduled Task/Job: Scheduled Task",
+    "evidence": [
+      "r.okafor: IT systems admin - normal hours",
+      "CHG-4471: approved - Weekly disk clean-up task",
+      "process tree: explorer.exe > mmc.exe (Task Scheduler) > cleanmgr.exe"
+    ],
+    "known_good_explanation": "approved change CHG-4471",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": "SOC-01"
+  },
+  {
+    "alert_id": "ALR-1024",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1110",
+    "technique_name": "Brute Force",
+    "evidence": [
+      "10.30.4.11: internal (internal address)",
+      "p.nakamura: account executive - normal hours",
+      "auth 24h: 6 failures, 1 successes, IPs ['10.30.4.11']"
+    ],
+    "known_good_explanation": "",
+    "status": "closed_auto",
+    "note": "Benign: auth 24h: 6 failures, 1 successes, IPs ['10.30.4.11']",
+    "incident": "SOC-04"
+  },
+  {
+    "alert_id": "ALR-1025",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1078",
+    "technique_name": "Valid Accounts",
+    "evidence": [
+      "10.30.4.11: internal (internal address)",
+      "p.nakamura: account executive - normal hours",
+      "auth 24h: 6 failures, 1 successes, IPs ['10.30.4.11']"
+    ],
+    "known_good_explanation": "",
+    "status": "closed_auto",
+    "note": "Benign: auth 24h: 6 failures, 1 successes, IPs ['10.30.4.11']",
+    "incident": "SOC-04"
+  },
+  {
+    "alert_id": "ALR-1038",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1204.002",
+    "technique_name": "User Execution: Malicious File",
+    "evidence": [
+      "k.ivanova: marketing manager - normal hours"
+    ],
+    "known_good_explanation": "EDR already quarantined the file",
+    "status": "closed_auto",
+    "note": "Benign: EDR already quarantined the file",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1006",
+    "verdict": "malicious",
+    "severity": "high",
+    "technique_id": "T1059.001",
+    "technique_name": "Command and Scripting Interpreter: PowerShell",
+    "evidence": [
+      "a.chen: HR partner - normal hours",
+      "process tree: explorer.exe > WINWORD.EXE (Offer_Letter_Q4.docm) > powershell.exe -EncodedCommand ..."
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-07"
+  },
+  {
+    "alert_id": "ALR-1007",
+    "verdict": "malicious",
+    "severity": "high",
+    "technique_id": "T1105",
+    "technique_name": "Ingress Tool Transfer",
+    "evidence": [
+      "cdn-updates-sync.example: malicious, first seen 2d ago, on 1 host(s)",
+      "a.chen: HR partner - normal hours",
+      "process tree: WINWORD.EXE > powershell.exe > rundll32.exe upd.dll"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-07"
+  },
+  {
+    "alert_id": "ALR-1032",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1204.002",
+    "technique_name": "User Execution: Malicious File",
+    "evidence": [
+      "s.patel: HR coordinator - normal hours"
+    ],
+    "known_good_explanation": "EDR already quarantined the file",
+    "status": "closed_auto",
+    "note": "Benign: EDR already quarantined the file",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1021",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1136.001",
+    "technique_name": "Create Account: Local Account",
+    "evidence": [
+      "m.diaz: IT helpdesk - normal hours",
+      "REQ-2290: approved - Temporary local admin for driver install"
+    ],
+    "known_good_explanation": "approved change REQ-2290",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": "SOC-06"
+  },
+  {
+    "alert_id": "ALR-1040",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1595",
+    "technique_name": "Active Scanning",
+    "evidence": [
+      "203.0.113.200: malicious (mass scanner)"
+    ],
+    "known_good_explanation": "blocked at the edge firewall",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1008",
+    "verdict": "malicious",
+    "severity": "critical",
+    "technique_id": "T1048",
+    "technique_name": "Exfiltration Over Alternative Protocol",
+    "evidence": [
+      "cdn-updates-sync.example: malicious, first seen 2d ago, on 1 host(s)",
+      "a.chen: HR partner - normal hours"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-07"
+  },
+  {
+    "alert_id": "ALR-1034",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1052.001",
+    "technique_name": "Exfiltration over Physical Medium: USB",
+    "evidence": [],
+    "known_good_explanation": "corporate encrypted USB",
+    "status": "closed_auto",
+    "note": "Benign: corporate encrypted USB",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1020",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1059.001",
+    "technique_name": "Command and Scripting Interpreter: PowerShell",
+    "evidence": [
+      "r.okafor: IT systems admin - normal hours",
+      "process tree: CcmExec.exe (SCCM client, signed) > powershell.exe -EncodedCommand ..."
+    ],
+    "known_good_explanation": "signed SCCM deployment run by an IT admin",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": "SOC-01"
+  },
+  {
+    "alert_id": "ALR-1026",
+    "verdict": "suspicious",
+    "severity": "low",
+    "technique_id": "T1071.004",
+    "technique_name": "Application Layer Protocol: DNS",
+    "evidence": [
+      "promo-deals-24.example: neutral, first seen 1d ago, on 1 host(s)",
+      "p.nakamura: account executive - normal hours"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "analyst investigate",
+    "incident": "SOC-04"
+  },
+  {
+    "alert_id": "ALR-1027",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1543.003",
+    "technique_name": "Create or Modify System Process: Windows Service",
+    "evidence": [
+      "r.okafor: IT systems admin - normal hours",
+      "CHG-4480: approved - Install monitoring agent service"
+    ],
+    "known_good_explanation": "approved change CHG-4480",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": "SOC-01"
+  },
+  {
+    "alert_id": "ALR-1036",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1595",
+    "technique_name": "Active Scanning",
+    "evidence": [
+      "203.0.113.200: malicious (mass scanner)"
+    ],
+    "known_good_explanation": "blocked at the edge firewall",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1013",
+    "verdict": "malicious",
+    "severity": "high",
+    "technique_id": "T1048",
+    "technique_name": "Exfiltration Over Alternative Protocol",
+    "evidence": [
+      "telemetry-metrics.example: neutral, first seen 18d ago, on 1 host(s)",
+      "svc_reporting: nightly report service account - OFF HOURS",
+      "45 MB is below the 500 MB rare-domain threshold",
+      "part of a chain on MKT-WS-14/svc_reporting: Command and Control, Discovery, Exfiltration, Persistence within 72h"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "incident (containment card)",
+    "incident": "SOC-02"
+  },
+  {
+    "alert_id": "ALR-1028",
+    "verdict": "suspicious",
+    "severity": "medium",
+    "technique_id": "T1078",
+    "technique_name": "Valid Accounts",
+    "evidence": [
+      "192.0.2.10: known_good (corp VPN egress (Frankfurt, added 2026-11-28))",
+      "r.okafor: IT systems admin - OFF HOURS",
+      "auth 24h: 0 failures, 1 successes, IPs ['192.0.2.10']"
+    ],
+    "known_good_explanation": "",
+    "status": "queued",
+    "queue": "analyst investigate",
+    "incident": "SOC-01"
+  },
+  {
+    "alert_id": "ALR-1037",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1110",
+    "technique_name": "Brute Force",
+    "evidence": [
+      "10.30.6.27: internal (internal address)",
+      "s.patel: HR coordinator - normal hours",
+      "auth 24h: 5 failures, 1 successes, IPs ['10.30.6.27']"
+    ],
+    "known_good_explanation": "",
+    "status": "closed_auto",
+    "note": "Benign: auth 24h: 5 failures, 1 successes, IPs ['10.30.6.27']",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1031",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1204.002",
+    "technique_name": "User Execution: Malicious File",
+    "evidence": [
+      "d.reyes: operations coordinator - normal hours"
+    ],
+    "known_good_explanation": "EDR already quarantined the file",
+    "status": "closed_auto",
+    "note": "Benign: EDR already quarantined the file",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1039",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1052.001",
+    "technique_name": "Exfiltration over Physical Medium: USB",
+    "evidence": [
+      "s.patel: HR coordinator - normal hours"
+    ],
+    "known_good_explanation": "corporate encrypted USB",
+    "status": "closed_auto",
+    "note": "Benign: corporate encrypted USB",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1033",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1052.001",
+    "technique_name": "Exfiltration over Physical Medium: USB",
+    "evidence": [
+      "d.reyes: operations coordinator - normal hours"
+    ],
+    "known_good_explanation": "corporate encrypted USB",
+    "status": "closed_auto",
+    "note": "Benign: corporate encrypted USB",
+    "incident": null
+  },
+  {
+    "alert_id": "ALR-1035",
+    "verdict": "benign",
+    "severity": "low",
+    "technique_id": "T1595",
+    "technique_name": "Active Scanning",
+    "evidence": [
+      "203.0.113.200: malicious (mass scanner)"
+    ],
+    "known_good_explanation": "blocked at the edge firewall",
+    "status": "queued",
+    "queue": "analyst confirm close",
+    "incident": null
+  }
+]

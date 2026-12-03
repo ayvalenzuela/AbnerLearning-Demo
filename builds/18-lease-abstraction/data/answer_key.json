@@ -1,0 +1,599 @@
+{
+  "as_of": "2026-12-03",
+  "window_end": "2028-12-03",
+  "fields": [
+    "tenant",
+    "landlord",
+    "premises_address",
+    "rentable_sf",
+    "lease_type",
+    "commencement_date",
+    "expiration_date",
+    "base_rent_monthly",
+    "rent_schedule_start",
+    "escalation_type",
+    "escalation_value",
+    "security_deposit",
+    "pro_rata_share_pct",
+    "cam_cap_pct",
+    "renewal_options",
+    "renewal_term_years",
+    "renewal_notice_open",
+    "renewal_notice_close",
+    "renewal_rent_basis",
+    "termination_option_date",
+    "termination_notice_months",
+    "termination_fee",
+    "assignment_standard",
+    "co_tenancy",
+    "exclusive_use"
+  ],
+  "leases": {
+    "L01": {
+      "fields": {
+        "tenant": "Juniper Lane Coffee Co.",
+        "landlord": "Brightwater Retail Holdings LLC",
+        "premises_address": "Suite 104, 2210 Alder Creek Parkway, Fernhollow, OR 97999",
+        "rentable_sf": 1850,
+        "lease_type": "NNN",
+        "commencement_date": "2022-09-01",
+        "expiration_date": "2027-08-31",
+        "base_rent_monthly": 5395.83,
+        "rent_schedule_start": "2022-09-01",
+        "escalation_type": "fixed_pct",
+        "escalation_value": "3%",
+        "security_deposit": 10791.66,
+        "pro_rata_share_pct": 4.12,
+        "cam_cap_pct": 5.0,
+        "renewal_options": 2,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "none",
+        "renewal_notice_close": "180 days",
+        "renewal_rent_basis": "95% FMV",
+        "termination_option_date": "none",
+        "termination_notice_months": 0,
+        "termination_fee": 0.0,
+        "assignment_standard": "consent not unreasonably withheld",
+        "co_tenancy": "Harvest Basket Market: 50% of Base Rent after 90 days dark",
+        "exclusive_use": "coffee, espresso and tea beverages"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2027-08-31"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2027-03-04"
+        }
+      ]
+    },
+    "L02": {
+      "fields": {
+        "tenant": "Calder & Finch Advisory LLP",
+        "landlord": "Meridian Tower Owner LP",
+        "premises_address": "Floor 14, 400 Granite Row, Port Ellison, WA 98999",
+        "rentable_sf": 12400,
+        "lease_type": "Modified Gross",
+        "commencement_date": "2020-07-01",
+        "expiration_date": "2028-06-30",
+        "base_rent_monthly": 36166.67,
+        "rent_schedule_start": "2020-07-01",
+        "escalation_type": "fixed_step_psf",
+        "escalation_value": "$0.75/SF",
+        "security_deposit": 72333.34,
+        "pro_rata_share_pct": 6.8,
+        "cam_cap_pct": "none",
+        "renewal_options": 1,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "12 months",
+        "renewal_notice_close": "9 months",
+        "renewal_rent_basis": "100% FMV",
+        "termination_option_date": "2027-12-31",
+        "termination_notice_months": 9,
+        "termination_fee": 250000.0,
+        "assignment_standard": "consent not unreasonably withheld",
+        "co_tenancy": "none",
+        "exclusive_use": "none"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2028-06-30"
+        },
+        {
+          "type": "renewal_window_open",
+          "date": "2027-06-30"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2027-09-30"
+        },
+        {
+          "type": "termination_notice_deadline",
+          "date": "2027-03-31"
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2027-07-01",
+          "new_monthly_rent": 41591.67
+        }
+      ]
+    },
+    "L03": {
+      "fields": {
+        "tenant": "Pinecrest Outfitters Inc.",
+        "landlord": "Riverside Plaza Partners LLC",
+        "premises_address": "Unit B-7, 88 Kestrel Way, Lindenmoor, CO 80999",
+        "rentable_sf": 6200,
+        "lease_type": "NNN",
+        "commencement_date": "2019-05-01",
+        "expiration_date": "2031-04-30",
+        "base_rent_monthly": 19375.0,
+        "rent_schedule_start": "2026-05-01",
+        "escalation_type": "fixed_pct",
+        "escalation_value": "2.5%",
+        "security_deposit": 30000.0,
+        "pro_rata_share_pct": 9.5,
+        "cam_cap_pct": 4.0,
+        "renewal_options": 1,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "none",
+        "renewal_notice_close": "12 months",
+        "renewal_rent_basis": "100% FMV",
+        "termination_option_date": "none",
+        "termination_notice_months": 0,
+        "termination_fee": 0.0,
+        "assignment_standard": "landlord sole discretion",
+        "co_tenancy": "none",
+        "exclusive_use": "outdoor apparel and camping equipment"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2031-04-30"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2030-04-30"
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2027-05-01",
+          "new_monthly_rent": 19859.38
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2028-05-01",
+          "new_monthly_rent": 20355.86
+        }
+      ]
+    },
+    "L04": {
+      "fields": {
+        "tenant": "Northgate Fulfillment Corp.",
+        "landlord": "Ironwood Logistics Park LLC",
+        "premises_address": "Building 3, 1500 Quarry Bend Road, Ashford Flats, TX 75999",
+        "rentable_sf": 84000,
+        "lease_type": "NNN",
+        "commencement_date": "2021-01-01",
+        "expiration_date": "2030-12-31",
+        "base_rent_monthly": 45500.0,
+        "rent_schedule_start": "2021-01-01",
+        "escalation_type": "fixed_pct",
+        "escalation_value": "3.5%",
+        "security_deposit": 91000.0,
+        "pro_rata_share_pct": 22.4,
+        "cam_cap_pct": "none",
+        "renewal_options": 2,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "15 months",
+        "renewal_notice_close": "12 months",
+        "renewal_rent_basis": "100% FMV",
+        "termination_option_date": "none",
+        "termination_notice_months": 0,
+        "termination_fee": 0.0,
+        "assignment_standard": "consent not unreasonably withheld",
+        "co_tenancy": "none",
+        "exclusive_use": "none"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2030-12-31"
+        },
+        {
+          "type": "renewal_window_open",
+          "date": "2029-09-30"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2029-12-31"
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2027-01-01",
+          "new_monthly_rent": 55931.12
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2028-01-01",
+          "new_monthly_rent": 57888.71
+        }
+      ]
+    },
+    "L05": {
+      "fields": {
+        "tenant": "Lumen Bay Analytics Inc.",
+        "landlord": "Harborview Office Associates LLC",
+        "premises_address": "Suite 600, 77 Wharf Street, Port Ellison, WA 98999",
+        "rentable_sf": 11500,
+        "lease_type": "Full Service Gross",
+        "commencement_date": "2021-04-01",
+        "expiration_date": "2029-03-31",
+        "base_rent_monthly": 33541.67,
+        "rent_schedule_start": "2024-03-01",
+        "escalation_type": "fixed_pct",
+        "escalation_value": "3%",
+        "security_deposit": 44000.0,
+        "pro_rata_share_pct": 6.32,
+        "cam_cap_pct": "none",
+        "renewal_options": 1,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "15 months",
+        "renewal_notice_close": "9 months",
+        "renewal_rent_basis": "95% FMV",
+        "termination_option_date": "none",
+        "termination_notice_months": 0,
+        "termination_fee": 0.0,
+        "assignment_standard": "consent not unreasonably withheld",
+        "co_tenancy": "none",
+        "exclusive_use": "none"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2029-03-31"
+        },
+        {
+          "type": "renewal_window_open",
+          "date": "2027-12-31"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2028-06-30"
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2027-03-01",
+          "new_monthly_rent": 36651.89
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2028-03-01",
+          "new_monthly_rent": 37751.45
+        }
+      ]
+    },
+    "L06": {
+      "fields": {
+        "tenant": "Clearwater Family Dental PC",
+        "landlord": "Sycamore Medical Plaza LLC",
+        "premises_address": "Suite 210, 940 Hollis Avenue, Brenton Falls, NC 27999",
+        "rentable_sf": 3400,
+        "lease_type": "Full Service Gross",
+        "commencement_date": "2023-02-01",
+        "expiration_date": "2033-01-31",
+        "base_rent_monthly": 8500.0,
+        "rent_schedule_start": "2023-02-01",
+        "escalation_type": "fixed_step_psf",
+        "escalation_value": "$0.60/SF",
+        "security_deposit": 17000.0,
+        "pro_rata_share_pct": 3.1,
+        "cam_cap_pct": 6.0,
+        "renewal_options": 2,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "none",
+        "renewal_notice_close": "270 days",
+        "renewal_rent_basis": "100% FMV",
+        "termination_option_date": "2028-01-31",
+        "termination_notice_months": 12,
+        "termination_fee": 95000.0,
+        "assignment_standard": "consent not unreasonably withheld",
+        "co_tenancy": "none",
+        "exclusive_use": "general and cosmetic dentistry"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2033-01-31"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2032-05-06"
+        },
+        {
+          "type": "termination_notice_deadline",
+          "date": "2027-01-31"
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2027-02-01",
+          "new_monthly_rent": 9180.0
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2028-02-01",
+          "new_monthly_rent": 9350.0
+        }
+      ]
+    },
+    "L07": {
+      "fields": {
+        "tenant": "Saffron Table Restaurant Group LLC",
+        "landlord": "Brightwater Retail Holdings LLC",
+        "premises_address": "Suite 112, 2210 Alder Creek Parkway, Fernhollow, OR 97999",
+        "rentable_sf": 3900,
+        "lease_type": "NNN",
+        "commencement_date": "2021-11-01",
+        "expiration_date": "2031-10-31",
+        "base_rent_monthly": 12350.0,
+        "rent_schedule_start": "2021-11-01",
+        "escalation_type": "fixed_pct",
+        "escalation_value": "3%",
+        "security_deposit": 24700.0,
+        "pro_rata_share_pct": 8.7,
+        "cam_cap_pct": 5.0,
+        "renewal_options": 2,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "none",
+        "renewal_notice_close": "12 months",
+        "renewal_rent_basis": "100% FMV",
+        "termination_option_date": "none",
+        "termination_notice_months": 0,
+        "termination_fee": 0.0,
+        "assignment_standard": "consent not unreasonably withheld",
+        "co_tenancy": "none",
+        "exclusive_use": "Indian cuisine and South Asian bakery items"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2031-10-31"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2030-10-31"
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2027-11-01",
+          "new_monthly_rent": 14746.55
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2028-11-01",
+          "new_monthly_rent": 15188.94
+        }
+      ]
+    },
+    "L08": {
+      "fields": {
+        "tenant": "Copperline Home Goods Inc.",
+        "landlord": "Union Square West Owner LLC",
+        "premises_address": "1201 Market Lane, Ravenport, IL 60999",
+        "rentable_sf": 22500,
+        "lease_type": "NNN",
+        "commencement_date": "2018-02-01",
+        "expiration_date": "2028-01-31",
+        "base_rent_monthly": 93750.0,
+        "rent_schedule_start": "2018-02-01",
+        "escalation_type": "fixed_step_psf",
+        "escalation_value": "$1.00/SF",
+        "security_deposit": 187500.0,
+        "pro_rata_share_pct": 15.0,
+        "cam_cap_pct": 4.0,
+        "renewal_options": 2,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "18 months",
+        "renewal_notice_close": "12 months",
+        "renewal_rent_basis": "greater of current rent and 95% FMV",
+        "termination_option_date": "none",
+        "termination_notice_months": 0,
+        "termination_fee": 0.0,
+        "assignment_standard": "landlord sole discretion",
+        "co_tenancy": "Northfield Department Store: 60% of Base Rent after 180 days dark",
+        "exclusive_use": "none"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2028-01-31"
+        },
+        {
+          "type": "renewal_window_open",
+          "date": "2026-07-31"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2027-01-31"
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2027-02-01",
+          "new_monthly_rent": 110625.0
+        }
+      ]
+    },
+    "L09": {
+      "fields": {
+        "tenant": "Redfern Cold Storage LLC",
+        "landlord": "Ashford Flats Industrial REIT LP",
+        "premises_address": "2800 Saltmarsh Drive, Ashford Flats, TX 75999",
+        "rentable_sf": 48000,
+        "lease_type": "NNN",
+        "commencement_date": "2019-09-01",
+        "expiration_date": "2027-08-31",
+        "base_rent_monthly": 26000.0,
+        "rent_schedule_start": "2019-09-01",
+        "escalation_type": "fixed_pct",
+        "escalation_value": "3%",
+        "security_deposit": 52000.0,
+        "pro_rata_share_pct": 100.0,
+        "cam_cap_pct": "none",
+        "renewal_options": 1,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "none",
+        "renewal_notice_close": "120 days",
+        "renewal_rent_basis": "prior rent + 3%",
+        "termination_option_date": "none",
+        "termination_notice_months": 0,
+        "termination_fee": 0.0,
+        "assignment_standard": "consent not unreasonably withheld",
+        "co_tenancy": "none",
+        "exclusive_use": "none"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2027-08-31"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2027-05-03"
+        }
+      ]
+    },
+    "L10": {
+      "fields": {
+        "tenant": "Halberd Engineering Group Inc.",
+        "landlord": "Kingsbridge Center LLC",
+        "premises_address": "Suite 1500, 3100 Commerce Boulevard, Ravenport, IL 60999",
+        "rentable_sf": 15000,
+        "lease_type": "Modified Gross",
+        "commencement_date": "2022-01-01",
+        "expiration_date": "2031-12-31",
+        "base_rent_monthly": 40625.0,
+        "rent_schedule_start": "2022-01-01",
+        "escalation_type": "fixed_pct",
+        "escalation_value": "2.75%",
+        "security_deposit": 81250.0,
+        "pro_rata_share_pct": 5.2,
+        "cam_cap_pct": 5.0,
+        "renewal_options": 1,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "18 months",
+        "renewal_notice_close": "12 months",
+        "renewal_rent_basis": "95% FMV",
+        "termination_option_date": "2028-12-31",
+        "termination_notice_months": 12,
+        "termination_fee": 410000.0,
+        "assignment_standard": "consent not unreasonably withheld",
+        "co_tenancy": "none",
+        "exclusive_use": "none"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2031-12-31"
+        },
+        {
+          "type": "renewal_window_open",
+          "date": "2030-06-30"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2030-12-31"
+        },
+        {
+          "type": "termination_notice_deadline",
+          "date": "2027-12-31"
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2027-01-01",
+          "new_monthly_rent": 46526.73
+        },
+        {
+          "type": "rent_escalation",
+          "date": "2028-01-01",
+          "new_monthly_rent": 47806.21
+        }
+      ]
+    },
+    "L11": {
+      "fields": {
+        "tenant": "Bluepeak Burger Holdings LLC",
+        "landlord": "Fernhollow Crossing LLC",
+        "premises_address": "Pad Site 3, 5150 Cedar Mill Road, Fernhollow, OR 97999",
+        "rentable_sf": 3200,
+        "lease_type": "NNN",
+        "commencement_date": "2016-06-01",
+        "expiration_date": "2036-05-31",
+        "base_rent_monthly": 9166.67,
+        "rent_schedule_start": "2016-06-01",
+        "escalation_type": "fixed_pct",
+        "escalation_value": "10% every 60 months",
+        "security_deposit": 0.0,
+        "pro_rata_share_pct": 6.0,
+        "cam_cap_pct": "none",
+        "renewal_options": 3,
+        "renewal_term_years": 5,
+        "renewal_notice_open": "none",
+        "renewal_notice_close": "180 days",
+        "renewal_rent_basis": "prior rent + 3%",
+        "termination_option_date": "none",
+        "termination_notice_months": 0,
+        "termination_fee": 0.0,
+        "assignment_standard": "consent not unreasonably withheld",
+        "co_tenancy": "none",
+        "exclusive_use": "hamburgers as a primary menu item"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2036-05-31"
+        },
+        {
+          "type": "renewal_notice_deadline",
+          "date": "2035-12-03"
+        }
+      ]
+    },
+    "L12": {
+      "fields": {
+        "tenant": "Orchard Street Legal Aid Society",
+        "landlord": "Lindenmoor Civic Properties LLC",
+        "premises_address": "Suite 300, 18 Orchard Street, Lindenmoor, CO 80999",
+        "rentable_sf": 5600,
+        "lease_type": "Full Service Gross",
+        "commencement_date": "2017-12-01",
+        "expiration_date": "2027-11-30",
+        "base_rent_monthly": 11666.67,
+        "rent_schedule_start": "2017-12-01",
+        "escalation_type": "fixed_pct",
+        "escalation_value": "2%",
+        "security_deposit": 11666.67,
+        "pro_rata_share_pct": 12.1,
+        "cam_cap_pct": "none",
+        "renewal_options": 0,
+        "renewal_term_years": 0,
+        "renewal_notice_open": "none",
+        "renewal_notice_close": "none",
+        "renewal_rent_basis": "none",
+        "termination_option_date": "none",
+        "termination_notice_months": 0,
+        "termination_fee": 0.0,
+        "assignment_standard": "landlord sole discretion",
+        "co_tenancy": "none",
+        "exclusive_use": "none"
+      },
+      "critical_dates": [
+        {
+          "type": "expiration",
+          "date": "2027-11-30"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,545 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ai-build-portfolio//lease-critical-dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:L01-expiration-2027-08-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270831
+SUMMARY:L01 Juniper Lane Coffee Co. - expiration
+DESCRIPTION:Source L01_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L01-renewal_notice_deadline-2027-03-04@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270304
+SUMMARY:L01 Juniper Lane Coffee Co. - renewal notice deadline
+DESCRIPTION:Source L01_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L02-expiration-2028-06-30@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280630
+SUMMARY:L02 Calder & Finch Advisory LLP - expiration
+DESCRIPTION:Source L02_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L02-renewal_window_open-2027-06-30@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:L02 Calder & Finch Advisory LLP - renewal window open
+DESCRIPTION:Source L02_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L02-renewal_notice_deadline-2027-09-30@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270930
+SUMMARY:L02 Calder & Finch Advisory LLP - renewal notice deadline
+DESCRIPTION:Source L02_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L02-termination_notice_deadline-2027-03-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:L02 Calder & Finch Advisory LLP - termination notice deadline
+DESCRIPTION:Source L02_base §8.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L02-rent_escalation-2027-07-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270701
+SUMMARY:L02 Calder & Finch Advisory LLP - rent escalation to $41\,591.67/mo
+DESCRIPTION:Source L02_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L03-expiration-2031-04-30@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20310430
+SUMMARY:L03 Pinecrest Outfitters Inc. - expiration
+DESCRIPTION:Source L03_amendment_1 §1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L03-renewal_notice_deadline-2030-04-30@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20300430
+SUMMARY:L03 Pinecrest Outfitters Inc. - renewal notice deadline
+DESCRIPTION:Source L03_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L03-rent_escalation-2027-05-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270501
+SUMMARY:L03 Pinecrest Outfitters Inc. - rent escalation to $19\,859.38/mo
+DESCRIPTION:Source L03_amendment_1 §2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L03-rent_escalation-2028-05-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280501
+SUMMARY:L03 Pinecrest Outfitters Inc. - rent escalation to $20\,355.86/mo
+DESCRIPTION:Source L03_amendment_1 §2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L04-expiration-2030-12-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20301231
+SUMMARY:L04 Northgate Fulfillment Corp. - expiration
+DESCRIPTION:Source L04_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L04-renewal_window_open-2029-09-30@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20290930
+SUMMARY:L04 Northgate Fulfillment Corp. - renewal window open
+DESCRIPTION:Source L04_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L04-renewal_notice_deadline-2029-12-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20291231
+SUMMARY:L04 Northgate Fulfillment Corp. - renewal notice deadline
+DESCRIPTION:Source L04_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L04-rent_escalation-2027-01-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:L04 Northgate Fulfillment Corp. - rent escalation to $55\,931.12/mo
+DESCRIPTION:Source L04_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L04-rent_escalation-2028-01-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280101
+SUMMARY:L04 Northgate Fulfillment Corp. - rent escalation to $57\,888.71/mo
+DESCRIPTION:Source L04_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L05-expiration-2029-03-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20290331
+SUMMARY:L05 Lumen Bay Analytics Inc. - expiration
+DESCRIPTION:Source L05_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L05-renewal_window_open-2027-12-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271231
+SUMMARY:L05 Lumen Bay Analytics Inc. - renewal window open
+DESCRIPTION:Source L05_amendment_2 §1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L05-renewal_notice_deadline-2028-06-30@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280630
+SUMMARY:L05 Lumen Bay Analytics Inc. - renewal notice deadline
+DESCRIPTION:Source L05_amendment_2 §1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L05-rent_escalation-2027-03-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:L05 Lumen Bay Analytics Inc. - rent escalation to $36\,651.89/mo
+DESCRIPTION:Source L05_amendment_1 §2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L05-rent_escalation-2028-03-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280301
+SUMMARY:L05 Lumen Bay Analytics Inc. - rent escalation to $37\,751.45/mo
+DESCRIPTION:Source L05_amendment_1 §2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L06-expiration-2033-01-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20330131
+SUMMARY:L06 Clearwater Family Dental PC - expiration
+DESCRIPTION:Source L06_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L06-renewal_notice_deadline-2032-05-06@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20320506
+SUMMARY:L06 Clearwater Family Dental PC - renewal notice deadline
+DESCRIPTION:Source L06_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L06-termination_notice_deadline-2027-01-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:L06 Clearwater Family Dental PC - termination notice deadline
+DESCRIPTION:Source L06_base §8.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L06-rent_escalation-2027-02-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:L06 Clearwater Family Dental PC - rent escalation to $9\,180.00/mo
+DESCRIPTION:Source L06_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L06-rent_escalation-2028-02-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280201
+SUMMARY:L06 Clearwater Family Dental PC - rent escalation to $9\,350.00/mo
+DESCRIPTION:Source L06_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L07-expiration-2031-10-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20311031
+SUMMARY:L07 Saffron Table Restaurant Group LLC - expiration
+DESCRIPTION:Source L07_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L07-renewal_notice_deadline-2030-10-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20301031
+SUMMARY:L07 Saffron Table Restaurant Group LLC - renewal notice deadline
+DESCRIPTION:Source L07_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L07-rent_escalation-2027-11-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271101
+SUMMARY:L07 Saffron Table Restaurant Group LLC - rent escalation to $14\,746.55/mo
+DESCRIPTION:Source L07_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L07-rent_escalation-2028-11-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20281101
+SUMMARY:L07 Saffron Table Restaurant Group LLC - rent escalation to $15\,188.94/mo
+DESCRIPTION:Source L07_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L08-expiration-2028-01-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280131
+SUMMARY:L08 Copperline Home Goods Inc. - expiration
+DESCRIPTION:Source L08_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L08-renewal_window_open-2026-07-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260731
+SUMMARY:L08 Copperline Home Goods Inc. - renewal window open
+DESCRIPTION:Source L08_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L08-renewal_notice_deadline-2027-01-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:L08 Copperline Home Goods Inc. - renewal notice deadline
+DESCRIPTION:Source L08_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L08-rent_escalation-2027-02-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:L08 Copperline Home Goods Inc. - rent escalation to $110\,625.00/mo
+DESCRIPTION:Source L08_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L09-expiration-2027-08-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270831
+SUMMARY:L09 Redfern Cold Storage LLC - expiration
+DESCRIPTION:Source L09_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L09-renewal_notice_deadline-2027-05-03@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270503
+SUMMARY:L09 Redfern Cold Storage LLC - renewal notice deadline
+DESCRIPTION:Source L09_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L10-expiration-2031-12-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20311231
+SUMMARY:L10 Halberd Engineering Group Inc. - expiration
+DESCRIPTION:Source L10_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L10-renewal_window_open-2030-06-30@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20300630
+SUMMARY:L10 Halberd Engineering Group Inc. - renewal window open
+DESCRIPTION:Source L10_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L10-renewal_notice_deadline-2030-12-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20301231
+SUMMARY:L10 Halberd Engineering Group Inc. - renewal notice deadline
+DESCRIPTION:Source L10_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L10-termination_notice_deadline-2027-12-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271231
+SUMMARY:L10 Halberd Engineering Group Inc. - termination notice deadline
+DESCRIPTION:Source L10_base §8.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L10-rent_escalation-2027-01-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:L10 Halberd Engineering Group Inc. - rent escalation to $46\,526.73/mo
+DESCRIPTION:Source L10_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L10-rent_escalation-2028-01-01@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280101
+SUMMARY:L10 Halberd Engineering Group Inc. - rent escalation to $47\,806.21/mo
+DESCRIPTION:Source L10_base §4.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L11-expiration-2036-05-31@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20360531
+SUMMARY:L11 Bluepeak Burger Holdings LLC - expiration
+DESCRIPTION:Source L11_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L11-renewal_notice_deadline-2035-12-03@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20351203
+SUMMARY:L11 Bluepeak Burger Holdings LLC - renewal notice deadline
+DESCRIPTION:Source L11_base §7.2. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:L12-expiration-2027-11-30@lease-admin.example
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271130
+SUMMARY:L12 Orchard Street Legal Aid Society - expiration
+DESCRIPTION:Source L12_base §2.1. Confirmed by paralegal review.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lease critical date
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,241 @@
+{
+ "E019": {
+  "report_id": "E019",
+  "no_power": true,
+  "street": null,
+  "landmark": "Elm Street Elementary",
+  "hazards": [
+   {
+    "type": "tree_contact",
+    "location_text": "Elm Street Elementary",
+    "safety_flag": false
+   }
+  ]
+ },
+ "E031": {
+  "report_id": "E031",
+  "no_power": true,
+  "street": "Oak St",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "wire_down",
+    "location_text": "Oak St",
+    "safety_flag": true
+   }
+  ]
+ },
+ "E039": {
+  "report_id": "E039",
+  "no_power": true,
+  "street": "Pine St",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "wire_down",
+    "location_text": "Pine St",
+    "safety_flag": true
+   }
+  ]
+ },
+ "E044": {
+  "report_id": "E044",
+  "no_power": true,
+  "street": "Sycamore St",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "tree_contact",
+    "location_text": "Sycamore St",
+    "safety_flag": false
+   }
+  ]
+ },
+ "E047": {
+  "report_id": "E047",
+  "no_power": true,
+  "street": null,
+  "landmark": "Westfield High School",
+  "hazards": [
+   {
+    "type": "wire_down",
+    "location_text": "Westfield High School",
+    "safety_flag": true
+   }
+  ]
+ },
+ "E048": {
+  "report_id": "E048",
+  "no_power": true,
+  "street": "Spruce St",
+  "landmark": "Westfield High School",
+  "hazards": [
+   {
+    "type": "wire_down",
+    "location_text": "Westfield High School",
+    "safety_flag": true
+   },
+   {
+    "type": "pole_broken",
+    "location_text": "Westfield High School",
+    "safety_flag": true
+   }
+  ]
+ },
+ "E068": {
+  "report_id": "E068",
+  "no_power": true,
+  "street": "Juniper Ct",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "wire_down",
+    "location_text": "Juniper Ct",
+    "safety_flag": true
+   }
+  ]
+ },
+ "E071": {
+  "report_id": "E071",
+  "no_power": true,
+  "street": "Linden Ave",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "pole_broken",
+    "location_text": "Linden Ave",
+    "safety_flag": true
+   }
+  ]
+ },
+ "E082": {
+  "report_id": "E082",
+  "no_power": true,
+  "street": "Mill Rd",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "tree_contact",
+    "location_text": "Mill Rd",
+    "safety_flag": false
+   }
+  ]
+ },
+ "E084": {
+  "report_id": "E084",
+  "no_power": true,
+  "street": "Chestnut Ave",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "tree_contact",
+    "location_text": "Chestnut Ave",
+    "safety_flag": false
+   }
+  ]
+ },
+ "E097": {
+  "report_id": "E097",
+  "no_power": true,
+  "street": "Ash Ct",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "tree_contact",
+    "location_text": "Ash Ct",
+    "safety_flag": false
+   }
+  ]
+ },
+ "E129": {
+  "report_id": "E129",
+  "no_power": true,
+  "street": "Juniper Ct",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "tree_contact",
+    "location_text": "Juniper Ct",
+    "safety_flag": false
+   }
+  ]
+ },
+ "E130": {
+  "report_id": "E130",
+  "no_power": true,
+  "street": "Hawthorn Rd",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "wire_down",
+    "location_text": "Hawthorn Rd",
+    "safety_flag": true
+   }
+  ]
+ },
+ "E132": {
+  "report_id": "E132",
+  "no_power": true,
+  "street": "Maple Ave",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "pole_broken",
+    "location_text": "Maple Ave",
+    "safety_flag": true
+   }
+  ]
+ },
+ "E134": {
+  "report_id": "E134",
+  "no_power": true,
+  "street": "River Rd",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "wire_down",
+    "location_text": "River Rd",
+    "safety_flag": true
+   }
+  ]
+ },
+ "E138": {
+  "report_id": "E138",
+  "no_power": true,
+  "street": "Laurel Rd",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "tree_contact",
+    "location_text": "Laurel Rd",
+    "safety_flag": false
+   }
+  ]
+ },
+ "E142": {
+  "report_id": "E142",
+  "no_power": true,
+  "street": "River Rd",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "tree_contact",
+    "location_text": "River Rd",
+    "safety_flag": false
+   }
+  ]
+ },
+ "E145": {
+  "report_id": "E145",
+  "no_power": true,
+  "street": "Birch Rd",
+  "landmark": null,
+  "hazards": [
+   {
+    "type": "tree_contact",
+    "location_text": "Birch Rd",
+    "safety_flag": false
+   }
+  ]
+ }
+}

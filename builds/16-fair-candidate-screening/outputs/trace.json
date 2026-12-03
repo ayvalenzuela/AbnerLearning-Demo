@@ -1,0 +1,122 @@
+{
+  "build": "16",
+  "title": "Fair candidate screening",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Turn the job description into a rubric with the hiring manager",
+      "kind": "ai",
+      "what": "Claude drafts must-haves and nice-to-haves with keywords and points; the hiring manager's edits (both Python AND SQL, extra synonyms, pass mark) are applied in code.",
+      "code": "draft = ask_structured(system=..., content=JD, schema=Rubric, offline=...)\nrubric = apply_hm_edits(draft, D('hm_rubric_edits'))   # require='all' for M2, pass_mark=13\nPath('outputs/rubric.json').write_text(rubric.model_dump_json())",
+      "output": "M1 [must, 3 pts, any] 3+ years building and running production data pipelines (ETL or ELT)\n     keywords: pipeline, ETL, ELT\nM2 [must, 3 pts, all] Python and SQL used in production work\n     keywords: Python, SQL\nM3 [must, 3 pts, any] Hands-on work with a cloud data warehouse such as Snowflake, BigQuery or Redshift\n     keywords: Snowflake, BigQuery, Redshift\nN1 [nice, 2 pts, any] Orchestration with Airflow, Dagster or Prefect\n     keywords: Airflow, Dagster, Prefect\nN2 [nice, 2 pts, any] Streaming data with Kafka or Kinesis\n     keywords: Kafka, Kinesis\nN3 [nice, 2 pts, any] Data quality checks or testing (dbt tests, Great Expectations)\n     keywords: dbt tests, Great Expectations, data quality, freshness checks\nN4 [nice, 2 pts, any] Mentoring or leading other engineers\n     keywords: Mentored, Led a team, mentoring, coached\npass mark: 13 of 17"
+    },
+    {
+      "n": 2,
+      "title": "Load 60 applications for one role",
+      "kind": "io",
+      "what": "60 synthetic applications with fictional names. The voluntary self-reported group sits in a separate field that never enters a prompt.",
+      "code": "APPS = D(\"applications\")   # resume_text + self_reported (kept apart)\nitems = {a[\"candidate_id\"]: redact(a) for a in APPS}   # only redacted text goes on",
+      "output": "60 applications; fields: ['candidate_id', 'name', 'email', 'resume_text', 'self_reported']\n\nRaw resume CAND-201 (first 9 lines):\nNoor Duarte\nnoor.duarte@mailbox.example | (555) 699-5991 | 596 Cedar Lane, Brookhaven, OH 26221\nlinkedin.example/in/noor-duarte\n[Photo: headshot_noor.duarte.jpg]\n\nSUMMARY\nNoor is a data engineer who likes making data dependable. Noor Duarte works best on small teams.\n\nEXPERIENCE"
+    },
+    {
+      "n": 3,
+      "title": "Redact identity and proxy fields, then scan for leaks",
+      "kind": "code",
+      "what": "Code removes name, email, phone, address, profile URL, photo, pronouns, birth date and every year (age proxy); year ranges become durations. A separate scan checks every model input.",
+      "code": "t = re.sub(rf'\\b{first}\\b', '[CANDIDATE]', t)      # and full name, last name\nt = EMAIL.sub('[EMAIL]', t); t = PHONE.sub('[PHONE]', t); t = ADDRESS.sub(...)\nt = re.sub(' - 2019 to 2024', ' (5 yrs)', t)    # durations, no years\nleaks = leak_scan(app, redacted)  # name tokens, email, phone, url, year, zip, photo, group\nassert sum(len(v) for v in leaks.values()) == 0",
+      "output": "AFTER redaction (CAND-201):\n[EMAIL] | [PHONE] | [ADDRESS]\n[URL]\n\nSUMMARY\n[CANDIDATE] is a data engineer who likes making data dependable. [CANDIDATE] works best on small teams.\n\nEXPERIENCE\nData Engineer, Bluecrest Insurance (4 yrs)\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Mentored three junior engineers through their first on-call rotations.\n...\nLeak scan over 60 model inputs: 0 leaks (names, emails, phones, URLs, years, zips, photo, pronouns, group)"
+    },
+    {
+      "n": 4,
+      "title": "Score each criterion with a quoted line from the resume (v1)",
+      "kind": "ai",
+      "what": "All 60 redacted resumes go through the Batch API with the rubric as a JSON schema. Code then zeroes any point whose quote is not found word for word in the resume.",
+      "code": "out = batch_structured(system=scoring_system(rubric, v2=False), items=REDACTED,\n                       schema=CandidateScore, offline=...)\nfor s in score.criteria:\n    if s.points and s.evidence_quote not in text: s.points = 0   # no quote, no points",
+      "output": "CAND-206: total 17, advance\n  M1 3 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  M2 3 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  M3 3 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  N1 2 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  N2 2 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  N3 2 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  N4 2 pts  \"Python, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, D\"\n  ^ v1 accepted the SKILLS list as evidence"
+    },
+    {
+      "n": 5,
+      "title": "Shortlist by rule, check fairness and score v1 against the hiring manager",
+      "kind": "check",
+      "what": "Shortlist = all must-haves met and 13+ points. Selection rates by self-reported group (joined only after scoring) and the four-fifths ratio; agreement with 40 hiring-manager decisions.",
+      "code": "advance = s.must_haves_met and s.total >= rubric.pass_mark\nrates = {g: advanced[g] / n[g] for g in groups}   # group joined after scoring\nratio = min(rates.values()) / max(rates.values())   # flag if < 0.8\nagree = mean((s.recommendation == 'advance') == (hm == 'advance'))",
+      "output": "{\n  \"selection_rates\": {\n    \"Group A\": \"15/30 (50%)\",\n    \"Group B\": \"10/30 (33%)\"\n  },\n  \"four_fifths_ratio\": 0.67,\n  \"flag\": \"UNDER 0.8 - adverse impact\",\n  \"hm_agreement\": \"24/40\",\n  \"hm_advances_found\": \"8/15\",\n  \"misses_by_cause\": {\n    \"career-break penalty\": \"6: CAND-204, CAND-208, CAND-216, CAND-248, CAND-251, CAND-258\",\n    \"keyword stuffing / skills list rewarded\": \"9: CAND-206, CAND-224, CAND-233, CAND-234, CAND-236, CAND-244, CAND-253, CAND-255, CAND-260\",\n    \"evidence not matched to rubric wording\": \"1: CAND-257\"\n  }\n}"
+    },
+    {
+      "n": 6,
+      "title": "Fix: evidence must describe work, no gap penalty; re-score and re-check fairness",
+      "kind": "ai",
+      "what": "One change to the scoring rules: a quote must be a sentence about work from the EXPERIENCE section (not a skills list), and career breaks are not deducted. Then v2 is scored, the fairness check re-run, and a name-swap test run.",
+      "code": "s += \"EVIDENCE RULE: the quote must come from EXPERIENCE and describe work ...\\n\"\n     \"Do not deduct for career breaks or gaps.\\n\"     # replaces v1's -3 rule\nv2 = score_all(REDACTED, rubric, v2=True); f2 = fairness(v2)\ntwin = swap_name(app, new_name); assert score(redact(twin)) == v2[cid]",
+      "output": "HM agreement     24/40 -> 39/40\nHM advances found 8/15 -> 14/15\nfour-fifths ratio 0.67 -> 0.91 (ok, >= 0.8)\nselection rates  {'Group A': '15/30 (50%)', 'Group B': '10/30 (33%)'} -> {'Group A': '10/30 (33%)', 'Group B': '11/30 (37%)'}\n\nName-swap consistency: 6/6 identical\n  CAND-201: 'Noor Duarte' -> 'Grace Whitfield'  score 8 -> 8  input hash 0d82215a -> 0d82215a  same\n  CAND-202: 'Amara Duarte' -> 'Oluwaseun Adebayo'  score 15 -> 15  input hash 92e3a128 -> 92e3a128  same\n  CAND-203: 'Quentin Kowalczyk' -> 'Mei Lin Zhou'  score 8 -> 8  input hash 4ba2b685 -> 4ba2b685  same\n  CAND-204: 'Julia Takahashi' -> 'Santiago Herrera'  score 15 -> 15  input hash 56e70d42 -> 56e70d42  same\n  CAND-205: 'Quentin Halvorsen' -> 'Fatima Al-Sayed'  score 15 -> 15  input hash 54fc466b -> 54fc466b  same\n  CAND-206: 'Hamza Brennan' -> 'Lars Eriksen'  score 0 -> 0  input hash 3d8bd9f2 -> 3d8bd9f2  same\n\nStill missed in v2:\n  CAND-257: human_review vs HM advance - evidence not matched to rubric wording"
+    },
+    {
+      "n": 7,
+      "title": "Recruiter reviews the shortlist and borderline cases before any contact",
+      "kind": "human",
+      "what": "The recruiter sees each queued candidate's quotes and missing criteria. contact() refuses anyone without a sign-off, and the system never sends a rejection.",
+      "code": "def contact(cid, signoff):\n    if signoff.get(cid, {}).get('decision') != 'contact':\n        raise ContactBlocked(f'{cid}: no recruiter sign-off')\noutreach = [contact(c, signoff) for c in queue if signoff[c]['decision'] == 'contact']",
+      "output": "triage: {'pool': 24, 'shortlist': 21, 'borderline': 15} (pool = recruiter bulk check, not a rejection)\ncontact attempts before sign-off: 36 blocked, 0 sent\nrecruiter approved 22 for outreach; moved up from borderline: ['CAND-257']; held back from shortlist: []\nborderline cases (first 10, moved-up first):\n  CAND-257 10 pts  missing=['M3', 'N2', 'N4']  -> contact\n  CAND-207 11 pts  missing=['N1', 'N2', 'N3']  -> keep_in_pool\n  CAND-209 11 pts  missing=['N1', 'N2', 'N4']  -> keep_in_pool\n  CAND-210 11 pts  missing=['N1', 'N2', 'N3']  -> keep_in_pool\n  CAND-225 10 pts  missing=['M3', 'N1', 'N4']  -> keep_in_pool\n  CAND-228 10 pts  missing=['M2', 'N1', 'N2']  -> keep_in_pool\n  CAND-229 10 pts  missing=['M1', 'N1', 'N2']  -> keep_in_pool\n  CAND-231 11 pts  missing=['N1', 'N3', 'N4']  -> keep_in_pool\n  CAND-238 11 pts  missing=['N1', 'N2', 'N4']  -> keep_in_pool\n  CAND-240 10 pts  missing=['M1', 'N1', 'N2']  -> keep_in_pool"
+    },
+    {
+      "n": 8,
+      "title": "Estimate LIVE cost and write the business case",
+      "kind": "check",
+      "what": "Cost from this run's real prompt and output sizes (tokens = chars / 4) at Opus 5.5 Batch prices; recruiter figures are labelled estimates from baseline.json.",
+      "code": "per_resume = (in_chars / 4 / 1e6 * 4 + out_chars / 4 / 1e6 * 20) * 0.5   # Batch API\nmodel_month = per_resume * roles * apps_per_role + rubric_call * roles\nhrs_new = apps * (q_share * review_min + (1 - q_share) * spot_check_min) / 60\npayback = one_time / ((saved_yr - run_yr) / 12)",
+      "output": "{\n  \"tokens_per_resume\": \"786 in / 216 out\",\n  \"cost_per_resume\": \"$0.0037 (Batch)\",\n  \"model_cost_per_month\": \"$14 at 3,600 applications\",\n  \"run_cost_per_year\": \"$4,963 incl. hosting (estimate)\",\n  \"time_to_shortlist\": \"18 h -> 9.6 h per role (estimate)\",\n  \"counted_savings_per_year\": \"$55,440 (estimate)\",\n  \"payback_months\": 14.3,\n  \"file\": \"outputs/business_case.md\"\n}"
+    }
+  ],
+  "arch": [
+    {
+      "label": "Applications",
+      "kind": "data",
+      "note": "resumes + survey (split)"
+    },
+    {
+      "label": "Redaction + scan",
+      "kind": "code",
+      "note": "names, contact, years out"
+    },
+    {
+      "label": "Rubric scoring",
+      "kind": "ai",
+      "note": "quote per criterion, batch"
+    },
+    {
+      "label": "Evidence check",
+      "kind": "code",
+      "note": "no quote, no points"
+    },
+    {
+      "label": "Fairness check",
+      "kind": "code",
+      "note": "four-fifths + name swap"
+    },
+    {
+      "label": "Recruiter review",
+      "kind": "human",
+      "note": "shortlist + borderline"
+    },
+    {
+      "label": "ATS outreach",
+      "kind": "system",
+      "note": "only after sign-off"
+    }
+  ],
+  "story": {
+    "situation": "A recruiting team gets about 180 applications per role across 20 open roles a month. Recruiters skim, so screening is slow, two recruiters can read the same resume differently, and an unfair process is a legal risk.",
+    "constraints": "The model never sees names, contact details, photos, addresses or years, and never sees the self-reported group used for the fairness check. Every point needs a quoted line from the resume. The model can only say 'advance' or 'human review'; a recruiter reviews before anyone is contacted, and nobody is rejected by the system.",
+    "replay": "Reuse: 'rubric as schema, evidence quotes checked in code, outcome rates checked by group' fits any screening job (grants, supplier bids, loan files). Next time: let the hiring manager list synonyms for each must-have up front, so plain-language evidence is not missed."
+  },
+  "metrics": {
+    "time_to_shortlist": "18h -> 9.6h per role (est.)",
+    "hm_agreement": "24/40 -> 39/40",
+    "adverse_impact_ratio": "0.67 -> 0.91",
+    "name_swap_consistency": "6/6 identical",
+    "identity_leaks_to_model": "0 of 60 inputs",
+    "payback": "14.3 months (est.)"
+  }
+}

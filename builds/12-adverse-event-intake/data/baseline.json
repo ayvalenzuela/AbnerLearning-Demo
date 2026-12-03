@@ -1,0 +1,16 @@
+{
+  "source": "assumption",
+  "note": "Planning estimates for a mid-size marketing-authorisation holder, not measured values.",
+  "reports_per_month": 1500,
+  "intake_minutes_per_case_today": 35,
+  "verify_minutes_per_case_with_tool": 7,
+  "physician_minutes_per_reviewed_case": 10,
+  "safety_staff_cost_per_hour": 68,
+  "late_expedited_reports_per_year_today": 14,
+  "remediation_cost_per_late_report": 12000,
+  "late_report_reduction_with_tool": 0.75,
+  "hosting_per_month": 3000,
+  "one_time_build_cost": 220000,
+  "intake_date": "2026-11-30",
+  "at_risk_days": 5
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "candidate_id": "CAND-201",
+    "name": "Noor Duarte",
+    "email": "noor.duarte@mailbox.example",
+    "resume_text": "Noor Duarte\nnoor.duarte@mailbox.example | (555) 699-5991 | 596 Cedar Lane, Brookhaven, OH 26221\nlinkedin.example/in/noor-duarte\n[Photo: headshot_noor.duarte.jpg]\n\nSUMMARY\nNoor is a data engineer who likes making data dependable. Noor Duarte works best on small teams.\n\nEXPERIENCE\nData Engineer, Bluecrest Insurance - 2022 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Mentored three junior engineers through their first on-call rotations.\nCareer break - family care, 2019 to 2022\nData Engineer, Silverline Bank - 2017 to 2019\n- Wrote SQL models for revenue and churn used by 40 analysts.\n\nEDUCATION\nB.S. Mathematics, State University of Brookhaven, 2017\n\nSKILLS\nSpark, Excel, Python, Tableau, Git",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-202",
+    "name": "Amara Duarte",
+    "email": "amara.duarte@mailbox.example",
+    "resume_text": "Amara Duarte\namara.duarte@mailbox.example | (555) 375-2635 | 738 Cedar Lane, Eastport, NC 62742\nlinkedin.example/in/amara-duarte\n[Photo: headshot_amara.duarte.jpg]\nPronouns: she/her\n\nSUMMARY\nAmara is a data engineer who likes making data dependable. Amara Duarte works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Tidewater Logistics - 2022 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag.\n- Mentored three junior engineers through their first on-call rotations.\nData Engineer, Ridgeway Media - 2020 to 2022\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n\nEDUCATION\nB.S. Statistics, Fairmont College, 2020\n\nSKILLS\nPython, Tableau, Docker, Excel, SQL",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-203",
+    "name": "Quentin Kowalczyk",
+    "email": "quentin.kowalczyk@mailbox.example",
+    "resume_text": "Quentin Kowalczyk\nquentin.kowalczyk@mailbox.example | (555) 794-8883 | 367 Harbor Street, Redcliff, CO 70388\nlinkedin.example/in/quentin-kowalczyk\n[Photo: headshot_quentin.kowalczyk.jpg]\n\nSUMMARY\nQuentin is a data analyst who likes making data dependable. Quentin Kowalczyk works best on small teams.\n\nEXPERIENCE\nData Analyst, Bluecrest Insurance - 2024 to 2026\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\nReporting Analyst, Tidewater Logistics - 2022 to 2024\n- Answered ad-hoc data requests from operations.\n- Built weekly Excel reports for the sales team.\n\nEDUCATION\nB.S. Statistics, State University of Brookhaven, 2022\n\nSKILLS\nLinux, Git, SQL, Tableau, Spark",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-204",
+    "name": "Julia Takahashi",
+    "email": "julia.takahashi@mailbox.example",
+    "resume_text": "Julia Takahashi\njulia.takahashi@mailbox.example | (555) 386-2471 | 482 Maple Avenue, Brookhaven, OH 14280\nlinkedin.example/in/julia-takahashi\n[Photo: headshot_julia.takahashi.jpg]\n\nSUMMARY\nJulia is a data engineer who likes making data dependable. Julia Takahashi works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Quarry Health - 2023 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\n- Built a Kinesis consumer that flags late trucks in near real time.\nCareer break - family care, 2021 to 2023\nData Engineer, Harvest Foods - 2018 to 2021\n- Led a team of four engineers on the warehouse migration.\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Information Systems, Larkspur Institute of Technology, 2018\n\nSKILLS\nSQL, Spark, Linux, Excel, Python",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-205",
+    "name": "Quentin Halvorsen",
+    "email": "quentin.halvorsen@mailbox.example",
+    "resume_text": "Quentin Halvorsen\nquentin.halvorsen@mailbox.example | (555) 416-7756 | 801 Station Street, Eastport, NC 97554\nlinkedin.example/in/quentin-halvorsen\n[Photo: headshot_quentin.halvorsen.jpg]\nDate of birth: 13/6/1975\n\nSUMMARY\nQuentin is a data engineer who likes making data dependable. Quentin Halvorsen works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Tidewater Logistics - 2021 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Added dbt tests and freshness checks that catch bad loads before analysts see them.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\nData Engineer, Northgate Retail - 2019 to 2021\n- Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Statistics, Fairmont College, 2019\n\nSKILLS\nDocker, Spark, Python, Excel, Tableau",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-206",
+    "name": "Hamza Brennan",
+    "email": "hamza.brennan@mailbox.example",
+    "resume_text": "Hamza Brennan\nhamza.brennan@mailbox.example | (555) 750-1017 | 138 Cedar Lane, Eastport, NC 89470\nlinkedin.example/in/hamza-brennan\n[Photo: headshot_hamza.brennan.jpg]\n\nSUMMARY\nHamza is a data engineer who likes making data dependable. Hamza Brennan works best on small teams.\n\nEXPERIENCE\nData Engineer, Harvest Foods - 2022 to 2026\n- Helped with database work and supported stakeholders.\n- Worked on data projects with the analytics team.\nData Specialist, Orbit Telecom - 2020 to 2022\n- Worked on data projects with the analytics team.\n- Helped with database work and supported stakeholders.\n\nEDUCATION\nB.S. Computer Science, Larkspur Institute of Technology, 2019\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-207",
+    "name": "Hamza Haddad",
+    "email": "hamza.haddad@mailbox.example",
+    "resume_text": "Hamza Haddad\nhamza.haddad@mailbox.example | (555) 243-5878 | 278 Cedar Lane, Eastport, NC 95557\nlinkedin.example/in/hamza-haddad\n[Photo: headshot_hamza.haddad.jpg]\n\nSUMMARY\nHamza is a data engineer who likes making data dependable. Hamza Haddad works best on small teams.\n\nEXPERIENCE\nData Engineer, Bluecrest Insurance - 2023 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Led a team of four engineers on the warehouse migration.\nData Engineer, Silverline Bank - 2021 to 2023\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Information Systems, Redcliff University, 2020\n\nSKILLS\nTableau, Docker, SQL, Git, Python",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-208",
+    "name": "Saanvi Duarte",
+    "email": "saanvi.duarte@mailbox.example",
+    "resume_text": "Saanvi Duarte\nsaanvi.duarte@mailbox.example | (555) 204-4241 | 903 Maple Avenue, Redcliff, CO 64890\nlinkedin.example/in/saanvi-duarte\n[Photo: headshot_saanvi.duarte.jpg]\nPronouns: they/them\n\nSUMMARY\nSaanvi is a data engineer who likes making data dependable. Saanvi Duarte works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Pinecone Analytics - 2023 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\n- Built a Kinesis consumer that flags late trucks in near real time.\nCareer break - family care, 2020 to 2023\nData Engineer, Ridgeway Media - 2018 to 2020\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Computer Science, Fairmont College, 2018\n\nSKILLS\nPython, Excel, Spark, Tableau, Docker",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-209",
+    "name": "Kwame Lindqvist",
+    "email": "kwame.lindqvist@mailbox.example",
+    "resume_text": "Kwame Lindqvist\nkwame.lindqvist@mailbox.example | (555) 399-2748 | 132 Orchard Road, Fairmont, TX 74733\nlinkedin.example/in/kwame-lindqvist\n[Photo: headshot_kwame.lindqvist.jpg]\nPronouns: she/her\n\nSUMMARY\nKwame is a data engineer who likes making data dependable. Kwame Lindqvist works best on small teams.\n\nEXPERIENCE\nData Engineer, Orbit Telecom - 2023 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\nData Engineer, Tidewater Logistics - 2021 to 2023\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2021\n\nSKILLS\nDocker, Excel, Git, Python, SQL",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-210",
+    "name": "Sione Mensah",
+    "email": "sione.mensah@mailbox.example",
+    "resume_text": "Sione Mensah\nsione.mensah@mailbox.example | (555) 860-4342 | 792 Harbor Street, Brookhaven, OH 93006\nlinkedin.example/in/sione-mensah\n[Photo: headshot_sione.mensah.jpg]\n\nSUMMARY\nSione is a data engineer who likes making data dependable. Sione Mensah works best on small teams.\n\nEXPERIENCE\nData Engineer, Silverline Bank - 2021 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Mentored three junior engineers through their first on-call rotations.\nData Engineer, Northgate Retail - 2019 to 2021\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Mathematics, Redcliff University, 2018\n\nSKILLS\nSQL, Tableau, Spark, Excel, Docker",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-211",
+    "name": "Anders Thorsen",
+    "email": "anders.thorsen@mailbox.example",
+    "resume_text": "Anders Thorsen\nanders.thorsen@mailbox.example | (555) 377-1708 | 184 Cedar Lane, Brookhaven, OH 38733\nlinkedin.example/in/anders-thorsen\n[Photo: headshot_anders.thorsen.jpg]\nPronouns: she/her\n\nSUMMARY\nAnders is a data engineer who likes making data dependable. Anders Thorsen works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Harvest Foods - 2023 to 2026\n- Built and ran batch ETL pipelines that load 36M rows a day for pricing reports.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Mentored three junior engineers through their first on-call rotations.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\nData Engineer, Tidewater Logistics - 2021 to 2023\n- Built a Kinesis consumer that flags late trucks in near real time.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2021\n\nSKILLS\nPython, Tableau, Spark, Docker, SQL",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-212",
+    "name": "Beatriz Kariuki",
+    "email": "beatriz.kariuki@mailbox.example",
+    "resume_text": "Beatriz Kariuki\nbeatriz.kariuki@mailbox.example | (555) 440-7531 | 290 Maple Avenue, Eastport, NC 70328\nlinkedin.example/in/beatriz-kariuki\n[Photo: headshot_beatriz.kariuki.jpg]\nPronouns: he/him\n\nSUMMARY\nBeatriz is a data engineer who likes making data dependable. Beatriz Kariuki works best on small teams.\n\nEXPERIENCE\nData Engineer, Silverline Bank - 2023 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\nCareer break - family care, 2021 to 2023\nData Engineer, Bluecrest Insurance - 2018 to 2021\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n\nEDUCATION\nB.S. Computer Science, Redcliff University, 2018\n\nSKILLS\nPython, Git, Excel, SQL, Docker",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-213",
+    "name": "Chiara Quispe",
+    "email": "chiara.quispe@mailbox.example",
+    "resume_text": "Chiara Quispe\nchiara.quispe@mailbox.example | (555) 733-3550 | 759 Cedar Lane, Redcliff, CO 76780\nlinkedin.example/in/chiara-quispe\n[Photo: headshot_chiara.quispe.jpg]\nPronouns: he/him\n\nSUMMARY\nChiara is a data engineer who likes making data dependable. Chiara Quispe works best on small teams.\n\nEXPERIENCE\nData Engineer, Pinecone Analytics - 2021 to 2026\n- Built and ran batch ETL pipelines that load 50M rows a day for pricing reports.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\nData Engineer, Copperleaf Energy - 2019 to 2021\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Statistics, Redcliff University, 2019\n\nSKILLS\nGit, Excel, Tableau, Docker, SQL",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-214",
+    "name": "Beatriz Quispe",
+    "email": "beatriz.quispe@mailbox.example",
+    "resume_text": "Beatriz Quispe\nbeatriz.quispe@mailbox.example | (555) 821-3616 | 832 Harbor Street, Larkspur, WA 88256\nlinkedin.example/in/beatriz-quispe\n[Photo: headshot_beatriz.quispe.jpg]\n\nSUMMARY\nBeatriz is a data engineer who likes making data dependable. Beatriz Quispe works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Northgate Retail - 2021 to 2026\n- Built and ran batch ETL pipelines that load 59M rows a day for pricing reports.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\n- Led a team of four engineers on the warehouse migration.\nData Engineer, Bluecrest Insurance - 2019 to 2021\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2019\n\nSKILLS\nPython, Linux, Docker, Git, Tableau",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-215",
+    "name": "Fiona Iqbal",
+    "email": "fiona.iqbal@mailbox.example",
+    "resume_text": "Fiona Iqbal\nfiona.iqbal@mailbox.example | (555) 775-3633 | 193 Cedar Lane, Larkspur, WA 55630\nlinkedin.example/in/fiona-iqbal\n[Photo: headshot_fiona.iqbal.jpg]\n\nSUMMARY\nFiona is a data engineer who likes making data dependable. Fiona Iqbal works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Harvest Foods - 2022 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\n- Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag.\nData Engineer, Copperleaf Energy - 2020 to 2022\n- Moved cron jobs to Dagster so failures page the on-call engineer.\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2019\n\nSKILLS\nDocker, Tableau, Python, Spark, Linux",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-216",
+    "name": "Yara Esposito",
+    "email": "yara.esposito@mailbox.example",
+    "resume_text": "Yara Esposito\nyara.esposito@mailbox.example | (555) 622-2686 | 21 Willow Drive, Eastport, NC 90286\nlinkedin.example/in/yara-esposito\n[Photo: headshot_yara.esposito.jpg]\nPronouns: they/them\n\nSUMMARY\nYara is a data engineer who likes making data dependable. Yara Esposito works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Pinecone Analytics - 2021 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\n- Added dbt tests and freshness checks that catch bad loads before analysts see them.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\nCareer break - family care, 2019 to 2021\nData Engineer, Bluecrest Insurance - 2017 to 2019\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Mathematics, Larkspur Institute of Technology, 2016\n\nSKILLS\nExcel, Python, Linux, Spark, SQL",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-217",
+    "name": "Fiona Esposito",
+    "email": "fiona.esposito@mailbox.example",
+    "resume_text": "Fiona Esposito\nfiona.esposito@mailbox.example | (555) 578-5519 | 379 Willow Drive, Eastport, NC 51403\nlinkedin.example/in/fiona-esposito\n[Photo: headshot_fiona.esposito.jpg]\nDate of birth: 8/6/1998\n\nSUMMARY\nFiona is a data engineer who likes making data dependable. Fiona Esposito works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Harvest Foods - 2021 to 2026\n- Built and ran batch ETL pipelines that load 36M rows a day for pricing reports.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\n- Mentored three junior engineers through their first on-call rotations.\nData Engineer, Silverline Bank - 2019 to 2021\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2018\n\nSKILLS\nSQL, Git, Excel, Tableau, Linux",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-218",
+    "name": "Fiona Castellano",
+    "email": "fiona.castellano@mailbox.example",
+    "resume_text": "Fiona Castellano\nfiona.castellano@mailbox.example | (555) 833-4089 | 49 Cedar Lane, Fairmont, TX 48032\nlinkedin.example/in/fiona-castellano\n[Photo: headshot_fiona.castellano.jpg]\n\nSUMMARY\nFiona is a data analyst who likes making data dependable. Fiona Castellano works best on small teams.\n\nEXPERIENCE\nData Analyst, Harvest Foods - 2024 to 2026\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\nReporting Analyst, Harvest Foods - 2022 to 2024\n- Answered ad-hoc data requests from operations.\n- Built weekly Excel reports for the sales team.\n\nEDUCATION\nB.S. Computer Science, Fairmont College, 2021\n\nSKILLS\nTableau, Docker, Git, Linux, Excel",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-219",
+    "name": "Rosa Duarte",
+    "email": "rosa.duarte@mailbox.example",
+    "resume_text": "Rosa Duarte\nrosa.duarte@mailbox.example | (555) 509-6471 | 333 Willow Drive, Redcliff, CO 49126\nlinkedin.example/in/rosa-duarte\n[Photo: headshot_rosa.duarte.jpg]\nPronouns: he/him\n\nSUMMARY\nRosa is a data engineer who likes making data dependable. Rosa Duarte works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Harvest Foods - 2021 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\n- Mentored three junior engineers through their first on-call rotations.\nData Engineer, Pinecone Analytics - 2018 to 2021\n- Built a Kinesis consumer that flags late trucks in near real time.\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Mathematics, Fairmont College, 2017\n\nSKILLS\nDocker, Git, Excel, Spark, Tableau",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-220",
+    "name": "Elif Lindqvist",
+    "email": "elif.lindqvist@mailbox.example",
+    "resume_text": "Elif Lindqvist\nelif.lindqvist@mailbox.example | (555) 275-4297 | 863 Cedar Lane, Larkspur, WA 50363\nlinkedin.example/in/elif-lindqvist\n[Photo: headshot_elif.lindqvist.jpg]\nPronouns: they/them\nDate of birth: 14/5/1998\n\nSUMMARY\nElif is a data engineer who likes making data dependable. Elif Lindqvist works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Quarry Health - 2022 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag.\n- Led a team of four engineers on the warehouse migration.\nCareer break - family care, 2019 to 2022\nData Engineer, Northgate Retail - 2017 to 2019\n- Built and ran batch ETL pipelines that load 10M rows a day for pricing reports.\n\nEDUCATION\nB.S. Statistics, Redcliff University, 2016\n\nSKILLS\nPython, Tableau, Linux, Spark, Docker",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-221",
+    "name": "Chiara Ferraro",
+    "email": "chiara.ferraro@mailbox.example",
+    "resume_text": "Chiara Ferraro\nchiara.ferraro@mailbox.example | (555) 541-2168 | 205 Harbor Street, Eastport, NC 59802\nlinkedin.example/in/chiara-ferraro\n[Photo: headshot_chiara.ferraro.jpg]\n\nSUMMARY\nChiara is a data engineer who likes making data dependable. Chiara Ferraro works best on small teams.\n\nEXPERIENCE\nData Engineer, Northgate Retail - 2022 to 2026\n- Participated in cloud and data initiatives.\n- Responsible for various data tasks and reporting.\nData Specialist, Bluecrest Insurance - 2020 to 2022\n- Participated in cloud and data initiatives.\n- Responsible for various data tasks and reporting.\n\nEDUCATION\nB.S. Information Systems, Fairmont College, 2019\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-222",
+    "name": "Xavier Mensah",
+    "email": "xavier.mensah@mailbox.example",
+    "resume_text": "Xavier Mensah\nxavier.mensah@mailbox.example | (555) 696-5313 | 104 Harbor Street, Brookhaven, OH 66983\nlinkedin.example/in/xavier-mensah\n[Photo: headshot_xavier.mensah.jpg]\nPronouns: she/her\n\nSUMMARY\nXavier is a data analyst who likes making data dependable. Xavier Mensah works best on small teams.\n\nEXPERIENCE\nData Analyst, Ridgeway Media - 2024 to 2026\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\nCareer break - family care, 2023 to 2024\nReporting Analyst, Tidewater Logistics - 2021 to 2023\n- Built weekly Excel reports for the sales team.\n- Answered ad-hoc data requests from operations.\n\nEDUCATION\nB.S. Mathematics, Larkspur Institute of Technology, 2020\n\nSKILLS\nExcel, Python, Tableau, Spark, SQL",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-223",
+    "name": "Nadia Thorsen",
+    "email": "nadia.thorsen@mailbox.example",
+    "resume_text": "Nadia Thorsen\nnadia.thorsen@mailbox.example | (555) 211-2180 | 48 Willow Drive, Brookhaven, OH 97321\nlinkedin.example/in/nadia-thorsen\n[Photo: headshot_nadia.thorsen.jpg]\nPronouns: he/him\n\nSUMMARY\nNadia is a data engineer who likes making data dependable. Nadia Thorsen works best on small teams.\n\nEXPERIENCE\nData Engineer, Northgate Retail - 2021 to 2026\n- Built and ran batch ETL pipelines that load 61M rows a day for pricing reports.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\nData Engineer, Copperleaf Energy - 2019 to 2021\n- Built and ran batch ETL pipelines that load 4M rows a day for pricing reports.\n\nEDUCATION\nB.S. Information Systems, State University of Brookhaven, 2018\n\nSKILLS\nGit, Tableau, Python, Docker, Spark",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-224",
+    "name": "Dalia Petrov",
+    "email": "dalia.petrov@mailbox.example",
+    "resume_text": "Dalia Petrov\ndalia.petrov@mailbox.example | (555) 280-6902 | 23 Maple Avenue, Fairmont, TX 89159\nlinkedin.example/in/dalia-petrov\n[Photo: headshot_dalia.petrov.jpg]\n\nSUMMARY\nDalia is a data engineer who likes making data dependable. Dalia Petrov works best on small teams.\n\nEXPERIENCE\nData Engineer, Copperleaf Energy - 2022 to 2026\n- Worked on data projects with the analytics team.\n- Responsible for various data tasks and reporting.\nData Specialist, Copperleaf Energy - 2020 to 2022\n- Worked on data projects with the analytics team.\n- Helped with database work and supported stakeholders.\n\nEDUCATION\nB.S. Mathematics, Redcliff University, 2020\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-225",
+    "name": "Uma Abiodun",
+    "email": "uma.abiodun@mailbox.example",
+    "resume_text": "Uma Abiodun\numa.abiodun@mailbox.example | (555) 722-8231 | 792 Orchard Road, Fairmont, TX 46999\nlinkedin.example/in/uma-abiodun\n[Photo: headshot_uma.abiodun.jpg]\n\nSUMMARY\nUma is a data engineer who likes making data dependable. Uma Abiodun works best on small teams.\n\nEXPERIENCE\nData Engineer, Bluecrest Insurance - 2022 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\n- Built a Kinesis consumer that flags late trucks in near real time.\nData Engineer, Quarry Health - 2020 to 2022\n- Wrote SQL models for revenue and churn used by 40 analysts.\n\nEDUCATION\nB.S. Mathematics, Larkspur Institute of Technology, 2019\n\nSKILLS\nExcel, Tableau, SQL, Linux, Spark",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-226",
+    "name": "Rosa Oyelaran",
+    "email": "rosa.oyelaran@mailbox.example",
+    "resume_text": "Rosa Oyelaran\nrosa.oyelaran@mailbox.example | (555) 473-7087 | 182 Station Street, Brookhaven, OH 72930\nlinkedin.example/in/rosa-oyelaran\n[Photo: headshot_rosa.oyelaran.jpg]\nDate of birth: 25/5/1991\n\nSUMMARY\nRosa is a data analyst who likes making data dependable. Rosa Oyelaran works best on small teams.\n\nEXPERIENCE\nData Analyst, Northgate Retail - 2024 to 2026\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Led a team of four engineers on the warehouse migration.\nCareer break - family care, 2023 to 2024\nReporting Analyst, Northgate Retail - 2021 to 2023\n- Answered ad-hoc data requests from operations.\n- Built weekly Excel reports for the sales team.\n\nEDUCATION\nB.S. Information Systems, Fairmont College, 2020\n\nSKILLS\nLinux, Spark, Excel, Python, Git",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-227",
+    "name": "Ibrahim Kowalczyk",
+    "email": "ibrahim.kowalczyk@mailbox.example",
+    "resume_text": "Ibrahim Kowalczyk\nibrahim.kowalczyk@mailbox.example | (555) 750-8404 | 363 Harbor Street, Brookhaven, OH 87094\nlinkedin.example/in/ibrahim-kowalczyk\n[Photo: headshot_ibrahim.kowalczyk.jpg]\n\nSUMMARY\nIbrahim is a data engineer who likes making data dependable. Ibrahim Kowalczyk works best on small teams.\n\nEXPERIENCE\nData Engineer, Northgate Retail - 2023 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\nCareer break - family care, 2022 to 2023\nData Engineer, Bluecrest Insurance - 2019 to 2022\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Computer Science, Redcliff University, 2018\n\nSKILLS\nTableau, Python, Git, Linux, Excel",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-228",
+    "name": "Anders Ramos",
+    "email": "anders.ramos@mailbox.example",
+    "resume_text": "Anders Ramos\nanders.ramos@mailbox.example | (555) 415-6183 | 124 Cedar Lane, Larkspur, WA 38704\nlinkedin.example/in/anders-ramos\n[Photo: headshot_anders.ramos.jpg]\nPronouns: she/her\n\nSUMMARY\nAnders is a data engineer who likes making data dependable. Anders Ramos works best on small teams.\n\nEXPERIENCE\nData Engineer, Quarry Health - 2021 to 2026\n- Built and ran batch ETL pipelines that load 85M rows a day for pricing reports.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Added dbt tests and freshness checks that catch bad loads before analysts see them.\n- Mentored three junior engineers through their first on-call rotations.\nData Engineer, Tidewater Logistics - 2018 to 2021\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Mathematics, Larkspur Institute of Technology, 2018\n\nSKILLS\nGit, Spark, Excel, Docker, SQL",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-229",
+    "name": "Hamza Lindqvist",
+    "email": "hamza.lindqvist@mailbox.example",
+    "resume_text": "Hamza Lindqvist\nhamza.lindqvist@mailbox.example | (555) 397-3047 | 574 Orchard Road, Eastport, NC 53495\nlinkedin.example/in/hamza-lindqvist\n[Photo: headshot_hamza.lindqvist.jpg]\n\nSUMMARY\nHamza is a data analyst who likes making data dependable. Hamza Lindqvist works best on small teams.\n\nEXPERIENCE\nData Analyst, Quarry Health - 2024 to 2026\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\n- Mentored three junior engineers through their first on-call rotations.\nReporting Analyst, Quarry Health - 2022 to 2024\n- Answered ad-hoc data requests from operations.\n- Built weekly Excel reports for the sales team.\n\nEDUCATION\nB.S. Information Systems, Larkspur Institute of Technology, 2022\n\nSKILLS\nGit, Tableau, Docker, Python, Spark",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-230",
+    "name": "Esme Castellano",
+    "email": "esme.castellano@mailbox.example",
+    "resume_text": "Esme Castellano\nesme.castellano@mailbox.example | (555) 266-8537 | 886 Maple Avenue, Larkspur, WA 25308\nlinkedin.example/in/esme-castellano\n[Photo: headshot_esme.castellano.jpg]\n\nSUMMARY\nEsme is a data engineer who likes making data dependable. Esme Castellano works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Orbit Telecom - 2022 to 2026\n- Built and ran batch ETL pipelines that load 44M rows a day for pricing reports.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\n- Built a Kinesis consumer that flags late trucks in near real time.\nData Engineer, Bluecrest Insurance - 2020 to 2022\n- Led a team of four engineers on the warehouse migration.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n\nEDUCATION\nB.S. Computer Science, Redcliff University, 2019\n\nSKILLS\nPython, Git, SQL, Linux, Docker",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-231",
+    "name": "Oskar Duarte",
+    "email": "oskar.duarte@mailbox.example",
+    "resume_text": "Oskar Duarte\noskar.duarte@mailbox.example | (555) 647-8247 | 655 Orchard Road, Eastport, NC 65484\nlinkedin.example/in/oskar-duarte\n[Photo: headshot_oskar.duarte.jpg]\nPronouns: they/them\n\nSUMMARY\nOskar is a data engineer who likes making data dependable. Oskar Duarte works best on small teams.\n\nEXPERIENCE\nData Engineer, Ridgeway Media - 2023 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Built a Kinesis consumer that flags late trucks in near real time.\nData Engineer, Silverline Bank - 2020 to 2023\n- Wrote SQL models for revenue and churn used by 40 analysts.\n\nEDUCATION\nB.S. Mathematics, Redcliff University, 2019\n\nSKILLS\nSQL, Linux, Spark, Git, Tableau",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-232",
+    "name": "Hamza Duarte",
+    "email": "hamza.duarte@mailbox.example",
+    "resume_text": "Hamza Duarte\nhamza.duarte@mailbox.example | (555) 675-9514 | 532 Maple Avenue, Eastport, NC 72513\nlinkedin.example/in/hamza-duarte\n[Photo: headshot_hamza.duarte.jpg]\nPronouns: they/them\n\nSUMMARY\nHamza is a data engineer who likes making data dependable. Hamza Duarte works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Pinecone Analytics - 2021 to 2026\n- Built and ran batch ETL pipelines that load 69M rows a day for pricing reports.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Mentored three junior engineers through their first on-call rotations.\n- Added dbt tests and freshness checks that catch bad loads before analysts see them.\nData Engineer, Copperleaf Energy - 2018 to 2021\n- Built a Kinesis consumer that flags late trucks in near real time.\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Computer Science, Larkspur Institute of Technology, 2018\n\nSKILLS\nGit, SQL, Linux, Excel, Spark",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-233",
+    "name": "Callum Banerjee",
+    "email": "callum.banerjee@mailbox.example",
+    "resume_text": "Callum Banerjee\ncallum.banerjee@mailbox.example | (555) 225-2885 | 88 Maple Avenue, Fairmont, TX 21089\nlinkedin.example/in/callum-banerjee\n[Photo: headshot_callum.banerjee.jpg]\nPronouns: he/him\n\nSUMMARY\nCallum is a data engineer who likes making data dependable. Callum Banerjee works best on small teams.\n\nEXPERIENCE\nData Engineer, Tidewater Logistics - 2022 to 2026\n- Worked on data projects with the analytics team.\n- Helped with database work and supported stakeholders.\nData Specialist, Quarry Health - 2020 to 2022\n- Responsible for various data tasks and reporting.\n- Worked on data projects with the analytics team.\n\nEDUCATION\nB.S. Information Systems, State University of Brookhaven, 2020\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-234",
+    "name": "Saanvi Petrov",
+    "email": "saanvi.petrov@mailbox.example",
+    "resume_text": "Saanvi Petrov\nsaanvi.petrov@mailbox.example | (555) 233-7213 | 291 Cedar Lane, Brookhaven, OH 47542\nlinkedin.example/in/saanvi-petrov\n[Photo: headshot_saanvi.petrov.jpg]\nPronouns: he/him\n\nSUMMARY\nSaanvi is a data engineer who likes making data dependable. Saanvi Petrov works best on small teams.\n\nEXPERIENCE\nData Engineer, Harvest Foods - 2022 to 2026\n- Participated in cloud and data initiatives.\n- Responsible for various data tasks and reporting.\nData Specialist, Tidewater Logistics - 2020 to 2022\n- Helped with database work and supported stakeholders.\n- Responsible for various data tasks and reporting.\n\nEDUCATION\nB.S. Mathematics, State University of Brookhaven, 2019\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-235",
+    "name": "Hamza Banerjee",
+    "email": "hamza.banerjee@mailbox.example",
+    "resume_text": "Hamza Banerjee\nhamza.banerjee@mailbox.example | (555) 865-8552 | 525 Station Street, Redcliff, CO 21012\nlinkedin.example/in/hamza-banerjee\n[Photo: headshot_hamza.banerjee.jpg]\nPronouns: she/her\n\nSUMMARY\nHamza is a data engineer who likes making data dependable. Hamza Banerjee works best on small teams.\n\nEXPERIENCE\nData Engineer, Northgate Retail - 2022 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\nData Engineer, Quarry Health - 2020 to 2022\n- Built and ran batch ETL pipelines that load 12M rows a day for pricing reports.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2019\n\nSKILLS\nSQL, Git, Linux, Tableau, Excel",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-236",
+    "name": "Tamsin Banerjee",
+    "email": "tamsin.banerjee@mailbox.example",
+    "resume_text": "Tamsin Banerjee\ntamsin.banerjee@mailbox.example | (555) 561-2763 | 944 Station Street, Redcliff, CO 14263\nlinkedin.example/in/tamsin-banerjee\n[Photo: headshot_tamsin.banerjee.jpg]\nPronouns: they/them\n\nSUMMARY\nTamsin is a data engineer who likes making data dependable. Tamsin Banerjee works best on small teams.\n\nEXPERIENCE\nData Engineer, Northgate Retail - 2022 to 2026\n- Responsible for various data tasks and reporting.\n- Worked on data projects with the analytics team.\nCareer break - family care, 2021 to 2022\nData Specialist, Harvest Foods - 2019 to 2021\n- Worked on data projects with the analytics team.\n- Helped with database work and supported stakeholders.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2019\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-237",
+    "name": "Fiona Haddad",
+    "email": "fiona.haddad@mailbox.example",
+    "resume_text": "Fiona Haddad\nfiona.haddad@mailbox.example | (555) 563-6940 | 237 Orchard Road, Fairmont, TX 95018\nlinkedin.example/in/fiona-haddad\n[Photo: headshot_fiona.haddad.jpg]\n\nSUMMARY\nFiona is a data engineer who likes making data dependable. Fiona Haddad works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Ridgeway Media - 2023 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\n- Led a team of four engineers on the warehouse migration.\nData Engineer, Tidewater Logistics - 2021 to 2023\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Computer Science, Redcliff University, 2021\n\nSKILLS\nLinux, Tableau, Git, SQL, Docker",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-238",
+    "name": "Dalia Szabo",
+    "email": "dalia.szabo@mailbox.example",
+    "resume_text": "Dalia Szabo\ndalia.szabo@mailbox.example | (555) 555-4571 | 279 Maple Avenue, Brookhaven, OH 28063\nlinkedin.example/in/dalia-szabo\n[Photo: headshot_dalia.szabo.jpg]\n\nSUMMARY\nDalia is a data engineer who likes making data dependable. Dalia Szabo works best on small teams.\n\nEXPERIENCE\nData Engineer, Orbit Telecom - 2022 to 2026\n- Built and ran batch ETL pipelines that load 11M rows a day for pricing reports.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Added dbt tests and freshness checks that catch bad loads before analysts see them.\nData Engineer, Quarry Health - 2020 to 2022\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n\nEDUCATION\nB.S. Mathematics, Redcliff University, 2019\n\nSKILLS\nExcel, Spark, SQL, Tableau, Git",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-239",
+    "name": "Jun Quispe",
+    "email": "jun.quispe@mailbox.example",
+    "resume_text": "Jun Quispe\njun.quispe@mailbox.example | (555) 707-9128 | 260 Harbor Street, Eastport, NC 68691\nlinkedin.example/in/jun-quispe\n[Photo: headshot_jun.quispe.jpg]\nDate of birth: 14/6/1991\n\nSUMMARY\nJun is a data engineer who likes making data dependable. Jun Quispe works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Harvest Foods - 2021 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\n- Mentored three junior engineers through their first on-call rotations.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\nData Engineer, Northgate Retail - 2019 to 2021\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Statistics, State University of Brookhaven, 2018\n\nSKILLS\nSpark, Docker, Python, Tableau, Linux",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-240",
+    "name": "Gabriela Banerjee",
+    "email": "gabriela.banerjee@mailbox.example",
+    "resume_text": "Gabriela Banerjee\ngabriela.banerjee@mailbox.example | (555) 489-7005 | 190 Willow Drive, Brookhaven, OH 34483\nlinkedin.example/in/gabriela-banerjee\n[Photo: headshot_gabriela.banerjee.jpg]\n\nSUMMARY\nGabriela is a data analyst who likes making data dependable. Gabriela Banerjee works best on small teams.\n\nEXPERIENCE\nData Analyst, Pinecone Analytics - 2024 to 2026\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\n- Mentored three junior engineers through their first on-call rotations.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\nReporting Analyst, Quarry Health - 2022 to 2024\n- Answered ad-hoc data requests from operations.\n- Built weekly Excel reports for the sales team.\n\nEDUCATION\nB.S. Computer Science, Fairmont College, 2022\n\nSKILLS\nSpark, Git, Excel, Linux, SQL",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-241",
+    "name": "Beatriz Mensah",
+    "email": "beatriz.mensah@mailbox.example",
+    "resume_text": "Beatriz Mensah\nbeatriz.mensah@mailbox.example | (555) 763-6388 | 107 Cedar Lane, Brookhaven, OH 40449\nlinkedin.example/in/beatriz-mensah\n[Photo: headshot_beatriz.mensah.jpg]\n\nSUMMARY\nBeatriz is a data engineer who likes making data dependable. Beatriz Mensah works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Silverline Bank - 2021 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\n- Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag.\nData Engineer, Harvest Foods - 2019 to 2021\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2019\n\nSKILLS\nSQL, Docker, Tableau, Linux, Excel",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-242",
+    "name": "Quentin Ramos",
+    "email": "quentin.ramos@mailbox.example",
+    "resume_text": "Quentin Ramos\nquentin.ramos@mailbox.example | (555) 434-4389 | 791 Maple Avenue, Eastport, NC 26268\nlinkedin.example/in/quentin-ramos\n[Photo: headshot_quentin.ramos.jpg]\n\nSUMMARY\nQuentin is a data engineer who likes making data dependable. Quentin Ramos works best on small teams.\n\nEXPERIENCE\nData Engineer, Quarry Health - 2023 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Built a Kinesis consumer that flags late trucks in near real time.\nData Engineer, Copperleaf Energy - 2020 to 2023\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Computer Science, Fairmont College, 2019\n\nSKILLS\nLinux, Docker, Tableau, SQL, Excel",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-243",
+    "name": "Ines Moreau",
+    "email": "ines.moreau@mailbox.example",
+    "resume_text": "Ines Moreau\nines.moreau@mailbox.example | (555) 843-2566 | 777 Orchard Road, Fairmont, TX 88045\nlinkedin.example/in/ines-moreau\n[Photo: headshot_ines.moreau.jpg]\nDate of birth: 5/2/1996\n\nSUMMARY\nInes is a data engineer who likes making data dependable. Ines Moreau works best on small teams.\n\nEXPERIENCE\nData Engineer, Orbit Telecom - 2021 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\nCareer break - family care, 2018 to 2021\nData Engineer, Pinecone Analytics - 2015 to 2018\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n\nEDUCATION\nB.S. Information Systems, Larkspur Institute of Technology, 2014\n\nSKILLS\nPython, Spark, Excel, Tableau, SQL",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-244",
+    "name": "Ines Sorensen",
+    "email": "ines.sorensen@mailbox.example",
+    "resume_text": "Ines Sorensen\nines.sorensen@mailbox.example | (555) 441-2324 | 673 Cedar Lane, Fairmont, TX 69541\nlinkedin.example/in/ines-sorensen\n[Photo: headshot_ines.sorensen.jpg]\nDate of birth: 23/6/1975\n\nSUMMARY\nInes is a data engineer who likes making data dependable. Ines Sorensen works best on small teams.\n\nEXPERIENCE\nData Engineer, Northgate Retail - 2022 to 2026\n- Participated in cloud and data initiatives.\n- Worked on data projects with the analytics team.\nData Specialist, Quarry Health - 2020 to 2022\n- Participated in cloud and data initiatives.\n- Helped with database work and supported stakeholders.\n\nEDUCATION\nB.S. Information Systems, Larkspur Institute of Technology, 2019\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-245",
+    "name": "Isla Novak",
+    "email": "isla.novak@mailbox.example",
+    "resume_text": "Isla Novak\nisla.novak@mailbox.example | (555) 878-1196 | 507 Orchard Road, Eastport, NC 95392\nlinkedin.example/in/isla-novak\n[Photo: headshot_isla.novak.jpg]\n\nSUMMARY\nIsla is a data engineer who likes making data dependable. Isla Novak works best on small teams.\n\nEXPERIENCE\nData Engineer, Northgate Retail - 2022 to 2026\n- Participated in cloud and data initiatives.\n- Worked on data projects with the analytics team.\nData Specialist, Northgate Retail - 2020 to 2022\n- Helped with database work and supported stakeholders.\n- Responsible for various data tasks and reporting.\n\nEDUCATION\nB.S. Information Systems, Fairmont College, 2019\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-246",
+    "name": "Beatriz Abiodun",
+    "email": "beatriz.abiodun@mailbox.example",
+    "resume_text": "Beatriz Abiodun\nbeatriz.abiodun@mailbox.example | (555) 813-2756 | 92 Station Street, Fairmont, TX 44104\nlinkedin.example/in/beatriz-abiodun\n[Photo: headshot_beatriz.abiodun.jpg]\nPronouns: he/him\n\nSUMMARY\nBeatriz is a data engineer who likes making data dependable. Beatriz Abiodun works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Pinecone Analytics - 2022 to 2026\n- Built and ran batch ETL pipelines that load 11M rows a day for pricing reports.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Built a Kinesis consumer that flags late trucks in near real time.\n- Led a team of four engineers on the warehouse migration.\nData Engineer, Harvest Foods - 2019 to 2022\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n\nEDUCATION\nB.S. Information Systems, Fairmont College, 2018\n\nSKILLS\nSQL, Linux, Python, Docker, Git",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-247",
+    "name": "Dalia Abiodun",
+    "email": "dalia.abiodun@mailbox.example",
+    "resume_text": "Dalia Abiodun\ndalia.abiodun@mailbox.example | (555) 377-7307 | 328 Harbor Street, Larkspur, WA 69386\nlinkedin.example/in/dalia-abiodun\n[Photo: headshot_dalia.abiodun.jpg]\n\nSUMMARY\nDalia is a data engineer who likes making data dependable. Dalia Abiodun works best on small teams.\n\nEXPERIENCE\nData Engineer, Copperleaf Energy - 2021 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\nData Engineer, Tidewater Logistics - 2018 to 2021\n- Built and ran batch ETL pipelines that load 15M rows a day for pricing reports.\n\nEDUCATION\nB.S. Statistics, Fairmont College, 2017\n\nSKILLS\nSpark, Tableau, Docker, Git, Excel",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-248",
+    "name": "Ibrahim Ramos",
+    "email": "ibrahim.ramos@mailbox.example",
+    "resume_text": "Ibrahim Ramos\nibrahim.ramos@mailbox.example | (555) 693-4253 | 141 Orchard Road, Redcliff, CO 11465\nlinkedin.example/in/ibrahim-ramos\n[Photo: headshot_ibrahim.ramos.jpg]\nPronouns: they/them\n\nSUMMARY\nIbrahim is a data engineer who likes making data dependable. Ibrahim Ramos works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Copperleaf Energy - 2021 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\n- Led a team of four engineers on the warehouse migration.\nCareer break - family care, 2018 to 2021\nData Engineer, Tidewater Logistics - 2015 to 2018\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Mathematics, Larkspur Institute of Technology, 2014\n\nSKILLS\nLinux, Git, SQL, Tableau, Spark",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-249",
+    "name": "Priya Delacroix",
+    "email": "priya.delacroix@mailbox.example",
+    "resume_text": "Priya Delacroix\npriya.delacroix@mailbox.example | (555) 803-9405 | 632 Willow Drive, Redcliff, CO 79343\nlinkedin.example/in/priya-delacroix\n[Photo: headshot_priya.delacroix.jpg]\n\nSUMMARY\nPriya is a data engineer who likes making data dependable. Priya Delacroix works best on small teams.\n\nEXPERIENCE\nData Engineer, Copperleaf Energy - 2022 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\nData Engineer, Northgate Retail - 2019 to 2022\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Information Systems, State University of Brookhaven, 2018\n\nSKILLS\nSQL, Excel, Spark, Python, Git",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-250",
+    "name": "Beatriz Okonkwo",
+    "email": "beatriz.okonkwo@mailbox.example",
+    "resume_text": "Beatriz Okonkwo\nbeatriz.okonkwo@mailbox.example | (555) 498-1988 | 707 Maple Avenue, Brookhaven, OH 85647\nlinkedin.example/in/beatriz-okonkwo\n[Photo: headshot_beatriz.okonkwo.jpg]\nPronouns: she/her\n\nSUMMARY\nBeatriz is a data engineer who likes making data dependable. Beatriz Okonkwo works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Bluecrest Insurance - 2023 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Led a team of four engineers on the warehouse migration.\n- Streamed shipment events through Kafka into the warehouse with under 2 minutes of lag.\nData Engineer, Silverline Bank - 2020 to 2023\n- Moved cron jobs to Dagster so failures page the on-call engineer.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2019\n\nSKILLS\nExcel, Docker, SQL, Git, Spark",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-251",
+    "name": "Mateo Szabo",
+    "email": "mateo.szabo@mailbox.example",
+    "resume_text": "Mateo Szabo\nmateo.szabo@mailbox.example | (555) 864-1132 | 821 Willow Drive, Eastport, NC 51178\nlinkedin.example/in/mateo-szabo\n[Photo: headshot_mateo.szabo.jpg]\n\nSUMMARY\nMateo is a data engineer who likes making data dependable. Mateo Szabo works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Copperleaf Energy - 2023 to 2026\n- Designed ELT pipelines moving order data from 14 source systems into the warehouse.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\nCareer break - family care, 2020 to 2023\nData Engineer, Ridgeway Media - 2018 to 2020\n- Mentored three junior engineers through their first on-call rotations.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n\nEDUCATION\nB.S. Computer Science, Fairmont College, 2017\n\nSKILLS\nLinux, Python, Excel, Git, Spark",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-252",
+    "name": "Yusuf Duarte",
+    "email": "yusuf.duarte@mailbox.example",
+    "resume_text": "Yusuf Duarte\nyusuf.duarte@mailbox.example | (555) 770-1289 | 712 Maple Avenue, Brookhaven, OH 67807\nlinkedin.example/in/yusuf-duarte\n[Photo: headshot_yusuf.duarte.jpg]\nPronouns: she/her\n\nSUMMARY\nYusuf is a data engineer who likes making data dependable. Yusuf Duarte works best on small teams.\n\nEXPERIENCE\nData Engineer, Bluecrest Insurance - 2022 to 2026\n- Built and ran batch ETL pipelines that load 49M rows a day for pricing reports.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Mentored three junior engineers through their first on-call rotations.\nCareer break - family care, 2021 to 2022\nData Engineer, Tidewater Logistics - 2018 to 2021\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Mathematics, Larkspur Institute of Technology, 2018\n\nSKILLS\nTableau, Spark, Git, SQL, Python",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-253",
+    "name": "Hana Esposito",
+    "email": "hana.esposito@mailbox.example",
+    "resume_text": "Hana Esposito\nhana.esposito@mailbox.example | (555) 598-7715 | 363 Maple Avenue, Redcliff, CO 41305\nlinkedin.example/in/hana-esposito\n[Photo: headshot_hana.esposito.jpg]\n\nSUMMARY\nHana is a data engineer who likes making data dependable. Hana Esposito works best on small teams.\n\nEXPERIENCE\nData Engineer, Ridgeway Media - 2022 to 2026\n- Responsible for various data tasks and reporting.\n- Participated in cloud and data initiatives.\nData Specialist, Northgate Retail - 2020 to 2022\n- Helped with database work and supported stakeholders.\n- Responsible for various data tasks and reporting.\n\nEDUCATION\nB.S. Computer Science, Fairmont College, 2019\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-254",
+    "name": "Femi Banerjee",
+    "email": "femi.banerjee@mailbox.example",
+    "resume_text": "Femi Banerjee\nfemi.banerjee@mailbox.example | (555) 436-9369 | 420 Willow Drive, Larkspur, WA 42240\nlinkedin.example/in/femi-banerjee\n[Photo: headshot_femi.banerjee.jpg]\n\nSUMMARY\nFemi is a data engineer who likes making data dependable. Femi Banerjee works best on small teams.\n\nEXPERIENCE\nData Engineer, Orbit Telecom - 2023 to 2026\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\nData Engineer, Bluecrest Insurance - 2021 to 2023\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Mathematics, Redcliff University, 2021\n\nSKILLS\nGit, Linux, Docker, Python, Spark",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-255",
+    "name": "Lucia Takahashi",
+    "email": "lucia.takahashi@mailbox.example",
+    "resume_text": "Lucia Takahashi\nlucia.takahashi@mailbox.example | (555) 649-3029 | 314 Orchard Road, Larkspur, WA 23769\nlinkedin.example/in/lucia-takahashi\n[Photo: headshot_lucia.takahashi.jpg]\n\nSUMMARY\nLucia is a data engineer who likes making data dependable. Lucia Takahashi works best on small teams.\n\nEXPERIENCE\nData Engineer, Ridgeway Media - 2022 to 2026\n- Responsible for various data tasks and reporting.\n- Participated in cloud and data initiatives.\nData Specialist, Orbit Telecom - 2020 to 2022\n- Participated in cloud and data initiatives.\n- Helped with database work and supported stakeholders.\n\nEDUCATION\nB.S. Statistics, State University of Brookhaven, 2020\n\nSKILLS\nPython, SQL, ETL, ELT, data pipelines, Snowflake, BigQuery, Redshift, Airflow, Dagster, Prefect, Kafka, Kinesis, dbt tests, Great Expectations, data quality, mentoring, leadership, Spark, Docker",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-256",
+    "name": "Hugo Duarte",
+    "email": "hugo.duarte@mailbox.example",
+    "resume_text": "Hugo Duarte\nhugo.duarte@mailbox.example | (555) 899-5005 | 565 Cedar Lane, Fairmont, TX 60873\nlinkedin.example/in/hugo-duarte\n[Photo: headshot_hugo.duarte.jpg]\nPronouns: they/them\n\nSUMMARY\nHugo is a data engineer who likes making data dependable. Hugo Duarte works best on small teams.\n\nEXPERIENCE\nData Engineer, Copperleaf Energy - 2021 to 2026\n- Built and ran batch ETL pipelines that load 10M rows a day for pricing reports.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\n- Mentored three junior engineers through their first on-call rotations.\nData Engineer, Harvest Foods - 2019 to 2021\n- Wrote SQL models for revenue and churn used by 40 analysts.\n\nEDUCATION\nB.S. Computer Science, Redcliff University, 2018\n\nSKILLS\nTableau, SQL, Linux, Spark, Docker",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-257",
+    "name": "Beatriz Esposito",
+    "email": "beatriz.esposito@mailbox.example",
+    "resume_text": "Beatriz Esposito\nbeatriz.esposito@mailbox.example | (555) 881-7221 | 974 Orchard Road, Redcliff, CO 34107\nlinkedin.example/in/beatriz-esposito\n[Photo: headshot_beatriz.esposito.jpg]\nPronouns: he/him\n\nSUMMARY\nBeatriz is a data engineer who likes making data dependable. Beatriz Esposito works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Harvest Foods - 2023 to 2026\n- Built and ran batch ETL pipelines that load 46M rows a day for pricing reports.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran the company's columnar MPP warehouse, including partitioning and cost controls.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\n- Introduced Great Expectations data quality checks on the 12 most-used tables.\nData Engineer, Copperleaf Energy - 2020 to 2023\n- Owned the nightly pipeline that feeds the finance close, cutting failures from 9 a month to 1.\n\nEDUCATION\nB.S. Information Systems, State University of Brookhaven, 2019\n\nSKILLS\nExcel, Tableau, Linux, Docker, Python",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-258",
+    "name": "Oskar Achterberg",
+    "email": "oskar.achterberg@mailbox.example",
+    "resume_text": "Oskar Achterberg\noskar.achterberg@mailbox.example | (555) 704-3424 | 335 Willow Drive, Eastport, NC 93045\nlinkedin.example/in/oskar-achterberg\n[Photo: headshot_oskar.achterberg.jpg]\nPronouns: he/him\n\nSUMMARY\nOskar is a data engineer who likes making data dependable. Oskar Achterberg works best on small teams.\n\nEXPERIENCE\nSenior Data Engineer, Bluecrest Insurance - 2021 to 2026\n- Built and ran batch ETL pipelines that load 28M rows a day for pricing reports.\n- Moved legacy shell jobs to Python with unit tests and logging.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Maintained Redshift clusters and moved heavy tables to sort keys that fit the queries.\n- Mentored three junior engineers through their first on-call rotations.\n- Moved cron jobs to Dagster so failures page the on-call engineer.\nCareer break - family care, 2020 to 2021\nData Engineer, Northgate Retail - 2018 to 2020\n- Wrote SQL models for revenue and churn used by 40 analysts.\n\nEDUCATION\nB.S. Information Systems, State University of Brookhaven, 2018\n\nSKILLS\nDocker, Spark, Excel, SQL, Python",
+    "self_reported": {
+      "group": "Group B",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-259",
+    "name": "Tobias Sorensen",
+    "email": "tobias.sorensen@mailbox.example",
+    "resume_text": "Tobias Sorensen\ntobias.sorensen@mailbox.example | (555) 601-9933 | 278 Harbor Street, Fairmont, TX 38892\nlinkedin.example/in/tobias-sorensen\n[Photo: headshot_tobias.sorensen.jpg]\n\nSUMMARY\nTobias is a data engineer who likes making data dependable. Tobias Sorensen works best on small teams.\n\nEXPERIENCE\nData Engineer, Copperleaf Energy - 2023 to 2026\n- Built and ran batch ETL pipelines that load 51M rows a day for pricing reports.\n- Wrote Python services that clean and enrich carrier feeds before loading.\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n- Migrated the reporting warehouse to Snowflake and set up role-based access.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\nData Engineer, Tidewater Logistics - 2021 to 2023\n- Tuned slow SQL queries, cutting the main dashboard load from 90s to 8s.\n\nEDUCATION\nB.S. Mathematics, Redcliff University, 2021\n\nSKILLS\nDocker, SQL, Spark, Python, Excel",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  },
+  {
+    "candidate_id": "CAND-260",
+    "name": "Dalia Haddad",
+    "email": "dalia.haddad@mailbox.example",
+    "resume_text": "Dalia Haddad\ndalia.haddad@mailbox.example | (555) 826-6791 | 197 Harbor Street, Fairmont, TX 71529\nlinkedin.example/in/dalia-haddad\n[Photo: headshot_dalia.haddad.jpg]\nPronouns: she/her\nDate of birth: 4/1/1989\n\nSUMMARY\nDalia is a data engineer who likes making data dependable. Dalia Haddad works best on small teams.\n\nEXPERIENCE\nData Engineer, Harvest Foods - 2021 to 2026\n- Built and ran batch ETL pipelines that load 40M rows a day for pricing reports.\n- Wrote SQL models for revenue and churn used by 40 analysts.\n- Ran our BigQuery warehouse, including partitioning and cost controls.\n- Built a Kinesis consumer that flags late trucks in near real time.\n- Set up Airflow DAGs for 60 daily jobs with retries and alerts.\nData Engineer, Silverline Bank - 2018 to 2021\n- Built and ran batch ETL pipelines that load 10M rows a day for pricing reports.\n\nEDUCATION\nB.S. Statistics, Larkspur Institute of Technology, 2018\n\nSKILLS\nTableau, Docker, Excel, Python, Git",
+    "self_reported": {
+      "group": "Group A",
+      "source": "voluntary survey (synthetic)"
+    }
+  }
+]

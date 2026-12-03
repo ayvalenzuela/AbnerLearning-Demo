@@ -1,0 +1,65 @@
+[
+  {
+    "id": "CH-5001",
+    "room": "512",
+    "amount": 45.0,
+    "item": "Late checkout 2026-12-06",
+    "approved_by": ""
+  },
+  {
+    "id": "CH-5002",
+    "room": "342",
+    "amount": 45.0,
+    "item": "Late checkout 2026-12-06",
+    "approved_by": ""
+  },
+  {
+    "id": "CH-5003",
+    "room": "233",
+    "amount": 90.0,
+    "item": "Suite upgrade 2026-12-05",
+    "approved_by": ""
+  },
+  {
+    "id": "CH-5004",
+    "room": "131",
+    "amount": 45.0,
+    "item": "Late checkout 2026-12-06",
+    "approved_by": ""
+  },
+  {
+    "id": "CH-5005",
+    "room": "307",
+    "amount": -25.0,
+    "item": "Service recovery credit",
+    "approved_by": ""
+  },
+  {
+    "id": "CH-5006",
+    "room": "344",
+    "amount": -50.0,
+    "item": "Service recovery credit",
+    "approved_by": ""
+  },
+  {
+    "id": "CH-5007",
+    "room": "311",
+    "amount": -50.0,
+    "item": "Service recovery credit",
+    "approved_by": ""
+  },
+  {
+    "id": "CH-5008",
+    "room": "419",
+    "amount": -150.0,
+    "item": "Service recovery credit",
+    "approved_by": "Duty manager (simulated)"
+  },
+  {
+    "id": "CH-5009",
+    "room": "249",
+    "amount": -200.0,
+    "item": "Service recovery credit",
+    "approved_by": "Duty manager (simulated)"
+  }
+]

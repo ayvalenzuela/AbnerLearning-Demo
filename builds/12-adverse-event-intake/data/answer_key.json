@@ -1,0 +1,532 @@
+{
+  "R01": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7004"
+    ],
+    "event_terms": [
+      "Angioedema"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ],
+    "duplicate_of": "R02"
+  },
+  "R02": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7004"
+    ],
+    "event_terms": [
+      "Angioedema"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R03": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7011"
+    ],
+    "event_terms": [
+      "Syncope"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R04": {
+    "valid": false,
+    "missing": [
+      "identifiable_patient"
+    ],
+    "events": [
+      "PT-7010"
+    ],
+    "event_terms": [
+      "Dizziness"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R05": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7023"
+    ],
+    "event_terms": [
+      "Gastrointestinal haemorrhage"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R06": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7001"
+    ],
+    "event_terms": [
+      "Rash"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R07": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7045"
+    ],
+    "event_terms": [
+      "Acute kidney injury"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R08": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7009",
+      "PT-7010"
+    ],
+    "event_terms": [
+      "Headache",
+      "Dizziness"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R09": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7017",
+      "PT-7018"
+    ],
+    "event_terms": [
+      "Nausea",
+      "Vomiting"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R10": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7050",
+      "PT-7048"
+    ],
+    "event_terms": [
+      "Oedema peripheral",
+      "Fatigue"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R11": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7056"
+    ],
+    "event_terms": [
+      "Confusional state"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization"
+    ],
+    "duplicate_of": null
+  },
+  "R12": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7039",
+      "PT-7052"
+    ],
+    "event_terms": [
+      "Pulmonary embolism",
+      "Death"
+    ],
+    "serious": true,
+    "criteria": [
+      "death",
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R13": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7002"
+    ],
+    "event_terms": [
+      "Urticaria"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R14": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7009",
+      "PT-7025"
+    ],
+    "event_terms": [
+      "Headache",
+      "Palpitations"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R15": {
+    "valid": false,
+    "missing": [
+      "identifiable_patient",
+      "identifiable_reporter"
+    ],
+    "events": [
+      "PT-7051"
+    ],
+    "event_terms": [
+      "Malaise"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R16": {
+    "valid": false,
+    "missing": [
+      "suspect_product"
+    ],
+    "events": [
+      "PT-7001"
+    ],
+    "event_terms": [
+      "Rash"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R17": {
+    "valid": false,
+    "missing": [
+      "identifiable_patient"
+    ],
+    "events": [
+      "PT-7006"
+    ],
+    "event_terms": [
+      "Photosensitivity reaction"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R18": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7033"
+    ],
+    "event_terms": [
+      "Haemorrhage"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R19": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7064"
+    ],
+    "event_terms": [
+      "Congenital anomaly"
+    ],
+    "serious": true,
+    "criteria": [
+      "congenital_anomaly",
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R20": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7012"
+    ],
+    "event_terms": [
+      "Seizure"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R21": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7010",
+      "PT-7011"
+    ],
+    "event_terms": [
+      "Dizziness",
+      "Syncope"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R22": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7003",
+      "PT-7054"
+    ],
+    "event_terms": [
+      "Pruritus",
+      "Insomnia"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R23": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7043",
+      "PT-7044"
+    ],
+    "event_terms": [
+      "Jaundice",
+      "Hepatic enzyme increased"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization"
+    ],
+    "duplicate_of": null
+  },
+  "R24": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7019",
+      "PT-7049",
+      "PT-7067"
+    ],
+    "event_terms": [
+      "Diarrhoea",
+      "Pyrexia",
+      "Decreased appetite"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R25": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7014",
+      "PT-7016"
+    ],
+    "event_terms": [
+      "Paraesthesia",
+      "Dysgeusia"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R26": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7040",
+      "PT-7036"
+    ],
+    "event_terms": [
+      "Anaphylactic reaction",
+      "Dyspnoea"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R27": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7019"
+    ],
+    "event_terms": [
+      "Diarrhoea"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R28": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7037"
+    ],
+    "event_terms": [
+      "Cough"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R29": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7008"
+    ],
+    "event_terms": [
+      "Severe cutaneous reaction"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R30": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7042"
+    ],
+    "event_terms": [
+      "Hepatic injury"
+    ],
+    "serious": true,
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R31": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7012",
+      "PT-7013"
+    ],
+    "event_terms": [
+      "Seizure",
+      "Somnolence"
+    ],
+    "serious": true,
+    "criteria": [
+      "other_medically_important"
+    ],
+    "duplicate_of": null
+  },
+  "R32": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7060",
+      "PT-7059"
+    ],
+    "event_terms": [
+      "Muscle spasms",
+      "Arthralgia"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R33": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7046"
+    ],
+    "event_terms": [
+      "Haematuria"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R34": {
+    "valid": false,
+    "missing": [
+      "identifiable_patient"
+    ],
+    "events": [
+      "PT-7061"
+    ],
+    "event_terms": [
+      "Tendon disorder"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  },
+  "R35": {
+    "valid": true,
+    "missing": [],
+    "events": [
+      "PT-7017",
+      "PT-7048"
+    ],
+    "event_terms": [
+      "Nausea",
+      "Fatigue"
+    ],
+    "serious": false,
+    "criteria": [],
+    "duplicate_of": null
+  }
+}

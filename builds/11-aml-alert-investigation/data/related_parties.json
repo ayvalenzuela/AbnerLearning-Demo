@@ -1,0 +1,37 @@
+[
+  {
+    "a": "C03",
+    "b": "C04",
+    "relation": "spouse; shared address"
+  },
+  {
+    "a": "C03",
+    "b": "C05",
+    "relation": "son; shared address"
+  },
+  {
+    "a": "C04",
+    "b": "C05",
+    "relation": "son; shared address"
+  },
+  {
+    "a": "C06",
+    "b": "C07",
+    "relation": "sole director and 100% owner"
+  },
+  {
+    "a": "C12",
+    "b": "Daniel Bloom (non-customer)",
+    "relation": "nephew; holds power of attorney"
+  },
+  {
+    "a": "C22",
+    "b": "Anand Raman (non-customer)",
+    "relation": "father"
+  },
+  {
+    "a": "C26",
+    "b": "Ilunga Family Trust (non-customer)",
+    "relation": "beneficiary"
+  }
+]

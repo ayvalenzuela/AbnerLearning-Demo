@@ -1,0 +1,3052 @@
+[
+  {
+    "alert_id": "AL-2001",
+    "customer_id": "C17",
+    "rule": "cash_near_threshold",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C17"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C17",
+          "end_date": "2026-10-05",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Rosa's Taqueria"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Rosa Medina"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Rosa's Taqueria"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Rosa Medina"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C17"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2002",
+    "customer_id": "C02",
+    "rule": "cash_near_threshold",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "structuring",
+    "risk_score": 70,
+    "red_flags": [
+      {
+        "flag": "Repeated cash deposits just under $10,000",
+        "typology": "structuring",
+        "points": 45,
+        "evidence_txn_ids": [
+          "T10347",
+          "T10365",
+          "T10420"
+        ],
+        "detail": "3 deposits totalling $28,350 between 2026-10-06 and 2026-10-16, across 1 account(s)"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10365",
+          "T10420",
+          "T10347"
+        ],
+        "detail": "$33,580 in 30 days vs expected $5,200/month (6.5x)"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 70: Repeated cash deposits just under $10,000 (+45); Activity far above the expected profile (+25)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C02"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C02",
+          "end_date": "2026-10-17",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Lena Okafor"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Lena Okafor"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C02"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2003",
+    "customer_id": "C19",
+    "rule": "high_risk_geography",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Marenland payments go to a known counterparty in KYC (Lucia Ferreira)"
+    ],
+    "rationale": "No red flags found. Mitigating: Marenland payments go to a known counterparty in KYC (Lucia Ferreira)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C19"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C19",
+          "end_date": "2026-10-20",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Nadia Ferreira"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Lucia Ferreira"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Nadia Ferreira"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Lucia Ferreira"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C19"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2004",
+    "customer_id": "C18",
+    "rule": "high_risk_geography",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Marenland payments go to a known counterparty in KYC (Marenland Textile Mills)"
+    ],
+    "rationale": "No red flags found. Mitigating: Marenland payments go to a known counterparty in KYC (Marenland Textile Mills)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C18"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C18",
+          "end_date": "2026-10-20",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Tidewater Imports Inc"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Malik Osei"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Marenland Textile Mills"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Tidewater Imports Inc"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Malik Osei"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Marenland Textile Mills"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C18"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2005",
+    "customer_id": "C17",
+    "rule": "cash_near_threshold",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C17"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C17",
+          "end_date": "2026-11-02",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Rosa's Taqueria"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Rosa Medina"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Rosa's Taqueria"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Rosa Medina"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C17"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2006",
+    "customer_id": "C22",
+    "rule": "rapid_movement",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 25,
+    "red_flags": [
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10594",
+          "T10616"
+        ],
+        "detail": "$36,862 in 30 days vs expected $1,500/month (24.6x)"
+      }
+    ],
+    "mitigating": [
+      "Inflow T10594 came from a related party (Anand Raman) and paid Halden State University"
+    ],
+    "rationale": "Risk 25: Activity far above the expected profile (+25) Mitigating: Inflow T10594 came from a related party (Anand Raman) and paid Halden State University",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C22"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C22",
+          "end_date": "2026-11-04",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Priya Raman"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Priya Raman"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C22"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2007",
+    "customer_id": "C15",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "AM-02 names Gideon Parks of Port Celeste; customer lives in Easton, so a different person"
+    ],
+    "rationale": "No red flags found. Mitigating: AM-02 names Gideon Parks of Port Celeste; customer lives in Easton, so a different person",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C15"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C15",
+          "end_date": "2026-11-05",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Gideon Park"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Gideon Park"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C15"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2008",
+    "customer_id": "C25",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C25"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C25",
+          "end_date": "2026-11-05",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Cedar Dental Group"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Dr. Lin Ashby"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Cedar Dental Group"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Dr. Lin Ashby"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C25"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2009",
+    "customer_id": "C27",
+    "rule": "cash_near_threshold",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C27"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C27",
+          "end_date": "2026-11-09",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Hugo Brandt"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Hugo Brandt"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C27"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2010",
+    "customer_id": "C09",
+    "rule": "high_risk_geography",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "sanctions_evasion",
+    "risk_score": 100,
+    "red_flags": [
+      {
+        "flag": "Payment to a sanctioned jurisdiction",
+        "typology": "sanctions_evasion",
+        "points": 60,
+        "evidence_txn_ids": [
+          "T10680"
+        ],
+        "detail": "$22,000 wire_out with Velor Agro Export in Veloria"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10680"
+        ],
+        "detail": "$32,202 in 30 days vs expected $9,500/month (3.4x)"
+      },
+      {
+        "flag": "Confirmed sanctions-list match (counterparty)",
+        "typology": "sanctions_evasion",
+        "points": 80,
+        "evidence_txn_ids": [
+          "T10680"
+        ],
+        "detail": "Velor Agro Export matches Velor Agro Export (Fictional Veloria state entities), score 1.0"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 100: Payment to a sanctioned jurisdiction (+60); Activity far above the expected profile (+25); Confirmed sanctions-list match (counterparty) (+80)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C09"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C09",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Petra Novak"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Velor Agro Export"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Petra Novak"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Velor Agro Export"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C09"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2011",
+    "customer_id": "C15",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "AM-02 names Gideon Parks of Port Celeste; customer lives in Easton, so a different person"
+    ],
+    "rationale": "No red flags found. Mitigating: AM-02 names Gideon Parks of Port Celeste; customer lives in Easton, so a different person",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C15"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C15",
+          "end_date": "2026-11-11",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Gideon Park"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Gideon Park"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C15"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2012",
+    "customer_id": "C03",
+    "rule": "cash_near_threshold",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "structuring",
+    "risk_score": 90,
+    "red_flags": [
+      {
+        "flag": "Two cash deposits just under $10,000",
+        "typology": "structuring",
+        "points": 15,
+        "evidence_txn_ids": [
+          "T10586",
+          "T10647"
+        ],
+        "detail": "$19,200 in 2026-11-03..2026-11-09"
+      },
+      {
+        "flag": "Near-threshold cash split across related parties",
+        "typology": "structuring",
+        "points": 50,
+        "evidence_txn_ids": [
+          "T10586",
+          "T10602",
+          "T10619",
+          "T10647",
+          "T10655",
+          "T10667"
+        ],
+        "detail": "6 deposits totalling $57,300 by 3 related customers (C03, C04, C05) in 14 days"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10647",
+          "T10586"
+        ],
+        "detail": "$25,129 in 30 days vs expected $6,900/month (3.6x)"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 90: Two cash deposits just under $10,000 (+15); Near-threshold cash split across related parties (+50); Activity far above the expected profile (+25)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C03"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C03",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Victor Hale"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Victor Hale"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C03"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C04",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C05",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2013",
+    "customer_id": "C04",
+    "rule": "cash_near_threshold",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "structuring",
+    "risk_score": 90,
+    "red_flags": [
+      {
+        "flag": "Two cash deposits just under $10,000",
+        "typology": "structuring",
+        "points": 15,
+        "evidence_txn_ids": [
+          "T10602",
+          "T10655"
+        ],
+        "detail": "$19,200 in 2026-11-04..2026-11-10"
+      },
+      {
+        "flag": "Near-threshold cash split across related parties",
+        "typology": "structuring",
+        "points": 50,
+        "evidence_txn_ids": [
+          "T10586",
+          "T10602",
+          "T10619",
+          "T10647",
+          "T10655",
+          "T10667"
+        ],
+        "detail": "6 deposits totalling $57,300 by 3 related customers (C03, C04, C05) in 14 days"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10655",
+          "T10602"
+        ],
+        "detail": "$23,710 in 30 days vs expected $5,800/month (4.1x)"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 90: Two cash deposits just under $10,000 (+15); Near-threshold cash split across related parties (+50); Activity far above the expected profile (+25)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C04"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C04",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Marisol Hale"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Marisol Hale"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C04"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C03",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C05",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2014",
+    "customer_id": "C05",
+    "rule": "cash_near_threshold",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "structuring",
+    "risk_score": 90,
+    "red_flags": [
+      {
+        "flag": "Two cash deposits just under $10,000",
+        "typology": "structuring",
+        "points": 15,
+        "evidence_txn_ids": [
+          "T10619",
+          "T10667"
+        ],
+        "detail": "$18,900 in 2026-11-05..2026-11-11"
+      },
+      {
+        "flag": "Near-threshold cash split across related parties",
+        "typology": "structuring",
+        "points": 50,
+        "evidence_txn_ids": [
+          "T10586",
+          "T10602",
+          "T10619",
+          "T10647",
+          "T10655",
+          "T10667"
+        ],
+        "detail": "6 deposits totalling $57,300 by 3 related customers (C03, C04, C05) in 14 days"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10619",
+          "T10667"
+        ],
+        "detail": "$22,921 in 30 days vs expected $5,200/month (4.4x)"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 90: Two cash deposits just under $10,000 (+15); Near-threshold cash split across related parties (+50); Activity far above the expected profile (+25)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C05"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C05",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Tobias Hale-Grant"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Tobias Hale-Grant"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C05"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C03",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C04",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2015",
+    "customer_id": "C23",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Volume 3.3x profile, explained in KYC notes: \"Freelance; client payments arrive in lumps when projects close.\""
+    ],
+    "rationale": "No red flags found. Mitigating: Volume 3.3x profile, explained in KYC notes: \"Freelance; client payments arrive in lumps when projects close.\"",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C23"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C23",
+          "end_date": "2026-11-12",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Felix Dunmore"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Felix Dunmore"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C23"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2016",
+    "customer_id": "C14",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C14"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C14",
+          "end_date": "2026-11-13",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Maple Street Bakery"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "June Abernathy"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Maple Street Bakery"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "June Abernathy"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C14"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2017",
+    "customer_id": "C06",
+    "rule": "cash_near_threshold",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "structuring",
+    "risk_score": 65,
+    "red_flags": [
+      {
+        "flag": "Two cash deposits just under $10,000",
+        "typology": "structuring",
+        "points": 15,
+        "evidence_txn_ids": [
+          "T10627",
+          "T10679"
+        ],
+        "detail": "$19,250 in 2026-11-06..2026-11-12"
+      },
+      {
+        "flag": "Near-threshold cash split across related parties",
+        "typology": "structuring",
+        "points": 50,
+        "evidence_txn_ids": [
+          "T10620",
+          "T10627",
+          "T10642",
+          "T10679",
+          "T10691"
+        ],
+        "detail": "5 deposits totalling $47,900 by 2 related customers (C06, C07) in 14 days"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 65: Two cash deposits just under $10,000 (+15); Near-threshold cash split across related parties (+50)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C06"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C06",
+          "end_date": "2026-11-13",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Brightwater Auto Detailing LLC"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Samir Castellanos"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Brightwater Auto Detailing LLC"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Samir Castellanos"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C06"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C07",
+          "end_date": "2026-11-13",
+          "window_days": 45
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2018",
+    "customer_id": "C01",
+    "rule": "cash_near_threshold",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "structuring",
+    "risk_score": 80,
+    "red_flags": [
+      {
+        "flag": "Repeated cash deposits just under $10,000",
+        "typology": "structuring",
+        "points": 55,
+        "evidence_txn_ids": [
+          "T10563",
+          "T10597",
+          "T10635",
+          "T10654",
+          "T10690"
+        ],
+        "detail": "5 deposits totalling $48,300 between 2026-11-02 and 2026-11-13, across 2 account(s)"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10654",
+          "T10597",
+          "T10635",
+          "T10690",
+          "T10563"
+        ],
+        "detail": "$54,894 in 30 days vs expected $6,800/month (8.1x)"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 80: Repeated cash deposits just under $10,000 (+55); Activity far above the expected profile (+25)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C01"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C01",
+          "end_date": "2026-11-14",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Rowan Pelletier"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Rowan Pelletier"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C01"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2019",
+    "customer_id": "C26",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 30,
+    "red_flags": [
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10633",
+          "T10727"
+        ],
+        "detail": "$67,695 in 30 days vs expected $9,000/month (7.5x)"
+      },
+      {
+        "flag": "Politically exposed person",
+        "typology": "unexplained_activity",
+        "points": 5,
+        "evidence_txn_ids": [],
+        "detail": "Marcus Ilunga: City councillor, Easton; EDD on file"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 30: Activity far above the expected profile (+25); Politically exposed person (+5)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C26"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C26",
+          "end_date": "2026-11-14",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Marcus Ilunga"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Marcus Ilunga"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C26"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2020",
+    "customer_id": "C25",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Volume 4.1x profile, explained in KYC notes: \"Insurers settle claims quarterly; large insurer ACH batches in March, June, Sept\""
+    ],
+    "rationale": "No red flags found. Mitigating: Volume 4.1x profile, explained in KYC notes: \"Insurers settle claims quarterly; large insurer ACH batches in March, June, Sept\"",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C25"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C25",
+          "end_date": "2026-11-14",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Cedar Dental Group"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Dr. Lin Ashby"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Cedar Dental Group"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Dr. Lin Ashby"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C25"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2021",
+    "customer_id": "C02",
+    "rule": "cash_near_threshold",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "structuring",
+    "risk_score": 75,
+    "red_flags": [
+      {
+        "flag": "Repeated cash deposits just under $10,000",
+        "typology": "structuring",
+        "points": 50,
+        "evidence_txn_ids": [
+          "T10599",
+          "T10640",
+          "T10663",
+          "T10731"
+        ],
+        "detail": "4 deposits totalling $38,650 between 2026-11-04 and 2026-11-15, across 1 account(s)"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10731",
+          "T10599",
+          "T10663",
+          "T10640"
+        ],
+        "detail": "$43,790 in 30 days vs expected $5,200/month (8.4x)"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 75: Repeated cash deposits just under $10,000 (+50); Activity far above the expected profile (+25)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C02"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C02",
+          "end_date": "2026-11-16",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Lena Okafor"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Lena Okafor"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C02"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2022",
+    "customer_id": "C13",
+    "rule": "rapid_movement",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "layering_rapid_movement",
+    "risk_score": 100,
+    "red_flags": [
+      {
+        "flag": "Money in and straight back out",
+        "typology": "layering_rapid_movement",
+        "points": 60,
+        "evidence_txn_ids": [
+          "T10720",
+          "T10721",
+          "T10722",
+          "T10740",
+          "T10741",
+          "T10742",
+          "T10754",
+          "T10755",
+          "T10756",
+          "T10764"
+        ],
+        "detail": "$46,773 in from 9 sender(s), $43,000 out to Amberline Trading (Port Celeste) on 2026-11-17"
+      },
+      {
+        "flag": "Payment to a monitored jurisdiction, unknown counterparty",
+        "typology": "unexplained_activity",
+        "points": 20,
+        "evidence_txn_ids": [
+          "T10764"
+        ],
+        "detail": "Amberline Trading in Port Celeste"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10764",
+          "T10628",
+          "T10741",
+          "T10754",
+          "T10721"
+        ],
+        "detail": "$104,302 in 30 days vs expected $15,000/month (7.0x)"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 100: Money in and straight back out (+60); Payment to a monitored jurisdiction, unknown counterparty (+20); Activity far above the expected profile (+25)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C13"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C13",
+          "end_date": "2026-11-17",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Ferro & Lane Consulting"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Ines Ferro"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Amberline Trading"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Ferro & Lane Consulting"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Ines Ferro"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Amberline Trading"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C13"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2023",
+    "customer_id": "C18",
+    "rule": "high_risk_geography",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Marenland payments go to a known counterparty in KYC (Marenland Textile Mills)"
+    ],
+    "rationale": "No red flags found. Mitigating: Marenland payments go to a known counterparty in KYC (Marenland Textile Mills)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C18"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C18",
+          "end_date": "2026-11-17",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Tidewater Imports Inc"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Malik Osei"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Marenland Textile Mills"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Tidewater Imports Inc"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Malik Osei"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Marenland Textile Mills"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C18"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2024",
+    "customer_id": "C24",
+    "rule": "cash_near_threshold",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C24"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C24",
+          "end_date": "2026-11-17",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Grace Chapel Community Church"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Board of trustees"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Grace Chapel Community Church"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Board of trustees"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C24"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2025",
+    "customer_id": "C12",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Volume 7.1x profile, mostly with related parties (Daniel Bloom)"
+    ],
+    "rationale": "No red flags found. Mitigating: Volume 7.1x profile, mostly with related parties (Daniel Bloom)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C12"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C12",
+          "end_date": "2026-11-18",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Harriet Bloom"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Harriet Bloom"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C12"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2026",
+    "customer_id": "C20",
+    "rule": "rapid_movement",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "layering_rapid_movement",
+    "risk_score": 90,
+    "red_flags": [
+      {
+        "flag": "Money in and straight back out",
+        "typology": "layering_rapid_movement",
+        "points": 50,
+        "evidence_txn_ids": [
+          "T10760",
+          "T10785"
+        ],
+        "detail": "$412,000 in from 1 sender(s), $395,000 out to Summit Ridge Escrow (Domestic) on 2026-11-18"
+      },
+      {
+        "flag": "Inflows out of line with declared income",
+        "typology": "unexplained_activity",
+        "points": 15,
+        "evidence_txn_ids": [
+          "T10760"
+        ],
+        "detail": "$412,000 vs declared income $95,000/yr"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10760",
+          "T10785"
+        ],
+        "detail": "$818,107 in 30 days vs expected $9,500/month (86.1x)"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 90: Money in and straight back out (+50); Inflows out of line with declared income (+15); Activity far above the expected profile (+25)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C20"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C20",
+          "end_date": "2026-11-18",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Owen Castell"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Owen Castell"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C20"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "return",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "returned_by_officer",
+    "officer_comment": "Not suspicious: Sold one home and bought another; customer sent both closing statements. Close with that rationale."
+  },
+  {
+    "alert_id": "AL-2027",
+    "customer_id": "C11",
+    "rule": "volume_spike",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "unexplained_activity",
+    "risk_score": 85,
+    "red_flags": [
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10719",
+          "T10778",
+          "T10656",
+          "T10792",
+          "T10682"
+        ],
+        "detail": "$236,335 in 30 days vs expected $40,000/month (5.9x)"
+      },
+      {
+        "flag": "Negative news about the customer",
+        "typology": "unexplained_activity",
+        "points": 30,
+        "evidence_txn_ids": [],
+        "detail": "AM-01 2026-10-30: Wholesaler owner charged in invoice fraud scheme"
+      },
+      {
+        "flag": "Negative news about an owner or counterparty",
+        "typology": "unexplained_activity",
+        "points": 30,
+        "evidence_txn_ids": [],
+        "detail": "AM-01 2026-10-30: Wholesaler owner charged in invoice fraud scheme"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 85: Activity far above the expected profile (+25); Negative news about the customer (+30); Negative news about an owner or counterparty (+30)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C11"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C11",
+          "end_date": "2026-11-19",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Quillon Supply Co"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Dexter Quillon"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Quillon Supply Co"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Dexter Quillon"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C11"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2028",
+    "customer_id": "C08",
+    "rule": "rapid_movement",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "layering_rapid_movement",
+    "risk_score": 100,
+    "red_flags": [
+      {
+        "flag": "Money in and straight back out",
+        "typology": "layering_rapid_movement",
+        "points": 50,
+        "evidence_txn_ids": [
+          "T10763",
+          "T10790"
+        ],
+        "detail": "$48,500 in from 1 sender(s), $47,000 out to Kestrel Holdings Ltd (Port Celeste) on 2026-11-19"
+      },
+      {
+        "flag": "Payment to a monitored jurisdiction, unknown counterparty",
+        "typology": "unexplained_activity",
+        "points": 20,
+        "evidence_txn_ids": [
+          "T10763"
+        ],
+        "detail": "Orion Trade FZE in Port Celeste"
+      },
+      {
+        "flag": "Inflows out of line with declared income",
+        "typology": "unexplained_activity",
+        "points": 15,
+        "evidence_txn_ids": [
+          "T10763"
+        ],
+        "detail": "$48,500 vs declared income $14,000/yr"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10763",
+          "T10790"
+        ],
+        "detail": "$97,222 in 30 days vs expected $1,800/month (54.0x)"
+      },
+      {
+        "flag": "Negative news about an owner or counterparty",
+        "typology": "unexplained_activity",
+        "points": 30,
+        "evidence_txn_ids": [
+          "T10790"
+        ],
+        "detail": "AM-04 2026-07-19: Kestrel Holdings named in offshore leak"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 100: Money in and straight back out (+50); Payment to a monitored jurisdiction, unknown counterparty (+20); Inflows out of line with declared income (+15); Activity far above the expected profile (+25); Negative news about an owner or counterparty (+30)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C08"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C08",
+          "end_date": "2026-11-19",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Jonah Whitlock"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Kestrel Holdings Ltd"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Orion Trade FZE"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Jonah Whitlock"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Kestrel Holdings Ltd"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Orion Trade FZE"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C08"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "return",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "returned_by_officer",
+    "officer_comment": "Add the beneficiary bank and how the customer explained the wire before filing."
+  },
+  {
+    "alert_id": "AL-2029",
+    "customer_id": "C19",
+    "rule": "high_risk_geography",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Marenland payments go to a known counterparty in KYC (Lucia Ferreira)"
+    ],
+    "rationale": "No red flags found. Mitigating: Marenland payments go to a known counterparty in KYC (Lucia Ferreira)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C19"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C19",
+          "end_date": "2026-11-20",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Nadia Ferreira"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Lucia Ferreira"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Nadia Ferreira"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Lucia Ferreira"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C19"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2030",
+    "customer_id": "C23",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Volume 4.5x profile, explained in KYC notes: \"Freelance; client payments arrive in lumps when projects close.\""
+    ],
+    "rationale": "No red flags found. Mitigating: Volume 4.5x profile, explained in KYC notes: \"Freelance; client payments arrive in lumps when projects close.\"",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C23"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C23",
+          "end_date": "2026-11-20",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Felix Dunmore"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Felix Dunmore"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C23"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2031",
+    "customer_id": "C10",
+    "rule": "high_risk_geography",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "sanctions_match",
+    "risk_score": 100,
+    "red_flags": [
+      {
+        "flag": "Payment to a monitored jurisdiction, unknown counterparty",
+        "typology": "unexplained_activity",
+        "points": 20,
+        "evidence_txn_ids": [
+          "T10801"
+        ],
+        "detail": "Morvan Maritime SA in Port Celeste"
+      },
+      {
+        "flag": "Confirmed sanctions-list match",
+        "typology": "sanctions_match",
+        "points": 80,
+        "evidence_txn_ids": [],
+        "detail": "Aleksandr Morvan matches Aleksander Morvan (Fictional Kharovia regime list), score 1.0"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 100: Payment to a monitored jurisdiction, unknown counterparty (+20); Confirmed sanctions-list match (+80)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C10"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C10",
+          "end_date": "2026-11-21",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Aleksandr Morvan"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Morvan Maritime SA"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Aleksandr Morvan"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Morvan Maritime SA"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C10"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2032",
+    "customer_id": "C28",
+    "rule": "cash_near_threshold",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C28"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C28",
+          "end_date": "2026-11-23",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Sunrise Laundromat"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Tomas Ruiz"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Sunrise Laundromat"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Tomas Ruiz"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C28"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2033",
+    "customer_id": "C11",
+    "rule": "rapid_movement",
+    "route": "sar_review",
+    "decision": "escalate",
+    "typology": "layering_rapid_movement",
+    "risk_score": 100,
+    "red_flags": [
+      {
+        "flag": "Money in and straight back out",
+        "typology": "layering_rapid_movement",
+        "points": 50,
+        "evidence_txn_ids": [
+          "T10778",
+          "T10791",
+          "T10792",
+          "T10803"
+        ],
+        "detail": "$70,798 in from 3 sender(s), $55,000 out to Kestrel Holdings Ltd (Port Celeste) on 2026-11-21"
+      },
+      {
+        "flag": "Payment to a monitored jurisdiction, unknown counterparty",
+        "typology": "unexplained_activity",
+        "points": 20,
+        "evidence_txn_ids": [
+          "T10803"
+        ],
+        "detail": "Kestrel Holdings Ltd in Port Celeste"
+      },
+      {
+        "flag": "Activity far above the expected profile",
+        "typology": "unexplained_activity",
+        "points": 25,
+        "evidence_txn_ids": [
+          "T10816",
+          "T10803",
+          "T10719",
+          "T10778",
+          "T10656"
+        ],
+        "detail": "$344,632 in 30 days vs expected $40,000/month (8.6x)"
+      },
+      {
+        "flag": "Negative news about the customer",
+        "typology": "unexplained_activity",
+        "points": 30,
+        "evidence_txn_ids": [],
+        "detail": "AM-01 2026-10-30: Wholesaler owner charged in invoice fraud scheme"
+      },
+      {
+        "flag": "Negative news about an owner or counterparty",
+        "typology": "unexplained_activity",
+        "points": 30,
+        "evidence_txn_ids": [],
+        "detail": "AM-01 2026-10-30: Wholesaler owner charged in invoice fraud scheme"
+      },
+      {
+        "flag": "Negative news about an owner or counterparty",
+        "typology": "unexplained_activity",
+        "points": 30,
+        "evidence_txn_ids": [
+          "T10803",
+          "T10816"
+        ],
+        "detail": "AM-04 2026-07-19: Kestrel Holdings named in offshore leak"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 100: Money in and straight back out (+50); Payment to a monitored jurisdiction, unknown counterparty (+20); Activity far above the expected profile (+25); Negative news about the customer (+30); Negative news about an owner or counterparty (+30); Negative news about an owner or counterparty (+30)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C11"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C11",
+          "end_date": "2026-11-24",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Quillon Supply Co"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Dexter Quillon"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Kestrel Holdings Ltd"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Quillon Supply Co"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Dexter Quillon"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Kestrel Holdings Ltd"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C11"
+        }
+      }
+    ],
+    "sar_quality": {
+      "passed": 5,
+      "of": 5,
+      "failed": []
+    },
+    "officer_decision": "approve",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "sar_approved",
+    "officer_comment": "Narrative complete. File."
+  },
+  {
+    "alert_id": "AL-2034",
+    "customer_id": "C16",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C16"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C16",
+          "end_date": "2026-11-24",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Evergreen Holiday Market LLC"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Clara Voss"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Evergreen Holiday Market LLC"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Clara Voss"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C16"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2035",
+    "customer_id": "C24",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C24"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C24",
+          "end_date": "2026-11-24",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Grace Chapel Community Church"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Board of trustees"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Grace Chapel Community Church"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Board of trustees"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C24"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2036",
+    "customer_id": "C21",
+    "rule": "high_risk_geography",
+    "route": "officer_clearance",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Marenland payments go to a known counterparty in KYC (Samira Doran)",
+      "Name hit Hassan Rafiq Dorran (score 0.89) looks like a different person: listed DOB 1965-09-30 / Veloria vs customer 1987-02-17 / Marenland"
+    ],
+    "rationale": "No red flags found. Mitigating: Marenland payments go to a known counterparty in KYC (Samira Doran); Name hit Hassan Rafiq Dorran (score 0.89) looks like a different person: listed DOB 1965-09-30 / Veloria vs customer 1987-02-17 / Marenland",
+    "guard_override": true,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C21"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C21",
+          "end_date": "2026-11-25",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Hasan Rafik Doran"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Samira Doran"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Hasan Rafik Doran"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Samira Doran"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C21"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": "clear",
+    "officer": "R. Achebe (BSA Officer)",
+    "status": "cleared_by_officer",
+    "officer_comment": "Different person: DOB and nationality do not match the listed entry. Clearance logged."
+  },
+  {
+    "alert_id": "AL-2037",
+    "customer_id": "C23",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [
+      "Volume 4.5x profile, explained in KYC notes: \"Freelance; client payments arrive in lumps when projects close.\""
+    ],
+    "rationale": "No red flags found. Mitigating: Volume 4.5x profile, explained in KYC notes: \"Freelance; client payments arrive in lumps when projects close.\"",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C23"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C23",
+          "end_date": "2026-11-26",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Felix Dunmore"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Felix Dunmore"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C23"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2038",
+    "customer_id": "C14",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 0,
+    "red_flags": [],
+    "mitigating": [],
+    "rationale": "No red flags found.",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C14"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C14",
+          "end_date": "2026-11-27",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Maple Street Bakery"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "June Abernathy"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Maple Street Bakery"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "June Abernathy"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C14"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2039",
+    "customer_id": "C16",
+    "rule": "cash_near_threshold",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 15,
+    "red_flags": [
+      {
+        "flag": "Two cash deposits just under $10,000",
+        "typology": "structuring",
+        "points": 15,
+        "evidence_txn_ids": [
+          "T10809",
+          "T10865"
+        ],
+        "detail": "$18,800 in 2026-11-22..2026-11-27"
+      }
+    ],
+    "mitigating": [
+      "Volume 3.0x profile, explained in KYC notes: \"Seasonal: about 70% of annual sales fall between 15 Nov and 31 Dec, mostly cash.\""
+    ],
+    "rationale": "Risk 15: Two cash deposits just under $10,000 (+15) Mitigating: Volume 3.0x profile, explained in KYC notes: \"Seasonal: about 70% of annual sales fall between 15 Nov and 31 Dec, mostly cash.\"",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C16"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C16",
+          "end_date": "2026-11-27",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Evergreen Holiday Market LLC"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Clara Voss"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Evergreen Holiday Market LLC"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Clara Voss"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C16"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  },
+  {
+    "alert_id": "AL-2040",
+    "customer_id": "C16",
+    "rule": "volume_spike",
+    "route": "closed",
+    "decision": "close_false_positive",
+    "typology": "none",
+    "risk_score": 15,
+    "red_flags": [
+      {
+        "flag": "Two cash deposits just under $10,000",
+        "typology": "structuring",
+        "points": 15,
+        "evidence_txn_ids": [
+          "T10809",
+          "T10865"
+        ],
+        "detail": "$18,800 in 2026-11-22..2026-11-27"
+      }
+    ],
+    "mitigating": [],
+    "rationale": "Risk 15: Two cash deposits just under $10,000 (+15)",
+    "guard_override": false,
+    "tool_calls": [
+      {
+        "tool": "get_kyc_profile",
+        "input": {
+          "customer_id": "C16"
+        }
+      },
+      {
+        "tool": "get_transactions",
+        "input": {
+          "customer_id": "C16",
+          "end_date": "2026-11-28",
+          "window_days": 45
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Evergreen Holiday Market LLC"
+        }
+      },
+      {
+        "tool": "screen_sanctions_pep",
+        "input": {
+          "name": "Clara Voss"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Evergreen Holiday Market LLC"
+        }
+      },
+      {
+        "tool": "search_adverse_media",
+        "input": {
+          "name": "Clara Voss"
+        }
+      },
+      {
+        "tool": "get_related_parties",
+        "input": {
+          "customer_id": "C16"
+        }
+      }
+    ],
+    "sar_quality": null,
+    "officer_decision": null,
+    "officer": null,
+    "status": "closed_by_agent"
+  }
+]

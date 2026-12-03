@@ -1,0 +1,146 @@
+[
+  {
+    "supplier_id": "01-S1",
+    "rfp_id": "RFP-26-01",
+    "name": "AquaTrace Meters",
+    "file": "proposals/01-S1.md"
+  },
+  {
+    "supplier_id": "01-S2",
+    "rfp_id": "RFP-26-01",
+    "name": "Hydrolux Metering",
+    "file": "proposals/01-S2.md"
+  },
+  {
+    "supplier_id": "01-S3",
+    "rfp_id": "RFP-26-01",
+    "name": "Clearflow Instruments",
+    "file": "proposals/01-S3.md"
+  },
+  {
+    "supplier_id": "01-S4",
+    "rfp_id": "RFP-26-01",
+    "name": "Meridale Water Tech",
+    "file": "proposals/01-S4.md"
+  },
+  {
+    "supplier_id": "01-S5",
+    "rfp_id": "RFP-26-01",
+    "name": "Pellucid Metering Co.",
+    "file": "proposals/01-S5.md"
+  },
+  {
+    "supplier_id": "01-S6",
+    "rfp_id": "RFP-26-01",
+    "name": "Rivulet Systems",
+    "file": "proposals/01-S6.md"
+  },
+  {
+    "supplier_id": "01-S7",
+    "rfp_id": "RFP-26-01",
+    "name": "Tessel Hydro",
+    "file": "proposals/01-S7.md"
+  },
+  {
+    "supplier_id": "01-S8",
+    "rfp_id": "RFP-26-01",
+    "name": "Brookmark Devices",
+    "file": "proposals/01-S8.md"
+  },
+  {
+    "supplier_id": "02-S1",
+    "rfp_id": "RFP-26-02",
+    "name": "Fleetmere Tracking",
+    "file": "proposals/02-S1.md"
+  },
+  {
+    "supplier_id": "02-S2",
+    "rfp_id": "RFP-26-02",
+    "name": "Lumora Fleet Systems",
+    "file": "proposals/02-S2.md"
+  },
+  {
+    "supplier_id": "02-S3",
+    "rfp_id": "RFP-26-02",
+    "name": "Corvane Telematics",
+    "file": "proposals/02-S3.md"
+  },
+  {
+    "supplier_id": "02-S4",
+    "rfp_id": "RFP-26-02",
+    "name": "Roadlake Data",
+    "file": "proposals/02-S4.md"
+  },
+  {
+    "supplier_id": "02-S5",
+    "rfp_id": "RFP-26-02",
+    "name": "Pathgrid Inc.",
+    "file": "proposals/02-S5.md"
+  },
+  {
+    "supplier_id": "02-S6",
+    "rfp_id": "RFP-26-02",
+    "name": "Northarc Mobility",
+    "file": "proposals/02-S6.md"
+  },
+  {
+    "supplier_id": "02-S7",
+    "rfp_id": "RFP-26-02",
+    "name": "Telvane Systems",
+    "file": "proposals/02-S7.md"
+  },
+  {
+    "supplier_id": "02-S8",
+    "rfp_id": "RFP-26-02",
+    "name": "Kestrel Fleet Labs",
+    "file": "proposals/02-S8.md"
+  },
+  {
+    "supplier_id": "03-S1",
+    "rfp_id": "RFP-26-03",
+    "name": "Ironbridge Valve Co.",
+    "file": "proposals/03-S1.md"
+  },
+  {
+    "supplier_id": "03-S2",
+    "rfp_id": "RFP-26-03",
+    "name": "Duravale Castings",
+    "file": "proposals/03-S2.md"
+  },
+  {
+    "supplier_id": "03-S3",
+    "rfp_id": "RFP-26-03",
+    "name": "Severn Flow Control",
+    "file": "proposals/03-S3.md"
+  },
+  {
+    "supplier_id": "03-S4",
+    "rfp_id": "RFP-26-03",
+    "name": "Hollowell Foundry",
+    "file": "proposals/03-S4.md"
+  },
+  {
+    "supplier_id": "03-S5",
+    "rfp_id": "RFP-26-03",
+    "name": "Granitek Valves",
+    "file": "proposals/03-S5.md"
+  },
+  {
+    "supplier_id": "03-S6",
+    "rfp_id": "RFP-26-03",
+    "name": "Marlow & Pike Industrial",
+    "file": "proposals/03-S6.md"
+  },
+  {
+    "supplier_id": "03-S7",
+    "rfp_id": "RFP-26-03",
+    "name": "Castellan Waterworks",
+    "file": "proposals/03-S7.md"
+  },
+  {
+    "supplier_id": "03-S8",
+    "rfp_id": "RFP-26-03",
+    "name": "Ridgeback Fittings",
+    "file": "proposals/03-S8.md"
+  }
+]

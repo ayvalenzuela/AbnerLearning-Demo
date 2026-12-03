@@ -1,0 +1,142 @@
+{
+  "buyer": "Brightwater Utilities Co-op (fictional)",
+  "weights": {
+    "technical": 0.35,
+    "price_tco": 0.3,
+    "delivery": 0.15,
+    "risk": 0.1,
+    "esg": 0.1
+  },
+  "criteria": {
+    "technical": {
+      "label": "Technical fit",
+      "elements": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ]
+    },
+    "price_tco": {
+      "label": "Price / total cost of ownership",
+      "elements": [],
+      "scored_by": "code"
+    },
+    "delivery": {
+      "label": "Delivery and capacity",
+      "elements": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "element_text": {
+        "D1": "Lead time within the RFP maximum",
+        "D2": "Monthly capacity at or above the RFP minimum",
+        "D3": "Phased delivery schedule with dates",
+        "D4": "Contingency: second plant or safety stock"
+      }
+    },
+    "risk": {
+      "label": "Risk and compliance",
+      "elements": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "element_text": {
+        "R1": "ISO 9001 certificate",
+        "R2": "Product liability insurance at or above the RFP minimum",
+        "R3": "Financial stability: years in business, audited statements",
+        "R4": "Security report (SOC 2) or independent batch testing",
+        "R5": "Named customer references"
+      }
+    },
+    "esg": {
+      "label": "Environment, social, governance",
+      "elements": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "element_text": {
+        "E1": "Dated emissions target against a baseline",
+        "E2": "ISO 14001 certificate",
+        "E3": "Recycled content and packaging",
+        "E4": "Take-back or end-of-life program",
+        "E5": "Supplier code of conduct and labor audits"
+      }
+    }
+  },
+  "score_scale": "0-10 per criterion; weighted total 0-100",
+  "tco": {
+    "standard_payment_terms_days": 45,
+    "cost_of_capital": 0.08,
+    "duty_rates": {
+      "domestic": 0.0,
+      "Mexico": 0.0,
+      "Germany": 0.035,
+      "Vietnam": 0.06,
+      "China": 0.25
+    },
+    "note": "Duty rates and cost of capital are illustrative values stated in the RFP, not real tariffs."
+  },
+  "rfps": [
+    {
+      "rfp_id": "RFP-26-01",
+      "kind": "meters",
+      "title": "Smart water meters, 40,000 units",
+      "item": "meter",
+      "volume": 40000,
+      "max_lead_weeks": 12,
+      "min_capacity_per_month": 4000,
+      "min_insurance_musd": 5,
+      "tech_requirements": {
+        "T1": "Accuracy of +/-1.5% or better across the normal flow range",
+        "T2": "Battery life of at least 15 years",
+        "T3": "Reads over the co-op's existing 450 MHz fixed radio network",
+        "T4": "Open integration with the billing system",
+        "T5": "Leak detection with alarms"
+      }
+    },
+    {
+      "rfp_id": "RFP-26-02",
+      "kind": "telematics",
+      "title": "Fleet telematics, 650 vehicles (3-year service)",
+      "item": "vehicle unit",
+      "volume": 650,
+      "max_lead_weeks": 8,
+      "min_capacity_per_month": 120,
+      "min_insurance_musd": 5,
+      "tech_requirements": {
+        "T1": "Position updates every 30 seconds or faster",
+        "T2": "Driver safety alerts and scorecards",
+        "T3": "Open API to the maintenance system, 99.9% uptime",
+        "T4": "Electric vehicle state-of-charge support",
+        "T5": "Trip data kept at least 24 months"
+      }
+    },
+    {
+      "rfp_id": "RFP-26-03",
+      "kind": "valves",
+      "title": "Ductile iron gate valves, 3,200 units",
+      "item": "valve",
+      "volume": 3200,
+      "max_lead_weeks": 10,
+      "min_capacity_per_month": 400,
+      "min_insurance_musd": 5,
+      "tech_requirements": {
+        "T1": "Certified to AWWA C515 and NSF/ANSI 61",
+        "T2": "Working pressure of at least 250 psi",
+        "T3": "Fusion-bonded epoxy coating inside and out",
+        "T4": "Warranty of at least 10 years",
+        "T5": "Sizes 4 to 12 inch from stock"
+      }
+    }
+  ]
+}

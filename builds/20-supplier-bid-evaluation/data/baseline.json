@@ -1,0 +1,21 @@
+{
+  "source": "assumption",
+  "note": "Planning estimates for a mid-size utility co-op's procurement team. Not measured. Replace with real numbers in a pilot.",
+  "major_rfps_per_year": 24,
+  "suppliers_per_rfp": 8,
+  "evaluators_per_rfp": 4,
+  "evaluator_hours_per_proposal": 6,
+  "evaluator_hours_per_proposal_with_panel": 1.5,
+  "loaded_cost_per_hour_usd": 95,
+  "days_to_award_today": 42,
+  "days_to_award_with_panel": 18,
+  "evaluator_agreement_today_within_1pt": 0.61,
+  "audit_findings_per_year_today": 3,
+  "avg_awarded_spend_per_rfp_usd": 2400000,
+  "tco_saving_rate_assumed": 0.01,
+  "tco_saving_note": "Assume 1% of awarded spend from awarding on TCO instead of unit price and presentation. The synthetic run below shows larger gaps; the business case uses the lower assumption.",
+  "real_proposal_tokens": 22000,
+  "hosting_usd_per_month": 600,
+  "one_time_build_usd": 250000,
+  "build_note": "covers integration with the sourcing system, security review of proposal handling, and evaluator training"
+}

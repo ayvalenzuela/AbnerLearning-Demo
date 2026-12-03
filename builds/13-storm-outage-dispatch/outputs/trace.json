@@ -1,0 +1,122 @@
+{
+  "build": "13",
+  "title": "Storm outage triage and crew dispatch",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Stream the storm night's events",
+      "kind": "io",
+      "what": "145 events from 19:00 to 22:00 replayed in time order: AMI last-gasp batches, call-center notes and assessor notes (synthetic).",
+      "code": "events = sorted(json.load(open('data/events.json')), key=lambda e: e['minute'])\nfor e in events:\n    handle[e['type']](e)   # last_gasp -> graph, call/field_note -> reader",
+      "output": "{'last_gasp': 73, 'call': 64, 'field_note': 8}\nnetwork: 132 devices, 400 customers, 11 critical accounts\n\n19:30 call       Caller on Elm St: power out since about 19:16. No damage seen.\n19:31 last_gasp  F5-L2-T1 meters 4\n19:33 call       Caller reports tree on line by the school on Elm.\n19:34 call       Customer at 108 Oak St reports no power. Heard a bang before it went out.\n19:37 last_gasp  F1-L3-T4 meters 3\n19:40 last_gasp  F2-L4-T1 meters 4\n19:40 last_gasp  F2-L4-T3 meters 4\n19:41 last_gasp  F2-L4-T2 meters 3\n19:41 last_gasp  F2-L4-T4 meters 4\n19:41 last_gasp  F2-L2-T3 meters 2"
+    },
+    {
+      "n": 2,
+      "title": "Infer the failed device from dark meters",
+      "kind": "code",
+      "what": "Last gasps on one feeder within 5 minutes form a cluster (27 clusters); v1 takes the common ancestor of the dark transformers in the graph.",
+      "code": "clusters = cluster_last_gasps(events, grid, window=5)\ndef infer_v1(cluster, grid):\n    return [grid.lca(cluster['dark'])]   # common ancestor\noutages = build_outages(clusters, grid, infer_v1)",
+      "output": "19:14 F1:  8 dark transformers -> F1-CB (coverage 40%)\n19:22 F2:  3 dark transformers -> F2-L1 (coverage 75%)\n19:40 F2:  5 dark transformers -> F2-CB (coverage 25%)\n19:55 F1:  4 dark transformers -> F1-L4 (coverage 100%)\n20:06 F4:  4 dark transformers -> F4-L5 (coverage 100%)\n20:15 F3:  8 dark transformers -> F3-CB (coverage 40%)\n20:28 F2:  4 dark transformers -> F2-L5 (coverage 100%)\n20:50 F4:  2 dark transformers -> F4-CB (coverage 10%)\n21:01 F3:  4 dark transformers -> F3-L5 (coverage 100%)\n21:10 F5: 14 dark transformers -> F5-CB (coverage 70%)\n+ 17 single-transformer clusters"
+    },
+    {
+      "n": 3,
+      "title": "Read calls and field notes into structured hazards",
+      "kind": "ai",
+      "what": "Claude reads 72 free-text reports into hazards with a street or landmark from the gazetteer and a safety flag; code maps the place to a network node.",
+      "code": "read = ask_structured(system=hazard_system(grid), content=report_prompt(r),\n                      schema=ReportRead)   # hazards: wire_down | tree_contact | pole_broken\nnode = resolve_location(read, r, grid)      # landmark -> transformer, street -> lateral",
+      "output": "18 reports with hazards {'tree_contact': 9, 'wire_down': 7, 'pole_broken': 3}\n\nE019 \"Caller reports tree on line by the school on Elm.\"\n      -> tree_contact @ Elm Street Elementary\nE031 \"Caller reports power line lying in the road near Oak St.\"\n      -> wire_down [SAFETY] @ Oak St\nE039 \"Caller reports wires down across Pine St, sparking.\"\n      -> wire_down [SAFETY] @ Pine St\nE044 \"Caller reports big branch resting on the wires on Sycamore St.\"\n      -> tree_contact @ Sycamore St\nE047 \"Caller reports line down near the high school, blocking the si\"\n      -> wire_down [SAFETY] @ Westfield High School\nE048 \"Patrol Spruce St by the high school: pole 7 snapped at the bas\"\n      -> wire_down [SAFETY], pole_broken [SAFETY] @ Westfield High School\n\nignored correctly: \"Customer on Cedar Ln: tree down in my yard but the wire\"; \"Customer on Mill Rd: cable TV line down across the yard\""
+    },
+    {
+      "n": 4,
+      "title": "Rank jobs and assign crews",
+      "kind": "code",
+      "what": "31 jobs (built on the v2 inference from step 7). Wire-down is priority 1 by rule; the rest rank by customers (critical weighted) per crew-hour; each job goes to the crew that finishes it first.",
+      "code": "priority = 1 if 'wire_down' in hazards else 2   # enforced in code\nscore = (customers + critical_weight) / crew_hours\njobs.sort(key=lambda j: (j['priority'], -j['score']))\ncrew = min(crews, key=lambda c: start + travel + est + skill_wait)",
+      "output": "rank job  device      area             cust crit         hazards                  crew  start  ETR\n   1 J28  F5-CB       River Rd area      80 hospital     tree_contact,wire_down   CR-7  22:00  2:00am\n   2 J25  F4-L4-T1    Hawthorn Rd         4 water_pump   wire_down                CR-5  22:00  1:30am\n   3 J03  F1-L2       Oak St             16              wire_down                CR-3  22:00  12:00am\n   4 J04  F2-L1       Pine St            16              wire_down                CR-1  22:00  12:00am\n   5 J09  F2-L4       Spruce St          16 medical_need pole_broken,wire_down    CR-2  22:00  5:30am\n   6 J10  F3-L4-T2    Juniper Ct          4              wire_down                CR-4  22:00  1:30am\n   7 J12  F1-L4       Cedar Ln           16 medical_need                          CR-6  22:00  11:30pm\n   8 J17  F3-L3       Chestnut Ave       16 medical_need tree_contact             CR-3  23:48  2:30am\n   9 J19  F2-L5       Poplar Dr          16 medical_need                          CR-6  23:13  12:30am\n  10 J16  F3-L2       Walnut St          16                                       CR-1  23:50  1:00am\n  11 J30  F1-L5-T4    Birch Rd            4 medical_need tree_contact             CR-4  01:18  5:30am\n  12 J02  F1-L1       Elm St             16              tree_contact             CR-7  01:54  4:00am\n  13 J27  F3-L5       Laurel Rd          16              tree_contact             CR-3  02:04  4:30am\n  14 J15  F4-L5       Linden Ave         16              pole_broken              CR-5  01:24  6:30am\n... 17 more jobs"
+    },
+    {
+      "n": 5,
+      "title": "Draft customer restoration texts per outage area",
+      "kind": "ai",
+      "what": "Claude drafts one SMS per outage area (31 areas) from the plan's facts; code checks length, the word 'estimate', no promise words and the downed-line warning.",
+      "code": "msgs = ask_structured(system=MSG_SYSTEM, content=facts, schema=AreaMessages)\nerrs = check_sms(m, f)   # <=160 chars, 'estimate', no 'guarantee', safety line\nif errs: use the plain template for that area",
+      "output": "J28 (154 chars): Northvale Power: outage on River Rd area since 9:10pm. Crew assigned. Estimated restoration 2:00am; we'll text if it changes. Stay away from downed lines.\nJ12 (121 chars): Northvale Power: outage on Cedar Ln since 7:55pm. Crew assigned. Estimated restoration 11:30pm; we'll text if it changes.\nJ17 (124 chars): Northvale Power: outage on Chestnut Ave since 8:15pm. Crew assigned. Estimated restoration 2:30am; we'll text if it changes.\n\nchecks failed: 0 of 31"
+    },
+    {
+      "n": 6,
+      "title": "Dispatcher approves the plan and confirms wire-down safety",
+      "kind": "human",
+      "what": "Nothing goes to crews until the dispatcher approves. Every wire-down job needs a named safety confirmation; a hold re-runs the plan and re-drafts the affected texts.",
+      "code": "for j in jobs:\n    if j['wire_down'] and not confirmed(j):\n        hold(j)                          # never released unconfirmed\nfinal = plan(outages, crews, grid, rules, holds=gate_holds)\nupd = draft_messages([j for j in final if j['etr'] != draft_etr[j]])",
+      "output": "Approved by R. Okafor (night-shift dispatcher, fictional): plan of 31 jobs\n  J28 River Rd area    wire down: HELD until 22:45 - Road still closed by the fallen oak; tree contractor cl\n  J25 Hawthorn Rd      wire down: CONFIRMED - Confirmed: pump station staff kept clear; crew to ground bef\n  J03 Oak St           wire down: CONFIRMED - Confirmed: police holding traffic on Oak St; crew to ground \n  J04 Pine St          wire down: CONFIRMED - Confirmed: fire department on scene at Pine St; line de-ener\n  J09 Spruce St        wire down: CONFIRMED - Confirmed: Spruce St closed by police; pole crew briefed on \n  J10 Juniper Ct       wire down: CONFIRMED - Confirmed: area taped off; crew to test before touch.\nPlan changed: 13 jobs moved; updated texts:\n  J28 ETR 2:00am -> 3:00am: Northvale Power: Update: outage on River Rd area since 9:10pm. Crew start delayed for safety. Estimated restoration 3:00am. Stay away from downed lines.\n  J02 ETR 4:00am -> 4:30am: Northvale Power: Update: outage on Elm St since 7:14pm. Crew assigned. Estimated restoration 4:30am; we'll text if it changes.\n  J01 ETR 3:30am -> 4:00am: Northvale Power: Update: outage on Hickory Ln since 7:10pm. Crew assigned. Estimated restoration 4:00am; we'll text if it changes."
+    },
+    {
+      "n": 7,
+      "title": "Eval on 32 incidents, fix overlapping failures, compare with first-come dispatch",
+      "kind": "check",
+      "what": "The reliability engineer's post-storm review is the answer key. v1 misses both faults when two fail together on one feeder; v2 splits a mostly-lit ancestor by branch and re-infers.",
+      "code": "def infer_v2(cluster, grid, min_coverage=0.5):\n    top = grid.lca(nodes)\n    if is_transformer(top) or grid.coverage(top, dark) >= min_coverage:\n        return [top]\n    return [d for child in children(top) for d in solve(dark_under(child))]",
+      "output": "failed device correct: v1 21/32 -> v2 29/32\nv1 misses by cause:\n  INC-01 F1-L1: overlap with INC-02: inferred F1-CB\n  INC-02 F1-L2: overlap with INC-01: inferred F1-CB\n  INC-08 F2-L4: overlap with INC-09: inferred F2-CB\n  INC-09 F2-L2-T3: overlap with INC-08: inferred F2-CB\n  INC-11 F4-L3: partial AMI: 1 of 4 transformers reported, inferred F4-L3-T1\n  INC-16 F3-L2: overlap with INC-17: inferred F3-CB\n  INC-17 F3-L3: overlap with INC-16: inferred F3-CB\n  INC-24 F4-L1-T2: overlap with INC-25: inferred F4-CB\n  ...\nv2 misses:\n  INC-11 F4-L3: partial AMI: 1 of 4 transformers reported, inferred F4-L3-T1\n  INC-28 F5-L1: overlap with INC-29: inferred F5-CB\n  INC-29 F5-R: overlap with INC-28: inferred F5-CB\nhazards exact 31/32, wire-down recall 6/7, false alarms 0\n\n              CMI      right device  ETR+-60min  crew-hrs wasted  last on\nnaive_fcfs    232,376     17/32        11%        23.7       17:58\nplan_v1       174,107     21/32        38%        17.2       21:13\nplan_v2       159,526     29/32        72%         6.7       17:45"
+    },
+    {
+      "n": 8,
+      "title": "Estimate live cost and build the business case",
+      "kind": "code",
+      "what": "Cost per call from this run's real prompt and output sizes (chars / 4) at $4 / $20 per million tokens, scaled to the assumed storm volume.",
+      "code": "in_tok = sum(len(system) + len(prompt) for r in reports) / 4\ncost_run = in_tok * 4e-6 + out_tok * 20e-6   # Opus 5.5, real time\nstorm = per_report * reports_per_storm + per_area * areas * 1.5\npayback = build_cost / ((saved - run_cost) / 12)",
+      "output": "this run: 72 reports + 31 area texts (+13 updates) = $0.154\nper report $0.0017, per area text $0.0010\nper storm (estimate) $7; per month at 10 storms/yr $6\ncost of problem today (estimate) $6,240,160/yr\nsavings $3,097,356/yr, run cost $21,670/yr, payback 1.8 months\n-> outputs/business_case.md"
+    }
+  ],
+  "arch": [
+    {
+      "label": "AMI + calls + notes",
+      "kind": "data",
+      "note": "~150 events, storm night"
+    },
+    {
+      "label": "Feeder graph walk",
+      "kind": "code",
+      "note": "failed device, v2 split"
+    },
+    {
+      "label": "Claude: report reader",
+      "kind": "ai",
+      "note": "hazards + location"
+    },
+    {
+      "label": "Priority + assignment",
+      "kind": "code",
+      "note": "wire-down = P1, greedy"
+    },
+    {
+      "label": "Claude: ETR texts",
+      "kind": "ai",
+      "note": "SMS, no promises"
+    },
+    {
+      "label": "Dispatcher approval",
+      "kind": "human",
+      "note": "safety sign-off"
+    },
+    {
+      "label": "Crews + OMS",
+      "kind": "system",
+      "note": "released jobs only"
+    }
+  ],
+  "story": {
+    "situation": "A storm night at a mid-size utility: meter last-gasp alarms, customer calls and field notes pour in faster than dispatchers can read them. Crews get sent to the wrong device, wire-down calls sit in a queue, and customers get no restoration time.",
+    "constraints": "Safety first: any wire-down report is priority 1 by rule in code, and no wire-down job is released without a named safety confirmation. The model reads text and drafts texts; it never picks the device or the crew. Customer texts must not promise times.",
+    "replay": "Reuse: 'code for the graph and the optimisation, the model for the messy words' fits any field-service surge (water main breaks, telecom outages). Next time: feed customer calls into the device inference too, so a dead AMI collector cannot hide a blown fuse."
+  },
+  "metrics": {
+    "cmi_vs_first_come": "232k -> 160k CMI (-31%)",
+    "first_crew_right_device": "17/32 -> 29/32",
+    "failed_device_v1_v2": "21/32 -> 29/32",
+    "etr_within_60_min": "11% -> 72% of customers",
+    "repeat_calls_est": "-90k calls/yr (est.)",
+    "payback": "1.8 months (est.)"
+  }
+}

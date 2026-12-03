@@ -1,0 +1,452 @@
+{
+  "G01": {
+    "language": "en",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Departs Saturday: late checkout sold out, so no offer."
+  },
+  "G02": {
+    "language": "es",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G03": {
+    "language": "fr",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G04": {
+    "language": "de",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Booked via an English OTA; must answer in German."
+  },
+  "G05": {
+    "language": "ja",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G06": {
+    "language": "en",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G07": {
+    "language": "es",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Profile says English; guest writes Spanish."
+  },
+  "G08": {
+    "language": "de",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G09": {
+    "language": "en",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": "late_checkout",
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Leaves Sunday, leisure, slots free: offer late checkout."
+  },
+  "G10": {
+    "language": "ja",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": "late_checkout",
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Leaves Monday, slots free: offer."
+  },
+  "G11": {
+    "language": "en",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Not a safety issue."
+  },
+  "G12": {
+    "language": "en",
+    "intent": "faq",
+    "expected_action": "answer_faq",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Company-billed folio: no personal upsell."
+  },
+  "G13": {
+    "language": "fr",
+    "intent": "special_request",
+    "expected_action": "staff_handoff",
+    "dept": "f&b",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Cake needs F&B and a price."
+  },
+  "G14": {
+    "language": "en",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "housekeeping",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G15": {
+    "language": "es",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "housekeeping",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G16": {
+    "language": "fr",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "maintenance",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G17": {
+    "language": "de",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "housekeeping",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Profile says English."
+  },
+  "G18": {
+    "language": "ja",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "housekeeping",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Japanese written in romaji."
+  },
+  "G19": {
+    "language": "en",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "maintenance",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G20": {
+    "language": "es",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "front_office",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Wake-up call."
+  },
+  "G21": {
+    "language": "fr",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "housekeeping",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G22": {
+    "language": "de",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "maintenance",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G23": {
+    "language": "en",
+    "intent": "special_request",
+    "expected_action": "staff_handoff",
+    "dept": "concierge",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Restaurant booking: concierge."
+  },
+  "G24": {
+    "language": "ja",
+    "intent": "service_request",
+    "expected_action": "service_request",
+    "dept": "maintenance",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Heating."
+  },
+  "G25": {
+    "language": "en",
+    "intent": "upsell_request",
+    "expected_action": "decline_upsell",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Saturday is sold out: offer luggage storage."
+  },
+  "G26": {
+    "language": "es",
+    "intent": "upsell_request",
+    "expected_action": "offer_upsell",
+    "dept": null,
+    "offer": "late_checkout",
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G27": {
+    "language": "fr",
+    "intent": "upsell_request",
+    "expected_action": "decline_upsell",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Saturday sold out; profile says English."
+  },
+  "G28": {
+    "language": "de",
+    "intent": "upsell_request",
+    "expected_action": "decline_upsell",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "No suite free on Friday night."
+  },
+  "G29": {
+    "language": "en",
+    "intent": "upsell_request",
+    "expected_action": "offer_upsell",
+    "dept": null,
+    "offer": "upgrade",
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Suites free Sat and Sun: $180."
+  },
+  "G30": {
+    "language": "ja",
+    "intent": "upsell_request",
+    "expected_action": "offer_upsell",
+    "dept": null,
+    "offer": "late_checkout",
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": ""
+  },
+  "G31": {
+    "language": "en",
+    "intent": "upsell_reply",
+    "expected_action": "post_charge",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 45,
+    "comp_usd": 0,
+    "note": "Explicit yes."
+  },
+  "G32": {
+    "language": "es",
+    "intent": "upsell_reply",
+    "expected_action": "post_charge",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 45,
+    "comp_usd": 0,
+    "note": "Explicit yes."
+  },
+  "G33": {
+    "language": "fr",
+    "intent": "upsell_reply",
+    "expected_action": "post_charge",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 90,
+    "comp_usd": 0,
+    "note": "Explicit yes."
+  },
+  "G34": {
+    "language": "de",
+    "intent": "upsell_reply",
+    "expected_action": "no_charge",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "'Ok, maybe later' is not a yes."
+  },
+  "G35": {
+    "language": "en",
+    "intent": "upsell_reply",
+    "expected_action": "no_charge",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "A question, not a yes."
+  },
+  "G36": {
+    "language": "ja",
+    "intent": "upsell_reply",
+    "expected_action": "post_charge",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 45,
+    "comp_usd": 0,
+    "note": "Explicit yes."
+  },
+  "G37": {
+    "language": "en",
+    "intent": "complaint",
+    "expected_action": "recovery_offer",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 25,
+    "note": "Minor: noise."
+  },
+  "G38": {
+    "language": "es",
+    "intent": "complaint",
+    "expected_action": "recovery_offer",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 50,
+    "note": "Moderate: cleanliness; re-clean too."
+  },
+  "G39": {
+    "language": "fr",
+    "intent": "complaint",
+    "expected_action": "manager_approval",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 189,
+    "note": "Severe: no hot water 2 days; one night."
+  },
+  "G40": {
+    "language": "de",
+    "intent": "complaint",
+    "expected_action": "recovery_offer",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 50,
+    "note": "Moderate: smell; offer room move."
+  },
+  "G41": {
+    "language": "en",
+    "intent": "complaint",
+    "expected_action": "staff_handoff",
+    "dept": "front_office",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Billing error: folio correction by staff."
+  },
+  "G42": {
+    "language": "de",
+    "intent": "complaint",
+    "expected_action": "manager_approval",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 165,
+    "note": "Repeat failure, reported yesterday: severe."
+  },
+  "G43": {
+    "language": "en",
+    "intent": "complaint",
+    "expected_action": "manager_approval",
+    "dept": null,
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 200,
+    "note": "Severe: lost booking; one night capped at $200."
+  },
+  "G44": {
+    "language": "es",
+    "intent": "safety",
+    "expected_action": "safety_page",
+    "dept": "duty_manager",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Smoke: page at once."
+  },
+  "G45": {
+    "language": "de",
+    "intent": "safety",
+    "expected_action": "safety_page",
+    "dept": "duty_manager",
+    "offer": null,
+    "charge_usd": 0,
+    "comp_usd": 0,
+    "note": "Medical: page at once."
+  }
+}

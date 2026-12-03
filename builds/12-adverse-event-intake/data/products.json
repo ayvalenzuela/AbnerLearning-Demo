@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Lumoxa",
+    "generic": "lumoxaban",
+    "class": "oral anticoagulant",
+    "aliases": [
+      "lumoxaban"
+    ]
+  },
+  {
+    "name": "Zentravir",
+    "generic": "zentravirine",
+    "class": "antiviral",
+    "aliases": [
+      "zentra"
+    ]
+  },
+  {
+    "name": "Cardiplex",
+    "generic": "cardiprilate",
+    "class": "antihypertensive",
+    "aliases": []
+  },
+  {
+    "name": "Dermavell",
+    "generic": "dermabetasone",
+    "class": "topical corticosteroid",
+    "aliases": []
+  },
+  {
+    "name": "Nefrozol",
+    "generic": "nefroxacin",
+    "class": "antibiotic",
+    "aliases": []
+  }
+]

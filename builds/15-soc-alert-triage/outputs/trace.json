@@ -1,0 +1,122 @@
+{
+  "build": "15",
+  "title": "SOC alert triage agent",
+  "mode": "OFFLINE (rule-based stand-in, same schema)",
+  "model": "claude-opus-5-5",
+  "steps": [
+    {
+      "n": 1,
+      "title": "Load 40 SIEM/EDR alerts and the enrichment sources",
+      "kind": "io",
+      "what": "Loaded 40 alerts plus threat intel, asset inventory, user directory, auth logs, process trees and change tickets (all synthetic).",
+      "code": "ALERTS = D(\"alerts\")          # SIEM + EDR, one JSON object each\nINTEL, ASSETS, USERS = D(\"intel\"), D(\"assets\"), D(\"users\")\nAUTH, TREES, TICKETS = D(\"auth_logs\"), D(\"process_trees\"), D(\"change_tickets\")",
+      "output": "11-26T11:04  ALR-1009  SIEM brute_force            MKT-WS-14   svc_reporting\n11-30T02:00  ALR-1014  SIEM brute_force            APP-07      multiple\n11-30T02:10  ALR-1015  SIEM port_scan              SCAN-01     -\n11-30T10:12  ALR-1010  EDR  account_discovery      MKT-WS-14   svc_reporting\n11-30T14:40  ALR-1004  SIEM impossible_travel      M365-TENANT t.walsh\n11-30T14:52  ALR-1005  SIEM mail_forwarding_rule   M365-TENANT t.walsh\n11-30T15:35  ALR-1018  SIEM impossible_travel      MKT-LT-08   k.ivanova\n11-30T16:20  ALR-1019  SIEM impossible_travel      SLS-LT-11   p.nakamura\n11-30T22:30  ALR-1011  SIEM dns_txt_queries        MKT-WS-14   svc_reporting\n12-01T01:00  ALR-1016  SIEM large_upload           BKP-01      svc_backup\n12-01T03:22  ALR-1001  SIEM brute_force            VPN-GW-01   j.morales\n12-01T03:27  ALR-1002  SIEM login_after_failures   VPN-GW-01   j.morales\n12-01T03:41  ALR-1003  EDR  new_admin_account      FIN-WS-03   j.morales\n12-01T05:12  ALR-1029  SIEM inbound_blocked        FW-EDGE     -\n... 26 more"
+    },
+    {
+      "n": 2,
+      "title": "Agent enriches each alert, then gives a verdict",
+      "kind": "ai",
+      "what": "A tool loop gathers reputation, asset, user, login and process facts (parallel calls per turn); a structured verdict names the ATT&CK technique and the evidence.",
+      "code": "run = run_agent(system=AGENT_SYSTEM, prompt=alert_prompt(a), tools=TOOLS,\n                offline_policy=offline_policy_for(a), max_turns=4)\n# LIVE: client.messages.create(model=MODEL, tools=TOOLS, ...) while stop_reason == 'tool_use'\nv = ask_structured(system=VERDICT_SYSTEM, content=prompt + tool_results,\n                   schema=Verdict, offline=...)",
+      "output": "ALR-1005 mail_forwarding_rule on t.walsh - 5 tool calls in 3 turns:\n  turn 1: get_asset(host=M365-TENANT)\n          -> {\"host\": \"M365-TENANT\", \"criticality\": \"high\", \"role\": \"email and identity tenant\", \"shared\": true}\n  turn 1: get_user(user=t.walsh)\n          -> {\"user\": \"t.walsh\", \"role\": \"VP sales\", \"is_admin\": false, \"is_service\": false, \"normal_hours_utc\": [12, 23], \n  turn 2: get_auth_logs(user=t.walsh, before=2026-11-30T14:52:00Z, hours=24)\n          -> {\"user\": \"t.walsh\", \"hours\": 24, \"failures\": 0, \"successes\": 2, \"source_ips\": [\"198.51.100.12\", \"198.51.100.77\n  turn 3: lookup_ip(ip=198.51.100.12)\n          -> {\"ip\": \"198.51.100.12\", \"reputation\": \"unknown\", \"category\": \"not in intel\", \"seen_by_feeds\": 0}\n  turn 3: lookup_ip(ip=198.51.100.77)\n          -> {\"ip\": \"198.51.100.77\", \"reputation\": \"malicious\", \"category\": \"anonymising proxy\", \"seen_by_feeds\": 4}\nVerdict: malicious / high / T1114.003 Email Collection: Email Forwarding Rule\n  evidence: auth 24h: 0 failures, 2 successes, IPs ['198.51.100.12', '198.51.100.77'] | same user logged in from 198.51.100.77 (anonymising proxy)\nAll 40: benign=29, suspicious=3, malicious=8"
+    },
+    {
+      "n": 3,
+      "title": "Correlate alerts into incidents with a timeline",
+      "kind": "code",
+      "what": "Alerts that share a user, or a non-shared host, within 72 hours are joined: 19 groups, 6 incidents.",
+      "code": "same_user = a.user == b.user\nsame_host = a.host == b.host and not ASSETS[a.host]['shared']  # not the VPN gateway\nif (same_user or same_host) and abs(a.ts - b.ts) <= timedelta(hours=72):\n    union(a, b)\nincidents = [g for g in groups if worst_verdict(g) != 'benign']",
+      "output": "SOC-01 suspicious/medium\n  11-30 02:00  ALR-1014  APP-07      T1110      benign\n  12-01 15:00  ALR-1017  FS-02       T1053.005  benign\n  12-01 18:30  ALR-1020  APP-07      T1059.001  benign\n  12-01 20:00  ALR-1027  DC-01       T1543.003  benign\n  12-02 07:55  ALR-1028  VPN-GW-01   T1078      suspicious\n\nSOC-02 malicious/high\n  11-30 14:40  ALR-1004  M365-TENANT T1078      malicious\n  11-30 14:52  ALR-1005  M365-TENANT T1114.003  malicious\n\nSOC-03 suspicious/low\n  11-30 16:20  ALR-1019  SLS-LT-11   T1078      benign\n  12-01 15:06  ALR-1024  SLS-LT-11   T1110      benign\n  12-01 15:07  ALR-1025  SLS-LT-11   T1078      benign\n  12-01 19:40  ALR-1026  SLS-LT-11   T1071.004  suspicious\n\nSOC-04 malicious/critical\n  12-01 03:22  ALR-1001  VPN-GW-01   T1110      malicious\n  12-01 03:27  ALR-1002  VPN-GW-01   T1078      malicious\n  12-01 03:41  ALR-1003  FIN-WS-03   T1136.001  malicious\n\nSOC-05 suspicious/low\n  12-01 10:15  ALR-1022  ENG-LT-05   T1059.001  suspicious\n  12-01 11:00  ALR-1023  ENG-LT-05   T1048      benign\n  12-01 17:10  ALR-1021  ENG-LT-05   T1136.001  benign\n\nSOC-06 malicious/critical\n  12-01 16:05  ALR-1006  HR-WS-02    T1059.001  malicious\n  12-01 16:06  ALR-1007  HR-WS-02    T1105      malicious\n  12-01 17:30  ALR-1008  HR-WS-02    T1048      malicious"
+    },
+    {
+      "n": 4,
+      "title": "Score v1 against the analyst answer key",
+      "kind": "check",
+      "what": "The SOC lead labelled all 40 alerts and 4 incidents. v1 misses the low-and-slow intrusion: each step alone looks routine, and 5 malicious alerts would have closed themselves.",
+      "code": "acc = mean(v[x].verdict == key[x]['verdict'] for x in alerts)\ntp_recall = mean(v[x].verdict != 'benign' for x in malicious)\nfound = [i for i in key_incidents if overlap(i, our_incidents) >= 0.5]",
+      "output": "{\n  \"verdict_accuracy\": \"34/40\",\n  \"true_positive_recall\": \"8/13\",\n  \"technique_match\": \"15/15\",\n  \"incidents_found\": \"3/4\",\n  \"malicious_alerts_auto_closed\": [\n    \"ALR-1009\",\n    \"ALR-1010\",\n    \"ALR-1011\",\n    \"ALR-1012\",\n    \"ALR-1013\"\n  ],\n  \"misses_by_cause\": {\n    \"low-and-slow step judged alone\": [\n      \"ALR-1009 brute_force (benign, key malicious)\",\n      \"ALR-1010 account_discovery (benign, key malicious)\",\n      \"ALR-1011 dns_txt_queries (benign, key malicious)\",\n      \"ALR-1012 scheduled_task (benign, key malicious)\",\n      \"ALR-1013 large_upload (benign, key malicious)\"\n    ],\n    \"dev tool flagged (analyst knows the habit)\": [\n      \"ALR-1022 encoded_powershell (suspicious, key benign)\"\n    ]\n  }\n}"
+    },
+    {
+      "n": 5,
+      "title": "Fix: give each verdict the incident context, then re-score",
+      "kind": "ai",
+      "what": "One change: the verdict call now also gets the other alerts on the same user/host in 72 hours, with a rule that a 3+ tactic chain with off-hours activity is not benign.",
+      "code": "ctx = cluster_context(group)   # tactics without a known-good reason, off-hours count\ncontent += '\\n\\nINCIDENT CONTEXT:\\n' + json.dumps(ctx)\nv2 = ask_structured(system=VERDICT_SYSTEM_V2, content=content, schema=Verdict, ...)",
+      "output": "verdict accuracy  34/40 -> 38/40\nTP recall         8/13 -> 12/13\nincidents found   3/4 -> 4/4\ntechnique match   15/15 -> 15/15\n\nSOC-02 (the low-and-slow chain) now:\n  11-30 10:12  ALR-1010  MKT-WS-14   T1087.002  malicious\n  11-30 22:30  ALR-1011  MKT-WS-14   T1071.004  malicious\n  12-01 09:05  ALR-1012  MKT-WS-14   T1053.005  malicious\n  12-01 21:50  ALR-1013  MKT-WS-14   T1048      malicious\n\nStill missed in v2:\n  ALR-1009 brute_force: benign vs key malicious - low-and-slow step judged alone\n  ALR-1022 encoded_powershell: suspicious vs key benign - dev tool flagged (analyst knows the habit)"
+    },
+    {
+      "n": 6,
+      "title": "Route alerts and propose containment from the playbook",
+      "kind": "code",
+      "what": "14 benign alerts on low-criticality assets close themselves; everything else queues for a person. Each malicious incident gets playbook actions.",
+      "code": "def auto_close(alert, v):\n    if v.verdict != 'benign' or ASSETS[alert.host]['criticality'] != 'low':\n        raise AutoCloseRefused(...)   # enforced in code, not the prompt\nplan = check_plan(ask_structured(..., schema=ContainmentPlan), inc)  # playbook-only actions",
+      "output": "routing: {'closed_auto': 14, 'analyst confirm close': 11, 'incident (containment card)': 12, 'analyst investigate': 3}\nguard test: ALR-1016: auto-close needs verdict=benign and criticality=low (got benign, high)\n\nSOC-02: block_domain telemetry-metrics.example; isolate_host MKT-WS-14\nSOC-03: disable_account t.walsh; revoke_sessions t.walsh; remove_mail_rule MR-88213\nSOC-05: block_ip 203.0.113.45; disable_account j.morales; revoke_sessions j.morales; disable_account svc_update\nSOC-07: isolate_host HR-WS-02; block_domain cdn-updates-sync.example"
+    },
+    {
+      "n": 7,
+      "title": "Analyst approves containment in Slack",
+      "kind": "human",
+      "what": "Each incident posts a Block Kit card with Approve/Reject per action. The interaction handler records the click; only approved actions run.",
+      "code": "for a in plan.actions:\n    blocks.append({'type': 'actions', 'elements': [approve_btn(k), reject_btn(k)]})\nhandle_interaction(payload)          # Slack block_actions callback\nexecute_containment(inc_id, plan)    # skips anything without an Approve",
+      "output": "card SOC-02: containment needs approval\n  header: SOC-02 - HIGH - containment needs approval\n  buttons: \"Approve\" / \"Reject\" (value=SOC-02|block_domain|telemetry-metrics.example)\n\nbefore any click: 0 actions executed\nafter clicks: 10 executed, 1 not executed: ['SOC-03|disable_account|t.walsh']\n  reason: VP is mid-trip; revoking sessions and removing the rule is enough, password reset by phone"
+    },
+    {
+      "n": 8,
+      "title": "Estimate LIVE cost and write the business case",
+      "kind": "check",
+      "what": "Cost from this run's real prompt and output sizes (tokens = chars / 4) at Opus 5.5 prices; labour figures are labelled estimates from baseline.json.",
+      "code": "inp, outp = live_chars(alert, run, verdict, ctx)   # agent turns resend history\nper_alert = inp / 4 / 1e6 * 4 + outp / 4 / 1e6 * 20\nmodel_month = per_alert * BASE['alerts_per_day'] * 30\nsaved_yr = (hrs_today - hrs_new) * rate * 365 * share_realised\npayback_m = one_time / ((saved_yr - run_yr) / 12)",
+      "output": "{\n  \"tokens_per_alert\": \"2,187 in / 200 out\",\n  \"cost_per_alert\": \"$0.0133\",\n  \"model_cost_per_month\": \"$479 at 36,000 alerts\",\n  \"run_cost_per_year\": \"$20,143 incl. hosting (estimate)\",\n  \"analyst_hours_per_day\": \"100 -> 32 (estimate)\",\n  \"counted_savings_per_year\": \"$0.77M (40% of freed hours, estimate)\",\n  \"payback_months\": 2.9,\n  \"file\": \"outputs/business_case.md\"\n}"
+    }
+  ],
+  "arch": [
+    {
+      "label": "SIEM + EDR alerts",
+      "kind": "data",
+      "note": "JSON stream"
+    },
+    {
+      "label": "Enrichment tools",
+      "kind": "system",
+      "note": "intel, assets, users, logs"
+    },
+    {
+      "label": "Triage agent",
+      "kind": "ai",
+      "note": "tool loop + ATT&CK map"
+    },
+    {
+      "label": "Correlator",
+      "kind": "code",
+      "note": "same user/host in 72h"
+    },
+    {
+      "label": "Auto-close gate",
+      "kind": "code",
+      "note": "benign + low-crit only"
+    },
+    {
+      "label": "Slack approval",
+      "kind": "human",
+      "note": "Approve/Reject per action"
+    },
+    {
+      "label": "EDR / IdP / DNS",
+      "kind": "system",
+      "note": "contain after approval"
+    }
+  ],
+  "story": {
+    "situation": "An MSSP SOC gets thousands of SIEM and EDR alerts a day for a regional health network; about 1,200 reach tier-1 after suppression. Analysts spend most of the shift closing false positives, and a real intrusion can sit in the queue for hours.",
+    "constraints": "The agent may read every source but may not contain anything: isolating a host or disabling an account needs an analyst's click. Alerts may close themselves only when benign on a low-criticality asset, and that rule lives in code, not in the prompt. Every verdict must carry an ATT&CK technique and the evidence behind it.",
+    "replay": "Reuse: 'agent enriches, code correlates, human approves the action' fits any alert queue (fraud, OT monitoring, IT ops). Next time: widen the correlation window for service accounts, since the slowest attacks wait longer than 72 hours between steps."
+  },
+  "metrics": {
+    "tp_recall": "8/13 -> 12/13",
+    "incidents_found": "3/4 -> 4/4",
+    "closed_without_human": "14/40 (35%)",
+    "mean_time_to_triage": "~190 -> ~10 min (est.)",
+    "analyst_hours_per_day": "100 -> 32 (est.)",
+    "payback": "2.9 months (est.)"
+  }
+}

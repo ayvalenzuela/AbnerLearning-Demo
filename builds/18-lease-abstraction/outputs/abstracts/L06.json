@@ -1,0 +1,185 @@
+{
+  "lease": "L06",
+  "fields": {
+    "tenant": {
+      "value": "Clearwater Family Dental PC",
+      "cite": "L06_base \u00a7Preamble",
+      "confidence": 0.95,
+      "quote": "MEDICAL OFFICE LEASE\n\nSYCAMORE MEDICAL PLAZA\n\nTHIS MEDICAL OFFICE LEASE (this \"Lease\") is made as of February 1, 2023 by and between Sycamore Medical Plaza LLC, a Delaware limited liability company (\"Landlord\"), and Clearwater Family Dental PC (\"Tenant\"). All names, entities and addresses in this do"
+    },
+    "landlord": {
+      "value": "Sycamore Medical Plaza LLC",
+      "cite": "L06_base \u00a7Preamble",
+      "confidence": 0.95,
+      "quote": "MEDICAL OFFICE LEASE\n\nSYCAMORE MEDICAL PLAZA\n\nTHIS MEDICAL OFFICE LEASE (this \"Lease\") is made as of February 1, 2023 by and between Sycamore Medical Plaza LLC, a Delaware limited liability company (\"Landlord\"), and Clearwater Family Dental PC (\"Tenant\"). All names, entities and addresses in this do"
+    },
+    "premises_address": {
+      "value": "Suite 210, 940 Hollis Avenue, Brenton Falls, NC 27999",
+      "cite": "L06_base \u00a71.1",
+      "confidence": 0.95,
+      "quote": "Section 1.1 Premises. Landlord leases to Tenant, and Tenant leases from Landlord, the premises commonly known as Suite 210, 940 Hollis Avenue, Brenton Falls, NC 27999 (the \"Premises\"), located in Sycamore Medical Plaza, containing approximately 3,400 rentable square feet."
+    },
+    "rentable_sf": {
+      "value": "3400",
+      "cite": "L06_base \u00a71.1",
+      "confidence": 0.95,
+      "quote": "Section 1.1 Premises. Landlord leases to Tenant, and Tenant leases from Landlord, the premises commonly known as Suite 210, 940 Hollis Avenue, Brenton Falls, NC 27999 (the \"Premises\"), located in Sycamore Medical Plaza, containing approximately 3,400 rentable square feet."
+    },
+    "lease_type": {
+      "value": "Full Service Gross",
+      "cite": "L06_base \u00a71.3",
+      "confidence": 0.95,
+      "quote": "Section 1.3 Nature of Lease. This Lease is a full service gross lease. Base Rent includes Operating Expenses for the Base Year, and Tenant shall pay its Proportionate Share of increases over the Base Year."
+    },
+    "commencement_date": {
+      "value": "2023-02-01",
+      "cite": "L06_base \u00a72.1",
+      "confidence": 0.95,
+      "quote": "Section 2.1 Term. The term of this Lease (the \"Term\") shall commence on February 1, 2023 (the \"Commencement Date\") and shall expire on January 31, 2033 (the \"Expiration Date\"), unless sooner terminated as provided in this Lease."
+    },
+    "expiration_date": {
+      "value": "2033-01-31",
+      "cite": "L06_base \u00a72.1",
+      "confidence": 0.95,
+      "quote": "Section 2.1 Term. The term of this Lease (the \"Term\") shall commence on February 1, 2023 (the \"Commencement Date\") and shall expire on January 31, 2033 (the \"Expiration Date\"), unless sooner terminated as provided in this Lease."
+    },
+    "base_rent_monthly": {
+      "value": "8500.0",
+      "cite": "L06_base \u00a73.1",
+      "confidence": 0.95,
+      "quote": "Section 3.1 Base Rent. Beginning on the Commencement Date, Tenant shall pay monthly base rent (\"Base Rent\") of $8,500.00 per month, in advance on the first day of each calendar month, subject to adjustment as provided in Article 4."
+    },
+    "rent_schedule_start": {
+      "value": "2023-02-01",
+      "cite": "L06_base \u00a73.1",
+      "confidence": 0.9,
+      "quote": "Section 3.1 Base Rent. Beginning on the Commencement Date, Tenant shall pay monthly base rent (\"Base Rent\") of $8,500.00 per month, in advance on the first day of each calendar month, subject to adjustment as provided in Article 4."
+    },
+    "escalation_type": {
+      "value": "fixed_step_psf",
+      "cite": "L06_base \u00a74.1",
+      "confidence": 0.95,
+      "quote": "Section 4.1 Scheduled Increases. On each anniversary of the Commencement Date during the Term, the annual Base Rent rate shall increase by sixty cents ($0.60) per rentable square foot, and monthly Base Rent shall be adjusted accordingly."
+    },
+    "escalation_value": {
+      "value": "$0.60/SF",
+      "cite": "L06_base \u00a74.1",
+      "confidence": 0.95,
+      "quote": "Section 4.1 Scheduled Increases. On each anniversary of the Commencement Date during the Term, the annual Base Rent rate shall increase by sixty cents ($0.60) per rentable square foot, and monthly Base Rent shall be adjusted accordingly."
+    },
+    "security_deposit": {
+      "value": "17000.0",
+      "cite": "L06_base \u00a73.3",
+      "confidence": 0.95,
+      "quote": "Section 3.3 Security Deposit. Upon execution of this Lease, Tenant shall deposit with Landlord the sum of $17,000.00 as a security deposit, to be held as security for Tenant's performance and returned within thirty days after the end of the Term, less any amounts properly applied."
+    },
+    "pro_rata_share_pct": {
+      "value": "3.1",
+      "cite": "L06_base \u00a75.1",
+      "confidence": 0.95,
+      "quote": "Section 5.1 Proportionate Share. Tenant's proportionate share (\"Proportionate Share\") of Operating Expenses, including common area maintenance (\"CAM\"), is 3.10%."
+    },
+    "cam_cap_pct": {
+      "value": "6.0",
+      "cite": "L06_base \u00a75.2",
+      "confidence": 0.92,
+      "quote": "Section 5.2 Controllable Expenses. Tenant's Proportionate Share of Controllable Operating Expenses shall not increase by more than six percent (6%) per year over the prior year, on a non-cumulative basis."
+    },
+    "renewal_options": {
+      "value": "2",
+      "cite": "L06_base \u00a77.1",
+      "confidence": 0.95,
+      "quote": "Section 7.1 Option to Extend. Provided no Event of Default then exists, Tenant shall have two (2) options to extend the Term for five (5) years each (each, an \"Extension Term\")."
+    },
+    "renewal_term_years": {
+      "value": "5",
+      "cite": "L06_base \u00a77.1",
+      "confidence": 0.95,
+      "quote": "Section 7.1 Option to Extend. Provided no Event of Default then exists, Tenant shall have two (2) options to extend the Term for five (5) years each (each, an \"Extension Term\")."
+    },
+    "renewal_notice_open": {
+      "value": "none",
+      "cite": "L06_base \u00a77.2",
+      "confidence": 0.9,
+      "quote": "Tenant shall exercise each option by written notice to Landlord given at least two hundred seventy (270) days prior to the expiration of the then-current Term."
+    },
+    "renewal_notice_close": {
+      "value": "270 days",
+      "cite": "L06_base \u00a77.2",
+      "confidence": 0.9,
+      "quote": "Tenant shall exercise each option by written notice to Landlord given at least two hundred seventy (270) days prior to the expiration of the then-current Term."
+    },
+    "renewal_rent_basis": {
+      "value": "100% FMV",
+      "cite": "L06_base \u00a77.3",
+      "confidence": 0.9,
+      "quote": "Section 7.3 Extension Rent. Base Rent for each Extension Term shall be the Fair Market Rent for the Premises, determined as provided in Section 7.4."
+    },
+    "termination_option_date": {
+      "value": "2028-01-31",
+      "cite": "L06_base \u00a78.1",
+      "confidence": 0.92,
+      "quote": "Section 8.1 Tenant's Termination Option. Tenant may terminate this Lease effective as of January 31, 2028 (the \"Early Termination Date\") by giving Landlord written notice not less than twelve (12) months prior to the Early Termination Date and paying Landlord a termination fee of $95,000.00 with suc"
+    },
+    "termination_notice_months": {
+      "value": "12",
+      "cite": "L06_base \u00a78.1",
+      "confidence": 0.92,
+      "quote": "Section 8.1 Tenant's Termination Option. Tenant may terminate this Lease effective as of January 31, 2028 (the \"Early Termination Date\") by giving Landlord written notice not less than twelve (12) months prior to the Early Termination Date and paying Landlord a termination fee of $95,000.00 with suc"
+    },
+    "termination_fee": {
+      "value": "95000.0",
+      "cite": "L06_base \u00a78.1",
+      "confidence": 0.92,
+      "quote": "Section 8.1 Tenant's Termination Option. Tenant may terminate this Lease effective as of January 31, 2028 (the \"Early Termination Date\") by giving Landlord written notice not less than twelve (12) months prior to the Early Termination Date and paying Landlord a termination fee of $95,000.00 with suc"
+    },
+    "assignment_standard": {
+      "value": "consent not unreasonably withheld",
+      "cite": "L06_base \u00a79.1",
+      "confidence": 0.92,
+      "quote": "Section 9.1 Consent Required. Tenant shall not assign this Lease or sublet all or any part of the Premises without Landlord's prior written consent, which consent shall not be unreasonably withheld, conditioned or delayed."
+    },
+    "co_tenancy": {
+      "value": "none",
+      "cite": "L06_base \u00a710.1",
+      "confidence": 0.95,
+      "quote": "Section 10.1 Co-Tenancy. Intentionally omitted."
+    },
+    "exclusive_use": {
+      "value": "general and cosmetic dentistry",
+      "cite": "L06_base \u00a76.2",
+      "confidence": 0.9,
+      "quote": "Section 6.2 Exclusive Use. So long as Tenant is open and operating, Landlord shall not lease any other space in the Sycamore Medical Plaza for the sale of general and cosmetic dentistry as a primary use."
+    }
+  },
+  "critical_dates": [
+    {
+      "type": "expiration",
+      "date": "2033-01-31",
+      "confirmed": true
+    },
+    {
+      "type": "renewal_notice_deadline",
+      "date": "2032-05-06",
+      "confirmed": true
+    },
+    {
+      "type": "termination_notice_deadline",
+      "date": "2027-01-31",
+      "confirmed": true
+    },
+    {
+      "type": "rent_escalation",
+      "date": "2027-02-01",
+      "new_monthly_rent": 9180.0,
+      "confirmed": true
+    },
+    {
+      "type": "rent_escalation",
+      "date": "2028-02-01",
+      "new_monthly_rent": 9350.0,
+      "confirmed": true
+    }
+  ],
+  "amendment_changes": []
+}

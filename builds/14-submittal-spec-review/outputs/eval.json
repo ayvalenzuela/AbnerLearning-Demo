@@ -1,0 +1,92 @@
+{
+ "v1": {
+  "action_acc": 22,
+  "dev_tp": 18,
+  "dev_true": 26,
+  "dev_pred": 18,
+  "unneeded_resubmittals": [
+   "SUB-002",
+   "SUB-014",
+   "SUB-015",
+   "SUB-027"
+  ],
+  "wrong": [
+   [
+    "SUB-001",
+    "No Exceptions Taken",
+    "Make Corrections Noted",
+    "2.2.A.2 said not_shown (value given in mm, Section states in); 2.2.A.3 said not_shown (value given in mm, Section states in)"
+   ],
+   [
+    "SUB-002",
+    "Make Corrections Noted",
+    "Revise and Resubmit",
+    "2.2.A.2 said not_shown (value given in mm, Section states in); 2.2.A.3 said not_shown (value given in mm, Section states in)"
+   ],
+   [
+    "SUB-004",
+    "Rejected",
+    "Revise and Resubmit",
+    "2.2.A.2 said not_shown (value given in mm, Section states in); 2.2.A.3 said not_shown (value given in mm, Section states in)"
+   ],
+   [
+    "SUB-007",
+    "Rejected",
+    "Revise and Resubmit",
+    "2.2.A.3 said not_shown (value given in hr, Section states min)"
+   ],
+   [
+    "SUB-008",
+    "No Exceptions Taken",
+    "Make Corrections Noted",
+    "2.2.A.1 said not_shown (value given in mm, Section states in); 2.2.A.2 said not_shown (value given in mm, Section states in)"
+   ],
+   [
+    "SUB-011",
+    "No Exceptions Taken",
+    "Make Corrections Noted",
+    "2.2.A.3 said not_shown (value given in °C, Section states °F); 2.2.A.4 said not_shown (value given in lb/gal, Section states g/L)"
+   ],
+   [
+    "SUB-014",
+    "No Exceptions Taken",
+    "Revise and Resubmit",
+    "2.2.A.2 said not_shown (value given in hr, Section states min); 2.2.A.3 said not_shown (value given in L/s per sq m, Section states cfm/)"
+   ],
+   [
+    "SUB-015",
+    "Make Corrections Noted",
+    "Revise and Resubmit",
+    "2.2.A.1 said not_shown (value given in hr, Section states min); 2.2.A.2 said not_shown (value given in hr, Section states min)"
+   ],
+   [
+    "SUB-017",
+    "No Exceptions Taken",
+    "Make Corrections Noted",
+    "2.2.A.2 said not_shown (value given in micrometers, Section states mil)"
+   ],
+   [
+    "SUB-027",
+    "Make Corrections Noted",
+    "Revise and Resubmit",
+    "2.2.A.1 said not_shown (value given in L/s, Section states cfm); 2.2.A.2 said not_shown (value given in Pa, Section states in. wg)"
+   ]
+  ]
+ },
+ "v2": {
+  "action_acc": 31,
+  "dev_tp": 25,
+  "dev_true": 26,
+  "dev_pred": 25,
+  "unneeded_resubmittals": [],
+  "wrong": [
+   [
+    "SUB-027",
+    "Make Corrections Noted",
+    "No Exceptions Taken",
+    "2.2.A.1 said complies (1,875 cfm vs min 1,500 cfm)"
+   ]
+  ]
+ },
+ "governing_section_correct": "32/32"
+}

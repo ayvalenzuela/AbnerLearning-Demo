@@ -1,0 +1,75 @@
+{
+  "SOC-02": [
+    {
+      "action": "SOC-02|block_domain|telemetry-metrics.example",
+      "status": "executed (simulated API call)",
+      "system": "DNS filter",
+      "approved_by": "n.obi"
+    },
+    {
+      "action": "SOC-02|isolate_host|MKT-WS-14",
+      "status": "executed (simulated API call)",
+      "system": "EDR",
+      "approved_by": "n.obi"
+    }
+  ],
+  "SOC-03": [
+    {
+      "action": "SOC-03|disable_account|t.walsh",
+      "status": "NOT executed",
+      "why": "rejected"
+    },
+    {
+      "action": "SOC-03|revoke_sessions|t.walsh",
+      "status": "executed (simulated API call)",
+      "system": "identity provider",
+      "approved_by": "n.obi"
+    },
+    {
+      "action": "SOC-03|remove_mail_rule|MR-88213",
+      "status": "executed (simulated API call)",
+      "system": "M365",
+      "approved_by": "n.obi"
+    }
+  ],
+  "SOC-05": [
+    {
+      "action": "SOC-05|block_ip|203.0.113.45",
+      "status": "executed (simulated API call)",
+      "system": "firewall",
+      "approved_by": "n.obi"
+    },
+    {
+      "action": "SOC-05|disable_account|j.morales",
+      "status": "executed (simulated API call)",
+      "system": "identity provider",
+      "approved_by": "n.obi"
+    },
+    {
+      "action": "SOC-05|revoke_sessions|j.morales",
+      "status": "executed (simulated API call)",
+      "system": "identity provider",
+      "approved_by": "n.obi"
+    },
+    {
+      "action": "SOC-05|disable_account|svc_update",
+      "status": "executed (simulated API call)",
+      "system": "EDR",
+      "approved_by": "n.obi"
+    }
+  ],
+  "SOC-07": [
+    {
+      "action": "SOC-07|isolate_host|HR-WS-02",
+      "status": "executed (simulated API call)",
+      "system": "EDR",
+      "approved_by": "n.obi"
+    },
+    {
+      "action": "SOC-07|block_domain|cdn-updates-sync.example",
+      "status": "executed (simulated API call)",
+      "system": "DNS filter",
+      "approved_by": "n.obi"
+    }
+  ]
+}

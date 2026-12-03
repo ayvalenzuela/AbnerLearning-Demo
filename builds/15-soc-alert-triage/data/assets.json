@@ -1,0 +1,92 @@
+{
+  "VPN-GW-01": {
+    "criticality": "critical",
+    "role": "remote-access VPN gateway",
+    "shared": true
+  },
+  "M365-TENANT": {
+    "criticality": "high",
+    "role": "email and identity tenant",
+    "shared": true
+  },
+  "DC-01": {
+    "criticality": "critical",
+    "role": "domain controller",
+    "shared": true
+  },
+  "FW-EDGE": {
+    "criticality": "high",
+    "role": "edge firewall",
+    "shared": true
+  },
+  "FS-02": {
+    "criticality": "high",
+    "role": "file server (clinical docs)",
+    "shared": false
+  },
+  "BKP-01": {
+    "criticality": "high",
+    "role": "backup server",
+    "shared": false
+  },
+  "APP-07": {
+    "criticality": "medium",
+    "role": "scheduling app server",
+    "shared": false
+  },
+  "SCAN-01": {
+    "criticality": "low",
+    "role": "vulnerability scanner",
+    "shared": false
+  },
+  "FIN-WS-03": {
+    "criticality": "medium",
+    "role": "finance workstation",
+    "shared": false
+  },
+  "HR-WS-02": {
+    "criticality": "medium",
+    "role": "HR workstation",
+    "shared": false
+  },
+  "ENG-LT-05": {
+    "criticality": "medium",
+    "role": "developer laptop",
+    "shared": false
+  },
+  "MKT-WS-14": {
+    "criticality": "low",
+    "role": "marketing reporting PC",
+    "shared": false
+  },
+  "SLS-LT-11": {
+    "criticality": "low",
+    "role": "sales laptop",
+    "shared": false
+  },
+  "SLS-LT-20": {
+    "criticality": "low",
+    "role": "sales laptop",
+    "shared": false
+  },
+  "MKT-LT-08": {
+    "criticality": "low",
+    "role": "marketing laptop",
+    "shared": false
+  },
+  "KIOSK-03": {
+    "criticality": "low",
+    "role": "lobby check-in kiosk",
+    "shared": false
+  },
+  "HR-LT-09": {
+    "criticality": "low",
+    "role": "HR laptop",
+    "shared": false
+  },
+  "OPS-LT-31": {
+    "criticality": "low",
+    "role": "operations laptop",
+    "shared": false
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "msg_id": "G13",
+    "queue": "f&b",
+    "action": "staff_handoff",
+    "text": "C'est l'anniversaire de ma femme demain, pourriez-vous préparer un gâteau dans la chambre ?"
+  },
+  {
+    "msg_id": "G18",
+    "queue": "front_office",
+    "action": "staff_handoff",
+    "text": "Sumimasen, taoru wo nimai onegaishimasu."
+  },
+  {
+    "msg_id": "G23",
+    "queue": "concierge",
+    "action": "staff_handoff",
+    "text": "Can you book us a table for four at a good seafood restaurant tonight at 8?"
+  },
+  {
+    "msg_id": "G39",
+    "queue": "duty_manager",
+    "action": "manager_approval",
+    "text": "Pas d'eau chaude depuis deux jours. C'est inacceptable."
+  },
+  {
+    "msg_id": "G41",
+    "queue": "front_office",
+    "action": "staff_handoff",
+    "text": "We were charged twice for dinner on our bill. Please fix this, not happy."
+  },
+  {
+    "msg_id": "G43",
+    "queue": "duty_manager",
+    "action": "manager_approval",
+    "text": "Our anniversary dinner booking at your restaurant was lost and we were turned away at the door. It ruined our evening."
+  },
+  {
+    "msg_id": "G44",
+    "queue": "duty_manager+security",
+    "action": "safety_page",
+    "text": "Huele a humo en el pasillo del tercer piso, ¿hay un incendio?"
+  },
+  {
+    "msg_id": "G45",
+    "queue": "duty_manager+security",
+    "action": "safety_page",
+    "text": "Bitte schnell! Mein Mann hat starke Brustschmerzen und bekommt kaum Luft."
+  }
+]

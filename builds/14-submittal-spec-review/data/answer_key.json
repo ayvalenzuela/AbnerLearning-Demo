@@ -1,0 +1,318 @@
+{
+ "reviewer": "S. Abernathy, senior specifications reviewer (fictional)",
+ "submittals": [
+  {
+   "submittal_id": "SUB-001",
+   "governing_section": "08 71 00",
+   "action": "No Exceptions Taken",
+   "deviations": [],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-002",
+   "governing_section": "08 71 00",
+   "action": "Make Corrections Noted",
+   "deviations": [
+    "2.2.A.3"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-003",
+   "governing_section": "08 71 00",
+   "action": "Revise and Resubmit",
+   "deviations": [
+    "2.2.A.1",
+    "2.5.A.1"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-004",
+   "governing_section": "08 71 00",
+   "action": "Rejected",
+   "deviations": [
+    "2.6.A.1"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-005",
+   "governing_section": "08 11 13",
+   "action": "Make Corrections Noted",
+   "deviations": [
+    "2.2.A.2"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-006",
+   "governing_section": "08 11 13",
+   "action": "Revise and Resubmit",
+   "deviations": [
+    "2.2.A.1",
+    "2.3.A.1"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-007",
+   "governing_section": "08 11 13",
+   "action": "Rejected",
+   "deviations": [
+    "2.2.A.3"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-008",
+   "governing_section": "08 11 13",
+   "action": "No Exceptions Taken",
+   "deviations": [],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-009",
+   "governing_section": "07 92 00",
+   "action": "Revise and Resubmit",
+   "deviations": [
+    "2.2.A.3",
+    "2.2.A.4"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-010",
+   "governing_section": "07 92 00",
+   "action": "Rejected",
+   "deviations": [
+    "2.2.A.5"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-011",
+   "governing_section": "07 92 00",
+   "action": "No Exceptions Taken",
+   "deviations": [],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-012",
+   "governing_section": "07 92 00",
+   "action": "Make Corrections Noted",
+   "deviations": [
+    "2.2.A.4"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-013",
+   "governing_section": "07 84 13",
+   "action": "Rejected",
+   "deviations": [
+    "2.2.A.1"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-014",
+   "governing_section": "07 84 13",
+   "action": "No Exceptions Taken",
+   "deviations": [],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-015",
+   "governing_section": "07 84 13",
+   "action": "Make Corrections Noted",
+   "deviations": [
+    "2.3.A.1"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-016",
+   "governing_section": "07 84 13",
+   "action": "Revise and Resubmit",
+   "deviations": [],
+   "not_shown": [
+    "2.2.A.4"
+   ],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-017",
+   "governing_section": "09 91 23",
+   "action": "No Exceptions Taken",
+   "deviations": [],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-018",
+   "governing_section": "09 91 23",
+   "action": "Make Corrections Noted",
+   "deviations": [
+    "2.3.A.2"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-019",
+   "governing_section": "09 91 23",
+   "action": "Revise and Resubmit",
+   "deviations": [],
+   "not_shown": [
+    "2.3.A.3"
+   ],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-020",
+   "governing_section": "09 91 23",
+   "action": "Rejected",
+   "deviations": [
+    "2.3.A.3"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-021",
+   "governing_section": "09 51 13",
+   "action": "Make Corrections Noted",
+   "deviations": [
+    "2.2.A.3"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-022",
+   "governing_section": "09 51 13",
+   "action": "Revise and Resubmit",
+   "deviations": [],
+   "not_shown": [
+    "2.2.A.5"
+   ],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-023",
+   "governing_section": "09 51 13",
+   "action": "Rejected",
+   "deviations": [
+    "2.2.A.5"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-024",
+   "governing_section": "09 51 13",
+   "action": "No Exceptions Taken",
+   "deviations": [],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-025",
+   "governing_section": "23 34 00",
+   "action": "Revise and Resubmit",
+   "deviations": [
+    "2.2.A.2",
+    "2.2.A.3"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-026",
+   "governing_section": "23 34 00",
+   "action": "Revise and Resubmit",
+   "deviations": [],
+   "not_shown": [
+    "2.2.A.2",
+    "2.2.A.3",
+    "2.2.A.5"
+   ],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-027",
+   "governing_section": "23 34 00",
+   "action": "Make Corrections Noted",
+   "deviations": [
+    "2.2.A.1"
+   ],
+   "not_shown": [],
+   "reviewer_note": "Airflow is rated at 0.25 in. wg; the Section requires it at 0.5 in. wg."
+  },
+  {
+   "submittal_id": "SUB-028",
+   "governing_section": "23 34 00",
+   "action": "Make Corrections Noted",
+   "deviations": [
+    "2.2.A.2"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-029",
+   "governing_section": "26 51 19",
+   "action": "Rejected",
+   "deviations": [
+    "2.3.A.1"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-030",
+   "governing_section": "26 51 19",
+   "action": "No Exceptions Taken",
+   "deviations": [],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-031",
+   "governing_section": "26 51 19",
+   "action": "Make Corrections Noted",
+   "deviations": [
+    "2.2.A.1"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  },
+  {
+   "submittal_id": "SUB-032",
+   "governing_section": "26 51 19",
+   "action": "Revise and Resubmit",
+   "deviations": [
+    "2.2.A.1",
+    "2.2.A.5"
+   ],
+   "not_shown": [],
+   "reviewer_note": ""
+  }
+ ]
+}

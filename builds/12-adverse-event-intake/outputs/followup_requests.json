@@ -1,0 +1,43 @@
+[
+  {
+    "report_id": "R04",
+    "missing": [
+      "identifiable_patient"
+    ],
+    "reporter": "@health_talk_daily",
+    "action": "send follow-up request"
+  },
+  {
+    "report_id": "R15",
+    "missing": [
+      "identifiable_patient",
+      "identifiable_reporter"
+    ],
+    "reporter": null,
+    "action": "no contactable reporter: log and close"
+  },
+  {
+    "report_id": "R16",
+    "missing": [
+      "suspect_product"
+    ],
+    "reporter": "Caller: Lucy M. (patient), phone on file",
+    "action": "send follow-up request"
+  },
+  {
+    "report_id": "R17",
+    "missing": [
+      "identifiable_patient"
+    ],
+    "reporter": "Osei M, et al. Fict Clin Rev 2026;8:101",
+    "action": "send follow-up request"
+  },
+  {
+    "report_id": "R34",
+    "missing": [
+      "identifiable_patient"
+    ],
+    "reporter": "@pharmawatch_bot",
+    "action": "send follow-up request"
+  }
+]

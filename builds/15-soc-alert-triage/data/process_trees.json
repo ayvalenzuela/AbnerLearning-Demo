@@ -1,0 +1,31 @@
+{
+  "ALR-1006": [
+    "explorer.exe",
+    "WINWORD.EXE (Offer_Letter_Q4.docm)",
+    "powershell.exe -EncodedCommand ..."
+  ],
+  "ALR-1007": [
+    "WINWORD.EXE",
+    "powershell.exe",
+    "rundll32.exe upd.dll"
+  ],
+  "ALR-1012": [
+    "svchost.exe",
+    "cmd.exe /c schtasks /create /tn AdobeUpdateCheck",
+    "powershell.exe -w hidden"
+  ],
+  "ALR-1017": [
+    "explorer.exe",
+    "mmc.exe (Task Scheduler)",
+    "cleanmgr.exe"
+  ],
+  "ALR-1020": [
+    "CcmExec.exe (SCCM client, signed)",
+    "powershell.exe -EncodedCommand ..."
+  ],
+  "ALR-1022": [
+    "Code.exe (VS Code)",
+    "pwsh.exe build.ps1",
+    "powershell.exe -EncodedCommand ..."
+  ]
+}

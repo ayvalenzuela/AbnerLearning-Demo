@@ -1,0 +1,15 @@
+{
+  "source": "assumption",
+  "note": "Planning estimates for a fictional 12-hotel group, not measured data. Replace with the client's own numbers in discovery.",
+  "hotels": 12,
+  "messages_per_hotel_per_month": 1500,
+  "staff_minutes_per_message": 4.5,
+  "loaded_staff_cost_per_hour_usd": 32,
+  "peak_first_response_minutes_today": 35,
+  "agent_first_response_seconds_est": 20,
+  "upsell_offer_rate_today": 0.1,
+  "upsell_acceptance_rate": 0.3,
+  "complaint_recovery_within_1h_today": 0.4,
+  "hosting_and_messaging_per_month_usd": 900,
+  "implementation_cost_usd": 60000
+}

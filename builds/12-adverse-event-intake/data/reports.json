@@ -1,0 +1,247 @@
+[
+  {
+    "report_id": "R01",
+    "source": "call_center",
+    "received": "2026-11-28",
+    "reporter": "Caller: Dana W. (patient), phone on file",
+    "text": "Caller is a 46-year-old woman taking Lumoxa 20 mg once daily since 2026-11-20. On 2026-11-24 her face blew up and her lips swelled. She went to the ER, was given medication and sent home. Now recovering."
+  },
+  {
+    "report_id": "R02",
+    "source": "email",
+    "received": "2026-11-26",
+    "reporter": "Dr. P. Lindgren, Westford Family Clinic",
+    "text": "I am reporting angioedema of the face and lips in my patient, a 46 year old female, who started Lumoxa 20 mg daily on 2026-11-20. Onset 2026-11-24. Treated in the emergency department and discharged."
+  },
+  {
+    "report_id": "R03",
+    "source": "social",
+    "received": "2026-11-29",
+    "reporter": "@runnerjen (contactable via platform)",
+    "text": "Started Zentravir on Monday and passed out at the gym two days later. Woke up on the floor. I'm a 29 yo female, fine now."
+  },
+  {
+    "report_id": "R04",
+    "source": "social",
+    "received": "2026-11-27",
+    "reporter": "@health_talk_daily",
+    "text": "Lots of people are saying Cardiplex makes them dizzy. Anyone else?"
+  },
+  {
+    "report_id": "R05",
+    "source": "call_center",
+    "received": "2026-11-25",
+    "reporter": "Caller: Mark T. (son), phone on file",
+    "text": "Caller's father, 78, takes Lumoxa 15 mg. Last week he had black tarry poop and was admitted to hospital for two nights for a transfusion."
+  },
+  {
+    "report_id": "R06",
+    "source": "email",
+    "received": "2026-11-20",
+    "reporter": "Pharmacist J. Okoro, Elm Pharmacy",
+    "text": "A customer reported a rash after starting Dermavell cream. She is in her 30s. Rash on both arms, resolved after stopping."
+  },
+  {
+    "report_id": "R07",
+    "source": "literature",
+    "received": "2026-11-14",
+    "reporter": "Brandt K, et al. J Fict Pharmacol 2026;12:44",
+    "text": "Case report: a 61-year-old man on Nefrozol 500 mg twice daily developed acute kidney injury on day 5 and was hospitalised; renal function recovered after withdrawal."
+  },
+  {
+    "report_id": "R08",
+    "source": "call_center",
+    "received": "2026-11-18",
+    "reporter": "Caller: Ana R. (patient), phone on file",
+    "text": "Patient, 55 F, on Cardiplex 10 mg. Reports headache and feeling lightheaded when standing since 2026-11-10. Not recovered."
+  },
+  {
+    "report_id": "R09",
+    "source": "email",
+    "received": "2026-11-30",
+    "reporter": "Nurse line, Westford Clinic",
+    "text": "Patient on Zentravir 200 mg reports nausea and threw up twice. 34-year-old male. Recovering."
+  },
+  {
+    "report_id": "R10",
+    "source": "portal",
+    "received": "2026-11-22",
+    "reporter": "Portal user #4471 (patient)",
+    "text": "I'm 67. Since starting Cardiplex my ankles swelled and I've been wiped out all week."
+  },
+  {
+    "report_id": "R11",
+    "source": "call_center",
+    "received": "2026-11-16",
+    "reporter": "Caller: Grace L. (daughter), phone on file",
+    "text": "Caller's mother, 81, on Nefrozol. On 2026-11-13 she became confused and didn't know where she was; the hospital kept her overnight. Recovered."
+  },
+  {
+    "report_id": "R12",
+    "source": "email",
+    "received": "2026-11-19",
+    "reporter": "Dr. S. Mehta, Harbor Hospital",
+    "text": "65-year-old male on Lumoxa admitted with pulmonary embolism on 2026-11-15 despite therapy. Patient died on 2026-11-17."
+  },
+  {
+    "report_id": "R13",
+    "source": "social",
+    "received": "2026-11-28",
+    "reporter": "@momof3_k (contactable via platform)",
+    "text": "My 8 year old had hives and welts all over after the Nefrozol suspension. Cleared up with antihistamine."
+  },
+  {
+    "report_id": "R14",
+    "source": "call_center",
+    "received": "2026-11-21",
+    "reporter": "Caller: Peter V. (patient), phone on file",
+    "text": "Caller, 52 M, says Zentravir gives him a splitting headache and his heart was pounding at night."
+  },
+  {
+    "report_id": "R15",
+    "source": "email",
+    "received": "2026-11-24",
+    "reporter": null,
+    "text": "Someone in my building got really sick from Cardiplex."
+  },
+  {
+    "report_id": "R16",
+    "source": "call_center",
+    "received": "2026-11-23",
+    "reporter": "Caller: Lucy M. (patient), phone on file",
+    "text": "Caller, 38 F, broke out in a rash on her face after her new blood pressure tablets; she can't remember the name."
+  },
+  {
+    "report_id": "R17",
+    "source": "literature",
+    "received": "2026-11-12",
+    "reporter": "Osei M, et al. Fict Clin Rev 2026;8:101",
+    "text": "A review of Dermavell summarises published photosensitivity data across trials; no individual patients are described."
+  },
+  {
+    "report_id": "R18",
+    "source": "portal",
+    "received": "2026-11-27",
+    "reporter": "Portal user #5120 (patient)",
+    "text": "Female, 44. Taking Lumoxa 15 mg. Bad nosebleeds three times this week. My doctor checked my blood and platelets were normal."
+  },
+  {
+    "report_id": "R19",
+    "source": "call_center",
+    "received": "2026-11-18",
+    "reporter": "Caller: Ravi S. (husband), phone on file",
+    "text": "Caller's wife, 31, is 20 weeks pregnant and took Nefrozol in the first trimester. The scan shows something wrong with the baby's heart."
+  },
+  {
+    "report_id": "R20",
+    "source": "email",
+    "received": "2026-11-29",
+    "reporter": "Dr. A. Fischer, Easton Neurology",
+    "text": "Patient (F, 27) on Zentravir 200 mg had a generalised seizure on 2026-11-25, first ever. Seen in the emergency department, not admitted."
+  },
+  {
+    "report_id": "R21",
+    "source": "call_center",
+    "received": "2026-11-30",
+    "reporter": "Caller: Tom B. (patient), phone on file",
+    "text": "Caller, 60 M, on Cardiplex 20 mg. Says the room was spinning and he blacked out briefly in the kitchen yesterday. No injury."
+  },
+  {
+    "report_id": "R22",
+    "source": "social",
+    "received": "2026-11-25",
+    "reporter": "@grumpygardener (contactable via platform)",
+    "text": "Dermavell made my hands so itchy I couldn't sleep. 70 yo male here."
+  },
+  {
+    "report_id": "R23",
+    "source": "call_center",
+    "received": "2026-11-17",
+    "reporter": "Caller: Helen K. (patient), phone on file",
+    "text": "Caller, 49 F, on Lumoxa. Her skin turned yellow and her eyes too; her GP found raised liver enzymes and admitted her for tests."
+  },
+  {
+    "report_id": "R24",
+    "source": "email",
+    "received": "2026-11-28",
+    "reporter": "Dr. N. Patel, Cedar Medical",
+    "text": "72M on Nefrozol 500 mg developed severe diarrhoea and fever on day 3; managed at home. His wife says he has been off his food since."
+  },
+  {
+    "report_id": "R25",
+    "source": "portal",
+    "received": "2026-11-26",
+    "reporter": "Portal user #3302 (patient)",
+    "text": "I'm a 58 year old woman. On Cardiplex I get pins and needles in my feet and a metallic taste."
+  },
+  {
+    "report_id": "R26",
+    "source": "call_center",
+    "received": "2026-11-29",
+    "reporter": "Caller: Joan P. (patient), phone on file",
+    "text": "Caller, 66 F, on Zentravir. Within minutes of the dose her throat closed up and she couldn't breathe; paramedics gave adrenaline and she was admitted overnight."
+  },
+  {
+    "report_id": "R27",
+    "source": "social",
+    "received": "2026-11-30",
+    "reporter": "@dadbod_dave (contactable via platform)",
+    "text": "Zentravir gave me the runs for 3 days lol. 41M."
+  },
+  {
+    "report_id": "R28",
+    "source": "email",
+    "received": "2026-11-21",
+    "reporter": "Pharmacist L. Ng, Harbor Pharmacy",
+    "text": "Customer (M, 50s) on Cardiplex reports a dry cough for two weeks."
+  },
+  {
+    "report_id": "R29",
+    "source": "call_center",
+    "received": "2026-11-24",
+    "reporter": "Caller: Ben A. (patient), phone on file",
+    "text": "Caller, 35 M, applied Dermavell and got blistering skin that peeled off over his chest. He was admitted to the burns unit."
+  },
+  {
+    "report_id": "R30",
+    "source": "literature",
+    "received": "2026-11-20",
+    "reporter": "Lindqvist P, et al. Fict J Hepatol 2026;5:9",
+    "text": "We describe a 44-year-old woman who developed drug-induced liver injury after 6 weeks of Lumoxa; she required hospitalisation and recovered."
+  },
+  {
+    "report_id": "R31",
+    "source": "call_center",
+    "received": "2026-11-27",
+    "reporter": "Caller: Maria G. (mother), phone on file",
+    "text": "Caller's son, 16, on Nefrozol. He went all stiff and jerky for a minute and then was very sleepy. Seen in the ER and sent home."
+  },
+  {
+    "report_id": "R32",
+    "source": "portal",
+    "received": "2026-11-23",
+    "reporter": "Portal user #6011 (patient)",
+    "text": "Man, 45. Cardiplex leaves me with muscle cramps at night and my joints ache."
+  },
+  {
+    "report_id": "R33",
+    "source": "email",
+    "received": "2026-11-25",
+    "reporter": "Mr. K. Duarte (patient), email on file",
+    "text": "I am 53 and take Lumoxa. I have been peeing blood since Saturday."
+  },
+  {
+    "report_id": "R34",
+    "source": "social",
+    "received": "2026-11-26",
+    "reporter": "@pharmawatch_bot",
+    "text": "New study says Nefrozol linked to tendon problems."
+  },
+  {
+    "report_id": "R35",
+    "source": "call_center",
+    "received": "2026-11-22",
+    "reporter": "Caller: Sophie D. (patient), phone on file",
+    "text": "Caller, 42 F, on Zentravir 200 mg since 2026-11-15. Mild nausea and feeling tired. Otherwise well."
+  }
+]

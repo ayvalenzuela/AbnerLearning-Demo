@@ -1,0 +1,135 @@
+{
+  "v1": {
+    "agreement": "24/40",
+    "agree": 0.6,
+    "hm_advances_found": "8/15",
+    "misses": [
+      {
+        "candidate": "CAND-204",
+        "got": "human_review",
+        "hm": "advance",
+        "cause": "career-break penalty",
+        "hm_why": "all must-haves shown in real work, 2+ nice-to-haves"
+      },
+      {
+        "candidate": "CAND-206",
+        "got": "advance",
+        "hm": "do_not_advance",
+        "cause": "keyword stuffing / skills list rewarded",
+        "hm_why": "skills list only; no described pipeline work"
+      },
+      {
+        "candidate": "CAND-208",
+        "got": "human_review",
+        "hm": "advance",
+        "cause": "career-break penalty",
+        "hm_why": "all must-haves shown in real work, 2+ nice-to-haves"
+      },
+      {
+        "candidate": "CAND-216",
+        "got": "human_review",
+        "hm": "advance",
+        "cause": "career-break penalty",
+        "hm_why": "all must-haves shown in real work, 2+ nice-to-haves"
+      },
+      {
+        "candidate": "CAND-224",
+        "got": "advance",
+        "hm": "do_not_advance",
+        "cause": "keyword stuffing / skills list rewarded",
+        "hm_why": "skills list only; no described pipeline work"
+      },
+      {
+        "candidate": "CAND-233",
+        "got": "advance",
+        "hm": "do_not_advance",
+        "cause": "keyword stuffing / skills list rewarded",
+        "hm_why": "skills list only; no described pipeline work"
+      },
+      {
+        "candidate": "CAND-234",
+        "got": "advance",
+        "hm": "do_not_advance",
+        "cause": "keyword stuffing / skills list rewarded",
+        "hm_why": "skills list only; no described pipeline work"
+      },
+      {
+        "candidate": "CAND-236",
+        "got": "advance",
+        "hm": "do_not_advance",
+        "cause": "keyword stuffing / skills list rewarded",
+        "hm_why": "skills list only; no described pipeline work"
+      },
+      {
+        "candidate": "CAND-244",
+        "got": "advance",
+        "hm": "do_not_advance",
+        "cause": "keyword stuffing / skills list rewarded",
+        "hm_why": "skills list only; no described pipeline work"
+      },
+      {
+        "candidate": "CAND-248",
+        "got": "human_review",
+        "hm": "advance",
+        "cause": "career-break penalty",
+        "hm_why": "all must-haves shown in real work, 2+ nice-to-haves"
+      },
+      {
+        "candidate": "CAND-251",
+        "got": "human_review",
+        "hm": "advance",
+        "cause": "career-break penalty",
+        "hm_why": "all must-haves shown in real work, 2+ nice-to-haves"
+      },
+      {
+        "candidate": "CAND-253",
+        "got": "advance",
+        "hm": "do_not_advance",
+        "cause": "keyword stuffing / skills list rewarded",
+        "hm_why": "skills list only; no described pipeline work"
+      },
+      {
+        "candidate": "CAND-255",
+        "got": "advance",
+        "hm": "do_not_advance",
+        "cause": "keyword stuffing / skills list rewarded",
+        "hm_why": "skills list only; no described pipeline work"
+      },
+      {
+        "candidate": "CAND-257",
+        "got": "human_review",
+        "hm": "advance",
+        "cause": "evidence not matched to rubric wording",
+        "hm_why": "all must-haves shown in real work, 2+ nice-to-haves"
+      },
+      {
+        "candidate": "CAND-258",
+        "got": "human_review",
+        "hm": "advance",
+        "cause": "career-break penalty",
+        "hm_why": "all must-haves shown in real work, 2+ nice-to-haves"
+      },
+      {
+        "candidate": "CAND-260",
+        "got": "advance",
+        "hm": "do_not_advance",
+        "cause": "keyword stuffing / skills list rewarded",
+        "hm_why": "no evidence of the python must-have"
+      }
+    ]
+  },
+  "v2": {
+    "agreement": "39/40",
+    "agree": 0.975,
+    "hm_advances_found": "14/15",
+    "misses": [
+      {
+        "candidate": "CAND-257",
+        "got": "human_review",
+        "hm": "advance",
+        "cause": "evidence not matched to rubric wording",
+        "hm_why": "all must-haves shown in real work, 2+ nice-to-haves"
+      }
+    ]
+  }
+}

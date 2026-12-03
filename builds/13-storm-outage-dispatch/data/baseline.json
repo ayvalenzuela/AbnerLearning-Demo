@@ -1,0 +1,19 @@
+{
+ "source": "assumption",
+ "note": "Every number here is an estimate for a mid-size utility, not measured data. Labelled as estimates wherever shown.",
+ "utility_customers": 240000,
+ "major_storms_per_year": 10,
+ "customers_out_per_storm": 36000,
+ "repeat_calls_per_affected_customer_today": 0.55,
+ "repeat_calls_per_affected_customer_with_etr_sms": 0.3,
+ "cost_per_handled_call_usd": 6.0,
+ "crew_hour_cost_usd": 450,
+ "value_per_customer_minute_usd": 0.01,
+ "value_note": "blend of reliability-incentive exposure and customer goodwill per customer-minute; an assumption to agree with the regulatory team",
+ "hosting_usd_per_month": 1800,
+ "build_and_integration_usd": 450000,
+ "build_note": "pilot build plus OMS, AMI head-end and SMS gateway integration",
+ "storm_night_events_per_storm": 9000,
+ "storm_night_reports_per_storm": 3500,
+ "outage_areas_per_storm": 700
+}

@@ -1,0 +1,240 @@
+{
+  "reviewer": "Maya Okafor, Senior Plan Reviewer (fictional)",
+  "note": "Written by the plan reviewer from her own completeness check, before seeing any model output.",
+  "applications": {
+    "BP-26-RA01": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-RA02": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-RA03": {
+      "complete": false,
+      "deficiencies": [
+        "SP-SETBACKS"
+      ],
+      "reviewer_note": "site plan does not dimension every property line"
+    },
+    "BP-26-RA04": {
+      "complete": false,
+      "deficiencies": [
+        "RF-FEE"
+      ],
+      "reviewer_note": "fee short"
+    },
+    "BP-26-RA05": {
+      "complete": false,
+      "deficiencies": [
+        "RF-LICENSE",
+        "SC-STAMP"
+      ],
+      "reviewer_note": "contractor license problem; no engineer's stamp on this submittal"
+    },
+    "BP-26-RA06": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-RA07": {
+      "complete": false,
+      "deficiencies": [
+        "RF-SETBACK",
+        "SP-SETBACKS"
+      ],
+      "reviewer_note": "side setback under zone minimum; site plan does not dimension every property line"
+    },
+    "BP-26-RA08": {
+      "complete": false,
+      "deficiencies": [
+        "SC-STAMP"
+      ],
+      "reviewer_note": "no engineer's stamp on this submittal"
+    },
+    "BP-26-RA09": {
+      "complete": false,
+      "deficiencies": [
+        "SP-SETBACKS"
+      ],
+      "reviewer_note": "site plan does not dimension every property line"
+    },
+    "BP-26-RA10": {
+      "complete": false,
+      "deficiencies": [
+        "SP-SETBACKS",
+        "SC-STAMP"
+      ],
+      "reviewer_note": "site plan does not dimension every property line; no engineer's stamp on this submittal"
+    },
+    "BP-26-DK01": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-DK02": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-DK03": {
+      "complete": false,
+      "deficiencies": [
+        "DK-FOOTING"
+      ],
+      "reviewer_note": "footing depth or ledger detail missing"
+    },
+    "BP-26-DK04": {
+      "complete": false,
+      "deficiencies": [
+        "SP-SETBACKS"
+      ],
+      "reviewer_note": "site plan does not dimension every property line"
+    },
+    "BP-26-DK05": {
+      "complete": false,
+      "deficiencies": [
+        "RF-LICENSE"
+      ],
+      "reviewer_note": "contractor license problem"
+    },
+    "BP-26-DK06": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-DK07": {
+      "complete": false,
+      "deficiencies": [
+        "RF-FEE",
+        "RF-SETBACK"
+      ],
+      "reviewer_note": "fee short; side setback under zone minimum"
+    },
+    "BP-26-DK08": {
+      "complete": false,
+      "deficiencies": [
+        "SP-SETBACKS",
+        "DK-FOOTING"
+      ],
+      "reviewer_note": "site plan does not dimension every property line; footing depth or ledger detail missing"
+    },
+    "BP-26-TI01": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-TI02": {
+      "complete": false,
+      "deficiencies": [
+        "TI-OWNER"
+      ],
+      "reviewer_note": "no owner authorization letter"
+    },
+    "BP-26-TI03": {
+      "complete": false,
+      "deficiencies": [
+        "TI-ACCESS"
+      ],
+      "reviewer_note": "accessible route or restroom not described"
+    },
+    "BP-26-TI04": {
+      "complete": false,
+      "deficiencies": [
+        "RF-LICENSE"
+      ],
+      "reviewer_note": "contractor license problem"
+    },
+    "BP-26-TI05": {
+      "complete": false,
+      "deficiencies": [
+        "TI-EGRESS"
+      ],
+      "reviewer_note": "exits not shown"
+    },
+    "BP-26-TI06": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-TI07": {
+      "complete": false,
+      "deficiencies": [
+        "SC-STAMP"
+      ],
+      "reviewer_note": "no engineer's stamp on this submittal"
+    },
+    "BP-26-TI08": {
+      "complete": false,
+      "deficiencies": [
+        "RF-FIELDS",
+        "TI-ACCESS"
+      ],
+      "reviewer_note": "blank form fields; accessible route or restroom not described"
+    },
+    "BP-26-TI09": {
+      "complete": false,
+      "deficiencies": [
+        "RF-FEE",
+        "TI-OWNER",
+        "TI-EGRESS"
+      ],
+      "reviewer_note": "fee short; no owner authorization letter; exits not shown"
+    },
+    "BP-26-SO01": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-SO02": {
+      "complete": false,
+      "deficiencies": [
+        "SO-FIRE"
+      ],
+      "reviewer_note": "36 inch fire pathways not shown"
+    },
+    "BP-26-SO03": {
+      "complete": false,
+      "deficiencies": [
+        "SO-ROOF"
+      ],
+      "reviewer_note": "no stamped roof load letter"
+    },
+    "BP-26-SO04": {
+      "complete": false,
+      "deficiencies": [
+        "SO-SLD"
+      ],
+      "reviewer_note": "AC disconnect missing"
+    },
+    "BP-26-SO05": {
+      "complete": false,
+      "deficiencies": [
+        "RF-LICENSE"
+      ],
+      "reviewer_note": "contractor license problem"
+    },
+    "BP-26-SO06": {
+      "complete": true,
+      "deficiencies": [],
+      "reviewer_note": "complete, ready for plan review"
+    },
+    "BP-26-SO07": {
+      "complete": false,
+      "deficiencies": [
+        "SO-FIRE",
+        "SO-ROOF"
+      ],
+      "reviewer_note": "36 inch fire pathways not shown; no stamped roof load letter"
+    },
+    "BP-26-SO08": {
+      "complete": false,
+      "deficiencies": [
+        "RF-FIELDS"
+      ],
+      "reviewer_note": "blank form fields"
+    }
+  }
+}

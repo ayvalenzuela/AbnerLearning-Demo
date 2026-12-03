@@ -1,0 +1,63 @@
+[
+  {
+    "id": "AM-01",
+    "date": "2026-10-30",
+    "headline": "Wholesaler owner charged in invoice fraud scheme",
+    "entities": [
+      "Dexter Quillon",
+      "Quillon Supply Co"
+    ],
+    "location": "Easton",
+    "text": "Prosecutors charged Dexter Quillon, owner of Quillon Supply Co, with wire fraud over fake invoices to school districts."
+  },
+  {
+    "id": "AM-02",
+    "date": "2026-08-14",
+    "headline": "Port Celeste man convicted of mortgage fraud",
+    "entities": [
+      "Gideon Parks"
+    ],
+    "location": "Port Celeste",
+    "text": "Gideon Parks, 61, of Port Celeste, was convicted of mortgage fraud and money laundering."
+  },
+  {
+    "id": "AM-03",
+    "date": "2026-09-03",
+    "headline": "Local chess club crowns champion",
+    "entities": [
+      "Rowan Pelletier"
+    ],
+    "location": "Easton",
+    "text": "Rowan Pelletier won the Easton open chess tournament on Saturday."
+  },
+  {
+    "id": "AM-04",
+    "date": "2026-07-19",
+    "headline": "Kestrel Holdings named in offshore leak",
+    "entities": [
+      "Kestrel Holdings Ltd"
+    ],
+    "location": "Port Celeste",
+    "text": "Kestrel Holdings Ltd, a shell company registered in Port Celeste, was named in a leak of offshore records tied to laundering networks."
+  },
+  {
+    "id": "AM-05",
+    "date": "2026-05-02",
+    "headline": "Councillor opens new library wing",
+    "entities": [
+      "Marcus Ilunga"
+    ],
+    "location": "Easton",
+    "text": "Councillor Marcus Ilunga opened the new library wing on Civic Row."
+  },
+  {
+    "id": "AM-06",
+    "date": "2026-06-11",
+    "headline": "Bakery named best in county",
+    "entities": [
+      "Maple Street Bakery"
+    ],
+    "location": "Easton",
+    "text": "Maple Street Bakery won the county's best bakery award."
+  }
+]

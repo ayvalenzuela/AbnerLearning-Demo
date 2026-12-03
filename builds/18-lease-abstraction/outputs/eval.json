@@ -1,0 +1,73 @@
+{
+  "v1": {
+    "fields_ok": 281,
+    "fields": 300,
+    "dates_ok": 31,
+    "dates": 45,
+    "wrong_or_extra_dates": 7
+  },
+  "v2": {
+    "fields_ok": 297,
+    "fields": 300,
+    "dates_ok": 43,
+    "dates": 45,
+    "wrong_or_extra_dates": 2
+  },
+  "after_review": {
+    "fields_ok": 300,
+    "fields": 300,
+    "dates_ok": 45,
+    "dates": 45,
+    "wrong_or_extra_dates": 0
+  },
+  "v1_causes": {
+    "amendment ignored": 13,
+    "notice window misread": 6
+  },
+  "v2_misses": [
+    {
+      "lease": "L07",
+      "field": "exclusive_use",
+      "pred": "South Asian bakery items",
+      "true": "Indian cuisine and South Asian bakery items",
+      "ok": false
+    },
+    {
+      "lease": "L10",
+      "field": "base_rent_monthly",
+      "pred": "30000.0",
+      "true": 40625.0,
+      "ok": false
+    },
+    {
+      "lease": "L10",
+      "field": "rent_schedule_start",
+      "pred": "2026-01-01",
+      "true": "2022-01-01",
+      "ok": false
+    }
+  ],
+  "corrected": [
+    {
+      "lease": "L07",
+      "field": "exclusive_use",
+      "was": "South Asian bakery items",
+      "now": "Indian cuisine and South Asian bakery items",
+      "cite": "L07_amendment_1 \u00a72"
+    },
+    {
+      "lease": "L10",
+      "field": "base_rent_monthly",
+      "was": "30000.0",
+      "now": "40625.0",
+      "cite": "L10_amendment_1 \u00a71"
+    },
+    {
+      "lease": "L10",
+      "field": "rent_schedule_start",
+      "was": "2026-01-01",
+      "now": "2022-01-01",
+      "cite": "L10_amendment_1 \u00a71"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "case_id": "CASE-R07",
+    "product": "Nefrozol",
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "day0": "2026-11-14",
+    "due": "2026-11-29",
+    "days_left": -1,
+    "at_risk": true,
+    "clock": "OVERDUE"
+  },
+  {
+    "case_id": "CASE-R11",
+    "product": "Nefrozol",
+    "criteria": [
+      "hospitalization"
+    ],
+    "day0": "2026-11-16",
+    "due": "2026-12-01",
+    "days_left": 1,
+    "at_risk": true,
+    "clock": "1 days left"
+  },
+  {
+    "case_id": "CASE-R23",
+    "product": "Lumoxa",
+    "criteria": [
+      "hospitalization"
+    ],
+    "day0": "2026-11-17",
+    "due": "2026-12-02",
+    "days_left": 2,
+    "at_risk": true,
+    "clock": "2 days left"
+  },
+  {
+    "case_id": "CASE-R19",
+    "product": "Nefrozol",
+    "criteria": [
+      "congenital_anomaly",
+      "other_medically_important"
+    ],
+    "day0": "2026-11-18",
+    "due": "2026-12-03",
+    "days_left": 3,
+    "at_risk": true,
+    "clock": "3 days left"
+  },
+  {
+    "case_id": "CASE-R12",
+    "product": "Lumoxa",
+    "criteria": [
+      "death",
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "day0": "2026-11-19",
+    "due": "2026-12-04",
+    "days_left": 4,
+    "at_risk": true,
+    "clock": "4 days left"
+  },
+  {
+    "case_id": "CASE-R30",
+    "product": "Lumoxa",
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "day0": "2026-11-20",
+    "due": "2026-12-05",
+    "days_left": 5,
+    "at_risk": true,
+    "clock": "5 days left"
+  },
+  {
+    "case_id": "CASE-R29",
+    "product": "Dermavell",
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "day0": "2026-11-24",
+    "due": "2026-12-09",
+    "days_left": 9,
+    "at_risk": false,
+    "clock": "9 days left"
+  },
+  {
+    "case_id": "CASE-R05",
+    "product": "Lumoxa",
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "day0": "2026-11-25",
+    "due": "2026-12-10",
+    "days_left": 10,
+    "at_risk": false,
+    "clock": "10 days left"
+  },
+  {
+    "case_id": "CASE-R02",
+    "product": "Lumoxa",
+    "criteria": [
+      "other_medically_important"
+    ],
+    "day0": "2026-11-26",
+    "due": "2026-12-11",
+    "days_left": 11,
+    "at_risk": false,
+    "clock": "11 days left"
+  },
+  {
+    "case_id": "CASE-R31",
+    "product": "Nefrozol",
+    "criteria": [
+      "other_medically_important"
+    ],
+    "day0": "2026-11-27",
+    "due": "2026-12-12",
+    "days_left": 12,
+    "at_risk": false,
+    "clock": "12 days left"
+  },
+  {
+    "case_id": "CASE-R20",
+    "product": "Zentravir",
+    "criteria": [
+      "other_medically_important"
+    ],
+    "day0": "2026-11-29",
+    "due": "2026-12-14",
+    "days_left": 14,
+    "at_risk": false,
+    "clock": "14 days left"
+  },
+  {
+    "case_id": "CASE-R26",
+    "product": "Zentravir",
+    "criteria": [
+      "hospitalization",
+      "other_medically_important"
+    ],
+    "day0": "2026-11-29",
+    "due": "2026-12-14",
+    "days_left": 14,
+    "at_risk": false,
+    "clock": "14 days left"
+  }
+]

@@ -1,0 +1,1334 @@
+[
+  {
+    "application_id": "BP-26-RA01",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-07",
+    "applicant_name": "Ben Quist",
+    "applicant_phone": "555-0160",
+    "site_address": "594 Cormorant Pl, Calder Bay",
+    "parcel_number": "455-77-396",
+    "zone": "R-3",
+    "valuation_usd": 75200,
+    "project_description": "Single-story 320 sq ft rear addition (family room)",
+    "added_sq_ft": 320,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 21,
+      "rear": 14,
+      "left_side": 7,
+      "right_side": 5
+    },
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 972.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 320 sq ft addition. Setbacks from the new work: front property line 21 ft, rear property line 14 ft, left side property line 7 ft, right side property line 5 ft."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations, 12 pages, prepared by Owen Achterberg, PE, state license PE-47302. Wet stamp and signature on the cover sheet, dated 2026-09-13. Beam, header and footing sizing for the new work."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-RA02",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-03",
+    "applicant_name": "Alma Sorensen",
+    "applicant_phone": "555-0135",
+    "site_address": "2629 Kelp Street, Calder Bay",
+    "parcel_number": "216-79-566",
+    "zone": "R-2",
+    "valuation_usd": 37800,
+    "project_description": "Single-story 180 sq ft rear addition (family room)",
+    "added_sq_ft": 180,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 23,
+      "rear": 18,
+      "left_side": 6,
+      "right_side": 9
+    },
+    "owner_builder": false,
+    "contractor_license": "B-733870",
+    "contractor_name": "Larchmont Decks & Fences",
+    "fee_paid_usd": 611.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 180 sq ft addition. Setback dimensions: front 23 ft, rear 18 ft, side yards 6 ft each."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations, 20 pages, prepared by Lucia Ferreira, PE, state license PE-66041. Wet stamp and signature on the cover sheet, dated 2026-09-22. Beam, header and footing sizing for the new work."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-733870, Larchmont Decks & Fences, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-RA03",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-26",
+    "applicant_name": "Jonah Sorensen",
+    "applicant_phone": "555-0191",
+    "site_address": "2157 Harbor View Dr, Calder Bay",
+    "parcel_number": "516-39-893",
+    "zone": "R-3",
+    "valuation_usd": 50400,
+    "project_description": "Single-story 240 sq ft rear addition (family room)",
+    "added_sq_ft": 240,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 20,
+      "rear": 13,
+      "left_side": 6,
+      "right_side": 8
+    },
+    "owner_builder": false,
+    "contractor_license": "B-781204",
+    "contractor_name": "Ridgeway Builders Inc.",
+    "fee_paid_usd": 734.5,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 240 sq ft addition. Setbacks shown to the front (20 ft), rear (13 ft) and left side (6 ft) property lines."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations, 18 pages, prepared by Hana Sato, PE, state license PE-61120. Wet stamp and signature on the cover sheet, dated 2026-09-25. Beam, header and footing sizing for the new work."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-781204, Ridgeway Builders Inc., class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-RA04",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-20",
+    "applicant_name": "Olive Abara",
+    "applicant_phone": "555-0125",
+    "site_address": "1961 Breakwater Blvd, Calder Bay",
+    "parcel_number": "632-71-944",
+    "zone": "R-3",
+    "valuation_usd": 109200,
+    "project_description": "Single-story 520 sq ft rear addition (family room)",
+    "added_sq_ft": 520,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 20,
+      "rear": 19,
+      "left_side": 7,
+      "right_side": 8
+    },
+    "owner_builder": false,
+    "contractor_license": "B-781204",
+    "contractor_name": "Ridgeway Builders Inc.",
+    "fee_paid_usd": 1035.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 520 sq ft addition. Setbacks from the new work: front property line 20 ft, rear property line 19 ft, left side property line 7 ft, right side property line 8 ft."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations, 11 pages, prepared by Priya Natarajan, PE, state license PE-58213. Wet stamp and signature on the cover sheet, dated 2026-09-12. Beam, header and footing sizing for the new work."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-781204, Ridgeway Builders Inc., class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-RA05",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-05",
+    "applicant_name": "Olive Duquette",
+    "applicant_phone": "555-0170",
+    "site_address": "2868 Driftwood Ct, Calder Bay",
+    "parcel_number": "390-67-513",
+    "zone": "R-2",
+    "valuation_usd": 75200,
+    "project_description": "Single-story 320 sq ft rear addition (family room)",
+    "added_sq_ft": 320,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 21,
+      "rear": 19,
+      "left_side": 9,
+      "right_side": 9
+    },
+    "owner_builder": false,
+    "contractor_license": "B-590331",
+    "contractor_name": "Pinecrest Remodeling",
+    "fee_paid_usd": 972.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 320 sq ft addition. Setbacks from the new work: front property line 21 ft, rear property line 19 ft, left side property line 9 ft, right side property line 9 ft."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations prepared by Hillcrest Drafting Services. Beam and header sizing for the new opening. No engineer stamp."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-590331, Pinecrest Remodeling, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-RA06",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-03",
+    "applicant_name": "Jonah Nakashima",
+    "applicant_phone": "555-0169",
+    "site_address": "514 Breakwater Blvd, Calder Bay",
+    "parcel_number": "617-67-772",
+    "zone": "R-1",
+    "valuation_usd": 37800,
+    "project_description": "Single-story 180 sq ft rear addition (family room)",
+    "added_sq_ft": 180,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 22,
+      "rear": 24,
+      "left_side": 9,
+      "right_side": 8
+    },
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 611.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 180 sq ft addition. Distances to property lines: north line (street) 22 ft, south line 24 ft, east line 9 ft, west line 8 ft."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations, 10 pages, prepared by Hana Sato, PE, state license PE-61120. Wet stamp and signature on the cover sheet, dated 2026-09-23. Beam, header and footing sizing for the new work."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-RA07",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-22",
+    "applicant_name": "Dev Gallo",
+    "applicant_phone": "555-0118",
+    "site_address": "2640 Breakwater Blvd, Calder Bay",
+    "parcel_number": "539-93-749",
+    "zone": "R-2",
+    "valuation_usd": 46800,
+    "project_description": "Single-story 180 sq ft rear addition (family room)",
+    "added_sq_ft": 180,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 19,
+      "rear": 17,
+      "left_side": 9,
+      "right_side": 3
+    },
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 696.5,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 180 sq ft addition. Setbacks shown to the front (19 ft), rear (17 ft) and left side (9 ft) property lines."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations, 12 pages, prepared by Owen Achterberg, PE, state license PE-47302. Wet stamp and signature on the cover sheet, dated 2026-09-16. Beam, header and footing sizing for the new work."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-RA08",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-21",
+    "applicant_name": "Keiko Brandvold",
+    "applicant_phone": "555-0136",
+    "site_address": "200 Driftwood Ct, Calder Bay",
+    "parcel_number": "165-35-400",
+    "zone": "R-3",
+    "valuation_usd": 122200,
+    "project_description": "Single-story 520 sq ft rear addition (family room)",
+    "added_sq_ft": 520,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 20,
+      "rear": 19,
+      "left_side": 6,
+      "right_side": 7
+    },
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 1418.5,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 520 sq ft addition. Setbacks from the new work: front property line 20 ft, rear property line 19 ft, left side property line 6 ft, right side property line 7 ft."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Beam sizing calculations for the new opening. Engineer of record: T. Brennan, PE (license PE-40977); stamped set on file with the city from permit B-2024-0311."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-RA09",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-02",
+    "applicant_name": "Quinn Sorensen",
+    "applicant_phone": "555-0138",
+    "site_address": "1858 Breakwater Blvd, Calder Bay",
+    "parcel_number": "258-15-569",
+    "zone": "R-3",
+    "valuation_usd": 104000,
+    "project_description": "Single-story 400 sq ft rear addition (family room)",
+    "added_sq_ft": 400,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 13,
+      "rear": 20,
+      "left_side": 5,
+      "right_side": 7
+    },
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 1238.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 400 sq ft addition. Setbacks shown to the front (13 ft), rear (20 ft) and left side (5 ft) property lines."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations, 18 pages, prepared by Lucia Ferreira, PE, state license PE-66041. Wet stamp and signature on the cover sheet, dated 2026-09-20. Beam, header and footing sizing for the new work."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-RA10",
+    "permit_type": "residential_addition",
+    "submitted": "2026-10-21",
+    "applicant_name": "Farid Oyelaran",
+    "applicant_phone": "555-0195",
+    "site_address": "1458 Osprey Lane, Calder Bay",
+    "parcel_number": "775-77-560",
+    "zone": "R-2",
+    "valuation_usd": 75200,
+    "project_description": "Single-story 320 sq ft rear addition (family room)",
+    "added_sq_ft": 320,
+    "stories": 1,
+    "proposed_setbacks_ft": {
+      "front": 23,
+      "rear": 17,
+      "left_side": 8,
+      "right_side": 6
+    },
+    "owner_builder": false,
+    "contractor_license": "B-733870",
+    "contractor_name": "Larchmont Decks & Fences",
+    "fee_paid_usd": 972.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 320 sq ft addition. North arrow and scale shown. Existing trees to remain."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Calculations by R. Delgado, engineering intern, under the supervision of a licensed engineer (PE-51290). Stamp by the supervising engineer to follow."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-733870, Larchmont Decks & Fences, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-DK01",
+    "permit_type": "deck",
+    "submitted": "2026-10-09",
+    "applicant_name": "Luis Brandvold",
+    "applicant_phone": "555-0121",
+    "site_address": "1311 Driftwood Ct, Calder Bay",
+    "parcel_number": "331-60-132",
+    "zone": "R-3",
+    "valuation_usd": 7200,
+    "project_description": "New 160 sq ft wood deck at rear of house",
+    "deck_area_sq_ft": 160,
+    "deck_height_in": 60,
+    "proposed_setbacks_ft": {
+      "front": 14,
+      "rear": 14,
+      "left_side": 8,
+      "right_side": 5
+    },
+    "owner_builder": false,
+    "contractor_license": "B-781204",
+    "contractor_name": "Ridgeway Builders Inc.",
+    "fee_paid_usd": 176.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 160 sq ft deck. Setbacks from the new work: front property line 14 ft, rear property line 14 ft, left side property line 8 ft, right side property line 5 ft."
+      },
+      {
+        "type": "framing_plan",
+        "text": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center. Ledger attached to the house rim joist with 1/2 inch lag screws at 16 inches on center, with flashing."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-781204, Ridgeway Builders Inc., class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-DK02",
+    "permit_type": "deck",
+    "submitted": "2026-10-18",
+    "applicant_name": "Elena Tamura",
+    "applicant_phone": "555-0179",
+    "site_address": "1428 Kelp Street, Calder Bay",
+    "parcel_number": "134-45-295",
+    "zone": "R-3",
+    "valuation_usd": 16200,
+    "project_description": "New 360 sq ft wood deck at rear of house",
+    "deck_area_sq_ft": 360,
+    "deck_height_in": 24,
+    "proposed_setbacks_ft": {
+      "front": 14,
+      "rear": 15,
+      "left_side": 7,
+      "right_side": 5
+    },
+    "owner_builder": false,
+    "contractor_license": "B-733870",
+    "contractor_name": "Larchmont Decks & Fences",
+    "fee_paid_usd": 239.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 360 sq ft deck. Setback dimensions: front 14 ft, rear 15 ft, side yards 5 ft each."
+      },
+      {
+        "type": "framing_plan",
+        "text": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center. Ledger attached to the house rim joist with 1/2 inch lag screws at 16 inches on center, with flashing."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-733870, Larchmont Decks & Fences, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-DK03",
+    "permit_type": "deck",
+    "submitted": "2026-10-12",
+    "applicant_name": "Rosa Moreau",
+    "applicant_phone": "555-0123",
+    "site_address": "2470 Kelp Street, Calder Bay",
+    "parcel_number": "793-40-364",
+    "zone": "R-2",
+    "valuation_usd": 19800,
+    "project_description": "New 360 sq ft wood deck at rear of house",
+    "deck_area_sq_ft": 360,
+    "deck_height_in": 24,
+    "proposed_setbacks_ft": {
+      "front": 19,
+      "rear": 17,
+      "left_side": 9,
+      "right_side": 7
+    },
+    "owner_builder": false,
+    "contractor_license": "B-733870",
+    "contractor_name": "Larchmont Decks & Fences",
+    "fee_paid_usd": 260.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 360 sq ft deck. Setbacks from the new work: front property line 19 ft, rear property line 17 ft, left side property line 9 ft, right side property line 7 ft."
+      },
+      {
+        "type": "framing_plan",
+        "text": "Framing plan: 12 inch diameter footings, 24 inches deep, 6 feet apart. Joists 2x8 at 16 inches on center with joist hangers."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-733870, Larchmont Decks & Fences, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-DK04",
+    "permit_type": "deck",
+    "submitted": "2026-10-05",
+    "applicant_name": "Grace Tamura",
+    "applicant_phone": "555-0159",
+    "site_address": "361 Breakwater Blvd, Calder Bay",
+    "parcel_number": "633-45-600",
+    "zone": "R-1",
+    "valuation_usd": 10400,
+    "project_description": "New 160 sq ft wood deck at rear of house",
+    "deck_area_sq_ft": 160,
+    "deck_height_in": 36,
+    "proposed_setbacks_ft": {
+      "front": 27,
+      "rear": 19,
+      "left_side": 6,
+      "right_side": 9
+    },
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 197.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 160 sq ft deck. Setback dimensions: front 27 ft, side yards 6 ft each. The rear yard opens onto the alley."
+      },
+      {
+        "type": "framing_plan",
+        "text": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center. Ledger attached to the house rim joist with 1/2 inch lag screws at 16 inches on center, with flashing."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-DK05",
+    "permit_type": "deck",
+    "submitted": "2026-10-21",
+    "applicant_name": "Hugo Duquette",
+    "applicant_phone": "555-0127",
+    "site_address": "1737 Marigold Rd, Calder Bay",
+    "parcel_number": "804-78-335",
+    "zone": "R-3",
+    "valuation_usd": 8800,
+    "project_description": "New 160 sq ft wood deck at rear of house",
+    "deck_area_sq_ft": 160,
+    "deck_height_in": 60,
+    "proposed_setbacks_ft": {
+      "front": 14,
+      "rear": 19,
+      "left_side": 6,
+      "right_side": 8
+    },
+    "owner_builder": true,
+    "owner_builder_affidavit_signed": false,
+    "contractor_license": null,
+    "contractor_name": null,
+    "fee_paid_usd": 183.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 160 sq ft deck. Setbacks from the new work: front property line 14 ft, rear property line 19 ft, left side property line 6 ft, right side property line 8 ft."
+      },
+      {
+        "type": "framing_plan",
+        "text": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center. Ledger attached to the house rim joist with 1/2 inch lag screws at 16 inches on center, with flashing."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-DK06",
+    "permit_type": "deck",
+    "submitted": "2026-10-24",
+    "applicant_name": "Sami Castellano",
+    "applicant_phone": "555-0140",
+    "site_address": "2466 Juniper Way, Calder Bay",
+    "parcel_number": "185-44-354",
+    "zone": "R-2",
+    "valuation_usd": 19800,
+    "project_description": "New 360 sq ft wood deck at rear of house",
+    "deck_area_sq_ft": 360,
+    "deck_height_in": 24,
+    "proposed_setbacks_ft": {
+      "front": 24,
+      "rear": 14,
+      "left_side": 9,
+      "right_side": 8
+    },
+    "owner_builder": false,
+    "contractor_license": "B-662019",
+    "contractor_name": "Saltmarsh Construction",
+    "fee_paid_usd": 260.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 360 sq ft deck. Setbacks from the new work: front property line 24 ft, rear property line 14 ft, left side property line 9 ft, right side property line 8 ft."
+      },
+      {
+        "type": "framing_plan",
+        "text": "Framing plan: free-standing deck, no ledger to the house. 10 inch diameter footings, 30 inches deep, at each post. Diagonal bracing at the corner posts."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-662019, Saltmarsh Construction, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-DK07",
+    "permit_type": "deck",
+    "submitted": "2026-10-20",
+    "applicant_name": "Farid Nakashima",
+    "applicant_phone": "555-0172",
+    "site_address": "177 Driftwood Ct, Calder Bay",
+    "parcel_number": "712-52-355",
+    "zone": "R-1",
+    "valuation_usd": 7200,
+    "project_description": "New 160 sq ft wood deck at rear of house",
+    "deck_area_sq_ft": 160,
+    "deck_height_in": 24,
+    "proposed_setbacks_ft": {
+      "front": 26,
+      "rear": 14,
+      "left_side": 6,
+      "right_side": 3
+    },
+    "owner_builder": false,
+    "contractor_license": "B-781204",
+    "contractor_name": "Ridgeway Builders Inc.",
+    "fee_paid_usd": 136.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 160 sq ft deck. Setbacks from the new work: front property line 26 ft, rear property line 14 ft, left side property line 6 ft, right side property line 3 ft."
+      },
+      {
+        "type": "framing_plan",
+        "text": "Framing plan, sheet S-2: 12 inch diameter concrete footings, 24 inches deep, 6 feet on center. Ledger attached to the house rim joist with 1/2 inch lag screws at 16 inches on center, with flashing."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-781204, Ridgeway Builders Inc., class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-DK08",
+    "permit_type": "deck",
+    "submitted": "2026-10-03",
+    "applicant_name": "Rosa Oyelaran",
+    "applicant_phone": "555-0158",
+    "site_address": "358 Juniper Way, Calder Bay",
+    "parcel_number": "804-72-417",
+    "zone": "R-1",
+    "valuation_usd": 10400,
+    "project_description": "New 160 sq ft wood deck at rear of house",
+    "deck_area_sq_ft": 160,
+    "deck_height_in": 24,
+    "proposed_setbacks_ft": {
+      "front": 27,
+      "rear": 17,
+      "left_side": 8,
+      "right_side": 7
+    },
+    "owner_builder": false,
+    "contractor_license": "B-781204",
+    "contractor_name": "Ridgeway Builders Inc.",
+    "fee_paid_usd": 197.0,
+    "attachments": [
+      {
+        "type": "site_plan",
+        "text": "Site plan, sheet A-1, scale 1/8 inch = 1 foot. Shows the existing house, the driveway and the proposed 160 sq ft deck. Setbacks shown to the front (27 ft), rear (17 ft) and left side (8 ft) property lines."
+      },
+      {
+        "type": "framing_plan",
+        "text": "Framing plan: footings per standard detail. Ledger bolted to the rim joist with 1/2 inch lag screws at 16 inches on center."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-781204, Ridgeway Builders Inc., class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-TI01",
+    "permit_type": "commercial_ti",
+    "submitted": "2026-10-16",
+    "applicant_name": "Luis Fairbanks",
+    "applicant_phone": "555-0155",
+    "site_address": "576 Seacliff Ave, Calder Bay",
+    "parcel_number": "358-90-577",
+    "zone": "C-2",
+    "valuation_usd": 132000,
+    "project_description": "Interior tenant improvement, 1200 sq ft",
+    "tenant_name": "Fogline Coffee Roasters",
+    "suite": "B",
+    "occupancy_group": "B",
+    "area_sq_ft": 1200,
+    "structural_changes": false,
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 1852.0,
+    "attachments": [
+      {
+        "type": "owner_letter",
+        "text": "Letter dated 2026-09-02 from Seabright Properties LLC, owner of 576 Seacliff Ave, Calder Bay, authorizing the tenant improvement work in Suite B. Signed by the property manager."
+      },
+      {
+        "type": "floor_plan",
+        "text": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor. Exit path arrows from every room; longest travel distance 91 ft. New partition walls and a break room."
+      },
+      {
+        "type": "accessibility_statement",
+        "text": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps. The restroom is accessible, with a 60 inch turning circle and grab bars."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-TI02",
+    "permit_type": "commercial_ti",
+    "submitted": "2026-10-07",
+    "applicant_name": "Sami Moreau",
+    "applicant_phone": "555-0178",
+    "site_address": "1391 Juniper Way, Calder Bay",
+    "parcel_number": "602-19-125",
+    "zone": "C-2",
+    "valuation_usd": 186000,
+    "project_description": "Interior tenant improvement, 3100 sq ft",
+    "tenant_name": "Bayside Physical Therapy",
+    "suite": "B",
+    "occupancy_group": "B",
+    "area_sq_ft": 3100,
+    "structural_changes": false,
+    "owner_builder": false,
+    "contractor_license": "B-662019",
+    "contractor_name": "Saltmarsh Construction",
+    "fee_paid_usd": 2446.0,
+    "attachments": [
+      {
+        "type": "floor_plan",
+        "text": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor. Exit path arrows from every room; longest travel distance 93 ft. New partition walls and a break room."
+      },
+      {
+        "type": "accessibility_statement",
+        "text": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps. The restroom is accessible, with a 60 inch turning circle and grab bars."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-662019, Saltmarsh Construction, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-TI03",
+    "permit_type": "commercial_ti",
+    "submitted": "2026-10-26",
+    "applicant_name": "Mara Fairbanks",
+    "applicant_phone": "555-0134",
+    "site_address": "2289 Osprey Lane, Calder Bay",
+    "parcel_number": "357-23-268",
+    "zone": "C-2",
+    "valuation_usd": 341000,
+    "project_description": "Interior tenant improvement, 3100 sq ft",
+    "tenant_name": "Tern & Tide Books",
+    "suite": "B",
+    "occupancy_group": "M",
+    "area_sq_ft": 3100,
+    "structural_changes": false,
+    "owner_builder": false,
+    "contractor_license": "B-781204",
+    "contractor_name": "Ridgeway Builders Inc.",
+    "fee_paid_usd": 4151.0,
+    "attachments": [
+      {
+        "type": "owner_letter",
+        "text": "Letter dated 2026-09-02 from Harborline Holdings, owner of 2289 Osprey Lane, Calder Bay, authorizing the tenant improvement work in Suite B. Signed by the property manager."
+      },
+      {
+        "type": "floor_plan",
+        "text": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor. Exit path arrows from every room; longest travel distance 138 ft. New partition walls and a break room."
+      },
+      {
+        "type": "accessibility_statement",
+        "text": "The space will meet all accessibility requirements."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-781204, Ridgeway Builders Inc., class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-TI04",
+    "permit_type": "commercial_ti",
+    "submitted": "2026-10-20",
+    "applicant_name": "Tess Quist",
+    "applicant_phone": "555-0134",
+    "site_address": "1890 Seacliff Ave, Calder Bay",
+    "parcel_number": "425-76-255",
+    "zone": "C-2",
+    "valuation_usd": 108000,
+    "project_description": "Interior tenant improvement, 1800 sq ft",
+    "tenant_name": "Northshore Dental Studio",
+    "suite": "100",
+    "occupancy_group": "A-3",
+    "area_sq_ft": 1800,
+    "structural_changes": false,
+    "owner_builder": false,
+    "contractor_license": null,
+    "contractor_name": null,
+    "fee_paid_usd": 1588.0,
+    "attachments": [
+      {
+        "type": "owner_letter",
+        "text": "Letter dated 2026-09-02 from Kestrel Point Realty, owner of 1890 Seacliff Ave, Calder Bay, authorizing the tenant improvement work in Suite 100. Signed by the property manager."
+      },
+      {
+        "type": "floor_plan",
+        "text": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor. Exit path arrows from every room; longest travel distance 109 ft. New partition walls and a break room."
+      },
+      {
+        "type": "accessibility_statement",
+        "text": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps. The restroom is accessible, with a 60 inch turning circle and grab bars."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-TI05",
+    "permit_type": "commercial_ti",
+    "submitted": "2026-10-03",
+    "applicant_name": "Olive Fairbanks",
+    "applicant_phone": "555-0198",
+    "site_address": "2918 Cormorant Pl, Calder Bay",
+    "parcel_number": "744-61-612",
+    "zone": "C-2",
+    "valuation_usd": 132000,
+    "project_description": "Interior tenant improvement, 1200 sq ft",
+    "tenant_name": "Calder Climbing Gym",
+    "suite": "B",
+    "occupancy_group": "A-3",
+    "area_sq_ft": 1200,
+    "structural_changes": false,
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 1852.0,
+    "attachments": [
+      {
+        "type": "owner_letter",
+        "text": "Letter dated 2026-09-02 from Mooring Street Partners, owner of 2918 Cormorant Pl, Calder Bay, authorizing the tenant improvement work in Suite B. Signed by the property manager."
+      },
+      {
+        "type": "floor_plan",
+        "text": "Floor plan, sheet A-2: new partition walls, a break room, a reception desk and the furniture layout."
+      },
+      {
+        "type": "accessibility_statement",
+        "text": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps. The restroom is accessible, with a 60 inch turning circle and grab bars."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-TI06",
+    "permit_type": "commercial_ti",
+    "submitted": "2026-10-27",
+    "applicant_name": "Quinn Sorensen",
+    "applicant_phone": "555-0159",
+    "site_address": "1241 Breakwater Blvd, Calder Bay",
+    "parcel_number": "872-83-422",
+    "zone": "C-2",
+    "valuation_usd": 102000,
+    "project_description": "Interior tenant improvement, 1200 sq ft, remove one bearing wall",
+    "tenant_name": "Wharfside Tax Partners",
+    "suite": "120",
+    "occupancy_group": "A-3",
+    "area_sq_ft": 1200,
+    "structural_changes": true,
+    "owner_builder": false,
+    "contractor_license": "B-662019",
+    "contractor_name": "Saltmarsh Construction",
+    "fee_paid_usd": 1522.0,
+    "attachments": [
+      {
+        "type": "owner_letter",
+        "text": "Letter dated 2026-09-02 from Mooring Street Partners, owner of 1241 Breakwater Blvd, Calder Bay, authorizing the tenant improvement work in Suite 120. Signed by the property manager."
+      },
+      {
+        "type": "floor_plan",
+        "text": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor. Exit path arrows from every room; longest travel distance 89 ft. New partition walls and a break room."
+      },
+      {
+        "type": "accessibility_statement",
+        "text": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps. The restroom is accessible, with a 60 inch turning circle and grab bars."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations, 19 pages, prepared by Priya Natarajan, PE, state license PE-58213. Wet stamp and signature on the cover sheet, dated 2026-09-22. Beam, header and footing sizing for the new work."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-662019, Saltmarsh Construction, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-TI07",
+    "permit_type": "commercial_ti",
+    "submitted": "2026-10-22",
+    "applicant_name": "Hugo Duquette",
+    "applicant_phone": "555-0128",
+    "site_address": "432 Seacliff Ave, Calder Bay",
+    "parcel_number": "590-60-478",
+    "zone": "C-2",
+    "valuation_usd": 132000,
+    "project_description": "Interior tenant improvement, 1200 sq ft, remove one bearing wall",
+    "tenant_name": "Pebble Lane Pediatrics",
+    "suite": "B",
+    "occupancy_group": "M",
+    "area_sq_ft": 1200,
+    "structural_changes": true,
+    "owner_builder": false,
+    "contractor_license": "B-733870",
+    "contractor_name": "Larchmont Decks & Fences",
+    "fee_paid_usd": 1852.0,
+    "attachments": [
+      {
+        "type": "owner_letter",
+        "text": "Letter dated 2026-09-02 from Seabright Properties LLC, owner of 432 Seacliff Ave, Calder Bay, authorizing the tenant improvement work in Suite B. Signed by the property manager."
+      },
+      {
+        "type": "floor_plan",
+        "text": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor. Exit path arrows from every room; longest travel distance 88 ft. New partition walls and a break room."
+      },
+      {
+        "type": "accessibility_statement",
+        "text": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps. The restroom is accessible, with a 60 inch turning circle and grab bars."
+      },
+      {
+        "type": "structural_calcs",
+        "text": "Structural calculations prepared by Hillcrest Drafting Services. Beam and header sizing for the new opening. No engineer stamp."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-733870, Larchmont Decks & Fences, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-TI08",
+    "permit_type": "commercial_ti",
+    "submitted": "2026-10-05",
+    "applicant_name": "Farid Kowal",
+    "applicant_phone": null,
+    "site_address": "2095 Breakwater Blvd, Calder Bay",
+    "parcel_number": "",
+    "zone": "C-2",
+    "valuation_usd": 204000,
+    "project_description": "Interior tenant improvement, 2400 sq ft",
+    "tenant_name": "Ironkelp Fitness",
+    "suite": "B",
+    "occupancy_group": "M",
+    "area_sq_ft": 2400,
+    "structural_changes": false,
+    "owner_builder": false,
+    "contractor_license": "B-733870",
+    "contractor_name": "Larchmont Decks & Fences",
+    "fee_paid_usd": 2644.0,
+    "attachments": [
+      {
+        "type": "owner_letter",
+        "text": "Letter dated 2026-09-02 from Mooring Street Partners, owner of 2095 Breakwater Blvd, Calder Bay, authorizing the tenant improvement work in Suite B. Signed by the property manager."
+      },
+      {
+        "type": "floor_plan",
+        "text": "Floor plan, sheet A-2: two exits, the main entry to the street and a rear exit to the service corridor. Exit path arrows from every room; longest travel distance 107 ft. New partition walls and a break room."
+      },
+      {
+        "type": "accessibility_statement",
+        "text": "Accessibility statement: the main entrance has a level threshold and a 36 inch door. The restroom is accessible, with grab bars and a 60 inch turning circle."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-733870, Larchmont Decks & Fences, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-TI09",
+    "permit_type": "commercial_ti",
+    "submitted": "2026-10-24",
+    "applicant_name": "Mara Abara",
+    "applicant_phone": "555-0135",
+    "site_address": "1030 Cormorant Pl, Calder Bay",
+    "parcel_number": "472-31-294",
+    "zone": "C-2",
+    "valuation_usd": 72000,
+    "project_description": "Interior tenant improvement, 1200 sq ft",
+    "tenant_name": "Saltgrass Yoga",
+    "suite": "B",
+    "occupancy_group": "B",
+    "area_sq_ft": 1200,
+    "structural_changes": false,
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 1012.0,
+    "attachments": [
+      {
+        "type": "floor_plan",
+        "text": "Floor plan, sheet A-2: new partition walls, a break room, a reception desk and the furniture layout."
+      },
+      {
+        "type": "accessibility_statement",
+        "text": "Accessibility statement: an accessible route runs from the two accessible parking spaces to the main entrance with a 36 inch clear path and no steps. The restroom is accessible, with a 60 inch turning circle and grab bars."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-SO01",
+    "permit_type": "solar",
+    "submitted": "2026-10-18",
+    "applicant_name": "Quinn Kowal",
+    "applicant_phone": "555-0161",
+    "site_address": "2076 Seacliff Ave, Calder Bay",
+    "parcel_number": "516-68-593",
+    "zone": "R-2",
+    "valuation_usd": 16530,
+    "project_description": "Rooftop solar, 5.7 kW, 14 panels",
+    "system_kw": 5.7,
+    "panel_count": 14,
+    "roof_type": "composition shingle",
+    "inverter_model": "SV-290 microinverters",
+    "owner_builder": false,
+    "contractor_license": "C10-44120",
+    "contractor_name": "Voltline Electric",
+    "fee_paid_usd": 350.0,
+    "attachments": [
+      {
+        "type": "roof_plan",
+        "text": "Roof plan: 14 panels in two rows on the south face. 36 inch clear access pathways kept from the ridge and from both roof edges. Vent pipes kept clear."
+      },
+      {
+        "type": "structural_letter",
+        "text": "Structural letter by Owen Achterberg, PE (PE-47302), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf."
+      },
+      {
+        "type": "single_line_diagram",
+        "text": "Single-line diagram: 5.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license C10-44120, Voltline Electric, class C-10."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-SO02",
+    "permit_type": "solar",
+    "submitted": "2026-10-09",
+    "applicant_name": "Grace Jessup",
+    "applicant_phone": "555-0176",
+    "site_address": "719 Seacliff Ave, Calder Bay",
+    "parcel_number": "485-73-444",
+    "zone": "R-1",
+    "valuation_usd": 21460,
+    "project_description": "Rooftop solar, 7.4 kW, 18 panels",
+    "system_kw": 7.4,
+    "panel_count": 18,
+    "roof_type": "concrete tile",
+    "inverter_model": "SV-290 microinverters",
+    "owner_builder": false,
+    "contractor_license": "C46-30777",
+    "contractor_name": "Sunmeadow Energy",
+    "fee_paid_usd": 350.0,
+    "attachments": [
+      {
+        "type": "roof_plan",
+        "text": "Roof plan: 18 panels on the south and west faces. 18 inch clear path along the ridge; panels run to the roof edge on the west side."
+      },
+      {
+        "type": "structural_letter",
+        "text": "Structural letter by Owen Achterberg, PE (PE-47302), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf."
+      },
+      {
+        "type": "single_line_diagram",
+        "text": "Single-line diagram: 7.4 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license C46-30777, Sunmeadow Energy, class C-46."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-SO03",
+    "permit_type": "solar",
+    "submitted": "2026-10-21",
+    "applicant_name": "Ben Nakashima",
+    "applicant_phone": "555-0175",
+    "site_address": "1992 Driftwood Ct, Calder Bay",
+    "parcel_number": "765-20-552",
+    "zone": "R-3",
+    "valuation_usd": 16530,
+    "project_description": "Rooftop solar, 5.7 kW, 14 panels",
+    "system_kw": 5.7,
+    "panel_count": 14,
+    "roof_type": "concrete tile",
+    "inverter_model": "SV-290 microinverters",
+    "owner_builder": false,
+    "contractor_license": "C46-30218",
+    "contractor_name": "Brightcove Solar Co.",
+    "fee_paid_usd": 350.0,
+    "attachments": [
+      {
+        "type": "roof_plan",
+        "text": "Roof plan: 14 panels in two rows on the south face. 36 inch clear access pathways kept from the ridge and from both roof edges. Vent pipes kept clear."
+      },
+      {
+        "type": "structural_letter",
+        "text": "Installer statement: the roof is in good condition and can hold the panels."
+      },
+      {
+        "type": "single_line_diagram",
+        "text": "Single-line diagram: 5.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license C46-30218, Brightcove Solar Co., class C-46."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-SO04",
+    "permit_type": "solar",
+    "submitted": "2026-10-12",
+    "applicant_name": "Elena Tamura",
+    "applicant_phone": "555-0127",
+    "site_address": "2478 Kelp Street, Calder Bay",
+    "parcel_number": "662-89-944",
+    "zone": "R-3",
+    "valuation_usd": 31030,
+    "project_description": "Rooftop solar, 10.7 kW, 26 panels",
+    "system_kw": 10.7,
+    "panel_count": 26,
+    "roof_type": "concrete tile",
+    "inverter_model": "SV-290 microinverters",
+    "owner_builder": false,
+    "contractor_license": "C46-30777",
+    "contractor_name": "Sunmeadow Energy",
+    "fee_paid_usd": 350.0,
+    "attachments": [
+      {
+        "type": "roof_plan",
+        "text": "Roof plan: 26 panels in two rows on the south face. 36 inch clear access pathways kept from the ridge and from both roof edges. Vent pipes kept clear."
+      },
+      {
+        "type": "structural_letter",
+        "text": "Structural letter by Owen Achterberg, PE (PE-47302), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf."
+      },
+      {
+        "type": "single_line_diagram",
+        "text": "Single-line diagram: 10.7 kW system, string inverter model SV-7600 in the garage, connects at the main panel through a 40 amp breaker."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license C46-30777, Sunmeadow Energy, class C-46."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-SO05",
+    "permit_type": "solar",
+    "submitted": "2026-10-08",
+    "applicant_name": "Farid Rasmussen",
+    "applicant_phone": "555-0172",
+    "site_address": "2957 Cormorant Pl, Calder Bay",
+    "parcel_number": "779-13-275",
+    "zone": "R-2",
+    "valuation_usd": 31030,
+    "project_description": "Rooftop solar, 10.7 kW, 26 panels",
+    "system_kw": 10.7,
+    "panel_count": 26,
+    "roof_type": "composition shingle",
+    "inverter_model": "SV-290 microinverters",
+    "owner_builder": false,
+    "contractor_license": "B-804455",
+    "contractor_name": "Tidewater General Contractors",
+    "fee_paid_usd": 350.0,
+    "attachments": [
+      {
+        "type": "roof_plan",
+        "text": "Roof plan: 26 panels in two rows on the south face. 36 inch clear access pathways kept from the ridge and from both roof edges. Vent pipes kept clear."
+      },
+      {
+        "type": "structural_letter",
+        "text": "Structural letter by Owen Achterberg, PE (PE-47302), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf."
+      },
+      {
+        "type": "single_line_diagram",
+        "text": "Single-line diagram: 10.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license B-804455, Tidewater General Contractors, class B."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-SO06",
+    "permit_type": "solar",
+    "submitted": "2026-10-05",
+    "applicant_name": "Jonah Abara",
+    "applicant_phone": "555-0150",
+    "site_address": "1619 Marigold Rd, Calder Bay",
+    "parcel_number": "632-27-794",
+    "zone": "R-3",
+    "valuation_usd": 21460,
+    "project_description": "Rooftop solar, 7.4 kW, 18 panels",
+    "system_kw": 7.4,
+    "panel_count": 18,
+    "roof_type": "composition shingle",
+    "inverter_model": "SV-290 microinverters",
+    "owner_builder": false,
+    "contractor_license": "C46-30777",
+    "contractor_name": "Sunmeadow Energy",
+    "fee_paid_usd": 350.0,
+    "attachments": [
+      {
+        "type": "roof_plan",
+        "text": "Roof plan: 18 panels in two rows on the south face. 36 inch clear access pathways kept from the ridge and from both roof edges. Vent pipes kept clear."
+      },
+      {
+        "type": "structural_letter",
+        "text": "Structural letter by Lucia Ferreira, PE (PE-66041), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf."
+      },
+      {
+        "type": "single_line_diagram",
+        "text": "Single-line diagram: 7.4 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license C46-30777, Sunmeadow Energy, class C-46."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-SO07",
+    "permit_type": "solar",
+    "submitted": "2026-10-10",
+    "applicant_name": "Ines Lindqvist",
+    "applicant_phone": "555-0145",
+    "site_address": "1140 Sandpiper Loop, Calder Bay",
+    "parcel_number": "366-94-243",
+    "zone": "R-1",
+    "valuation_usd": 16530,
+    "project_description": "Rooftop solar, 5.7 kW, 14 panels",
+    "system_kw": 5.7,
+    "panel_count": 14,
+    "roof_type": "concrete tile",
+    "inverter_model": "SV-290 microinverters",
+    "owner_builder": false,
+    "contractor_license": "C46-30218",
+    "contractor_name": "Brightcove Solar Co.",
+    "fee_paid_usd": 350.0,
+    "attachments": [
+      {
+        "type": "roof_plan",
+        "text": "Roof plan: 14 panels in two rows, layout per installer standard."
+      },
+      {
+        "type": "structural_letter",
+        "text": "Installer statement: the roof is in good condition and can hold the panels."
+      },
+      {
+        "type": "single_line_diagram",
+        "text": "Single-line diagram: 5.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license C46-30218, Brightcove Solar Co., class C-46."
+      }
+    ]
+  },
+  {
+    "application_id": "BP-26-SO08",
+    "permit_type": "solar",
+    "submitted": "2026-10-06",
+    "applicant_name": "Nikhil Jessup",
+    "applicant_phone": null,
+    "site_address": "1282 Breakwater Blvd, Calder Bay",
+    "parcel_number": "",
+    "zone": "R-3",
+    "valuation_usd": 31030,
+    "project_description": "Rooftop solar, 10.7 kW, 26 panels",
+    "system_kw": 10.7,
+    "panel_count": 26,
+    "roof_type": "concrete tile",
+    "inverter_model": "SV-290 microinverters",
+    "owner_builder": false,
+    "contractor_license": "C46-30777",
+    "contractor_name": "Sunmeadow Energy",
+    "fee_paid_usd": 350.0,
+    "attachments": [
+      {
+        "type": "roof_plan",
+        "text": "Roof plan: 26 panels in two rows on the south face. 36 inch clear access pathways kept from the ridge and from both roof edges. Vent pipes kept clear."
+      },
+      {
+        "type": "structural_letter",
+        "text": "Structural letter by Priya Natarajan, PE (PE-58213), stamped and signed: the existing 2x6 rafters at 24 inches on center can carry the added panel load of 3.1 psf."
+      },
+      {
+        "type": "single_line_diagram",
+        "text": "Single-line diagram: 10.7 kW system, microinverters model SV-290 under each panel, AC disconnect next to the meter, connects at the main panel through a 40 amp breaker."
+      },
+      {
+        "type": "contractor_license",
+        "text": "Copy of state contractor license C46-30777, Sunmeadow Energy, class C-46."
+      }
+    ]
+  }
+]

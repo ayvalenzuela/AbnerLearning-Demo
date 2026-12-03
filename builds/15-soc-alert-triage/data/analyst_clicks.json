@@ -1,0 +1,16 @@
+{
+  "analyst": "SOC analyst on shift (synthetic: @n.obi)",
+  "rules": [
+    {
+      "if_action": "disable_account",
+      "if_target": "t.walsh",
+      "click": "reject",
+      "reason": "VP is mid-trip; revoking sessions and removing the rule is enough, password reset by phone"
+    },
+    {
+      "if_action": "*",
+      "click": "approve",
+      "reason": "Evidence matches; contain now"
+    }
+  ]
+}

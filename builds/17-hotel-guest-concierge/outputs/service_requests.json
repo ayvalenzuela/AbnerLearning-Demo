@@ -1,0 +1,80 @@
+[
+  {
+    "id": "SR-7001",
+    "room": "226",
+    "dept": "housekeeping",
+    "item": "extra towels"
+  },
+  {
+    "id": "SR-7002",
+    "room": "318",
+    "dept": "housekeeping",
+    "item": "extra pillows"
+  },
+  {
+    "id": "SR-7003",
+    "room": "421",
+    "dept": "maintenance",
+    "item": "TV not working"
+  },
+  {
+    "id": "SR-7004",
+    "room": "133",
+    "dept": "housekeeping",
+    "item": "water and toothbrushes"
+  },
+  {
+    "id": "SR-7005",
+    "room": "302",
+    "dept": "maintenance",
+    "item": "air conditioning noise"
+  },
+  {
+    "id": "SR-7006",
+    "room": "240",
+    "dept": "front_office",
+    "item": "wake-up call"
+  },
+  {
+    "id": "SR-7007",
+    "room": "325",
+    "dept": "housekeeping",
+    "item": "baby cot"
+  },
+  {
+    "id": "SR-7008",
+    "room": "216",
+    "dept": "maintenance",
+    "item": "light bulb out"
+  },
+  {
+    "id": "SR-7009",
+    "room": "108",
+    "dept": "maintenance",
+    "item": "heating not working"
+  },
+  {
+    "id": "SR-7010",
+    "room": "344",
+    "dept": "housekeeping",
+    "item": "re-clean room"
+  },
+  {
+    "id": "SR-7011",
+    "room": "419",
+    "dept": "maintenance",
+    "item": "no hot water"
+  },
+  {
+    "id": "SR-7012",
+    "room": "311",
+    "dept": "front_office",
+    "item": "room move"
+  },
+  {
+    "id": "SR-7013",
+    "room": "316",
+    "dept": "maintenance",
+    "item": "shower problem"
+  }
+]
